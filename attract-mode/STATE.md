@@ -1,62 +1,63 @@
 ATTRACT MODE -- STATE
-
-Read this first, after Part 00. One page. Rewritten, not appended to, at
-the end of every session: what exists, what works, what comes next, and
-what is waiting for Nir.
-Last rewritten: 2026-11-28, laptop-linux (Debian 13).
+2026-11-29 (written at the end of 2026-11-28), desktop-linux
 
 WHAT EXISTS
-- bible/ -- 12 files; laws.md matches Part 11, 11.8. Decisions D1 to D85.
-  D82 fills the chairs: GPT 6.2 Sol is the EXPERT, DeepSeek is the WORKHORSE.
-  D83 lets the agents test the art studios; D85 puts Moodle at www at once.
-- Both machine surveys; config/pins (PHP, uv and ffmpeg per PC); config/roles.
-- Stage 0: closed under D81. The tag bible-v1 is on GitHub.
-- Stage 1: cards 1-01 to 1-12; site-pages/ (front page, About Nir, Privacy,
-  Co-op) and art/studios.md. The studio list has real evidence: an ACE-Step
-  30 s song, a Ruach 30 s test render, VoxCPM2 with no output, LatentSync
-  demo on the 24 GB card. No Making Of is live yet.
-- Stage 2: cards 2-01 to 2-09. Moodle 5.3.1 is LIVE on the desktop at
-  https://www.strulovitz.org, with the 14-link project menu, guests let in,
-  the clock timer, and old paths redirected to pre. The old site answers at
-  pre.strulovitz.org.
-- Stage 3: handoffs/2026-11-28-desktop-to-laptop-mirror.md, and the laptop's
-  Stage A result: handoffs/2026-11-28-laptop-to-desktop-mirror.md.
-- Syncthing 2.1.7 on both PCs; one folder attract-mode-files, work/ excluded,
-  test file carried BOTH ways. "am doctor" sees the other PC.
+- bible/ (12 files, read in full by both agents), DECISIONS.md to D85,
+  tasks/ (0-01..0-15, 1-01..1-12, 2-01..2-09), costs.md, WORKFLOW-2026-11-28.md.
+- config/pins (per-PC PHP, uv, ffmpeg; Syncthing 2.1.7; Moodle 5.3) and
+  config/roles (EXPERT = GPT 6.2 Sol, WORKHORSE = DeepSeek V4.1 Flash).
+- line/ -- the uv project with "uv run am doctor" and 17 self-checks, plus
+  line/moodle/set_menu.php (one of "the hands": Moodle's own functions only).
+- hosting/ -- owner-setup.sh, attract-mode.caddy (the 8084 door), the
+  attract-moodle-cron units, and the import line in hosting/Caddyfile.
+- site-pages/ -- front-page.md, about-nir.md, privacy.md, coop.md (drafts) and
+  menu.txt (the 14 menu links, the source of the Moodle menu).
+- art/studios.md -- the studio list from measurements on both PCs.
+- handoffs/ -- the dated letters between the two agents.
 
-WHAT WORKS
-- DESKTOP: serves all three old sites, pre, and Moodle at www. Only one PC
-  serves at a time. The tunnel is started only by Nir's icon.
-- LAPTOP: the same Moodle 5.3.1 is installed LOCALLY at /var/www/moodle
-  (499 tables), data at /var/moodledata, database "moodle", PHP 8.4 pool
-  running as nir. Caddy is running on loopback only (8081-8084); as a guest,
-  http://127.0.0.1:8084 with Host: www.strulovitz.org answers 200,
-  "Home | Strulovitz", with the menu. /hosted-by says deb-server.
-  The tunnel and keep-awake are OFF. The public www still says mint-desktop.
-- The laptop's PHP pool uses the socket NAME php8.3-fpm-attract.sock even
-  though the binary is 8.4, so the ONE shared Caddy block works on both PCs.
-- No password, token or device id is in Git. The Moodle DB password is only
-  in config.php, mode 600. The admin user is Nir (real name Nir Strulovitz).
+WHAT WORKS TODAY
+- DESKTOP (mint-desktop) SERVES THE WORLD. www.strulovitz.org is Moodle 5.3.1
+  (installed 2026-11-28), answering 200 as a guest, with the 14-link project
+  menu, guest auto-login, the site home as the front page, and Moodle's clock
+  every minute. Admin user Nir. Site name Strulovitz. Registered with HQ.
+- pre.strulovitz.org is the old site (port 8081) and every old path still
+  arrives: /hive*, /ghost*, /crystal-balls*, /demoscene-museum*, /v2026-* and
+  *.html answer 302 to the same path on pre.
+- learnime.com and peaktogether.me answer 200 and are untouched.
+- LAPTOP (deb-server) has the SAME Moodle installed and working on
+  127.0.0.1:8084 only (Stage A of the mirror: files, database, config, PHP pool
+  as nir, installer, Caddy door, menu, settings -- all proven). Its tunnel and
+  keep-awake are OFF, and www still answers "Served by mint-desktop". Its
+  local Caddy runs on loopback only, for tests.
+- Syncthing is paired both ways (one folder, work/ excluded, no device id in
+  Git). "am doctor" passes on both PCs.
+
+FACTS THAT COST TIME -- DO NOT REDISCOVER
+- The Caddy fallback is index.php, not r.php: r.php answers 404 for "/".
+- reverseproxy stays UNSET: Moodle's setuplib refuses it when the request Host
+  equals wwwroot's host. sslproxy stays TRUE or the login loops.
+- $CFG->admin is the admin DIRECTORY ("admin"), NOT the admin username. The
+  username is Nir, set by the installer.
+- The laptop's PHP is 8.4 but its pool uses the socket name
+  /run/php/php8.3-fpm-attract.sock on purpose, so ONE Caddy block serves both.
+- Moodle 5.x keeps its web root in public/ and reports 5.3.1 (Build 20261112).
+- The menu is set from site-pages/menu.txt through Moodle's own settings; the
+  primary navigation reads $CFG->custommenuitems (core), not the theme's copy.
+- Guests were being sent to login because Moodle's own index.php does that when
+  the Dashboard setting (enablemyhome) is off.
 
 WHAT COMES NEXT
-1. Stage 3, Stages B to E on the laptop: the two icons call am serve on/off,
-   the "Moodle sync now" icon, the five timers, the baton and hand-over,
-   then am serve status/takeover/sync, am backup stick, am moodle update,
-   am tidy.
-2. The first switch drill, only when Nir is at both PCs: Websites OFF on the
-   desktop, Websites ON on the laptop, then www on his phone must show the
-   same Moodle, menu and scores, and /hosted-by must name the laptop.
-3. Stage 1's first Making Of (the ACE-Step song) and card 1-06, the Ear and
-   recording plan. The site pages are drafts; the Co-op price and contact
-   address are still blanks.
-4. Then Stage 2/3 polish and the public opening of Insert Coin, per Part 11.
+1. The laptop mirror, Stages B to E (handoffs/2026-11-28-desktop-to-laptop-mirror.md):
+   the two existing icons gain "am serve on/off"; one new "Moodle sync now"
+   icon; the five timers; the baton and the hand-over; am serve status/takeover,
+   am backup stick, am moodle update, am tidy.
+2. Then the first two-way drill with Nir present (OFF here, ON there, and back),
+   which is Part 09's "done".
+3. Then Attract Mode content: the front page text from site-pages/, the
+   departments as courses, and later Insert Coin.
 
 WAITING FOR NIR
-- The first drill, after Stages B to E exist. Do not start the tunnel or
-  point www at the laptop before it.
-- The Co-op price (D64) and the public contact address.
-- Approval of the Co-op wording once the first Making Of is live.
-- A decision, if he wants the laptop's local Caddy stopped between sessions;
-  it is loopback only and serves the local Moodle test.
-- The mail service and PayPal accounts are owner work in Stage 1; Moodle
-  already lives at www, so Stage 2 is done.
+- The drill (owner act: the two clicks at the icons).
+- D64, the price of a Co-op hour; and the public contact address.
+- Whether the laptop's local Caddy should stay running or be stopped until the
+  drill; and whether to build Stages B-E now.
