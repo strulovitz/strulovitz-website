@@ -1,7 +1,7 @@
 Our Projects|https://pre.strulovitz.org/
 Our Dreams|https://pre.strulovitz.org/about.html
-Crystal Balls|https://pre.strulovitz.org/crystal-balls/
-Second Opinion|https://pre.strulovitz.org/2nd-opinion/
+Crystal Balls|https://pre.strulovitz.org/crystal-balls.html
+Second Opinion|https://pre.strulovitz.org/second-opinion.html
 Peak Together|https://peaktogether.me/
 Learnime|https://learnime.com/
 AI Panorama|https://pre.strulovitz.org/ai-panorama.html
