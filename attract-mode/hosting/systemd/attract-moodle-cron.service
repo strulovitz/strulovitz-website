@@ -1,0 +1,6 @@
+[Unit]
+Description=Moodle clock - runs Moodle's own cron (Part 08, 8.5, item 8)
+[Service]
+Type=oneshot
+WorkingDirectory=/var/www/moodle
+ExecStart=/usr/bin/php /var/www/moodle/admin/cli/cron.php

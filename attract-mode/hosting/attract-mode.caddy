@@ -28,6 +28,16 @@
 		file_server
 	}
 
+	# PART 11, 11.5 (OLD LINKS) and D85: the old site's addresses keep working.
+	# Each of these is a path that port 8081 really serves today, so a printed
+	# link such as /hive still arrives -- now at the Prequels, which IS the old
+	# site under its second name. Moodle's own paths are matched after this
+	# block, and Moodle wins for anything it serves.
+	@oldpaths path /hive* /ghost* /crystal-balls* /demoscene-museum* /v2026-*
+	@oldfiles path *.html
+	redir @oldpaths https://pre.strulovitz.org{uri} 302
+	redir @oldfiles https://pre.strulovitz.org{uri} 302
+
 	# Everything else is Moodle: its public folder, PHP running as Nir, and
 	# anything matching no file goes to Moodle's front controller (Part 08,
 	# 8.5). MEASURED on 2026-11-28: r.php answers 404 for "/", while

@@ -1,0 +1,8 @@
+[Unit]
+Description=Moodle clock, every minute (Part 09, 9.7)
+[Timer]
+OnCalendar=*:0/1
+AccuracySec=10s
+Persistent=true
+[Install]
+WantedBy=timers.target
