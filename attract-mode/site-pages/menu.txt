@@ -7,5 +7,6 @@ Demoscene Museum|https://pre.strulovitz.org/demoscene-museum/
 Evil Genius|https://pre.strulovitz.org/evil-genius.html
 Laser Chess|https://pre.strulovitz.org/laser-chess.html
 Second Opinion|https://pre.strulovitz.org/2nd-opinion/
+Vibe Invention|https://pre.strulovitz.org/vibe-invention.html
 Learnime|https://learnime.com/
 Peak Together|https://peaktogether.me/
