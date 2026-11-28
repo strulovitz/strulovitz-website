@@ -31,6 +31,13 @@ WHAT WORKS TODAY
   local Caddy runs on loopback only, for tests.
 - Syncthing is paired both ways (one folder, work/ excluded, no device id in
   Git). "am doctor" passes on both PCs.
+- THE HAND SWITCH WORKS, both ways, tested by Nir on 2026-11-28 at night from
+  his phone on mobile data: OFF here + ON there gave "Served by deb-server" with
+  www, pre, learnime and peaktogether all 200 and the 14 links intact; OFF there
+  + ON here gave "Served by mint-desktop" again, with this PC's caddy, tunnel and
+  keep-awake active. What is still missing is Stage D (the baton and the
+  automatic hand-over), so during that test the laptop served its OWN Moodle:
+  identical in look and settings, but no accounts or scores travelled yet.
 
 FACTS THAT COST TIME -- DO NOT REDISCOVER
 - The Caddy fallback is index.php, not r.php: r.php answers 404 for "/".
