@@ -1,3 +1,4 @@
+Our Projects|https://pre.strulovitz.org/
 AI Panorama|https://pre.strulovitz.org/ai-panorama.html
 Night Watch|https://pre.strulovitz.org/night-watch.html
 Hive|https://pre.strulovitz.org/hive/
@@ -8,5 +9,6 @@ Evil Genius|https://pre.strulovitz.org/evil-genius.html
 Laser Chess|https://pre.strulovitz.org/laser-chess.html
 Second Opinion|https://pre.strulovitz.org/2nd-opinion/
 Vibe Invention|https://pre.strulovitz.org/vibe-invention.html
+Our Dreams|https://pre.strulovitz.org/about.html
 Learnime|https://learnime.com/
 Peak Together|https://peaktogether.me/
