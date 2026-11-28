@@ -1,4 +1,4 @@
-AI Panorama|https://pre.strulovitz.org/
+AI Panorama|https://pre.strulovitz.org/ai-panorama.html
 Night Watch|https://pre.strulovitz.org/night-watch.html
 Hive|https://pre.strulovitz.org/hive/
 Ghost|https://pre.strulovitz.org/ghost/
