@@ -295,6 +295,124 @@ DOIs, embeds hosting: Part 11. Snapshot cron operations, failure
 alerts, calendar: Part 12. The claim pipeline that feeds claim-derived
 cards: Part 06.
 
+--------------------------------------------------------------------------------
+9.10 AS BUILT: "AI MODELS IN 4-D" (ADDITION, 2026-11-30)
+--------------------------------------------------------------------------------
+
+Written by Claude Opus 5.5, with Nir's explicit permission to write in
+the Bible. This section is ADDED and nothing above it was deleted. Where
+it differs from 9.1 to 9.8, this section describes what was really built
+by Nir's own rulings, and it is the one to follow. Nir tried the result in
+his Quest 3 on 2026-11-30: "it works great".
+
+9.10.1 WHAT IT IS, IN ONE PARAGRAPH
+A separate page, NOT mixed into the AI Panorama galaxy: the three headline
+charts of Artificial Analysis (artificialanalysis.ai/models: Intelligence,
+Time per Task, Cost per Task) combined into ONE graph, where every model is
+one ball. Page 1 is a 3-D graph of those three charts. Each next page adds
+ONE fourth measurement from the same source (price per million tokens,
+tokens per task, hallucination rate, output speed, time to first answer,
+context window, release date), and that fourth measurement is a real
+direction in space. It works on a flat screen and in a VR headset, from one
+scene. Live: www.strulovitz.org/ai-4d-graphs/ (www redirects to
+pre.strulovitz.org/ai-4d-graphs/, because www is the Moodle site since
+2026-11-28).
+
+9.10.2 NIR'S RULINGS THAT SHAPED IT (do not undo them)
+ 1. ONLY models present in ALL THREE headline charts are shown; the rest
+    are listed as "left out" on the page. Never fill a gap.
+ 2. Colours are the source site's own bar colours, read fresh on every run
+    (Qwen orange, Gemini green...), never a palette of ours. NOTE: this
+    overrides 9.1.1's "our fixed identity colour" for this page only.
+ 3. NO price-snapshot history is mixed in (9.4's weekly OpenRouter archive
+    is a different thing; Nir: "it's meaningless to me").
+ 4. Nir runs it himself from a desktop icon, when he wants. One
+    double-click reads, rebuilds, publishes and verifies. No cron.
+ 5. NO AI model does the reading: the page carries its own exact data,
+    so a plain script reads it (exact, $0, about 5 seconds). Nir chose this
+    over a local Qwen reading screenshots.
+ 6. NO SCROLLING anywhere, including VR: pages flip with Previous / Next
+    (A / B in VR), and the start screen fits one window.
+ 7. THE 4TH MEASUREMENT IS SPATIAL, not just ball size. Nir rejected a
+    first version that showed w only as size.
+ 8. GREEN AND RED BOXES (Nir's request, the 4-D version of the frame a 2-D
+    chart draws round the "smart and cheap" quadrant). The green box sits in
+    the best corner, the red box in the worst corner ("we are not polite"),
+    see-through so the balls stay easy to see. Default walls: halfway along
+    every axis. Readers can drag every wall.
+ 9. BOTH 4-D MOVES: SWIM (AI Panorama's slab, moved along the 4th
+    direction) and TURN (rotate the 4th measurement into a normal axis).
+
+9.10.3 THE GEOMETRY (read before changing graphs.js)
+ - Coordinates: x = cost per task, y = intelligence, z = time per task,
+   w = the page's 4th measurement. Each is normalised to -1..+1 over the
+   shown models (6% padding), on a log scale where the source uses one
+   (cost, time, price, tokens, speed, context), linear otherwise.
+ - ONE DIRECTION RULE: +1 is ALWAYS the good end (right, up, near,
+   outward), whatever the measurement, so the best corner is (1,1,1,1).
+   "Lower is better" measurements are flipped when normalised.
+ - Projection: AI Panorama's lib/fourd.js, copied unchanged, with View4D
+   eye distance 3. In the rest view, w = -1 lies on the small inner cube and
+   w = +1 on the outer cube, twice as big: the classic tesseract drawing.
+   Ball radius = 0.075 x projection scale.
+ - TWO KINDS OF TURNING, kept apart on purpose: dragging (right stick in
+   VR) rotates the THREE.js group in ordinary 3-D; the 4-D turns change
+   only the 4x4 matrix Q. So Q stays a signed permutation after every snap,
+   and the "What you are looking at now" panel can always say in words which
+   measurement points where (currentMapping()).
+ - TURN: a 90-degree snap in the XW / YW / ZW plane, its sign chosen so the
+   measurement coming INTO view has its good end positive. The same button
+   turns it back exactly. After a snap Q is rounded to exact 0 / +-1.
+ - SWIM: fourd.js slabVisibility on the ROTATED w, slab 0.5 thick, AI
+   Panorama's fog floor (nothing ever disappears). The blue cube drawn for
+   the slab is the slice of the view at w = w0.
+ - BOXES: each box is a true 4-D box (16 corners, 32 edges, 24 square
+   faces) projected every frame (3-D on page 1: 8 / 12 / 6). Membership is
+   computed in DATA space (all of the page's measurements beyond the wall),
+   so it never changes when the view turns. Walls are stored per
+   MEASUREMENT, so a cost wall set on one page stays on the others.
+ - One projection pass per frame for every point (models, frame, both
+   boxes, slab, axis tips): AI Panorama's rule.
+
+9.10.4 THE FILES (strulovitz-website/ai-4d-graphs/, README.md beside them)
+ - tools/fetch_artificial_analysis.py: opens the page in headless Chrome
+   (--dump-dom). It takes WHICH models and their COLOURS from the three
+   headline charts (bar fills plus the names under them) and the exact
+   NUMBERS from the page's embedded Next.js data records (matched by the
+   model's URL name). SELF-CHECK: our numbers must reproduce the exact bar
+   order of all three charts, or it STOPS and publishes nothing. METRICS
+   (where each number lives, unit, scale, which end is better) and PAGES (the
+   page list and their "what to look for" lines) are both defined HERE. To
+   add a page: add one line to PAGES. Writes site/data/latest.json atomically.
+ - tools/update-and-publish.sh: the desktop icon "AI Models in 4-D — Update
+   and Publish" (~/Desktop/ai-4d-graphs-update.desktop). It runs pull, fetch,
+   commits ONLY latest.json, pushes, then checks
+   pre.strulovitz.org/ai-4d-graphs/data/latest.json. Live progress on screen.
+ - site/index.html (layout, styles, the start screen) and site/graphs.js
+   (the whole engine, which knows NO model or measurement by name, everything
+   comes from the data file). site/lib/fourd.js and site/vendor/three are
+   copies from AI Panorama: update them on purpose, never by accident.
+ - Serving: exports/ai-4d-graphs is a link to ../ai-4d-graphs/site, made by
+   hosting/bin/sites-on (like /2nd-opinion/), and checked by sites-check.
+   attract-mode/hosting/attract-mode.caddy redirects www /ai-4d-graphs* to
+   pre. attract-mode/site-pages/menu.txt carries the Moodle menu link
+   (applied with attract-mode/line/moodle/set_menu.php).
+ - CACHE TRAP, ALREADY FIXED: Cloudflare keeps .js files for 4 hours, so
+   index.html loads graphs.js with a fresh query on every visit. Keep it
+   that way, or a code change will look "not deployed" for hours.
+
+9.10.5 IF IT BREAKS
+ - The icon says STOPPED: usually the source site was redesigned. Fix
+   fetch_artificial_analysis.py only (the chart split, the record fields in
+   METRICS). The page itself does not need to change.
+ - Test without a headset: headless Chrome with --enable-unsafe-swiftshader
+   driving the page over CDP; window.__ai4d exposes setPage, swapIntoView,
+   resetView, view, limits, swim and boxMembers for checks.
+ - VR controls: right stick = turn the box, A / B = next / previous page,
+   right ray = a ball's card. Left stick left-right = turn in XW, up-down =
+   swim, stick click = swim on / off, X = 4th into left-right, Y = reset.
+   Box walls are dragged on the screen only.
+
 ================================================================================
 END OF PART 09
 ================================================================================
