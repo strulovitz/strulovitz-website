@@ -5,6 +5,7 @@ Second Opinion|https://pre.strulovitz.org/second-opinion.html
 Peak Together|https://peaktogether.me/
 Learnime|https://learnime.com/
 AI Panorama|https://pre.strulovitz.org/ai-panorama.html
+AI Models in 4-D|https://pre.strulovitz.org/ai-4d-graphs/
 Hive|https://pre.strulovitz.org/hive/
 Ghost|https://pre.strulovitz.org/ghost/
 Demoscene Museum|https://pre.strulovitz.org/demoscene-museum/

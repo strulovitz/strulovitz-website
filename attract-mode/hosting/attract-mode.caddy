@@ -33,7 +33,7 @@
 	# link such as /hive still arrives -- now at the Prequels, which IS the old
 	# site under its second name. Moodle's own paths are matched after this
 	# block, and Moodle wins for anything it serves.
-	@oldpaths path /hive* /ghost* /crystal-balls* /demoscene-museum* /v2026-*
+	@oldpaths path /hive* /ghost* /crystal-balls* /demoscene-museum* /v2026-* /ai-4d-graphs*
 	@oldfiles path *.html
 	redir @oldpaths https://pre.strulovitz.org{uri} 302
 	redir @oldfiles https://pre.strulovitz.org{uri} 302
