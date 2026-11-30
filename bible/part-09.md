@@ -401,6 +401,16 @@ pre.strulovitz.org/ai-4d-graphs/, because www is the Moodle site since
    index.html loads graphs.js with a fresh query on every visit. Keep it
    that way, or a code change will look "not deployed" for hours.
 
+PHONES (Nir, 2026-11-30, after his Galaxy S22 Ultra was trapped on the
+start screen): the start screen has its "Show me the graph" button at the
+TOP and may scroll on small screens. It must never trap a visitor, and
+journalists will look on their phones first. Below 700 px wide the page
+switches to a compact layout, and graphs.js layout() centres the graph
+between the measured panels. Touch: drag turns, pinch zooms, tap a ball
+for its card. The home link points to https://www.strulovitz.org/ (www),
+never to pre. Test with Chrome's mobile emulation over CDP before you
+publish.
+
 9.10.5 IF IT BREAKS
  - The icon says STOPPED: usually the source site was redesigned. Fix
    fetch_artificial_analysis.py only (the chart split, the record fields in
