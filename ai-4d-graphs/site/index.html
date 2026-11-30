@@ -53,6 +53,28 @@
   #fourd .label { color: #3a4350; font-weight: 600; }
   #fourd .hint { color: #5a6573; font-size: 12.5px; }
 
+  #legend li .nm { flex: 1; }
+  .mark { font-weight: 700; width: 1em; text-align: center; }
+  .mark.g { color: #2b8a3e; } .mark.r { color: #c92a2a; }
+  #boxes { margin-top: 8px; font-size: 12.5px; line-height: 1.35; }
+  #boxes .g { color: #1f6f30; } #boxes .r { color: #a61e1e; }
+  #fourd .group { display: flex; align-items: center; gap: 6px; }
+  #fourd .sep { width: 1px; align-self: stretch; background: #cfd5dd; margin: 0 4px; }
+  #swim { width: 150px; }
+  #swim-value { color: #1c7ed6; font-size: 12.5px; min-width: 12em; }
+  button.active { background: #dbeafe; border-color: #1c7ed6; }
+  #limits { top: 76px; left: 10px; width: 330px; background: #fff; padding: 10px 12px; font-size: 12.5px; display: none; z-index: 4; }
+  #limits.open { display: block; }
+  #limits h2 { font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: #5a6573; margin: 0 0 4px; }
+  #limits p { margin: 0 0 6px; color: #4a5563; }
+  .limit-row { margin-bottom: 6px; }
+  .limit-name { font-weight: 600; }
+  .limit-row label { display: flex; align-items: center; gap: 6px; }
+  .limit-row input { width: 130px; }
+  .limit-row .g span { color: #1f6f30; } .limit-row .r span { color: #a61e1e; }
+  .limit-row .g input { accent-color: #2b8a3e; } .limit-row .r input { accent-color: #c92a2a; }
+  #limits .row-buttons { display: flex; gap: 8px; justify-content: flex-end; }
+  #card .inbox { font-weight: 700; margin-bottom: 4px; } #card .inbox.g { color: #1f6f30; } #card .inbox.r { color: #a61e1e; }
   #source { bottom: 8px; left: 10px; right: 10px; padding: 6px 12px; font-size: 12px; color: #4a5563;
     text-align: center; border-radius: 8px; }
   #source a { color: #2d5f9a; }
@@ -70,9 +92,9 @@
   #help { position: fixed; inset: 0; background: rgba(30,36,44,0.45); display: none; align-items: center;
     justify-content: center; z-index: 10; }
   #help.open { display: flex; }
-  #help .sheet { background: #fff; border-radius: 12px; max-width: 1040px; width: calc(100vw - 40px);
+  #help .sheet { background: #fff; border-radius: 12px; max-width: 1100px; width: calc(100vw - 40px);
     max-height: calc(100vh - 40px); overflow: hidden; padding: 20px 26px; box-shadow: 0 8px 40px rgba(0,0,0,0.25);
-    display: grid; grid-template-columns: 1fr 1fr; gap: 6px 30px; font-size: 14.5px; line-height: 1.45; }
+    display: grid; grid-template-columns: 1fr 1fr; gap: 6px 30px; font-size: 14px; line-height: 1.42; }
   #help h2 { grid-column: 1 / -1; margin: 0 0 4px; font-size: 22px; }
   #help h3 { margin: 6px 0 2px; font-size: 15.5px; }
   #help p { margin: 0 0 6px; }
@@ -122,16 +144,34 @@
 <div id="now" class="panel">
   <h2>What you are looking at now</h2>
   <table id="now-table"></table>
+  <div id="boxes">
+    <div class="g"><b>&#10004; Green box (best corner):</b> <span id="in-green"></span></div>
+    <div class="r"><b>&#10008; Red box (worst corner):</b> <span id="in-red"></span></div>
+  </div>
   <p id="look-for"></p>
 </div>
 
+<div id="limits" class="panel">
+  <h2>Box limits: drag the walls</h2>
+  <p>Each slider moves one wall of a box. Start: halfway along every axis.</p>
+  <div id="limits-body"></div>
+  <div class="row-buttons"><button id="limits-reset">Back to halfway</button><button id="limits-close">Close</button></div>
+</div>
+
 <div id="fourd" class="panel">
-  <span class="label">Turn the 4th dimension into view:</span>
-  <button id="swap-x" title="Key 1">into left-right</button>
-  <button id="swap-y" title="Key 2">into up-down</button>
-  <button id="swap-z" title="Key 3">into near-far</button>
-  <button id="reset" title="Key R">Reset</button>
-  <span class="hint">drag = turn the box &middot; wheel = zoom &middot; point at a ball = its numbers</span>
+  <div class="group"><span class="label">Swim along the 4th:</span>
+    <button id="swim-on">Swim: off</button>
+    <input id="swim" type="range" min="-1" max="1" step="0.01" value="1" title="inner cube (worse) ... outer cube (better)">
+    <span id="swim-value"></span></div>
+  <span class="sep"></span>
+  <div class="group"><span class="label">Turn the 4th into:</span>
+    <button id="swap-x" title="Key 1">left-right</button>
+    <button id="swap-y" title="Key 2">up-down</button>
+    <button id="swap-z" title="Key 3">near-far</button></div>
+  <span class="sep"></span>
+  <button id="limits-button">Box limits</button>
+  <button id="reset" title="Key R">Reset view</button>
+  <span class="hint" style="width:100%;text-align:center">drag = turn the box &middot; wheel = zoom &middot; point at a ball = its numbers &middot; click a ball = keep its card</span>
 </div>
 
 <div id="source" class="panel"></div>
@@ -142,21 +182,20 @@
   <div class="sheet">
     <h2>One graph instead of three</h2>
     <div>
-      <h3>Why combine the charts?</h3>
-      <p>Benchmark sites show one bar chart per quality: one for intelligence, one for time per task, one for cost per task. Each chart crowns a different winner, and you are left holding three rankings in your head, trying to remember where each model stood in the other two.</p>
-      <p>Here every model is <b>one ball</b>, sitting exactly where all its numbers meet. A model that is clever but slow, or cheap but weak, is no longer a winner in one chart and a loser in another: it is simply <b>far from the corner you want</b>, and you can see how far, and in which direction.</p>
-      <h3>How to read the box</h3>
-      <p><b>Up</b> = smarter. <b>Right</b> = cheaper per task. <b>Toward you</b> = faster per task. Every axis is drawn so that the good end is up, right and near. The <b>green star</b> marks the dream corner: best at everything at once. The closer a ball is to the star, the fewer compromises that model asks of you.</p>
-      <p>Each axis runs from the worst to the best model on this page, and its label shows the real range. Point at a ball to see its exact numbers.</p>
+      <h3>Why?</h3>
+      <p>Benchmark sites print one bar chart per quality (intelligence, time, cost), and each chart crowns a different winner. Here every model is <b>one ball</b>, placed where all its numbers meet, so you see every trade-off at once.</p>
+      <h3>The four directions</h3>
+      <p><b>Up</b> = smarter. <b>Right</b> = cheaper per task. <b>Toward you</b> = faster per task. Each page adds a <b>4th measurement</b>, and it gets a real direction too: from the <b>small inner cube</b> (worse) out to the <b>big outer cube</b> (better). That is how a 4-D cube, a tesseract, looks when it is drawn in 3-D. So on every axis, the good end is up, right, near and outward.</p>
+      <h3>The green and the red box</h3>
+      <p>On a 2-D chart you sometimes see a frame around the "smart and cheap" corner. We do that in 4-D, and we are not polite about it either. The <b>green box</b> sits in the best corner: better than halfway on every measurement on this page. The <b>red box</b> sits in the opposite corner: worse than halfway on all of them, the models to avoid. The side panel names who is inside. Have your own limits ("under $5 a task")? Open <b>Box limits</b> and drag the walls.</p>
     </div>
     <div>
-      <h3>The fourth dimension</h3>
-      <p>Our space has only three directions, so a fourth measurement cannot get a direction of its own. It lives in <b>size</b>: a bigger ball is better on this page's fourth measurement, the way a near thing looks bigger than a far one. The grey frame is a tesseract (a 4-D cube). While nothing is turned, its two cubes sit exactly on top of each other, so every ball's position shows its three numbers exactly. The "What you are looking at now" panel always tells you what size means.</p>
-      <p>Press <b>Turn the 4th dimension into view</b> and the whole graph rotates through the fourth dimension: the fourth measurement swings into a real direction, the measurement that was there becomes size, and you watch the second cube of the tesseract slide out and back. Nothing is ever hidden; you are only choosing which three of the four you see as space. Press it again to turn back.</p>
-      <h3>The pages</h3>
-      <p>Page 1 is the three charts combined. Every next page adds a different fourth measurement (price per token, tokens burned per task, hallucination rate, speed, and more). Flip with <b>Previous / Next</b> or the arrow keys, and watch the balls glide: a ranking changing in front of you is the lesson.</p>
-      <h3>In a VR headset</h3>
-      <p>Press <b>Enter VR</b>. Right stick turns the box, left stick turns through the 4th dimension, <b>A</b> = next page, <b>B</b> = previous page, <b>X</b> = turn the 4th into left-right, <b>Y</b> = reset. Point the right controller at a ball to read its numbers.</p>
+      <h3>Swim and turn: the two 4-D moves</h3>
+      <p><b>Swim</b>: the slider glides a thin blue slab along the 4th direction. Balls inside it stay solid and the rest turn to fog, so it is like asking "show me only the models with prices around $2". <b>Turn</b>: the buttons rotate the graph through the 4th dimension. The 4th measurement swings into left-right, up-down or near-far, and the measurement that was there takes the 4th direction. Press again to turn back. The side panel always says in words what each direction means right now.</p>
+      <h3>Pages</h3>
+      <p>Page 1 is the three charts combined. Each next page adds a different 4th measurement: price per token, tokens burned, hallucination rate, speed and more. Flip with <b>Previous / Next</b> or the arrow keys, and watch the balls glide.</p>
+      <h3>Reading and VR</h3>
+      <p>Point at a ball for its exact numbers, drag to turn the box, use the wheel to zoom. In a headset press <b>Enter VR</b>: the right stick turns the box, the left stick turns through the 4th dimension (left-right) and swims (up-down), <b>A/B</b> = next/previous page, <b>X</b> = 4th into left-right, <b>Y</b> = reset.</p>
     </div>
     <button class="close big" id="help-close">Show me the graph</button>
   </div>

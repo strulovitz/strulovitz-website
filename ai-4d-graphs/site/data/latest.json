@@ -3,7 +3,7 @@
  "source_name": "Artificial Analysis",
  "source_url": "https://artificialanalysis.ai/models",
  "intelligence_index_version": "v5.0.2",
- "fetched_at_utc": "2026-11-30T09:29:15+00:00",
+ "fetched_at_utc": "2026-11-30T10:10:13+00:00",
  "as_of_date": "2026-11-30",
  "base_axes": {
   "x": "cost_per_task",
@@ -106,42 +106,42 @@
   {
    "w": null,
    "title": "The three charts, combined",
-   "look_for": "Up, right and toward you is the dream corner. Balls far from the green star are where you pay for what you get, in money or in waiting."
+   "look_for": "Up, right and toward you is the dream corner, the green box. Balls far from it are where you pay for what you get, in money or in waiting."
   },
   {
    "w": "price_per_million",
    "title": "+ Price per million tokens",
-   "look_for": "A big ball sitting LEFT (costly per task) means cheap tokens, but the model burns so many of them that each task ends up expensive."
+   "look_for": "A ball far OUT (cheap tokens) but sitting LEFT (costly per task) burns so many tokens that each task ends up expensive."
   },
   {
    "w": "tokens_per_task",
    "title": "+ Tokens used per task",
-   "look_for": "Small balls are wordy thinkers. Compare with the cost axis: wordiness is the hidden reason some 'cheap' models are not cheap."
+   "look_for": "Balls deep INSIDE are wordy thinkers. Compare with the cost axis: wordiness is the hidden reason some 'cheap' models are not cheap."
   },
   {
    "w": "hallucination_rate",
    "title": "+ Hallucination rate",
-   "look_for": "Smart is not the same as honest. Look for high balls that are SMALL: clever models that still invent answers they do not know."
+   "look_for": "Smart is not the same as honest. Look for HIGH balls that sit deep INSIDE: clever models that still invent answers they do not know."
   },
   {
    "w": "output_speed",
    "title": "+ Output speed",
-   "look_for": "Typing speed is not task speed. A big ball far back (slow per task) types fast but thinks long before it is done."
+   "look_for": "Typing speed is not task speed. A ball far OUT but far BACK types fast yet thinks long before it is done."
   },
   {
    "w": "first_answer_seconds",
    "title": "+ Time to first answer",
-   "look_for": "For chatting, the wait before the first word matters most. Big balls start answering quickly."
+   "look_for": "For chatting, the wait before the first word matters most. Balls far OUT start answering quickly."
   },
   {
    "w": "context_window",
    "title": "+ Context window",
-   "look_for": "Bigger balls can read longer documents in one go. Many top models now tie here, so sizes look alike: that tie is the finding."
+   "look_for": "Balls far OUT can read longer documents in one go. Many top models now tie here, so they sit at the same depth: that tie is the finding."
   },
   {
    "w": "release_date",
    "title": "+ Release date",
-   "look_for": "Big balls are the newest. See whether newer really means better, cheaper or faster - often it is only one of the three."
+   "look_for": "Balls far OUT are the newest. See whether newer really means smarter, cheaper or faster - often it is only one of the three."
   }
  ],
  "models": [
