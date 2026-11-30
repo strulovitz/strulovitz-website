@@ -58,10 +58,10 @@ fi
 
 step 4 "Checking the live website..."
 WANT=$(python3 -c "import json;print(json.load(open('$DATA'))['fetched_at_utc'])")
-LIVE=$(curl -s --max-time 20 -H 'Cache-Control: no-cache' "https://www.strulovitz.org/ai-4d-graphs/data/latest.json?nocache=$(date +%s)" \
+LIVE=$(curl -s --max-time 20 -H 'Cache-Control: no-cache' "https://pre.strulovitz.org/ai-4d-graphs/data/latest.json?nocache=$(date +%s)" \
        | python3 -c "import json,sys;print(json.load(sys.stdin)['fetched_at_utc'])" 2>/dev/null)
 if [ "$LIVE" = "$WANT" ]; then
-  echo "      LIVE: www.strulovitz.org/ai-4d-graphs/ shows the numbers read at $WANT"
+  echo "      LIVE: pre.strulovitz.org/ai-4d-graphs/ shows the numbers read at $WANT"
 else
   echo "      The live site does not show the new numbers yet."
   echo "      (If the LAPTOP is hosting the website right now, it shows them after its next 'sites-on'.)"

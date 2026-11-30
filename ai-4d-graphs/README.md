@@ -1,4 +1,4 @@
-# AI Models in 4-D  (www.strulovitz.org/ai-4d-graphs/)
+# AI Models in 4-D  (pre.strulovitz.org/ai-4d-graphs/ - www is the Moodle site since 2026-11-28)
 
 Built 2026-11-30 for Nir. A separate page, not part of AI Panorama.
 
