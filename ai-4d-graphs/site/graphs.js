@@ -369,6 +369,7 @@ function setPage(index) {
   if (location.hash !== `#page-${pageIndex + 1}`) history.replaceState(null, '', `#page-${pageIndex + 1}`);
   buildLimitsPanel();
   updateSwimUi();
+  requestAnimationFrame(layout);
   nowSignature = '';
   vrPanelDirty = true;
   if (pinned !== -1) showCard(pinned, lastCardX, lastCardY, true);
@@ -422,7 +423,7 @@ function resetView() {
   snap = null;
   view.Q = IDENTITY();
   graph.rotation.set(HOME_TURN.x, HOME_TURN.y, 0);
-  if (!renderer.xr.isPresenting) { camera.position.copy(SCREEN_CAMERA); camera.lookAt(SCREEN_LOOK); }
+  if (!renderer.xr.isPresenting) placeCamera(screenDistance);
 }
 
 // ---- SWIM: a slab along the 4th direction -------------------------------------------
@@ -554,6 +555,9 @@ document.getElementById('source').innerHTML =
   `${data.intelligence_index_version ? ', Intelligence Index ' + data.intelligence_index_version : ''}, read on ${asOf}. ` +
   `Only the ${N} models that appear in all three of its headline charts (Intelligence, Time per Task, Cost per Task) are shown. ` +
   `The numbers are theirs, unchanged; the 4-D drawing is ours.`;
+// Phones get a one-line version of the same credit.
+document.getElementById('source').innerHTML = `<span class="long">${document.getElementById('source').innerHTML}</span>` +
+  `<span class="short">Data: <a href="${data.source_url}" target="_blank" rel="noopener">${data.source_name}</a>, read ${asOf} \u00b7 the ${N} models in all 3 of its headline charts</span>`;
 
 const card = document.getElementById('card');
 let lit = -1, pinned = -1, hovered = -1, lastCardX = 0, lastCardY = 0;
@@ -598,8 +602,29 @@ function pickAt(clientX, clientY) {
   return hit ? hit.object.userData.index : -1;
 }
 
-canvas.addEventListener('pointerdown', (e) => { drag = { x: e.clientX, y: e.clientY, moved: 0 }; canvas.setPointerCapture(e.pointerId); });
+const touches = new Map();
+let pinch = null;
+canvas.addEventListener('pointerdown', (e) => {
+  touches.set(e.pointerId, { x: e.clientX, y: e.clientY });
+  if (touches.size === 2) {
+    const [a, b] = [...touches.values()];
+    pinch = { start: Math.hypot(a.x - b.x, a.y - b.y), distance: camera.position.distanceTo(SCREEN_LOOK) };
+    drag = null;
+    return;
+  }
+  drag = { x: e.clientX, y: e.clientY, moved: 0 };
+  canvas.setPointerCapture(e.pointerId);
+});
+const forget = (e) => { touches.delete(e.pointerId); if (touches.size < 2) pinch = null; };
+canvas.addEventListener('pointercancel', (e) => { forget(e); drag = null; });
 canvas.addEventListener('pointermove', (e) => {
+  if (touches.has(e.pointerId)) touches.set(e.pointerId, { x: e.clientX, y: e.clientY });
+  if (pinch && touches.size === 2) {
+    const [a, b] = [...touches.values()];
+    const now = Math.hypot(a.x - b.x, a.y - b.y);
+    placeCamera(Math.max(4.5, Math.min(40, pinch.distance * pinch.start / Math.max(now, 1))));
+    return;
+  }
   if (drag) {
     const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
     drag.moved += Math.abs(dx) + Math.abs(dy);
@@ -615,6 +640,7 @@ canvas.addEventListener('pointermove', (e) => {
   if (pinned === -1) { if (hovered >= 0) showCard(hovered, e.clientX, e.clientY); else hideCard(); }
 });
 canvas.addEventListener('pointerup', (e) => {
+  forget(e);
   canvas.classList.remove('dragging');
   if (drag && drag.moved <= 4) {
     const i = pickAt(e.clientX, e.clientY);
@@ -626,7 +652,7 @@ canvas.addEventListener('pointerleave', () => { hovered = -1; if (pinned === -1)
 canvas.addEventListener('wheel', (e) => {
   e.preventDefault();
   const offset = camera.position.clone().sub(SCREEN_LOOK);
-  offset.setLength(Math.max(4.5, Math.min(20, offset.length() * (1 + Math.sign(e.deltaY) * 0.08))));
+  offset.setLength(Math.max(4.5, Math.min(40, offset.length() * (1 + Math.sign(e.deltaY) * 0.08))));
   camera.position.copy(SCREEN_LOOK).add(offset);
 }, { passive: false });
 
@@ -641,6 +667,7 @@ const help = document.getElementById('help');
 function openHelp(open) { help.classList.toggle('open', open); if (!open) localStorage.setItem('ai4d-help-seen', '1'); }
 document.getElementById('help-button').addEventListener('click', () => openHelp(true));
 document.getElementById('help-close').addEventListener('click', () => openHelp(false));
+document.getElementById('help-close-top').addEventListener('click', () => openHelp(false));
 help.addEventListener('click', (e) => { if (e.target === help) openHelp(false); });
 if (!localStorage.getItem('ai4d-help-seen')) openHelp(true);
 
@@ -656,11 +683,48 @@ window.addEventListener('keydown', (e) => {
   else if (e.key === '?') openHelp(true);
 });
 
-window.addEventListener('resize', () => {
-  camera.aspect = window.innerWidth / window.innerHeight;
+// ---- Layout: on phones the panels stack, and the graph is centred between them ----
+
+const PHONE = () => window.innerWidth <= 700;
+let screenDistance = SCREEN_CAMERA.length();
+
+function layout() {
+  const W = window.innerWidth, H = window.innerHeight;
+  camera.aspect = W / H;
+  renderer.setSize(W, H);
+  const nowPanel = document.getElementById('now');
+  if (PHONE()) {
+    const topBottom = document.getElementById('top').getBoundingClientRect().bottom;
+    nowPanel.style.top = (topBottom + 6) + 'px';
+    const sourceTop = document.getElementById('source').getBoundingClientRect().top;
+    document.getElementById('fourd').style.bottom = (H - sourceTop + 4) + 'px';
+    const freeTop = nowPanel.getBoundingClientRect().bottom + 4;
+    const freeBottom = document.getElementById('fourd').getBoundingClientRect().top - 4;
+    const centre = (freeTop + freeBottom) / 2;
+    camera.setViewOffset(W, H, 0, H / 2 - centre, W, H);
+    // Back off until the whole box fits the narrow width and the free height.
+    const halfAngle = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
+    const needWidth = 3.0 / (halfAngle * camera.aspect);
+    const needHeight = 2.6 / (halfAngle * Math.max(0.2, (freeBottom - freeTop) / H));
+    screenDistance = Math.max(needWidth, needHeight);
+  } else {
+    nowPanel.style.top = '';
+    document.getElementById('fourd').style.bottom = '';
+    camera.clearViewOffset();
+    screenDistance = SCREEN_CAMERA.length();
+  }
   camera.updateProjectionMatrix();
-  renderer.setSize(window.innerWidth, window.innerHeight);
-});
+  if (!renderer.xr.isPresenting) placeCamera(screenDistance);
+}
+
+function placeCamera(distance) {
+  const direction = SCREEN_CAMERA.clone().sub(SCREEN_LOOK).normalize();
+  camera.position.copy(SCREEN_LOOK).addScaledVector(direction, distance);
+  camera.lookAt(SCREEN_LOOK);
+}
+
+window.addEventListener('resize', layout);
+window.visualViewport?.addEventListener('resize', layout);
 
 // ---- VR: the button, the two hands, the info panel and the card ----------------------------
 
@@ -669,6 +733,7 @@ const vrNote = document.getElementById('vr-note');
 if (navigator.xr) {
   navigator.xr.isSessionSupported('immersive-vr').then((ok) => {
     vrButton.disabled = !ok;
+    document.getElementById('vr-box').classList.toggle('has-xr', ok);
     vrNote.textContent = ok ? 'Headset found: put it on and press Enter VR.' : 'No headset found. The screen version is the same graph.';
   }).catch(() => { vrNote.textContent = 'No headset found. The screen version is the same graph.'; });
 } else {
@@ -697,7 +762,7 @@ renderer.xr.addEventListener('sessionend', () => {
   graph.position.set(0, 0, 0);
   graph.scale.setScalar(1);
   vrPanel.visible = false; vrCard.visible = false;
-  camera.position.copy(SCREEN_CAMERA); camera.lookAt(SCREEN_LOOK);
+  layout();
 });
 
 function canvasPanel(widthPx, heightPx, widthM) {
