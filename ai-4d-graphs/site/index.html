@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Models in 4-D - three benchmark charts combined into one</title>
+<meta name="description" content="The intelligence, time-per-task and cost-per-task charts of Artificial Analysis, combined into one rotatable 4-D graph, plus a fourth measurement on every page. In VR and on any screen.">
+<style>
+  /* ONE SCREEN, NO SCROLLING (Nir, 2026-11-30): everything fits the window,
+     pages are flipped with buttons, never scrolled. */
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #e8ebf0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: #1d2229; }
+  canvas#view { position: fixed; inset: 0; width: 100vw; height: 100vh; display: block; cursor: grab; }
+  canvas#view.dragging { cursor: grabbing; }
+  .panel { position: fixed; background: rgba(255,255,255,0.86); border: 1px solid #cfd5dd;
+    border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.07); }
+  button { font: inherit; border: 1px solid #b9c1cc; background: #fff; border-radius: 7px;
+    padding: 6px 12px; cursor: pointer; color: #1d2229; }
+  button:hover:not(:disabled) { background: #f0f4f9; border-color: #8f9aa8; }
+  button:disabled { opacity: 0.4; cursor: default; }
+  button.big { font-size: 17px; font-weight: 600; padding: 7px 16px; }
+
+  #top { top: 10px; left: 10px; right: 10px; display: flex; align-items: center; gap: 10px;
+    padding: 8px 12px; flex-wrap: wrap; }
+  #top .home { color: #4a5563; text-decoration: none; font-size: 14px; }
+  #top h1 { font-size: 18px; margin: 0; white-space: nowrap; }
+  #pager { display: flex; align-items: center; gap: 8px; margin-left: auto; }
+  #page-title { font-weight: 600; font-size: 16px; min-width: 15em; text-align: center; }
+  #page-count { color: #5a6573; font-size: 14px; min-width: 3.4em; text-align: center; }
+  #vr-box { display: flex; align-items: center; gap: 8px; }
+  #vr-note { font-size: 12px; color: #5a6573; max-width: 15em; line-height: 1.2; }
+
+  #legend { top: 76px; left: 10px; width: 250px; padding: 10px 12px; font-size: 13.5px; }
+  #legend h2, #now h2 { font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase;
+    color: #5a6573; margin: 0 0 6px; }
+  #legend ul { list-style: none; margin: 0; padding: 0; }
+  #legend li { display: flex; align-items: center; gap: 8px; padding: 2.5px 4px; border-radius: 5px; cursor: default; }
+  #legend li:hover, #legend li.lit { background: #eef2f7; }
+  .dot { width: 13px; height: 13px; border-radius: 50%; flex: none; border: 1px solid rgba(0,0,0,0.15); }
+  #left-out { margin-top: 7px; font-size: 12px; color: #5a6573; line-height: 1.3; }
+
+  #now { top: 76px; right: 10px; width: 290px; padding: 10px 12px; font-size: 13.5px; }
+  #now table { border-collapse: collapse; width: 100%; }
+  #now td { padding: 3px 2px; vertical-align: top; }
+  #now td.dir { color: #5a6573; white-space: nowrap; padding-right: 8px; width: 6.5em; }
+  #now .better { color: #2f7d3c; font-size: 12.5px; }
+  #now .worse { color: #a2502c; font-size: 12.5px; }
+  #look-for { margin: 8px 0 0; font-size: 13px; line-height: 1.35; color: #2c3440; }
+
+  #fourd { bottom: 46px; left: 50%; transform: translateX(-50%); padding: 8px 12px;
+    display: flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: center; font-size: 14px; }
+  #fourd .label { color: #3a4350; font-weight: 600; }
+  #fourd .hint { color: #5a6573; font-size: 12.5px; }
+
+  #source { bottom: 8px; left: 10px; right: 10px; padding: 6px 12px; font-size: 12px; color: #4a5563;
+    text-align: center; border-radius: 8px; }
+  #source a { color: #2d5f9a; }
+
+  #card { position: fixed; display: none; pointer-events: none; padding: 10px 12px; font-size: 13.5px;
+    min-width: 230px; background: rgba(255,255,255,0.97); z-index: 5; }
+  #card.pinned { pointer-events: auto; }
+  #card h3 { margin: 0 0 2px; font-size: 15px; display: flex; align-items: center; gap: 7px; }
+  #card .who { color: #5a6573; font-size: 12.5px; margin-bottom: 6px; }
+  #card table { border-collapse: collapse; }
+  #card td { padding: 2px 8px 2px 0; }
+  #card td.v { font-weight: 600; text-align: right; }
+  #card .open { display: block; margin-top: 6px; font-size: 12.5px; color: #2d5f9a; }
+
+  #help { position: fixed; inset: 0; background: rgba(30,36,44,0.45); display: none; align-items: center;
+    justify-content: center; z-index: 10; }
+  #help.open { display: flex; }
+  #help .sheet { background: #fff; border-radius: 12px; max-width: 1040px; width: calc(100vw - 40px);
+    max-height: calc(100vh - 40px); overflow: hidden; padding: 20px 26px; box-shadow: 0 8px 40px rgba(0,0,0,0.25);
+    display: grid; grid-template-columns: 1fr 1fr; gap: 6px 30px; font-size: 14.5px; line-height: 1.45; }
+  #help h2 { grid-column: 1 / -1; margin: 0 0 4px; font-size: 22px; }
+  #help h3 { margin: 6px 0 2px; font-size: 15.5px; }
+  #help p { margin: 0 0 6px; }
+  #help .close { grid-column: 1 / -1; justify-self: center; margin-top: 6px; }
+
+  @media (max-width: 900px) {
+    #legend, #now { width: 200px; font-size: 12px; }
+    #help .sheet { grid-template-columns: 1fr; font-size: 12.5px; padding: 14px 16px; }
+    #page-title { min-width: 0; }
+  }
+  @media (max-width: 640px) {
+    #legend { display: none; }
+    #now { top: auto; bottom: 120px; right: 10px; left: 10px; width: auto; }
+    #fourd { bottom: 40px; width: calc(100vw - 20px); }
+    #vr-note { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<canvas id="view"></canvas>
+
+<div id="top" class="panel">
+  <a class="home" href="../">&larr; strulovitz.org</a>
+  <h1>AI Models in 4-D</h1>
+  <button id="help-button">How to read this</button>
+  <div id="pager">
+    <button id="prev" class="big" title="Previous page (left arrow key)">&#9664; Previous</button>
+    <div>
+      <div id="page-title">&nbsp;</div>
+    </div>
+    <span id="page-count"></span>
+    <button id="next" class="big" title="Next page (right arrow key)">Next &#9654;</button>
+  </div>
+  <div id="vr-box">
+    <button id="enter-vr" disabled>Enter VR</button>
+    <span id="vr-note">Checking for a headset...</span>
+  </div>
+</div>
+
+<div id="legend" class="panel">
+  <h2>The models</h2>
+  <ul id="legend-list"></ul>
+  <div id="left-out"></div>
+</div>
+
+<div id="now" class="panel">
+  <h2>What you are looking at now</h2>
+  <table id="now-table"></table>
+  <p id="look-for"></p>
+</div>
+
+<div id="fourd" class="panel">
+  <span class="label">Turn the 4th dimension into view:</span>
+  <button id="swap-x" title="Key 1">into left-right</button>
+  <button id="swap-y" title="Key 2">into up-down</button>
+  <button id="swap-z" title="Key 3">into near-far</button>
+  <button id="reset" title="Key R">Reset</button>
+  <span class="hint">drag = turn the box &middot; wheel = zoom &middot; point at a ball = its numbers</span>
+</div>
+
+<div id="source" class="panel"></div>
+
+<div id="card" class="panel"></div>
+
+<div id="help">
+  <div class="sheet">
+    <h2>One graph instead of three</h2>
+    <div>
+      <h3>Why combine the charts?</h3>
+      <p>Benchmark sites show one bar chart per quality: one for intelligence, one for time per task, one for cost per task. Each chart crowns a different winner, and you are left holding three rankings in your head, trying to remember where each model stood in the other two.</p>
+      <p>Here every model is <b>one ball</b>, sitting exactly where all its numbers meet. A model that is clever but slow, or cheap but weak, is no longer a winner in one chart and a loser in another: it is simply <b>far from the corner you want</b>, and you can see how far, and in which direction.</p>
+      <h3>How to read the box</h3>
+      <p><b>Up</b> = smarter. <b>Right</b> = cheaper per task. <b>Toward you</b> = faster per task. Every axis is drawn so that the good end is up, right and near. The <b>green star</b> marks the dream corner: best at everything at once. The closer a ball is to the star, the fewer compromises that model asks of you.</p>
+      <p>Each axis runs from the worst to the best model on this page, and its label shows the real range. Point at a ball to see its exact numbers.</p>
+    </div>
+    <div>
+      <h3>The fourth dimension</h3>
+      <p>Our space has only three directions, so a fourth measurement cannot get a direction of its own. It lives in <b>size</b>: a bigger ball is better on this page's fourth measurement, the way a near thing looks bigger than a far one. The grey frame is a tesseract (a 4-D cube). While nothing is turned, its two cubes sit exactly on top of each other, so every ball's position shows its three numbers exactly. The "What you are looking at now" panel always tells you what size means.</p>
+      <p>Press <b>Turn the 4th dimension into view</b> and the whole graph rotates through the fourth dimension: the fourth measurement swings into a real direction, the measurement that was there becomes size, and you watch the second cube of the tesseract slide out and back. Nothing is ever hidden; you are only choosing which three of the four you see as space. Press it again to turn back.</p>
+      <h3>The pages</h3>
+      <p>Page 1 is the three charts combined. Every next page adds a different fourth measurement (price per token, tokens burned per task, hallucination rate, speed, and more). Flip with <b>Previous / Next</b> or the arrow keys, and watch the balls glide: a ranking changing in front of you is the lesson.</p>
+      <h3>In a VR headset</h3>
+      <p>Press <b>Enter VR</b>. Right stick turns the box, left stick turns through the 4th dimension, <b>A</b> = next page, <b>B</b> = previous page, <b>X</b> = turn the 4th into left-right, <b>Y</b> = reset. Point the right controller at a ball to read its numbers.</p>
+    </div>
+    <button class="close big" id="help-close">Show me the graph</button>
+  </div>
+</div>
+
+<script type="module" src="graphs.js"></script>
+</body>
+</html>

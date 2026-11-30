@@ -20,12 +20,12 @@ from html.parser import HTMLParser
 HOME = os.path.expanduser("~")
 BASE = "http://127.0.0.1:8081"
 WEBSITE = os.path.join(HOME, "strulovitz-website")
-LANDING = ["/2nd-opinion/", "/2nd-opinion/viewer/", "/demoscene-museum/", "/crystal-balls/"]
-KEY_FILES = ["/2nd-opinion/data/search.json", "/2nd-opinion/data/golden.json", "/crystal-balls/data/index.json",
+LANDING = ["/2nd-opinion/", "/2nd-opinion/viewer/", "/demoscene-museum/", "/crystal-balls/", "/ai-4d-graphs/"]
+KEY_FILES = ["/2nd-opinion/data/search.json", "/2nd-opinion/data/golden.json", "/crystal-balls/data/index.json", "/ai-4d-graphs/data/latest.json",
              "/demoscene-museum/museum/", "/hosted-by"]
 OTHER_SITES = {"http://127.0.0.1:8082/": "Learnime", "http://127.0.0.1:8083/": "Peak Together"}
 # repository -> folders inside it that the web server serves
-SERVED = {"strulovitz-website": ["site", "demoscene-museum", "ghost", "hive"],
+SERVED = {"strulovitz-website": ["site", "demoscene-museum", "ghost", "hive", "ai-4d-graphs/site"],
           "second-opinion": ["site"], "crystal-balls": ["public"], "demoscene-museum": ["."],
           "Anime": ["learnime-site"], "peaktogether-website": ["."]}
 

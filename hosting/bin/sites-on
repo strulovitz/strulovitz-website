@@ -67,6 +67,13 @@ if [[ -d "$so/site" && ! -e "$repo/exports/2nd-opinion" ]]; then
     ln -s "$so/site" "$repo/exports/2nd-opinion"
 fi
 
+# AI Models in 4-D (https://www.strulovitz.org/ai-4d-graphs/) lives in this repo
+# at ai-4d-graphs/site and is served through a link, like Second Opinion. Its
+# data file is rewritten by Nir's "Update AI 4-D Graphs" desktop icon.
+if [[ -d "$repo/ai-4d-graphs/site" && ! -e "$repo/exports/ai-4d-graphs" ]]; then
+    ln -s ../ai-4d-graphs/site "$repo/exports/ai-4d-graphs"
+fi
+
 printf 'Starting the local websites, tunnel, and keep-awake service...\n'
 systemctl --user start site-caddy.service site-nosleep.service site-tunnel.service
 printf 'Websites started. Checking every menu link and every served folder (sites-check)...\n'
