@@ -201,6 +201,8 @@
   </div>
 </div>
 
-<script type="module" src="graphs.js"></script>
+<!-- Cloudflare keeps .js files for hours, so the engine is always asked for
+     fresh (it is small); the big three.js library it imports stays cached. -->
+<script type="module">import('./graphs.js?fresh=' + Date.now());</script>
 </body>
 </html>
