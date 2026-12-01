@@ -6,6 +6,11 @@ EXPERT          GPT 6.2 Sol
                 Writes each stage's cards, the plans, the escalations, and the
                 judgement calls (is this the same idea? does this chain work?).
                 Chosen by Nir on 2026-11-28 (D82).
+                For the first Levels (D88, 2026-12-01): the strongest frontier
+                models Nir has on OpenRouter write and solve -- Claude Fable
+                5.2, GPT-6.2 Astra, Gemini 4 Carbon -- each in a separate chat;
+                Nir pastes their answers to the WORKHORSE. Later, cheaper
+                models may take over once quality is proven.
 WORKHORSE       DeepSeek V4.1 Flash 1017
                 Executes the cards: builds files, runs the commands, brings
                 back the evidence. Also fills the SCRIPT role in practice.

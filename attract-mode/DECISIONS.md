@@ -456,3 +456,14 @@ Part now stands. The wrong wording is quoted inside the block. Nothing is
 deleted; the block stays forever.
 Written into AM-LAW 19, laws.md item 19, Part 11, 11.8 and 11.10.
 Decided by: Nir, 2026-12-01.
+
+2026-12-01 -- D88 -- The first Levels use frontier models on purpose
+Nir: for the first few Levels he wants the planning and solving work given to
+the strongest frontier models available on OpenRouter -- Claude Fable 5.2,
+GPT-6.2 Astra and Gemini 4 Carbon -- each in its own chat, with Nir pasting
+their answers back to the WORKHORSE. Reason: he wants to be sure a failure is
+not caused by a weak model doing a bad job. Later, when the quality is proven,
+cheaper everyday models (for example DeepSeek V4.1 Flash 1017 and GLM 5.3) may
+take over. This refines D82 for the first Levels; the roles in Part 00, 0.8 do
+not change.
+Decided by: Nir, 2026-12-01.
