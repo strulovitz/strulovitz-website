@@ -1,0 +1,46 @@
+MODEL: GPT-6.2 Astra
+DATE: 2026-12-01
+PROMPT: 2026-12-01-frontier-models-3-imo-candidates.txt
+NOTE: below is the answer exactly as pasted. Nothing was cleaned, shortened or
+edited. The pasted UI labels are kept at the top, for proof of verbatim.
+FORMAT NOTE: it uses $AC$ once (dollar signs), against the prompt's
+"no dollar signs" rule. It is left exactly as written; not corrected here.
+--------------------------------------------------------------------------------
+GPT-6.2 Astra
+Retrieved current date & time
+
+Candidate A — IMO 1973, Problem 4
+
+    Statement check. Clear and solvable as given. “Check” means that every point of the triangle must come within detector range at some time, not that the soldier must reach every point. No return to the starting vertex is required. The optimum stays inside the triangle, so allowing travel outside it would not change the answer.
+
+    Headline idea. Reflect the destination across a line to turn a broken route into a straight one. This really is the key to proving that no shorter route works. It needs two supporting arguments: why the detector forces the route to reach that line, and why the proposed route scans the whole triangle rather than just its vertices.
+
+    Load. Pass: four ideas above ground. I would count the compulsory visit to a detector disk, the use of its tangent as a compulsory line, the reflected straight-line bound, and the coverage test for a straight sweep. The last deserves its own count: reaching all three corners is not, by itself, a coverage proof.
+
+    Fit. Yes. A single bank shot off a straight cushion gives the right visual for the optimality argument. The wrinkle is that the “cushion” in the problem is invisible: it is determined by the detector radius, not by a wall. A walkthrough that draws the bounce without first explaining why the soldier must reach that line would miss the main modeling step.
+
+    Approach sketch. Call the start A and the other corners B and C, with B detected first. Imagine extending the route from the point where it detects C all the way to C; this adds at most one detector radius. The extended route must reach the tangent to the B-disk parallel to $AC$ on its near side. Reflect C across that tangent. The straight-line construction gives a bend exactly at the tangency point; head from there toward C, stopping one radius short. For the coverage check, split the field along the altitude from B: both B and the foot of that altitude are within range at the bend, and the region swept on each straight leg is convex.
+
+Candidate B — IMO 1966, Problem 3
+
+    Statement check. Clear and solvable as given. The comparison point can be anywhere in space except the sphere center itself. The strict inequality matters: showing merely that the center is a minimizer would not finish the task.
+
+    Headline idea. Average a point with a symmetric copy of itself. The straight-line idea is genuine: the triangle inequality explains why moving to the midpoint improves the distance sum. But the organizing idea is symmetry, not a mirror bounce or an equal-angle path.
+
+    Load. Pass: four ideas above ground on a visual route. They are seeing the tetrahedron in alternate corners of a cube, recognizing its half-turn symmetries, making a strict midpoint comparison of distance sums, and using two perpendicular symmetry axes to reach the center. This count assumes a cube drawing or model; mentally tracking the rotations from a bare tetrahedron drawing is a substantially harder task.
+
+    Fit. Conditional yes if the Level is about why a straight line is shortest; no if the promised payoff is an equal-angle reflection. A suitable moment is a room with two perpendicular mirrors, where the double reflection produces a half-turn. That explains where the symmetric copy comes from. What it does not explain on its own is why the midpoint is better; that needs a visible comparison of lengths.
+
+    Approach sketch. Put the tetrahedron at alternate corners of a cube. A half-turn about a face-center axis permutes its vertices, so a point and its turned copy have the same distance sum. Their midpoint lies on the axis. For each vertex, its distance to that midpoint is at most the average of its distances to the two copies, by the triangle inequality; the comparison is strict for a vertex off the line of the copies. Now use a perpendicular face-center axis: the midpoint of this second pair is the cube center. This avoids having to assume in advance that a minimizing point exists.
+
+Candidate C — IMO 1971, Problem 4
+
+    Statement check. Clear and solvable as given. The edge points are strictly interior, the visiting order is fixed, and closing the path means returning to the same point on the first edge. “None of minimal length” means no admissible path attains a minimum, not that lengths have no lower bound.
+
+    Headline idea. Unfold the faces so a locally shortest path must run straight across their seams. This is genuinely the mirror-Level idea, but straightening is only the first step. The decisive extra question is whether a straight track can close smoothly when the last copy of the first edge is identified with the original.
+
+    Load. Fail: more than four ideas above ground. The load includes face unfolding, local straightening across a seam, matching directions at the closing seam, tracking the accumulated turn from the face angles, proving that straight tracks actually cross the four interior edges in order, and obtaining the length from a chord. The interior-crossing question cannot be dropped: a line through the extended edges need not be a legal path.
+
+    Fit. No for this first Level. A reflected light trail continuing straight across successive hinged panels would illustrate unfolding well. What would fail is the jump from that visual to either contest conclusion: one straight-looking trail explains neither why a minimum is impossible in one case nor why infinitely many legal tracks attain it in the other.
+
+    Approach sketch. Lay out a strip of face copies through one complete circuit, including a second copy of the starting face. At an interior minimum there can be no kink, including at the closing seam. The angle condition tests whether the final face has the same orientation as the first: a residual turn prevents smooth closure. In the equal-angle case the copies differ by a translation. The remaining work is to use acuteness to establish a family of parallel tracks that cross the actual edge segments, then read the translation length as a chord from the unfolded faces.
