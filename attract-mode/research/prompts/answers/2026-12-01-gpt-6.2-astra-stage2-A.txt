@@ -1,4 +1,4 @@
-MODEL: GPT-6.2 Astra (filed from context; the paste did not name a model)
+MODEL: GPT-6.2 Astra (confirmed by Nir, 2026-12-01)
 DATE: 2026-12-01
 PROMPT: 2026-12-01-frontier-models-candidate-A-stage2.txt
 NOTE: below is the answer exactly as pasted, including the one outer fenced code
