@@ -1,52 +1,46 @@
-PROMPT FOR THREE FRONTIER MODELS -- ATTRACT MODE, FIRST GOLDEN LEVEL
+PROMPT FOR THREE FRONTIER MODELS -- ATTRACT MODE, MIRROR LEVEL (SHORT TRIAGE)
 date: 2026-12-01
 from: DeepSeek V4.1 Flash 1017 (workhorse), for Nir
 
 WHO YOU ARE
-You are one of three frontier models asked, independently, to evaluate three
-real IMO problems as the Boss of the first Level of a small school project.
-You do not see the other models' answers. Your answer will be compared with
-theirs (D86). Be rigorous, show your steps, and state uncertainty. Do not
-invent facts. Do not browse; solve from the statements below.
+You are one of three frontier models asked, independently, to judge three real
+IMO problems as possible Bosses for the first Level of a small school project.
+You do not see the other models' answers. Be rigorous, but SHORT. State
+uncertainty; do not invent facts. Do not browse; work from the statements.
 
 THE PROJECT, IN PLAIN WORDS
 Attract Mode teaches an ordinary 14-year-old school ideas through real video
-game moments. Every Level has the same sandwich:
+game moments. Every Level is:
   GAME MOMENT -> SCHOOL IDEA -> REAL COMPETITION PROBLEM (the Boss).
-The game is chosen by the owner, Nir. You never choose a commercial game.
-The teenager is never asked to solve the Boss. The Level walks through the
-Boss step by step, and each step is tied to a checkpoint.
-A Level has 3 to 5 checkpoints. Each checkpoint teaches ONE idea:
-an example on plain numbers first, then the idea's name, then one thing to try.
-The Boss is a real published competition problem. Its solution is settled by
-two different AI models solving independently and criticising each other
-(D86); a published solution, when one exists, is only an extra check. The
-owner never has to bring a book.
-The Boss must be within reach of an ordinary 14-year-old: at most 4 ideas
-above "ground" (ground = what a 14-year-old knows from school). If it needs
-more, it is not usable for this first Level. Say so plainly.
+The game is chosen by the owner, Nir; you never choose a commercial game.
+The teenager is never asked to solve the Boss; the Level walks through it.
+A Level has 3 to 5 checkpoints, each teaching ONE idea (example on plain
+numbers, then the name, then one thing to do).
+The Boss must be within reach of an ordinary 14-year-old: at most 4 ideas above
+"ground" (ground = what a 14-year-old knows from school). If it needs more, it
+is not usable for this first Level. Say so plainly.
 The first Level is the MIRROR LEVEL: the game moment shows a reflection
 (wet street, still water, a mirror, a billiard cushion); the school idea is
 mirror image / equal angles / the straight line is shortest; the Boss's
-solution uses that idea.
+solution must use that idea as its key.
 
 THE THREE CANDIDATES
 Treat all three equally. Do not rank them. Do not say which is "best".
-Give the same depth to each. If one is unsuitable, say why, with the same
-care you give the others.
+Give each candidate the same care. A candidate that fails is a useful result;
+say why.
 
 CANDIDATE A -- IMO 1973, PROBLEM 4
 Official statement:
 "A soldier needs to check on the presence of mines in a region having the
 shape of an equilateral triangle. The radius of action of his detector is
-equal to half the altitude of the triangle. The soldier leaves from one
-vertex of the triangle. What path should he follow in order to travel the
-least possible distance and still accomplish his mission?"
+equal to half the altitude of the triangle. The soldier leaves from one vertex
+of the triangle. What path should he follow in order to travel the least
+possible distance and still accomplish his mission?"
 Source: https://www.imo-official.org/assets/documents/problems/1973/1973_eng.pdf
 What we believe the solution uses: reflection + the straight line is shortest.
-A public HTML solution (Kalva) says "by the usual reflection argument":
+A public solution (Kalva) says "by the usual reflection argument":
 https://prase.cz/kalva/imo/isoln/isoln734.html
-Do not copy it. Solve independently; use it only as a check if you know it.
+Do not copy it; use it only as a check if you know it.
 
 CANDIDATE B -- IMO 1966, PROBLEM 3
 Official statement:
@@ -56,8 +50,8 @@ these vertices from any other point in space."
 Source: https://www.imo-official.org/assets/documents/problems/1966/1966_eng.pdf
 What we believe the solution uses: least sum of distances; reflection of
 points to compare distances.
-A public HTML solution (Kalva): https://prase.cz/kalva/imo/isoln/isoln663.html
-Do not copy it. Solve independently.
+A public solution (Kalva): https://prase.cz/kalva/imo/isoln/isoln663.html
+Do not copy it; use it only as a check if you know it.
 
 CANDIDATE C -- IMO 1971, PROBLEM 4
 Official statement:
@@ -73,36 +67,39 @@ infinitely many shortest polygonal paths, their common length being
 Source: https://www.imo-official.org/assets/documents/problems/1971/1971_eng.pdf
 What we believe the solution uses: shortest paths; unfolding the tetrahedron
 (reflection across edges).
-A public HTML solution (Kalva): https://prase.cz/kalva/imo/isoln/isoln714.html
-Do not copy it. Solve independently.
+A public solution (Kalva): https://prase.cz/kalva/imo/isoln/isoln714.html
+Do not copy it; use it only as a check if you know it.
 
-FOR EACH CANDIDATE, GIVE ALL OF THIS, IN THIS ORDER
+FOR EACH CANDIDATE, GIVE ONLY THIS (a short triage, not a full solution):
 1. STATEMENT CHECK. Is the statement exact, clear, and solvable? Any ambiguity
-   or missing condition? If a statement seems wrong, say so.
-2. INDEPENDENT SOLUTION. A complete, step-by-step solution. No "clearly", no
-   "obviously", no skipped move. If you use a known published solution, use it
-   only to check; do not copy. State the answer or conclusion.
-3. THE IDEAS. Name the ONE headline idea. List the supporting ideas. Estimate
-   the LOAD: how many ideas above ground the solution needs (the limit is 4).
-   Say if the load passes or fails for an ordinary 14-year-old.
-4. CHECKPOINTS. A plan of 3 to 5 checkpoints for this Level. For each:
-   - idea (one)
-   - a plain-numbers example that shows it working (no letters yet)
-   - the idea's name
-   - one thing the teenager does
-   No checkpoint may assume an idea not taught earlier.
-5. THE BRIDGE. Four lines: moment (a visible reflection), job (what must be
-   done for that moment to exist), idea (how the job is done), machine (how the
-   idea, repeated, makes the moment). The game itself is Nir's; describe the
-   kind of moment, not a commercial title.
-6. FIT AND RISKS. Pros and cons of using this as the FIRST golden Level.
-   What would fail? Does it really use the mirror idea as the key? Is the load
-   within 4? What kind of game moment suits it? If it is too hard, say so.
-7. NO RANKING. Do not compare the three as 1st/2nd/3rd. Do not say "the best
-   is". Give each candidate its own verdict.
+   or missing condition? If it is wrong, say so.
+2. HEADLINE IDEA. The ONE idea the solution turns on. Is it really the mirror
+   / reflection / straight-line idea? List at most three supporting ideas.
+3. LOAD. How many ideas above ground the solution needs (0 to 4; say "4+" if
+   more). Does it pass the limit of 4 for an ordinary 14-year-old? Say
+   pass or fail, and why in one or two sentences.
+4. FIT. Could this be the Boss of the mirror Level? Two or three pros, two or
+   three cons. What would fail? What kind of game moment suits it? (Describe
+   the kind of moment, not a commercial game.)
+5. APPROACH SKETCH. Two to four sentences or lines showing the main move of the
+   solution. Not a full solution; no full proof.
 
-STYLE
-Plain text, headings, numbered steps. No tables. Do not promise that the
-teenager will solve the Boss. Every mathematical step must be understandable
-to an ordinary 14-year-old after the checkpoints. If you are unsure, say so.
-Answer all three candidates with equal effort.
+DO NOT include a full solution, checkpoint plans, a film plan, or a bridge
+paragraph in this answer. This is only the triage.
+
+NO RANKING. Do not compare the three as 1st/2nd/3rd. Do not say "the best is".
+Give each candidate its own short verdict.
+
+FORMAT RULES FOR COPY-PASTE (important):
+- Plain text only. No tables. No images. No fancy layout.
+- EVERY mathematical expression in LaTeX inside backticks or a fenced code
+  block, e.g. `h^2 + (a/2)^2 = a^2` or a ```latex block. No Unicode
+  superscripts (no a², no √ as a character; write `a^2`, `\sqrt{3}`). No
+  rendered equations, no HTML math.
+- NO collapsible or expandable sections of any kind: no `<details>`, no
+  "show more", no accordions, no toggles. They break copy-paste.
+- Headings and numbered lists only. No bold-heavy design.
+- HARD LIMIT: at most 400 words per candidate, and under 1,300 words total.
+  If space is tight, shorten the prose, not the required items.
+
+Answer all three candidates, equally.
