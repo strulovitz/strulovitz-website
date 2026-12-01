@@ -1,12 +1,18 @@
-# Three real mirror/reflection problems for the golden Level (2026-12-01)
+# Real mirror/reflection problems for the golden Level (2026-12-01)
 
-WHAT THIS FILE IS. Three real, published competition problems, each resting on
-mirror image / reflection, found and checked from the official PDFs on
-2026-12-01. Nir chooses; this file only lays out the choice. The full PDFs are
-kept in the big-files folder (NOT in Git):
+WHAT THIS FILE IS. Four real, published competition problems, each resting on
+mirror image / reflection or on the least path, found and checked from the
+official PDFs and from The IMO Compendium on 2026-12-01. Nir chooses; this file
+only lays out the choice. The full PDFs are kept in the big-files folder (NOT
+in Git):
+  raw/2026-12-01-imo-1973-official-problems.pdf
   raw/2026-12-01-tot-38-spring-junior-o-level.pdf
   raw/2026-12-01-bamo-2010-problems-solutions.pdf
   raw/2026-12-01-bamo-2011-problems-solutions.pdf
+
+Candidate 0 was found by searching the SOLUTIONS, not the statements: the word
+"reflect" is absent from the problem, but the solution uses it. That is the
+correct method.
 
 Every statement below is a short quote from the official source, with credit
 and the link. Under D86 the solution is settled by two different AI models
@@ -15,7 +21,45 @@ one exists, is an extra check. The load limit of Part 02, 2.13 still decides
 whether a Boss is usable for an ordinary 14-year-old.
 
 --------------------------------------------------------------------------------
-1. TOURNAMENT OF TOWNS, 38th, SPRING ROUND 2017, JUNIOR O-LEVEL, PROBLEM 3
+0. IMO 1973, PROBLEM 4 -- FOUND BY SEARCHING THE SOLUTIONS
+--------------------------------------------------------------------------------
+
+SOURCE: https://www.imo-official.org/assets/documents/problems/1973/1973_eng.pdf
+The official solution/extra check: The IMO Compendium, 2nd ed. (2011), solution
+of shortlisted 1973 problem 14, page ~404 (the same problem). Kept locally.
+
+LEVEL: IMO 1973, Problem 4 -- an actual IMO contest problem.
+
+STATEMENT (quoted): "A soldier needs to check on the presence of mines in a
+region having the shape of an equilateral triangle. The radius of action of his
+detector is equal to half the altitude of the triangle. The soldier leaves from
+one vertex of the triangle. What path should he follow in order to travel the
+least possible distance and still accomplish his mission?"
+
+WHY IT FITS THE MIRROR LEVEL (and why the search was wrong before)
+- The statement never says "reflect". The word is not there.
+- The SOLUTION reflects C across the line MN (M, N are midpoints) and then uses
+  the straight line / triangle inequality: AD + DC >= AD + DF >= AF. This is
+  the same mirror trick as the bounce spot.
+- It is a least-path problem: the shortest route that covers the triangle.
+- A game moment can be a stealth/mine-detector game: a visible circle of
+  detection and a soldier's path. The idea shown is the same reflection trick.
+
+PROS
+- Actual IMO problem, not a shortlist or a regional contest.
+- Least path + reflection in the solution; no published book is needed (D86).
+- The reflection is the key step, exactly the concept of the Level.
+- The game moment (a detector radius sweeping a field) is visual and needs no
+  skill to see.
+
+CONS
+- IMO difficulty; the load may be 4-5, so the Part 02 check must decide.
+- The reflection is a solution trick, not a visible mirror in the game.
+- The geometry also uses arcs and equality conditions; the walkthrough must be
+  careful.
+- The toy goal (bounce spot) and the Boss goal (cover a triangle) differ, but
+  both use the same "reflect an endpoint, straight line is shortest" step.
+
 --------------------------------------------------------------------------------
 
 SOURCE: https://www.turgor.ru/en/problems/38/spring-38-O-eng-auth.pdf
@@ -104,11 +148,15 @@ CONS
 RECOMMENDATION
 --------------------------------------------------------------------------------
 
-For the golden mirror Level: candidate 1 (Tournament of Towns, Junior
-O-Level 2017, Problem 3). It is the only one at the right age, it is a real
-reflection problem, and it fits the mirror-bounce toy. Candidate 2 is the
+For the golden mirror Level: candidate 0 (IMO 1973, Problem 4) is the strongest
+real IMO option. Its statement says nothing about reflection; its solution uses
+the exact mirror trick. Candidate 1 (Tournament of Towns, Junior O-Level 2017,
+Problem 3) is the junior fallback: right age, but not IMO. Candidate 2 is the
 glamour option for a later, stronger Level if its load passes. Candidate 3 is
 not for a first Level.
+
+The Part 02 load check still decides: if IMO 1973/4 needs more than four ideas
+above ground, it is set aside and the junior fallback is used.
 
 THE FALLBACK, already agreed with Nir: IMO 1959, Problem 1 (the irreducible
 fraction). It is official and low-load, but it is not a mirror problem; its
