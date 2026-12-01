@@ -432,3 +432,17 @@ AS SOON AS that door answers -- even if the site still looks unfinished. The old
 site stays reachable at pre.strulovitz.org; nothing is deleted. The way back is
 the route set to 8081 again.
 Decided by: Nir, 2026-11-28.
+
+2026-12-01 -- D86 -- The anchor of a Boss's solution is two different AIs
+Nir, plainly: the trustworthy anchor is that two DIFFERENT AI models verify what
+each other says and criticise the other's solution. This is what he agreed with
+Fable. A Boss is still a real published competition problem, chosen from a real
+competition; but its solution does NOT have to come from a published book, and
+Nir does not bring one. The solution is found independently by two different
+models (never the same model twice); each criticises the other; a disagreement
+goes up one level. Scripts still compute every number. No check is weakened.
+This changes AM-LAW 7, item 1; Part 02, section 2.7; Part 03, section 3.13;
+Part 04, section 4.5 and its FAITHFUL audit; Part 07, audit A5; and Part 11,
+sections 11.4 and 11.6, where they require a published solution. The EXPERT
+rewrites those places to agree with this, with a dated note.
+Decided by: Nir, 2026-12-01.
