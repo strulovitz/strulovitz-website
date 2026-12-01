@@ -6,15 +6,21 @@ repo_bin="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 if [[ "${1:-}" == --run ]]; then
     case "${2:-}" in
         on|off) action="$2" ;;
+        sync) action="sync" ;;
         *) printf 'Unknown action.\n' >&2; exit 1 ;;
     esac
-    "$repo_bin/sites-$action" || printf 'Websites %s failed (exit code %s).\n' "$action" "$?"
+    if [[ "$action" == "sync" ]]; then
+        "$HOME/strulovitz-website/attract-mode/line/.venv/bin/am" serve sync \
+            || printf 'Moodle sync failed (exit code %s).\n' "$?"
+    else
+        "$repo_bin/sites-$action" || printf 'Websites %s failed (exit code %s).\n' "$action" "$?"
+    fi
     read -r -p 'Press Enter to close' _ || true
     exit 0
 fi
 
 if [[ $# -ne 0 ]]; then
-    printf 'Usage: %s [--run on|off]\n' "$0" >&2
+    printf 'Usage: %s [--run on|off|sync]\n' "$0" >&2
     exit 1
 fi
 
@@ -47,14 +53,20 @@ desktop_quote() {
 }
 
 mkdir -p -- "$apps" "$desktop"
-for action in on off; do
+for action in on off sync; do
     name="Websites ON"
     icon=media-playback-start
+    file="sites-on"
     if [[ "$action" == off ]]; then
         name="Websites OFF"
         icon=media-playback-stop
+        file="sites-off"
+    elif [[ "$action" == sync ]]; then
+        name="Moodle sync now"
+        icon=view-refresh
+        file="moodle-sync"
     fi
-    for target in "$apps/sites-$action.desktop" "$desktop/sites-$action.desktop"; do
+    for target in "$apps/$file.desktop" "$desktop/$file.desktop"; do
         if [[ -e "$target" || -L "$target" ]]; then
             owned=false
             while IFS= read -r line; do
@@ -69,15 +81,15 @@ for action in on off; do
             fi
         fi
     done
-    launcher="$apps/sites-$action.desktop"
+    launcher="$apps/$file.desktop"
     printf '[Desktop Entry]\nType=Application\nName=%s\nIcon=%s\nCategories=Network;\nExec=%s %s %s %s --run %s\nX-Strulovitz-Hosting-Launcher=%s\n' \
         "$name" "$icon" "$(desktop_quote "$terminal")" "$terminal_arg" \
         "$(desktop_quote "$(command -v bash)")" "$(desktop_quote "$repo_bin/install-launchers")" \
         "$action" "$action" > "$launcher"
-    cp -- "$launcher" "$desktop/sites-$action.desktop"
-    chmod +x -- "$launcher" "$desktop/sites-$action.desktop"
+    cp -- "$launcher" "$desktop/$file.desktop"
+    chmod +x -- "$launcher" "$desktop/$file.desktop"
     if [[ "${XDG_CURRENT_DESKTOP:-}" == *GNOME* || "${XDG_CURRENT_DESKTOP:-}" == *Cinnamon* ]]; then
-        gio set "$desktop/sites-$action.desktop" metadata::trusted true
+        gio set "$desktop/$file.desktop" metadata::trusted true
     fi
 done
-printf 'Installed Websites ON and Websites OFF in the applications menu and %s.\n' "$desktop"
+printf 'Installed Websites ON, Websites OFF and Moodle sync now in the applications menu and %s.\n' "$desktop"

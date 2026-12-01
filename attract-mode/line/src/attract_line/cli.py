@@ -1,19 +1,22 @@
 """The one entry point: am WORD. Part 01, section 1.10.
 
-Stage 0 knows one word that works: doctor. The other two are named by the
-Bible and belong to later Parts, so they say so plainly instead of pretending.
+Every word lives here, so a cheap model never has to guess which script to run.
 """
 
 from __future__ import annotations
 
 import sys
 
-from . import doctor
+from . import doctor, serve
 
 WORDS = {
     "doctor": "checks this PC and prints a plain-language report (Part 01, 1.10)",
+    "serve": "on | off | sync | status | takeover | nightly | selfcheck (Part 09)",
+    "moodle": "update -- the monthly check; a full sync arrives with Part 08",
+    "backup": "stick -- the weekly AMBACKUP copy (Part 09, 9.10)",
+    "tidy": "lists what could go; deletes nothing without Nir (Part 09, 9.8)",
     "build": "builds the plain files and course files into work/ (Part 05 -- not built yet)",
-    "publish": "builds, tests, then copies into public/ and pushes (Part 09 -- not built yet)",
+    "publish": "builds, tests, then copies into public/ and pushes (Part 05 -- not built yet)",
     "today": "prints the one list WAITING FOR NIR (Part 11, 11.12 -- not built yet)",
 }
 
@@ -29,6 +32,22 @@ def main(argv: list[str] | None = None) -> int:
     word, rest = args[0], args[1:]
     if word == "doctor":
         return doctor.main()
+    if word == "serve":
+        return serve.main(rest)
+    if word == "moodle":
+        if rest and rest[0] == "update":
+            return serve.cmd_moodle_update(rest[1:])
+        if rest and rest[0] == "sync":
+            return serve.cmd_sync(rest[1:])
+        print("am moodle: use 'am moodle update' (or 'am moodle sync' from a timer).")
+        return 2
+    if word == "backup":
+        if rest and rest[0] == "stick":
+            return serve.cmd_backup_stick(rest[1:])
+        print("am backup: use 'am backup stick'.")
+        return 2
+    if word == "tidy":
+        return serve.cmd_tidy(rest)
     if word in WORDS:
         print(f"am {word}: not built yet. {WORDS[word]}")
         return 3

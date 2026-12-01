@@ -1,0 +1,7 @@
+[Unit]
+Description=Attract Mode: check that the public address answers from this PC (Part 09, 9.7, timer 4)
+[Service]
+Type=oneshot
+WorkingDirectory=%h/strulovitz-website/attract-mode/line
+ExecStart=%h/strulovitz-website/attract-mode/line/.venv/bin/am serve selfcheck --timer
+Nice=10

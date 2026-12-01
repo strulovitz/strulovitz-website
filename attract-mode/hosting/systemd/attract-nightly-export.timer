@@ -1,0 +1,8 @@
+[Unit]
+Description=Attract Mode: nightly export, 03:30 (Part 09, 9.7)
+[Timer]
+OnCalendar=*-*-* 03:30:00
+AccuracySec=1min
+Persistent=true
+[Install]
+WantedBy=timers.target

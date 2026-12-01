@@ -3,6 +3,19 @@ set -euo pipefail
 
 printf 'REMINDER: run sites-off on the OTHER computer first. Never host from both at the same time (their strulovitz build versions differ, which would break pages).\n'
 
+# PART 09, 9.5: the icon stays and gains ONE line. This does Moodle's hand-over
+# before any service starts. If it REFUSES (the other PC is serving, or the data
+# does not match), we stop here so a second tunnel can never be started.
+# When "am serve on" itself calls this script, it sets AM_FROM_SERVE=1, so the
+# two never call each other for ever.
+am_bin="$HOME/strulovitz-website/attract-mode/line/.venv/bin/am"
+if [[ "${AM_FROM_SERVE:-0}" != "1" && -x "$am_bin" ]]; then
+    if ! "$am_bin" serve on --from-icon; then
+        printf '!!! Attract Mode did not start (the reason is above). No tunnel was started.\n'
+        exit 1
+    fi
+fi
+
 repo="$HOME/strulovitz-website"
 token="$HOME/.config/site-hosting/tunnel-token"
 

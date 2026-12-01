@@ -1,0 +1,7 @@
+[Unit]
+Description=Attract Mode: nightly export of Moodle's data (Part 09, 9.7, timer 3)
+[Service]
+Type=oneshot
+WorkingDirectory=%h/strulovitz-website/attract-mode/line
+ExecStart=%h/strulovitz-website/attract-mode/line/.venv/bin/am serve nightly --timer
+Nice=10

@@ -1,0 +1,7 @@
+[Unit]
+Description=Attract Mode: fetch new work from GitHub and sync Moodle (Part 09, 9.7, timer 2)
+[Service]
+Type=oneshot
+WorkingDirectory=%h/strulovitz-website/attract-mode/line
+ExecStart=%h/strulovitz-website/attract-mode/line/.venv/bin/am serve sync --timer
+Nice=10

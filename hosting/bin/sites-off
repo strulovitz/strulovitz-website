@@ -2,5 +2,14 @@
 set -euo pipefail
 
 printf 'Stopping the tunnel, local websites, and keep-awake service...\n'
+
+# PART 09, 9.5: the same icon, one new line. It shows "Back soon", exports
+# Moodle's data and writes the baton -- but ONLY on the PC that is really
+# serving. On any other PC it does nothing to the data.
+am_bin="$HOME/strulovitz-website/attract-mode/line/.venv/bin/am"
+if [[ -x "$am_bin" ]]; then
+    "$am_bin" serve off || printf '!!! Attract Mode could not finish the hand-over (the reason is above). Stopping the local websites anyway.\n'
+fi
+
 systemctl --user stop site-tunnel.service site-caddy.service site-nosleep.service
 printf 'Stopped. Apache and your other programs were not touched.\n'

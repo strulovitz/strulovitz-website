@@ -1,0 +1,8 @@
+[Unit]
+Description=Attract Mode: self-check every ten minutes (Part 09, 9.7)
+[Timer]
+OnCalendar=*:0/10
+AccuracySec=30s
+Persistent=true
+[Install]
+WantedBy=timers.target

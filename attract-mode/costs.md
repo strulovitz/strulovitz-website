@@ -11,3 +11,4 @@ date | stage | task | model | cost
 2026-11-28 | 1 | planning: Stage 1 cards and return handoff | Expert (config/roles) | not shown to the agent
 2026-11-28 | 1 | review: tested the handoff logic against the Bible and revised the cards | Expert (config/roles) | not shown to the agent
 2026-11-28 | 2 | Moodle built on the desktop and mirrored on the laptop (Stage A) | DeepSeek V4.1 Flash (worker+expert); GPT 6.2 Sol planned the Stage 1 cards | not shown to the agents
+2026-12-01 | 3 | laptop Stages B-E: serve on/off/sync/status/takeover/nightly/selfcheck, baton and hand-over with --dry, four timers, Moodle sync icon, backup stick/update/tidy, 39 self-checks, reply hand-off | DeepSeek V4.1 Flash 1017 (opencode, through OpenRouter) | not shown to the agent; Nir's OpenRouter bill holds it

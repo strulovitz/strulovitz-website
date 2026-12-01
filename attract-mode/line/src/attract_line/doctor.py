@@ -146,7 +146,17 @@ def installed_versions() -> dict[str, str | None]:
         except Exception:
             pass
 
-    found["Moodle"] = None  # decided by the port check below
+    found["Moodle"] = None
+    try:
+        import re
+
+        vtext = pathlib.Path("/var/www/moodle/public/version.php").read_text(
+            encoding="utf-8", errors="replace")
+        m = re.search(r"\$release\s*=\s*'([\d.]+)", vtext)
+        if m:
+            found["Moodle"] = m.group(1)
+    except OSError:
+        pass
     found["speech-to-text"] = None
     found["numbers to words"] = None
     return found
@@ -255,18 +265,21 @@ def http_get(url: str, timeout: float = 2.0):
 
 
 def moodle_line() -> Line:
-    status, body = http_get("http://127.0.0.1:8084/")
-    if status is None:
+    # Caddy is bound to loopback and Moodle's wwwroot is the public https name,
+    # so ask with the Host header the tunnel would send. Without it Moodle
+    # answers 403 and the report cries wolf.
+    body = run(["curl", "-s", "--max-time", "3", "-H",
+                "Host: www.strulovitz.org", "http://127.0.0.1:8084/"])
+    if body is None:
         return Line("MOODLE", "8084", NOTE,
-                    "nothing answers on 8084 yet; Moodle arrives at Stage 2 (Part 11, 11.5).")
+                    "nothing answers on 8084; start the local Caddy (site-caddy) and check again.")
     lowered = body.lower()
     if "attract mode is being built" in lowered:
         return Line("MOODLE", "8084", NOTE,
-                    "our own block answers; Moodle itself is not installed yet (Stage 2).")
-    if "moodle" in lowered or status in (200, 303):
-        return Line("MOODLE", "8084", OK, f"something answers (HTTP {status}); check it is Moodle: "
-                                           "run am moodle try once that command exists.")
-    return Line("MOODLE", "8084", NOTE, f"an answer came back (HTTP {status}) but it does not look like Moodle.")
+                    "our own block answers; Moodle itself is not installed yet.")
+    if "moodle" in lowered or "login" in lowered or "strulovitz" in lowered:
+        return Line("MOODLE", "8084", OK, "Moodle answers on 8084.")
+    return Line("MOODLE", "8084", NOTE, "an answer came back but it does not look like Moodle.")
 
 
 # -------------------------------------------------------------------- git ---
