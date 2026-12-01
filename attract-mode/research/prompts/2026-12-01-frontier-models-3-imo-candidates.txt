@@ -1,12 +1,12 @@
-PROMPT FOR THREE FRONTIER MODELS -- ATTRACT MODE, MIRROR LEVEL (SHORT TRIAGE)
+PROMPT FOR THREE FRONTIER MODELS -- ATTRACT MODE, MIRROR LEVEL (TRIAGE)
 date: 2026-12-01
 from: DeepSeek V4.1 Flash 1017 (workhorse), for Nir
 
 WHO YOU ARE
 You are one of three frontier models asked, independently, to judge three real
 IMO problems as possible Bosses for the first Level of a small school project.
-You do not see the other models' answers. Be rigorous, but SHORT. State
-uncertainty; do not invent facts. Do not browse; work from the statements.
+You do not see the other models' answers. Be rigorous; state uncertainty; do
+not invent facts. Do not browse; work from the statements.
 
 THE PROJECT, IN PLAIN WORDS
 Attract Mode teaches an ordinary 14-year-old school ideas through real video
@@ -70,36 +70,38 @@ What we believe the solution uses: shortest paths; unfolding the tetrahedron
 A public solution (Kalva): https://prase.cz/kalva/imo/isoln/isoln714.html
 Do not copy it; use it only as a check if you know it.
 
-FOR EACH CANDIDATE, GIVE ONLY THIS (a short triage, not a full solution):
+FOR EACH CANDIDATE, GIVE ONLY THIS (a triage, not a full solution):
 1. STATEMENT CHECK. Is the statement exact, clear, and solvable? Any ambiguity
    or missing condition? If it is wrong, say so.
 2. HEADLINE IDEA. The ONE idea the solution turns on. Is it really the mirror
-   / reflection / straight-line idea? List at most three supporting ideas.
-3. LOAD. How many ideas above ground the solution needs (0 to 4; say "4+" if
-   more). Does it pass the limit of 4 for an ordinary 14-year-old? Say
-   pass or fail, and why in one or two sentences.
-4. FIT. Could this be the Boss of the mirror Level? Two or three pros, two or
-   three cons. What would fail? What kind of game moment suits it? (Describe
-   the kind of moment, not a commercial game.)
-5. APPROACH SKETCH. Two to four sentences or lines showing the main move of the
-   solution. Not a full solution; no full proof.
+   / reflection / straight-line idea? List the supporting ideas it needs.
+3. LOAD. How many ideas above ground the solution needs (say "more than 4" if
+   so). Does it pass the limit of 4 for an ordinary 14-year-old? Say pass or
+   fail, and why.
+4. FIT. Could this be the Boss of the mirror Level? Pros and cons. What would
+   fail? What kind of game moment suits it? (Describe the kind of moment, not
+   a commercial game.)
+5. APPROACH SKETCH. A sketch of the main move of the solution. Not a full
+   solution; no full proof.
 
 DO NOT include a full solution, checkpoint plans, a film plan, or a bridge
 paragraph in this answer. This is only the triage.
 
 NO RANKING. Do not compare the three as 1st/2nd/3rd. Do not say "the best is".
-Give each candidate its own short verdict.
+Give each candidate its own verdict.
 
-FORMAT RULES FOR COPY-PASTE (important):
-- Plain text only. No tables. No images. No fancy layout.
-- EVERY mathematical expression in LaTeX inside backticks or a fenced code
-  block, e.g. `h^2 + (a/2)^2 = a^2` or a ```latex block. No Unicode
-  superscripts (no a², no √ as a character; write `a^2`, `\sqrt{3}`). No
-  rendered equations, no HTML math.
-- NO collapsible or expandable sections of any kind: no `<details>`, no
-  "show more", no accordions, no toggles. They break copy-paste.
-- Headings and numbered lists only. No bold-heavy design.
-- HARD LIMIT: at most 400 words per candidate, and under 1,300 words total.
-  If space is tight, shorten the prose, not the required items.
+FORMAT RULES FOR COPY-PASTE (the only limits):
+- Give the ENTIRE answer in ONE of these two ways:
+  (a) one continuous plain-text message, with no code blocks at all; or
+  (b) ONE single fenced code block that contains the ENTIRE answer.
+  Never several code blocks, never one block per equation, never separate
+  inline backticks. If you use a block, it is one big block for everything.
+- Write every formula as raw LaTeX text, e.g. h^2 + (a/2)^2 = a^2, \sqrt{3},
+  \alpha. No dollar signs, no backticks, no Unicode superscripts (no a²), no
+  rendered math, no images.
+- No collapsible or expandable sections of any kind: no <details>, no "show
+  more", no accordions, no toggles.
+- No tables.
+- Headings and numbered lists are fine; keep the text as one continuous answer.
 
 Answer all three candidates, equally.
