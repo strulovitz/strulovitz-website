@@ -1,0 +1,111 @@
+PROMPT FOR THREE FRONTIER MODELS -- ATTRACT MODE, MIRROR LEVEL
+STAGE 2: THE DEEP PLAN FOR CANDIDATE A (IMO 1973, PROBLEM 4)
+date: 2026-12-01
+from: DeepSeek V4.1 Flash 1017 (workhorse), for Nir
+
+WHO YOU ARE
+You are one of three frontier models asked, independently, to build the full
+plan for one IMO problem as the Boss of the first Level of a small school
+project. You do not see the other models' answers. Your answer will be
+compared with theirs (D86). Be rigorous, show every step, and state
+uncertainty. Do not browse; work from the statement.
+
+THE PROJECT, IN PLAIN WORDS
+Attract Mode teaches an ordinary 14-year-old school ideas through real video
+game moments. Every Level is:
+  GAME MOMENT -> SCHOOL IDEA -> REAL COMPETITION PROBLEM (the Boss).
+The game is chosen by the owner, Nir; you never choose a commercial game.
+The teenager is never asked to solve the Boss; the Level walks through it.
+A Level has 3 to 5 checkpoints. Each checkpoint teaches ONE idea:
+an example on plain numbers first, then the idea's name, then one thing to do.
+No checkpoint may use an idea not taught earlier.
+The Boss must be within reach of an ordinary 14-year-old: at most 4 ideas above
+"ground" (ground = what a 14-year-old knows from school). If it needs more, say
+so plainly.
+The first Level is the MIRROR LEVEL: the game moment shows a reflection
+(wet street, still water, a mirror, a billiard cushion); the school idea is
+mirror image / equal angles / the straight line is shortest; the Boss's
+solution uses that idea as its key.
+
+THE CANDIDATE (only this one)
+IMO 1973, Problem 4.
+Official statement:
+"A soldier needs to check on the presence of mines in a region having the
+shape of an equilateral triangle. The radius of action of his detector is
+equal to half the altitude of the triangle. The soldier leaves from one vertex
+of the triangle. What path should he follow in order to travel the least
+possible distance and still accomplish his mission?"
+Source: https://www.imo-official.org/assets/documents/problems/1973/1973_eng.pdf
+A public solution (Kalva) says "by the usual reflection argument":
+https://prase.cz/kalva/imo/isoln/isoln734.html
+Do not copy it. Solve independently; use it only as a check if you know it.
+
+WHY THIS ONE, AND WHAT THE TRIAGE FOUND
+This candidate passed the short triage of all three models: the mirror /
+straight-line idea is the key, and the load is 4 at the limit. The triage
+named three things to address, and this plan must address them:
+1. The mirror line is HIDDEN. It is not a wall in the story; it is a midline
+   tangent to the detector disc around a vertex. Make its discovery feel
+   natural, not pulled out of a hat.
+2. The COVERAGE CHECK. Reaching the three corners is not enough; the path
+   must be shown to scan the whole triangle. Do not handwave it.
+3. The STATEMENT needs fixed readings: the detector is a CLOSED disc of radius
+   half the altitude; no return to the start is required; there are TWO
+   mirror-image optimal paths of equal length. State these clearly.
+Also settle the load question with one firm answer: 4 or 5? Say which idea
+counts as above ground (the coverage check, Pythagoras, etc.) and why.
+
+WHAT TO PRODUCE (complete, not a triage)
+1. FINAL READING OF THE STATEMENT. The exact conventions, in plain words.
+   What "check the region", "radius of action", and "least possible distance"
+   mean. Any ambiguity resolved.
+2. FULL SOLUTION. A complete, step-by-step solution, no "clearly", no skipped
+   move. Raw LaTeX for every formula. Give the minimum length in terms of the
+   side a and the altitude h. Prove the lower bound AND the coverage. If you
+   know a published solution, use it only to check; do not copy.
+3. CONCEPT MAP AND LOAD. The ONE headline idea; the supporting ideas; the
+   load count above ground; a firm PASS or FAIL for an ordinary 14-year-old.
+   If the load is 5, say so and explain what would have to be cut.
+4. THE PLAN, IN THE PROJECT'S SHAPE:
+   Bridge: moment (a visible reflection), job (what must be done for that
+   moment to exist), idea (how the job is done), machine (how the idea,
+   repeated, makes the moment). The game is Nir's; describe the kind of
+   moment, not a commercial title.
+   Checkpoints: 3 to 5. For each: idea; a plain-numbers example; the idea's
+   name; one thing the teenager does; the likely slip; at most two new words.
+   Boss: costume (where the idea hides in the problem) and close (one honest
+   sentence).
+   Toy: how the existing mirror-bounce idea maps to this Level (slide the
+   bounce spot by hand; then the machine does it), or say plainly if a new toy
+   type is needed.
+5. GUIDE OUTLINE. The pages in order: QUESTION; JOB; for each checkpoint
+   SEE, NAME, TRY, ANSWER; MACHINE; BOSS: PROBLEM; one BOSS: STEP page per
+   route step; CREDITS. For each page, one line on what it shows and what
+   kind of picture it uses (drawn, still, photo, painted). Do not write the
+   final prose; an outline is enough.
+6. RISKS AND FIXES. The hidden mirror, the coverage check, pacing, statement
+   clarifications, the military theme if it needs a neutral retelling. What
+   could fail, and how the plan prevents it.
+7. WHAT WOULD MAKE YOU REJECT A. If, after the full work, it cannot pass the
+   load or the 14-year-old test, say so plainly and say why.
+
+NO RANKING. This prompt is about one candidate only; do not compare it with
+any other problem. Give one verdict for A.
+
+STYLE AND FORMAT FOR COPY-PASTE (the only limits)
+- Give the ENTIRE answer in ONE of these two ways:
+  (a) one continuous plain-text message, with no code blocks at all; or
+  (b) ONE single fenced code block that contains the ENTIRE answer.
+  Never several code blocks, never one block per equation, never separate
+  inline backticks.
+- Write every formula as raw LaTeX text, e.g. h^2 + (a/2)^2 = a^2, \sqrt{3},
+  \alpha. No dollar signs, no backticks, no Unicode superscripts (no a²), no
+  rendered math, no images.
+- No collapsible or expandable sections of any kind: no <details>, no "show
+  more", no accordions, no toggles.
+- No tables.
+- Headings and numbered lists are fine. There is no word limit; be as complete
+  as the work needs.
+- Do not promise that the teenager will solve the Boss. Explain every
+  mathematical step so an ordinary 14-year-old can follow it after the
+  checkpoints.
