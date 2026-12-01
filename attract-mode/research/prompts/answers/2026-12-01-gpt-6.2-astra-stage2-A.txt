@@ -1,0 +1,241 @@
+MODEL: GPT-6.2 Astra (filed from context; the paste did not name a model)
+DATE: 2026-12-01
+PROMPT: 2026-12-01-frontier-models-candidate-A-stage2.txt
+NOTE: below is the answer exactly as pasted, including the one outer fenced code
+block it arrived in. Nothing inside was cleaned, shortened or edited.
+--------------------------------------------------------------------------------
+```
+Nir, I’m sorry I missed the copy-paste requirement. The whole plan is in this one copyable block.
+
+ATTRACT MODE — MIRROR LEVEL
+Candidate A: IMO 1973, Problem 4
+Verdict: PASS. Four above-ground ideas, including the coverage proof.
+
+1. FINAL READING OF THE STATEMENT
+
+The field is the filled equilateral triangle: its interior, its edges, and its three corners. The walker starts at one specified corner. At every position, including the starting and stopping positions, the detector checks a closed disc around the walker. “Closed” matters: a point exactly on the rim is checked.
+
+To check the field means that every point comes within range at least once. Different points can be checked at different times. Checking the three corners alone is not the mission.
+
+Minimize the total distance walked. The walker may stop anywhere; no return to the starting corner is required. The winning routes stay in the field. Even if excursions outside it are permitted, they do not shorten the minimum.
+
+For a fixed starting corner there are exactly two optimal route shapes. One checks the left-hand far corner first; the other checks the right-hand far corner first. They are mirror images. Waiting or changing speed does not count as a different route shape.
+
+2. FULL SOLUTION
+
+Step 1 — Find a line the walker must reach.
+
+Call the starting corner $A$ and the other corners $B$ and $C$. Let $a$ be the side length, $h$ the altitude, and $r=h/2$ the detector radius.
+
+Put $A$ and $C$ on a horizontal baseline, with $B$ above it. Let $M$ be the midpoint of $AC$. Because the triangle is equilateral, its two sides from $B$ are equal. The perpendicular bisector of $AC$ therefore passes through $B$. Thus $BM$ is vertical and $BM=h$.
+
+Both far corners cannot be checked at once. Their separation is $a$. Two points in a single detector disc are at most its diameter apart: one can go from either point to the center and out to the other in distance at most $2r=h$. But $h<a$, because $h$ is a leg of the right triangle $BMA$ and $a$ is its hypotenuse. We may therefore handle the order “$B$ first, then $C$” and later interchange the two labels.
+
+Ask: “Where could the walker stand and still read $B$?” Instead of dragging a disc around after the walker, draw one fixed disc around $B$. It gives exactly the allowed positions, because the distance from the walker to $B$ equals the distance from $B$ to the walker.
+
+Now slide a horizontal ruler upward from the baseline. Where does it first touch that fixed disc? At the point $P$ directly below $B$, one radius down. Since $BM=h$ and $r=h/2$, the point $P$ is the midpoint of $BM$:
+
+$$BP=PM=r.$$
+
+Leave the ruler there and name its line $\ell$. It lies halfway up the triangle. The entire target disc is on or above it, and only $P$ on the line belongs to the disc. The walker starts below the line, so to check $B$ the walker must at least reach the line. Call the first meeting point $X$.
+
+This is how to discover the hidden mirror. At this stage it is just a compulsory line. We have NOT assumed that the walker meets it at $P$.
+
+Step 2 — Turn that compulsory line into a lower bound.
+
+Let $Y$ be the walker's position when $C$ is first checked. Then $YC\le r$. Since we are considering the order with $B$ first, the walk has passed through $X$ by the time it reaches $Y$.
+
+Reflect $A$ in $\ell$ to get $A'$. For any $X$ on $\ell$, folding the picture along $\ell$ takes $A$ onto $A'$ without moving $X$. Thus $AX=A'X$.
+
+Write $L$ for the total distance walked. A walk from $A$ through $X$ to $Y$ costs at least the straight distances $AX$ and $XY$ added together. Any walking after $Y$ would cost extra. Hence
+
+$$L\ge AX+XY=A'X+XY.$$
+
+On the drawing, add a dotted link from $Y$ to $C$. It is NOT part of the walk. The broken journey from $A'$ through $X$ and $Y$ to $C$ cannot be shorter than the straight segment $A'C$. Therefore
+
+$$L+YC\ge A'X+XY+YC\ge A'C.$$
+
+Take away the length of the dotted link. Because that link is at most one radius long, we get
+
+$$L\ge A'C-YC\ge A'C-r.$$
+
+This is a bound on every successful walk in the chosen order. In particular, the walker cannot beat it by using curves or crossing the ruler more than once.
+
+Step 3 — Construct a walk that pays exactly that price.
+
+Since $\ell$ is at height $h/2$, the reflected start $A'$ is directly above $A$ at height $h$. Draw the straight segment $A'C$. Its midpoint is halfway down from height $h$ to height zero, so it lies on $\ell$. It is also horizontally halfway from $A$ to $C$, so it is directly above $M$. The point satisfying both descriptions is $P$.
+
+That coincidence is the heart of the problem: the straightened journey crosses the compulsory line at the one place on that line from which the walker can read $B$.
+
+On the segment $PC$, mark $Q$ one radius before $C$, so $QC=r$. There is room for this mark strictly between $P$ and $C$: in right triangle $PMC$, the hypotenuse $PC$ is longer than its leg $PM=r$.
+
+Walk straight from $A$ to $P$. Turn at $P$, walk straight toward $C$, and stop at $Q$. At the turn, $B$ is exactly in range. At the finish, $C$ is exactly in range. The length is
+
+$$AP+PQ=A'P+(PC-QC)=A'C-r.$$
+
+The first equality uses reflection at $P$ and the position of $Q$ on $PC$. The second uses the fact that $A'$, $P$, and $C$ lie in that order on one straight segment. Both walking legs lie inside the field, since straight segments between points of a filled triangle stay in it.
+
+So far we have paid the lowest possible price and read the corners. We must still prove that this purchase includes the entire field.
+
+Step 4 — Prove coverage, one leg at a time.
+
+Here is the one fact we need: if three points are checked during ONE straight walking leg, then the entire triangle between them is checked during that leg.
+
+Why? Imagine cutting the footprint of one straight sweep out of paper. Turn the paper so the walking leg runs horizontally. The footprint is a rectangle with a semicircle on each end. To see why this is the exact shape, take a point above or below the leg. If its perpendicular lands on the leg, the nearest walking position is that landing point. Such points are checked out to one radius on either side, giving the rectangle. Beyond an end of the leg, the nearest walking position is that end itself, giving the rounded cap.
+
+The essential property is that a straight join between two points in this footprint stays in the footprint. Here is an elementary proof that also tells the illustrator how to show it. Suppose $U$ was checked from position $S$ on the leg and $V$ from position $T$. Put a transparent copy of the disc at $S$, marking the spot $U$. Slide a copy of the disc at $T$ back onto the first disc without turning it, carrying the mark $V$ back with it. Both marks now lie in one disc, so the straight pencil stroke between them stays in that disc.
+
+Choose any fraction of the way along the walking segment $ST$, for example one quarter. Slide the transparent disc that fraction of the way from $S$ to $T$, and look at the point that same fraction of the way along the pencil stroke. It lands the same fraction of the way from $U$ to $V$. The reason is that its two movements add: it has made that fraction of the change in the center position and that fraction of the change in the mark relative to the center. Together those are that fraction of the full change from $U$ to $V$. The selected point is inside the moving disc, since the entire pencil stroke is inside it. This works for every fraction, so the entire join $UV$ is checked.
+
+Now take three points checked on the leg. First join two of them. Every point of that join is checked. Join each point of it to the third point. These joins fill the triangle, proving the fact. In the guide, use the paper footprint and threads for this argument; no vector formula is needed.
+
+Apply the fact twice:
+
+- During $AP$, the starting disc checks $A$. The disc at $P$ checks both $B$ and $M$, because $PB=PM=r$. Thus the first leg checks all of triangle $ABM$.
+- During $PQ$, the disc at $P$ again checks $B$ and $M$. The disc at $Q$ checks $C$, because $QC=r$. Thus the second leg checks all of triangle $CBM$.
+
+The two triangles meet along $BM$. Their bases $AM$ and $MC$ together form the entire original base $AC$, and their common opposite corner is $B$. They are exactly the two halves of the field. No gap remains.
+
+The useful point to reveal in this step is $M$, not another corner: when the detector just reaches up to $B$, it also just reaches down to $M$. That gives BOTH legs the two ends of the seam they must cover.
+
+Step 5 — Give the distance and prove that there are only two winners.
+
+The right triangle $A'AC$ has vertical leg $h$ and horizontal leg $a$. Pythagoras gives
+
+$$A'C=\sqrt{a^2+h^2}.$$
+
+Subtract the unwalked final radius:
+
+$$L_{\min}=\sqrt{a^2+h^2}-\frac{h}{2}.$$
+
+For the answer in side lengths alone, right triangle $BMA$ gives
+
+$$h^2=a^2-\left(\frac{a}{2}\right)^2=\frac{3a^2}{4},\qquad h=\frac{\sqrt{3}}{2}a.$$
+
+Consequently,
+
+$$L_{\min}=\frac{\sqrt{7}}{2}a-\frac{\sqrt{3}}{4}a=\frac{2\sqrt{7}-\sqrt{3}}{4}a.$$
+
+For the answer in altitudes alone, substitute $a^2=4h^2/3$ instead:
+
+$$L_{\min}=\left(\sqrt{\frac{7}{3}}-\frac12\right)h.$$
+
+Why only one winner for the order with $B$ first? Equality in Step 2 requires the dotted link to have full length $r$. It also requires the broken line from $A'$ through $X$ and $Y$ to $C$ to be straight with no backtracking. Otherwise at least one inequality would be strict. The straight segment $A'C$ meets $\ell$ only at $P$, forcing $X=P$. The point one radius before $C$ on that segment is $Q$, forcing $Y=Q$. Equality in the walking-distance bound requires straight walking legs and no extra distance after $Y$. This forces the route already constructed.
+
+Finally, reflect the entire field across the symmetry line from $A$ to the midpoint of $BC$. This keeps the start fixed, exchanges $B$ and $C$, and preserves ranges and distances. It gives exactly one winner in the other order. The two orders exhaust the possibilities by Step 1.
+
+3. CONCEPT MAP AND LOAD
+
+Headline idea: reflect one end of a broken journey so that “shortest” can be read off a straight line.
+
+Four above-ground ideas:
+
+1. Unfold a bend on a line. Knowing what a mirror image looks like is ground; using one to prove the best bend among ALL possible bends is new.
+2. Find the compulsory line from the range. Reversing “what can I read here?” into “where could I read that?” produces a fixed target disc. Sliding an ordinary ruler up to that disc produces the line. These are the model and its direct reading, not two independent tricks.
+3. Price a free finish. Add the last link on paper and subtract at most one radius. Knowing the radius is ground; using it to compare walks with different endpoints is new.
+4. Certify a whole patch from one straight sweep. This counts. The walk bends, so treating its whole footprint as one filled shape would not be justified. The proof needs a separate certificate for each leg.
+
+Ground assumed: measure a radius, locate a midpoint, reflect a dot in a line, compare a broken line with a straight one, split a triangle by a median, and use Pythagoras on a labeled right triangle. Pythagoras measures the answer AFTER the route is settled; it is not a fifth route idea. Radical simplification is supplied, not assigned.
+
+Verdict on load: four. PASS for a guided first Level, not a claim that an ordinary 14-year-old will invent this solution. The uncertain part is how readily a pupil transfers the single-sweep picture to the two halves of the field. That is the point to test with pupils, rather than testing their speed with square roots.
+
+4. THE LEVEL IN PROJECT SHAPE
+
+Bridge
+
+- Moment: In Nir's chosen game, use a frame with one identifiable object and its reflection in a flat surface; for example, a lamp above still water. Pick a feature the pupil can match in both images, such as the top of the lampshade.
+- Job: Locate the surface spot by which the viewer appears to see that feature. The halfway point on the visible surface is not a general answer.
+- Idea: In a side view, reflect the feature equally far behind the surface. Draw a straight line from the eye to the reflected feature. Where it crosses the surface is the spot. Fold the line back to see the two matching angles.
+- Machine: Repeat for the top, bottom, and edges of the lamp. The separate reflected points make a recognizable reflected object. This models the geometry of the moment, not the game's rendering code.
+
+Checkpoint 1
+
+- SEE, plain numbers: Two dots are each 3 squares above a horizontal line and 8 squares apart. Join them by a route required to touch the line. Put a copy of the first dot 3 squares below it. The straight join from the copy to the second dot crosses 4 squares across. Folding it back gives two legs of 5 squares each.
+- NAME, one idea: Unfolding. Reflection keeps the first leg's length and exposes the straight comparison.
+- TRY, one action: Move the bend onto the straight join's crossing.
+- Likely slip: The pupil thinks the route goes behind the mirror. Use solid ink for walking and dotted ink for the comparison.
+- New word: unfolding.
+
+Checkpoint 2
+
+- SEE, plain numbers: A marker is 6 squares above the floor line; the reader reaches 3. Place a 3-square disc around the marker instead of around the reader. A ruler raised from the floor first meets the disc at height 3.
+- NAME, one idea: A target disc tells us which positions can read a fixed point. A line that just touches its rim is a tangent.
+- TRY, one action: Stop the rising ruler at its first contact with the disc.
+- Likely slip: “Reaching the ruler means I have read the marker.” Put a failed reader at the same height but one square sideways from contact.
+- New words: target disc; tangent.
+
+Checkpoint 3
+
+- SEE, plain numbers: A marker is 10 squares away and the reader reaches 2. Walk 8 straight toward it and stop. Why can't 7 work? Even with a free final link of 2, that would span at most 9 of the required 10 squares.
+- NAME, one idea: Free finish. The dotted last link is measured but not walked.
+- TRY, one action: Place the stop on a straight approach of 13 squares with reach 3.
+- Answer: At 10 squares from the start.
+- Likely slip: Subtracting the diameter. Draw the dotted link from the reader center to the marker, never rim to rim.
+- New label: free finish.
+
+Checkpoint 4
+
+- SEE, plain numbers: Slide a filled disc of radius 2 along a straight leg of length 6. Its print is 4 squares wide, with round ends. Mark three dots: one in the starting cap and two in the finishing disc. Stretch threads from the first dot to points along the join of the other two. The threads stay in the print and fill a triangle.
+- NAME, one idea: A straight sweep is convex: every straight join between points in the print stays inside it.
+- TRY, one action: Shade the triangle guaranteed by three marked dots from one leg.
+- Likely slip: Picking one dot from a different leg. Keep the second print off the page until the single-leg example is secure.
+- New words: sweep; convex.
+
+Boss
+
+- Costume: The mirror is disguised as the bottom boundary of the first corner's target disc. It becomes useful only after the pupil knows why every successful walk in that order owes a visit to its line.
+- Close: The mirror proves that no shorter walk can work; the two colored triangles prove that this walk does enough.
+
+Toy
+
+Keep the existing bounce-spot toy. First the pupil slides the bend by hand and watches the two leg lengths change. Then the machine reflects the starting dot, draws the straight join, and puts the bend at its crossing. Include one unequal-height trial so “choose the middle” cannot impersonate the mirror rule.
+
+For the Boss, use the same control with three revealable layers: the first corner's target disc, the unwalked link at the finish, and the two separate sweep prints. A trial bend may reach the line without checking the corner. Use different indicators for those events. No new toy type is needed.
+
+5. GUIDE OUTLINE — ONE LINE PER PAGE
+
+01. QUESTION — Still: Nir's chosen frame, with one identifiable lamp feature visible both directly and in the flat reflection; ask where its sightline meets the surface.
+02. JOB — Drawn: side view of one eye, one lamp point, and the surface; leave the reflection spot unmarked.
+03. CHECKPOINT 1 / SEE — Drawn: the 3-high, 8-apart dots with two hand-chosen bends and a length readout for each.
+04. CHECKPOINT 1 / NAME — Drawn: fold the first dot behind the line while leaving the bend fixed; mark the equal old and new first legs.
+05. CHECKPOINT 1 / TRY — Drawn: reflected dot and straight comparison line with a movable bend; pupil places the bend.
+06. CHECKPOINT 1 / ANSWER — Drawn: crossing 4 squares across, folded route solid, unfolded join dotted, matching angles marked.
+07. CHECKPOINT 2 / SEE — Drawn: marker 6 squares up and reader reach 3; switch the disc's center while keeping the same pair of points.
+08. CHECKPOINT 2 / NAME — Drawn: fixed target disc with a horizontal ruler rising toward it; label the ruler a tangent only at contact.
+09. CHECKPOINT 2 / TRY — Drawn: unmarked rim and movable ruler; pupil stops the ruler at first contact.
+10. CHECKPOINT 2 / ANSWER — Drawn: one successful contact and one failed spot at the very same height.
+11. CHECKPOINT 3 / SEE — Drawn: 10-square approach split into 8 walked and 2 in range; a shorter attempted walk falls short.
+12. CHECKPOINT 3 / NAME — Drawn: solid walk and dotted final link with different pencil keys, introducing the free finish.
+13. CHECKPOINT 3 / TRY — Drawn: 13-square approach, reach 3, and one movable stop pin.
+14. CHECKPOINT 3 / ANSWER — Drawn: pin at 10, with the remaining 3 bracketed from center to marker.
+15. CHECKPOINT 4 / SEE — Drawn: successive radius-2 prints along a 6-square straight leg merge into one solid shape.
+16. CHECKPOINT 4 / NAME — Drawn: straight threads across the print, including a diagonal from one rounded end; identify what convex means.
+17. CHECKPOINT 4 / TRY — Drawn: three marked dots in one print and an unshaded interior; pupil shades what those dots certify.
+18. CHECKPOINT 4 / ANSWER — Drawn: a fan of threads from one dot to the opposite side, followed by the solid triangular tint.
+19. MACHINE — Still with drawn overlay: use the mirror construction for several lamp points, then remove guides to recover the visible reflection.
+20. BOSS: PROBLEM — Drawn: blank equilateral field, start badge, sample detector disc; specify rim included, whole field, stop anywhere.
+21. BOSS: STEP 1 / Find the compulsory line — Drawn: put the disc on $B$ and raise the ruler until it touches at $P$; show a possible crossing $X$ elsewhere.
+22. BOSS: STEP 2 / Price any walk — Drawn: reflect $A$, trace a trial journey through $X$, and add a dotted link from the trial finish $Y$ to $C$.
+23. BOSS: STEP 3 / Make the bound attainable — Drawn: straight join through $P$, midpoint guides, folded walking route, and a stop pin one radius before $C$.
+24. BOSS: STEP 4 / Check the whole field — Drawn: separate first-leg and second-leg prints, each with its three dots; unite only the certified triangles in the last panel.
+25. BOSS: STEP 5 / Measure and count — Drawn: right triangle for the length; beside it, two small route cards with the same start and opposite corner orders.
+26. CREDITS — Drawn: source card for IMO 1973, Problem 4, the official statement URL, and the credit for Nir's selected still; label the field-reader version as a retelling.
+
+6. RISKS AND FIXES
+
+- Hidden mirror: If the guide draws a midline without asking a question, the trick is unexplained. Keep the ruler moving until the target disc itself stops it.
+- False coverage proof: Do not say “all three corners are in range, so we are done.” On the coverage page, require three marked dots of ONE color before tinting a triangle. The shared dots are $B$ and $M$.
+- Pacing: Do not leave every label visible. Retire the trial points $X$ and $Y$ when the winning route appears. Hide $A'$ during coverage. Bring it back to measure the length.
+- Misread finish: Make $Q$ a stop pin, not a turn arrow. Show the short link to $C$ dotted. The rim must count both at the turn and at the finish.
+- Two different mirrors: The horizontal line through $P$ proves the length for one corner order. The symmetry line through $A$ exchanges the two winners. Never show both as active guides in the same panel.
+- Military theme: Give the original attribution; use a field and a circular reader for the walkthrough. No practical detector detail is needed. The math is about distance and coverage.
+- Game mismatch: If the chosen surface is rippled, use a different frame from Nir's game or identify a genuinely flat patch. A beauty shot with no matchable feature cannot carry the opening question.
+
+7. WHAT WOULD MAKE ME REJECT A
+
+I would reject A for this first Level if a pupil, after the straight-sweep checkpoint, still cannot distinguish “three dots from one straight leg” from “three dots collected somewhere on a bent walk.” A useful test picture is a thin L-shaped print: mark its two tips and its elbow. The three dots were visited, but the diagonal between the tips crosses empty space. Ask the pupil to point to the gap, not to recite “convex.” If the pupil can do that, the reason for coloring the Boss one leg at a time has landed.
+
+I would also reject a shortened edition that removed Step 4 to save a page. It would prove a minimum for reading the corners, not a minimum for checking the field.
+
+Final verdict for A: PASS, with four above-ground ideas. Keep the ruler discovery and the two-color coverage page. The first earns the mirror; the second earns the answer.
+```
