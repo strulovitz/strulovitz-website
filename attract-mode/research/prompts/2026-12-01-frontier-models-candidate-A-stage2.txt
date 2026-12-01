@@ -81,8 +81,11 @@ WHAT TO PRODUCE (complete, not a triage)
 5. GUIDE OUTLINE. The pages in order: QUESTION; JOB; for each checkpoint
    SEE, NAME, TRY, ANSWER; MACHINE; BOSS: PROBLEM; one BOSS: STEP page per
    route step; CREDITS. For each page, one line on what it shows and what
-   kind of picture it uses (drawn, still, photo, painted). Do not write the
-   final prose; an outline is enough.
+   kind of picture it uses (drawn, still, photo, painted). A picture item is
+   a TEXT BRIEF, not an image: say what the picture must show and its kind.
+   Do not generate, draw or attach images; the project makes them later with
+   its own scripts and local models. Do not write the final prose; an outline
+   is enough.
 6. RISKS AND FIXES. The hidden mirror, the coverage check, pacing, statement
    clarifications, the military theme if it needs a neutral retelling. What
    could fail, and how the plan prevents it.
