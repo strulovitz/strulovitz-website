@@ -47,8 +47,20 @@ hosts one Level in the whole project.
 2.2 HOW THE VAULT GROWS: FROM TWO SIDES
 --------------------------------------------------------------------------------
 
-FROM THE BOSS SIDE. A published competition problem comes in. Its
-published solution is cut into steps. Each step names the IDEAS it
+================================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017
+date: 2026-12-01
+Nir's rule: the Boss's solution is not a published book that he brings. Two
+DIFFERENT AI models solve the problem independently, each criticises the
+other's solution, and they must agree. The problem itself stays a real
+published competition problem.
+================================================================================
+CORRECTION FROM NIR -- END
+
+FROM THE BOSS SIDE. A published competition problem comes in. Two
+different AI models solve it independently and agree on a solution;
+that agreed solution is cut into steps. Each step names the IDEAS it
 uses. Each idea names the ideas IT needs, and so on downward, until
 everything rests on GROUND.
 
@@ -232,9 +244,24 @@ PROPERTIES:
 1. id, kind (problem), field.
 2. competition, year, number.
 3. statement-source -- where the official statement is.
-4. solution-source -- where the PUBLISHED solution is: an address,
-   or a book and page in the big-files folder. Without it the card
-   cannot leave the state "candidate". (AM-LAW 7.)
+================================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017
+date: 2026-12-01
+What Nir means: the anchors under a Boss are two DIFFERENT AI models, each
+solving on its own and each criticising the other; they must agree on every
+step and on the answer. A published book is not required and Nir brings none.
+Why: he never checks maths himself, and one AI can be confidently wrong.
+How it now stands: the property below is solution-check, not a published
+source. An official solution, when one is reachable, is an extra check only.
+================================================================================
+CORRECTION FROM NIR -- END
+4. solution-check -- the two independent solutions and each model's
+   criticism: the model names, and the files under research/. The card
+   cannot leave the state "candidate" until both solutions exist and agree
+   on every step and on the answer. An official published solution, when one
+   is reachable, is kept as an extra check; it is never required, and no book
+   must be brought. (AM-LAW 7.)
 5. key -- link to the ONE idea that cracks the problem.
 6. state -- candidate, routed, audited or set-aside.
 7. solution-kind -- worked or answer-only (Part 03, 3.13).
@@ -258,7 +285,7 @@ EXAMPLE (format only):
     year: 1959
     number: 1
     statement-source: (address of the official page)
-    solution-source: (address, or book and page)
+    solution-check: (two independent solutions, model names, files)
     key: "[[m-divides-a-combination]]"
     solution-kind: worked
     state: audited
@@ -690,9 +717,17 @@ V6. Exactly one topic, of the same field.
 V7. The name is unique within the field. "says" is one sentence.
 
 PROBLEMS.
+================================================================================
+CORRECTION FROM NIR -- BEGIN (written by DeepSeek V4.1 Flash 1017, 2026-12-01)
+Two different AI models settle the solution, each independently and each
+criticising the other; no published book is required. The check below is
+corrected to match.
+================================================================================
+CORRECTION FROM NIR -- END
 V8. Every route step ends with USES: and at least one link. The key
     appears in the route. From the state "routed" on, the card has a
-    solution-source. The competition code is in the configuration.
+    solution-check with two independent solutions that agree. The
+    competition code is in the configuration.
 
 HOOKS.
 V9. The four scores are whole numbers from 0 to 3. The honest-line
@@ -802,7 +837,13 @@ business, not this Part's.
 
 1. How facts, books, dossiers and problem statements arrive, and
    what may be quoted -- Part 03.
-2. How a route is cut from a published solution, and how
+================================================================================
+CORRECTION FROM NIR -- BEGIN (written by DeepSeek V4.1 Flash 1017, 2026-12-01)
+A route is cut from the solution agreed by two independent AI models, not
+from a published book.
+================================================================================
+CORRECTION FROM NIR -- END
+2. How a route is cut from the agreed solution, and how
    checkpoints are chosen -- Part 04.
 3. The workshop folder of a Level -- Part 04.
 4. The footage and the video address -- Part 06.
@@ -817,7 +858,8 @@ business, not this Part's.
 2. TOPIC -- a school chapter name; the parent's door.
 3. HOOK -- one moment in one game, tied to one idea.
 4. CHAIN -- game, hook, idea and Boss that fit together.
-5. ROUTE -- a published solution retold in our own numbered steps.
+5. ROUTE -- the solution agreed by two independent AI models, retold in
+   our own numbered steps.
 6. KEY -- the one idea that cracks a problem.
 7. SHAKY -- a ground idea that is taught by 14 but not held firmly.
 8. TIER -- how many layers of ideas lie between an idea and ground.

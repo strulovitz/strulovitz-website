@@ -121,8 +121,15 @@ One Level, from the competition problem to the questions. Game: a
 city at night in the rain (placeholder). Boss: two villages and a
 river (placeholder).
 
-A. THE ROUTE. The published solution, retold in small steps. It
-sits on the problem card (Part 02, 2.7).
+================================================================================
+CORRECTION FROM NIR -- BEGIN (written by DeepSeek V4.1 Flash 1017, 2026-12-01)
+The Boss's solution is two different AI models solving independently and
+criticising each other; no published book is required. The example below is
+corrected to say so.
+================================================================================
+CORRECTION FROM NIR -- END
+A. THE ROUTE. The solution agreed by two independent models, retold in small
+steps. It sits on the problem card (Part 02, 2.7).
 
     ## Statement
     Two villages, A and B, stand on the same side of a straight
@@ -421,26 +428,46 @@ will need this. Each later Level needs it less.
 4.5 THE ROUTE
 --------------------------------------------------------------------------------
 
-A route is the published solution, cut into smaller steps and told
-in our own words. It is never a new solution. (Example: 4.3, A.)
+================================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017
+date: 2026-12-01
+What Nir means: a route is NOT a published book solution. Two DIFFERENT AI
+models solve the problem independently, without seeing each other's work, and
+each criticises the other's solution. They must agree on every step and on the
+answer; a disagreement escalates to a stronger model. The Boss itself stays a
+real published competition problem.
+Why: Nir never checks maths or science himself, and one AI can be confidently
+wrong. Two models that criticise each other are the check he agreed with Fable.
+How it now stands: the rules below are corrected; an official solution, when one
+exists, is an extra check only. No check is weakened.
+================================================================================
+CORRECTION FROM NIR -- END
+A route is the solution agreed by two DIFFERENT AI models, cut into smaller
+steps and told in our own words. Each model solves independently and each
+criticises the other; the route is their agreed solution, never one model's
+unchecked answer. (Example: 4.3, A.)
 
 Before starting, the command "am route brief ID" gathers the
 pictures of the pages, the typed statement and the list of the
-field's ideas. The published solution is read from the picture.
+field's ideas. The official solution, when one exists, is read from the
+picture; otherwise the two models solve the statement themselves.
 
-1. OWN WORDS. No sentence is copied from the published solution.
+1. OWN WORDS. No sentence is copied from an official solution, when one
+   exists.
 2. ONE STEP IS ONE MOVE: one sentence of at most 25 words.
 3. EVERY STEP NAMES ITS IDEAS. It ends with USES: and the links.
    At most two. If a step needs three, it is two steps.
 4. THE FREE LIST. Counting, and the four operations on whole
    numbers and decimals, need no card. Each field has its free
    list in the configuration. Everything else is an idea.
-5. NO SKIPPED MOVE. Published solutions say "clearly" and jump. We
-   do not. A route never contains: clearly, obviously, it follows,
-   similarly, easy to see.
-6. A step that we added, because the published solution skipped
-   it, begins with (fill). Mistakes hide in fills.
-7. The last step states the published answer.
+5. NO SKIPPED MOVE. Published solutions say "clearly" and jump; our own two
+   solutions must not. We do not. A route never contains: clearly, obviously,
+   it follows, similarly, easy to see.
+6. A step that we added, because the official solution, or the first model,
+   skipped it, begins with (fill). Mistakes hide in fills.
+7. The last step states the answer on which both models agree; a script
+   checks it where it can.
 8. THE KEY is the one idea that, told to a stuck solver, lets them
    finish with routine moves.
 9. Where the answer can be tested by calculation, the card says
@@ -455,9 +482,10 @@ appears: the problem is too big for a Boss, and its state becomes
 set-aside (Part 02, 2.13).
 
 A ROUTE IS AUDITED WHEN:
-1. FAITHFUL. An auditor that can see the page compares route and
-   published solution. Every step without (fill) matches a
-   published move, and the answer is the same.
+1. INDEPENDENT AND FAITHFUL. The two models solve independently, each without
+   seeing the other's work. An auditor compares their two routes: every step
+   without (fill) must match, and the answers must be the same. When an
+   official published solution exists, the auditor may use it as a third check.
 2. NO GAPS. A second auditor gets only the statement, the route,
    the free list and each linked idea's one sentence. It is told
    to use nothing else. For each step it answers FOLLOWS, or NEEDS
@@ -719,7 +747,14 @@ worked out by a script.
 5. NO LUCKY NUMBERS. The file also works out what each slip would
    give. If a slip gives the right answer by luck, other numbers
    are chosen.
-6. The Boss's answer in the file equals the published answer.
+================================================================================
+CORRECTION FROM NIR -- BEGIN (written by DeepSeek V4.1 Flash 1017, 2026-12-01)
+The answer is the one two independent AI models agree on; a published answer,
+when it exists, is an extra check only.
+================================================================================
+CORRECTION FROM NIR -- END
+6. The Boss's answer in the file equals the answer the two models agreed on;
+   when an official answer exists, it also equals that.
 7. TWICE COMPUTED. An auditor writes its own small program from
    the plan alone, without seeing the numbers file. A script
    compares the two results. Two models, two programs, one answer.
@@ -857,7 +892,14 @@ sentence.
 11. The Challenge has the right number of questions, and every
     wrong answer names its slip.
 12. No slip gives the right answer.
-13. The Boss's answer equals the published answer.
+================================================================================
+CORRECTION FROM NIR -- BEGIN (written by DeepSeek V4.1 Flash 1017, 2026-12-01)
+The answer is the one two independent AI models agree on; a published answer,
+when it exists, is an extra check only.
+================================================================================
+CORRECTION FROM NIR -- END
+13. The Boss's answer equals the answer the two models agreed on; when an
+    official answer exists, it also equals that.
 14. In informatics: every program runs, and the Boss's program
     passes its tests in both languages.
 The rules that a script cannot test (T1, T2, V5 to V9, and the
@@ -907,8 +949,16 @@ The toy and the film of the golden Level are the "done" of Parts
 2. CHALLENGE -- the paid package: the toy, then scored questions.
 3. PAGE KIND -- QUESTION, JOB, SEE, NAME, TRY, ANSWER, MACHINE,
    CODE, BOSS: PROBLEM, BOSS: STEP, CREDITS.
-4. ROUTE -- the published solution in our own small steps.
-5. FILL -- a step we added where the published solution jumped.
+================================================================================
+CORRECTION FROM NIR -- BEGIN (written by DeepSeek V4.1 Flash 1017, 2026-12-01)
+A route is the solution agreed by two independent AI models; an official
+solution, when it exists, is an extra check.
+================================================================================
+CORRECTION FROM NIR -- END
+4. ROUTE -- the solution agreed by two independent models, in our own
+   small steps.
+5. FILL -- a step we added where an official solution, or the first
+   model, jumped.
 6. FREE LIST -- what is so basic that it needs no card.
 7. DESCENT -- following an idea's needs down to ground.
 8. FAITHFUL, NO GAPS -- the two audits of a route.

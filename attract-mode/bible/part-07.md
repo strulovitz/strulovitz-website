@@ -62,9 +62,17 @@ A3  HOOK SCORES (text). IN: a hook card without its scores, its
     numbers.
 A4  NEW TELLING (text). IN: two told-by lines. Are these two
     different comparisons? YES / NO.  (Part 02, 2.15.)
-A5  FAITHFUL (eyes). IN: the pictures of the published solution,
-    the route. For each step that is not a fill: MATCH or NOT
-    THERE. Last line: SAME ANSWER YES / NO.  (Part 04, 4.5.)
+================================================================================
+CORRECTION FROM NIR -- BEGIN (written by DeepSeek V4.1 Flash 1017, 2026-12-01)
+The anchor is two different AI models solving independently and criticising
+each other; a published solution is an extra check, never required.
+================================================================================
+CORRECTION FROM NIR -- END
+A5  INDEPENDENT AND FAITHFUL (text; eyes when a picture exists). IN: the
+    two independent solutions from the two models, and the route. For each
+    step that is not a fill: MATCH or NOT THERE. Last line: SAME ANSWER
+    YES / NO. When an official published solution exists, it may be added as a
+    third input.  (Part 04, 4.5.)
 A6  NO GAPS (text). IN: the statement, the route, the free list,
     each linked idea's one sentence. For each step: FOLLOWS, or
     NEEDS: what.  (Part 04, 4.5.)

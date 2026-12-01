@@ -357,9 +357,32 @@ which comparison, picture and numbers each earlier Level used for
 an idea, and the writer must use different ones. Repetition is
 the method, not waste.
 
+================================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017
+date: 2026-12-01
+What Nir means: the solution under a Boss is NOT a book he has to bring. The
+trustworthy anchor is two DIFFERENT AI models: each solves the problem on its
+own, each criticises the other's solution, and they must agree on every step
+and on the answer. A disagreement is escalated to a stronger model. The Boss
+itself is still a real published competition problem.
+Why: Nir does not read, check or carry maths, science or code. One AI can be
+confidently wrong; two independent models that criticise each other are the
+check he agreed with Fable.
+How it now stands: the sentence below is corrected to this rule. Every number
+is still computed by script; the maker never audits its own work; no single AI
+is the anchor.
+================================================================================
+CORRECTION FROM NIR -- END
+
 AM-LAW 7 -- THE TRUTH LAW.
-1. Every Boss rests on a PUBLISHED solution. No AI-invented
-   solution is ever the anchor.
+1. Every Boss rests on a solution agreed by TWO DIFFERENT AI models. Each
+   model solves the problem independently, without seeing the other's work,
+   and each criticises the other's solution. They must agree on every step
+   and on the answer. A disagreement is escalated to a stronger model, and no
+   Level is built until it is settled. No single AI, and no AI solution on its
+   own, is ever the anchor. The Boss itself is a real published competition
+   problem (AM-LAW 2).
 2. Every number on screen is computed by SCRIPT, not typed by a
    model.
 3. Every claim about a game, a studio or a piece of science
@@ -493,6 +516,16 @@ Agents never silently fix the Bible. A change to any Part needs
 Nir's plain-language approval and a dated entry in the decision
 record, attract-mode/DECISIONS.md . The change is then written
 straight into its Part (Part 11, 11.10).
+When Nir corrects a mistake in any Part, the correction is written as a
+clearly marked block immediately BEFORE the corrected place, never after it
+and never silently:
+    CORRECTION FROM NIR -- BEGIN
+    written by: (the model that writes it, and the date)
+    what Nir means, why, and how the Part now stands
+    (the wrong wording is quoted inside the block)
+    CORRECTION FROM NIR -- END
+Nothing is deleted. The block stays forever, so the next agent sees the
+correction before the words it replaces.
 
 --------------------------------------------------------------------------------
 0.10 WHAT ATTRACT MODE IS NOT

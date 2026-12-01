@@ -446,3 +446,13 @@ Part 04, section 4.5 and its FAITHFUL audit; Part 07, audit A5; and Part 11,
 sections 11.4 and 11.6, where they require a published solution. The EXPERT
 rewrites those places to agree with this, with a dated note.
 Decided by: Nir, 2026-12-01.
+
+2026-12-01 -- D87 -- Corrections from Nir are marked blocks in the Bible
+Nir's rule, forever: every time he corrects a mistake written in the Bible, the
+agent adds, immediately BEFORE the corrected place, a block clearly marked
+CORRECTION FROM NIR -- BEGIN and CORRECTION FROM NIR -- END, naming the model
+that wrote it and the date, and saying clearly what Nir means, why, and how the
+Part now stands. The wrong wording is quoted inside the block. Nothing is
+deleted; the block stays forever.
+Written into AM-LAW 19, laws.md item 19, Part 11, 11.8 and 11.10.
+Decided by: Nir, 2026-12-01.

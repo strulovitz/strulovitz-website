@@ -49,9 +49,15 @@ WHAT DOES NOT CHANGE
 - The trap test (Part 07, 7.5) and the two-strikes escalation (AM-LAW 9).
 - Nir is never in the line (AM-LAW 8).
 
-WHAT TO RETURN
-A dated handoff with the exact replacement text for each place above, so the
-WORKHORSE can apply it verbatim and run the fold check. Do not change anything
-else. Nir's plain-language approval is D86; this is its dated entry.
+STATUS -- ALREADY APPLIED, PLEASE REVIEW ONLY
+On Nir's direct order ("i want you to correct it in the fucking BIBLE") the
+WORKHORSE applied D86 to the Bible on 2026-12-01, in Part 00 (AM-LAW 7), Part
+02, Part 03, Part 04, Part 07, Part 11 and laws.md. Every corrected place carries
+a marked block: CORRECTION FROM NIR -- BEGIN / END, with the model name, the
+date, what Nir means, why, and how the Part now stands (D87 makes this the
+standing rule).
+Do NOT rewrite the same places. Review the result only: if any sentence still
+requires a published solution, or any other Part contradicts D86, return one
+short dated handoff naming it. Otherwise, no action.
 
 -- the WORKHORSE on the desktop

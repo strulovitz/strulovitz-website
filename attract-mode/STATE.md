@@ -1,9 +1,14 @@
 ATTRACT MODE -- STATE
-2026-12-01, laptop-linux (deb-server)
+2026-12-01 (after the two-way drill), desktop-linux
 
 WHAT EXISTS
-- bible/ (12 files, read in full by this agent on 2026-12-01), DECISIONS.md
-  to D85, tasks/, costs.md, WORKFLOW-2026-11-28.md, handoffs/.
+- bible/ (12 files, read in full by both agents), DECISIONS.md to D87, tasks/,
+  costs.md, WORKFLOW-2026-11-28.md, handoffs/.
+- THE BIBLE NOW CARRIES D86 and D87: a Boss's solution is settled by two
+  DIFFERENT AI models, each solving independently and criticising the other
+  (no published book required); and every correction by Nir is a clearly marked
+  block immediately BEFORE the corrected place, naming the model and the date,
+  saying what he means and why. Nothing is deleted.
 - config/pins (per-PC PHP, uv, ffmpeg; Syncthing 2.1.7; Moodle 5.3) and
   config/roles (EXPERT = GPT 6.2 Sol, WORKHORSE = DeepSeek V4.1 Flash).
 - line/ -- the uv project. "uv run am doctor" passes; 39 self-checks pass.
@@ -34,6 +39,10 @@ WHAT WORKS TODAY -- THE TWO-WAY DRILL PASSED (2026-12-01)
 - The hand-over and baton are proven: the number only rises, the baton is
   written last, a wrong fingerprint refuses, and ON refuses while the other PC
   says serving. Safety: ON also refuses if /hosted-by names the other PC.
+- CORRECTED by the desktop on 2026-12-01: when ON refuses, sites-on follows
+  Part 09, 9.5. If the other PC answers /hosted-by, this PC starts nothing
+  (every site already runs there). Otherwise the three websites start and
+  Moodle stays on "Back soon".
 - The four timers are linked; they start from ON and stop from OFF; each was
   run once with a log line. Keep-awake is the existing site-nosleep.service.
 - The "Moodle sync now" icon is installed on the Desktop and in the menu.

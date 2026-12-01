@@ -275,8 +275,23 @@ WHAT EACH KIND OF FACT NEEDS.
    never say what this game's code does. (AM-LAW 3.)
 5. Real science or real history behind a game's world: standard.
 6. What school teaches by 14: the reference documents (3.14).
-7. A competition problem and its solution: the organisers, or a
-   published book by named authors (3.13).
+================================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017
+date: 2026-12-01
+What Nir means: the Boss's solution is settled by two DIFFERENT AI models,
+each solving independently and each criticising the other; they must agree.
+No published book is required and Nir brings none. The problem itself is still
+a real published competition problem.
+Why: Nir never checks maths or science himself, and one AI can be confidently
+wrong; the pair that criticises each other is the check he agreed with Fable.
+How it now stands: the places below are corrected; an official solution, when
+one is reachable, is only an extra check.
+================================================================================
+CORRECTION FROM NIR -- END
+7. A competition problem: the organisers. Its solution: two independent AI
+   models that agree, as 3.13 says. An official solution, when one exists,
+   is an extra check.
 
 A press tech review (for example a frame-by-frame analysis) is
 informal. Its use is as a pointer: it names the technique, and we
@@ -388,7 +403,8 @@ lines become requests. The EXPERT writes each template once.
 3. AN IDEA WITH A GAME AND NO BOSS. A SEARCH that states the idea in
    one sentence and asks for published competition problems for
    school students whose solution rests on it: the competition, the
-   year, the number, and the address of the published solution. The
+   year, the number, the address of the official statement, and the
+   address of any published solution. The
    leads are then looked up in the collections (3.13).
 4. A HOOK WAITING FOR A SOURCE. A SEARCH for a textbook, a course
    page or an engine manual that explains how effects like this one
@@ -400,8 +416,8 @@ lines become requests. The EXPERT writes each template once.
 
 The competitions we draw Bosses from are listed in one configuration
 file. Each entry has: a short code, the full name, the field, the
-level (top or easier), the official address, and where its published
-solutions are. A competition is added only after its official site
+level (top or easier), the official address, and where its problems
+and any published solutions are. A competition is added only after its official site
 was opened and saved as a source.
 
 CHECKED ON 11 NOVEMBER 2026:
@@ -445,12 +461,13 @@ FROM THE PICTURE, by a model that can see pictures.
 
 STEP 3 -- THE SWEEP. Role: WORKHORSE. One line per problem, in
 research/FIELD/sweeps/ : its number, its page, three words on what it
-is about, and the length of its published solution in lines (counted
-by the SCRIPT). No solving and no judging.
+is about, and, when a published solution exists, its length in lines
+(counted by the SCRIPT). No solving and no judging.
 
 STEP 4 -- THE SIEVE. Role: SCRIPT. The sweep is put in order: easier
 competitions first; then the first problems of each paper; then the
-shortest published solution. A short solution is the best cheap sign
+shortest published solution, when one exists. A short solution is the best
+cheap sign
 of a low load. Problems are taken from the top. How many per batch
 is Part 11's business.
 
@@ -467,19 +484,38 @@ never skipped.
 
 After that, the card waits for its route (Part 04).
 
-WHAT COUNTS AS A PUBLISHED SOLUTION.
-1. The organisers' own solution.
-2. A solution in a published book by named authors.
-3. NEVER, as the anchor: a forum post, a video, or an AI. Those may
-   help to understand the published one.
-The published solution stays where it is: at its address, or in
-books/ . The card records where. It is never copied into our pages;
-the route is retold in our own words. (AM-LAW 7.)
+================================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017
+date: 2026-12-01
+What Nir means: the anchor is not a published solution and not a book he must
+bring. Two DIFFERENT AI models each solve the problem independently, each
+criticises the other's solution, and they must agree on every step and on the
+answer; a disagreement escalates. The problem itself is still a real published
+competition problem.
+Why: Nir never checks the maths; one AI can be confidently wrong; two models
+that criticise each other are the check he agreed with Fable.
+How it now stands: an official or published solution, when one is reachable, is
+kept only as an EXTRA check. It is never required. Nothing else is weakened.
+================================================================================
+CORRECTION FROM NIR -- END
+WHAT COUNTS AS A CHECKED SOLUTION.
+1. Two DIFFERENT AI models, each solving the problem independently and each
+   criticising the other's solution. They must agree on every step and on the
+   answer; a disagreement escalates to a stronger model.
+2. An official or published solution, when one is reachable, is kept as an
+   extra check. It is never required, and Nir never has to bring a book.
+3. NEVER, as the anchor: a forum post, a video, or ONE AI on its own. Those may
+   help to understand; the anchor is the pair.
+An official solution, when it exists, stays where it is: at its address, or in
+books/ . The card records where. It is never copied into our pages; the route is
+retold in our own words. (AM-LAW 7.)
 
 ANSWER-ONLY. Some papers publish only the answer, for example the
 letter of a multiple-choice question. Such a problem can be a Boss
-only if a SCRIPT can work out the answer by itself and agrees with
-the published one. Its card says solution-kind: answer-only.
+only if two different models derive the answer independently and agree, and a
+SCRIPT can work out the answer by itself; when a published answer exists, it
+must also agree. Its card says solution-kind: answer-only.
 
 A PART IS ALLOWED. Science problems often run over several pages in
 numbered parts, and the first parts are often within reach. One part
@@ -572,7 +608,13 @@ Part 03 is built when all of these are true:
 3.18 NOT DECIDED HERE
 --------------------------------------------------------------------------------
 
-1. How a route is cut from a published solution -- Part 04.
+================================================================================
+CORRECTION FROM NIR -- BEGIN (written by DeepSeek V4.1 Flash 1017, 2026-12-01)
+A route is cut from the solution agreed by two independent AI models, not
+from a published book.
+================================================================================
+CORRECTION FROM NIR -- END
+1. How a route is cut from the agreed solution -- Part 04.
 2. Recording the moment, and LOOK requests at the recording --
    Part 06.
 3. How many games and problems come first -- Part 11.
