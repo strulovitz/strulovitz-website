@@ -1,0 +1,126 @@
+MODEL: Gemini 4 Carbon
+DATE: 2026-12-01
+PROMPT: 2026-12-01-frontier-models-3-imo-candidates.txt
+NOTE: below is the answer exactly as pasted. Nothing was cleaned, shortened or
+edited. The pasted UI labels are kept at the top, for proof of verbatim.
+--------------------------------------------------------------------------------
+Favicon for google
+Gemini 4 Carbon
+
+TRIAGE OF THREE IMO CANDIDATES -- ATTRACT MODE, MIRROR LEVEL
+
+========================================================================
+CANDIDATE A -- IMO 1973, PROBLEM 4
+========================================================================
+
+1. STATEMENT CHECK
+The statement is clear and solvable under standard competition conventions, with four minor physical-wording points that a walkthrough should state explicitly:
+- Closed detection disk: "radius of action ... equal to half the altitude" must mean the closed disk of points at distance <= h/2 from the soldier. If it meant strictly less than h/2, no shortest path would exist (only an unattained infimum).
+- No return required: "leaves from one vertex ... accomplish his mission" means the path starts at one vertex (say A) and ends as soon as every point of the triangular region has come within distance h/2 of at least one point on the path.
+- Staying inside vs stepping outside: The statement does not specify whether the soldier may step outside the triangle. Mathematically, both readings give the exact same optimal path: the optimal path lies entirely inside the triangle, and the lower-bound proof works across the whole plane.
+- Singular "What path": Because the equilateral triangle is symmetric across the altitude from the starting vertex A, there are actually two mirror-image optimal paths of equal minimum length (visiting the side toward B first and then toward C, or vice versa).
+
+2. HEADLINE IDEA
+Headline idea: Heron's mirror-reflection / straight-line-is-shortest principle across a straight line (reflecting the starting vertex across a barrier line so a two-leg bounce unfolds into a single straight segment).
+Is it really the mirror / reflection / straight-line idea? Yes. The central optimization step is a genuine planar mirror bounce.
+Supporting ideas needed:
+- Extreme-point necessity: To scan the entire triangle of side a and altitude h, the soldier starting at A must at least enter the disk D_B of radius R = h/2 around vertex B (at some point P) and the disk D_C of radius R = h/2 around vertex C (at some point Q). Since h < a (by h^2 + (a/2)^2 = a^2), 2R = h < a, so D_B and D_C are disjoint and must be visited one after the other.
+- Stopping short at a circle's rim: From any point P, the shortest path to disk D_C heads straight toward C and stops at its boundary circle at Q, giving length PQ >= PC - R by the triangle inequality PQ + QC >= PC.
+- Disk-to-midline barrier: Because the altitude from B to AC has length h, the midline l joining the midpoints M_a (of BC) and M_c (of AB) is parallel to AC at perpendicular distance h/2 = R from B. Disk D_B lies entirely on B's side of l (tangent to l at P_0, the midpoint of the altitude from B), while A and C lie on the other side of l. Thus any path from A to D_B to C must cross l, reducing "touch disk D_B" to "touch line l."
+- Sufficiency (full-area coverage check): Proving that optimizing only for vertices B and C does not leave an unscanned gap elsewhere in the 2D triangle. Because a straight walk sweeps a convex "pill" (stadium) shape of radius R, splitting \triangle ABC into sub-triangles meeting at P_0 (using M_a and the midpoint M_b of AC) and checking that every sub-triangle's corners lie within distance R of segment AP_0 or segment P_0Q proves the entire region is covered.
+
+3. LOAD
+Count above ground: 4 ideas above ground, assuming an ordinary 14-year-old's school ground includes Pythagoras' theorem (h^2 + (a/2)^2 = a^2, giving h < a and a/4 < h/2), the triangle inequality, equilateral-triangle symmetry, and the triangle midsegment property (scale factor 1/2). The 4 ideas above ground are: (1) Heron's mirror bounce across a line, (2) reducing 2D region-scanning to visiting disjoint corner disks and stopping R short of C (PC - R), (3) replacing disk D_B with its tangent midline barrier l, and (4) the convex-pill corner check to guarantee full 2D coverage.
+Verdict: PASS (borderline, right at the ceiling of 4).
+Uncertainty to note: If a student's school curriculum has not yet covered midsegments / scale-1/2 similar triangles, or if the full-coverage sufficiency check has to be broken into two separate ideas (pill convexity plus sub-triangle decomposition), the count rises to 5 and fails the limit. Skipping sufficiency is not mathematically valid, because visiting vertex disks does not cover a polygon in general; it works here only because R = h/2 is just large enough (specifically a/4 < (\sqrt{3}/4)a).
+
+4. FIT
+Could this be the Boss of the mirror Level? Yes, with clear structural friction to manage.
+Pros:
+- Purely 2D planar geometry; no 3D spatial visualization is needed.
+- Uses the exact mirror-bounce / straight-line-is-shortest mechanism at its climax.
+- The setup (sweeping a hazard zone with a circular sensor radius) feels concrete and spatial rather than algebraic, and identifying the path requires no heavy formula manipulation.
+Cons / what would fail:
+- Hidden mirror: There is no physical wall or mirror in the story. The mirror line l is an invisible midline tangent to B's detection circle, which will feel pulled out of a hat unless the disk-to-line barrier is made visually unmistakable.
+- Post-climax obligation: After the mirror bounce cleanly locates P_0 and Q, the walkthrough cannot stop; it still owes the student a verification that the middle of the triangle was not missed, which risks feeling like an anticlimax or being handwaved.
+Suitable game moment: A top-down recon, stealth, or hazard-clearing moment where a character carries a circular scanner or lantern aura across an open triangular courtyard, combined with a reflection visual (such as bouncing a beam or trajectory off a straight boundary line) showing how grazing a straight threshold line unfolds a bent route into a straight line.
+
+5. APPROACH SKETCH
+Start at vertex A. Because mines could sit right at vertices B and C, the soldier's path must enter the disk D_B of radius R = h/2 around B at some point P and the disk D_C of radius R around C at some point Q; by symmetry, assume P is visited before Q. By the straight-line principle and triangle inequality, the walk from A to P to Q has length at least AP + PQ >= AP + PC - R. Draw the midline l parallel to AC halfway up the altitude from B: since B is at distance h from AC, l is at distance h/2 = R from B, so disk D_B sits behind l and touches l at P_0 (the midpoint of the altitude from B), forcing segment AP to cross l. Reflect A across line l to A'; for any crossing point P_1 on l, AP_1 + P_1C = A'P_1 + P_1C >= A'C, minimized when P_1 = P_0 where straight segment A'C crosses l (which already touches D_B). Walking straight from A to P_0 and then straight toward C stopping at Q at distance R from C achieves the lower bound AP_0 + P_0C - R, and checking distances from AP_0 and P_0Q to the vertices and side midpoints confirms every sub-triangle of \triangle ABC falls within radius R.
+
+
+========================================================================
+CANDIDATE B -- IMO 1966, PROBLEM 3
+========================================================================
+
+1. STATEMENT CHECK
+The statement is exact, clear, unambiguous, and solvable. Every geometric term ("regular tetrahedron", "center of its circumscribed sphere", "sum of the distances", "any other point in space") has a single standard meaning, no condition is missing, and the strict inequality ("is less than") holds without exception.
+
+2. HEADLINE IDEA
+Headline idea: Symmetrization / midpoint averaging across 3D symmetry planes or axes of a regular tetrahedron (or, in an alternative proof, orthogonal projection of segments onto the four circumradii).
+Is it really the mirror / reflection / straight-line idea? Only tangentially, and not in the Mirror Level's sense. There is no bouncing path, no reflected ray, and no equal angles of incidence and reflection. Even in the reflection-based proof, reflection is used to pair a test point P with its symmetric clone P' so that replacing both by their midpoint M lowers a four-point distance sum via parallelogram convexity. (Furthermore, another standard olympiad proof avoids reflection altogether by projecting PX onto the rays OA, OB, OC, OD and using that the four unit vectors from O sum to the zero vector.)
+Supporting ideas needed (for the elementary reflection route):
+- 3D regular tetrahedron symmetry planes and circumcenter O: Understanding that the perpendicular bisector plane \Pi_{AB} of edge AB contains the opposite edge CD and the circumcenter O.
+- Orthogonality of opposite edges / symmetry planes in 3D: Knowing that opposite edges (such as AB and CD) of a regular tetrahedron are perpendicular in space, so the symmetry planes \Pi_{AB} and \Pi_{CD} meet at right angles (or using two perpendicular 180-degree rotation axes joining midpoints of opposite edges).
+- Distance-sum invariance under mirror reflection: Reflecting P across \Pi_{AB} to P' swaps distances to A and B (PB = P'A) while fixing C and D, so P' has the same four-vertex distance sum as P.
+- Midpoint / parallelogram doubling inequality: Showing that for the midpoint M of PP' on \Pi_{AB}, 2MA <= PA + P'A (by point-reflecting A through M to form a parallelogram and applying the triangle inequality), while MC < PC and MD < PD by right triangles.
+- Finite multi-step reduction to O (avoiding Perron's paradox): Showing merely that "every P != O can be improved" does NOT prove O is minimal unless one either invokes university-level compactness (Extreme Value Theorem on \mathbb{R}^3) or chains projections across two pairs of mutually perpendicular symmetry planes (four 3D projections, or two perpendicular 3D axial half-turns) to land directly on O in finitely many steps.
+
+3. LOAD
+Count above ground: More than 4 ideas above ground (at least 5 ideas above age-14 school ground in the elementary reflection proof: 3D circumcenter and symmetry planes, 3D skew-edge / plane perpendicularity, mirror distance-swapping, parallelogram midpoint doubling, and chained 4-plane reduction to O—or compactness—to close the existence-of-minimum gap; the radial-projection alternative needs 3D dot-product/signed projections and vector cancellation at O, also beyond age-14 ground).
+Verdict: FAIL.
+Why: It exceeds the 4-idea ceiling, relies on 3D spatial geometry of a regular tetrahedron that ordinary 14-year-olds do not have as ground, and hides a subtle logical trap (proving every non-center point can be improved without finitely reaching O).
+
+4. FIT
+Could this be the Boss of the mirror Level? No.
+Pros:
+- Very short, clean, memorable statement with no boundary technicalities or casework splits.
+- Strong visual symmetry around a central hub point.
+Cons / what would fail:
+- Mismatched core metaphor: A reflection in still water, a wet street, or a billiard cushion teaches "unfold a bounce into a straight line with equal angles." Minimizing PA + PB + PC + PD has no bounce and no equal angles; forcing a mirror game moment onto it will feel artificial.
+- 3D visualization barrier: Seeing why two bisecting planes of a regular tetrahedron are perpendicular, and tracking four sequential 3D projections onto O, is hard to follow on a flat screen.
+- Logical shortcut temptation: If a walkthrough skips the chained orthogonal planes and simply says "at any point P != O you can shrink the sum, therefore O is smallest," it teaches a famous logical fallacy unless existence of a global minimum is proved first.
+Suitable game moment: A 3D spatial-tether or signal-hub moment where a drone floating inside a symmetric chamber connects four taut beams simultaneously to four corner anchors and slides onto symmetry planes to minimize total beam length (which highlights why a mirror/reflection moment fits poorly here).
+
+5. APPROACH SKETCH
+Let O be the circumcenter of regular tetrahedron ABCD. Take any point P != O and consider the symmetry plane \Pi_{AB} that perpendicularly bisects AB and passes through C, D, and O. If P is not on \Pi_{AB}, reflect P across \Pi_{AB} to P' and let M be the midpoint of PP' (the foot of P on \Pi_{AB}). For C and D on \Pi_{AB}, right triangles give MC < PC and MD < PD; for A and B, symmetry gives PB = P'A and MA = MB, and reflecting A across M into a parallelogram gives 2MA <= PA + P'A = PA + PB, so moving P to M strictly decreases the distance sum. Because \Pi_{AB} and \Pi_{CD} are perpendicular planes meeting along the line l_1 joining the midpoints of AB and CD, projecting P onto \Pi_{AB} and then \Pi_{CD} lands on l_1; repeating with the perpendicular pair \Pi_{AC} and \Pi_{BD} lands directly on O in at most four steps, with at least one strict decrease whenever P != O.
+
+
+========================================================================
+CANDIDATE C -- IMO 1971, PROBLEM 4
+========================================================================
+
+1. STATEMENT CHECK
+The statement is exact, clear, complete, and solvable. There are no missing conditions or ambiguities ("polygonal paths of the form XYZTX" means closed 4-segment broken loops X-Y-Z-T-X of length XY + YZ + ZT + TX). Every hypothesis in the statement is essential:
+- Open edges ("distinct from A and B", "interior points"): This is the exact reason no minimal path exists in part (a); shorter paths exist by pushing corners arbitrarily close to the vertices, where the loop degenerates outside the allowed class.
+- Acute-angled faces: Needed in three places—to confine the net angle mismatch strictly between -\pi and \pi in part (a), to ensure 0 < \alpha < 3\pi/2 so \sin(\alpha/2) > 0 in part (b), and to guarantee in part (b) that an open band of unfolded straight segments actually crosses the interiors of all intermediate edges.
+
+2. HEADLINE IDEA
+Headline idea: Unfolding the faces of a 3D tetrahedron across its edges onto a single 2D plane (iterated edge reflections / polyhedral net) so a 4-segment loop straightens into a line segment, paired with Heron's equal-angle reflection law at each edge.
+Is it really the mirror / reflection / straight-line idea? Yes—at heart it is four chained mirror reflections / unfoldings plus the equal-angle bounce condition.
+Supporting ideas needed:
+- 3D-to-2D four-face net unfolding: Rolling \triangle DAB, \triangle ABC, \triangle BCD, and \triangle CDA flat onto a plane across edges AB, BC, and CD so any path XYZTX unfolds into a 4-segment broken path from T on AD to its copy T_1 on the unfolded edge A_1D_1.
+- Oriented edge-angle tracking: Computing the net rotation angle between directed segment AD and directed segment A_1D_1 across the four faces as \theta = (\angle DAB + \angle BCD) - (\angle CDA + \angle ABC), and using acute faces to bound -\pi < \theta < \pi.
+- Infimum vs attained minimum on open edges for part (a): Showing that if a path with X, Y, Z, T strictly inside the edges were minimal, each corner would have to obey Heron's equal-angle law across its edge, straightening T-X-Y-Z-T_1 and forcing equal angles at T and T_1—which requires \theta = 0; when \theta != 0, any interior path can always be shortened (either by unbending a corner or sliding toward the rotation center until hitting a forbidden vertex).
+- Parallelogram translation in part (b): When \theta = 0, segments AD and A_1D_1 are parallel and equal in length and direction, so ADD_1A_1 and ATT_1A_1 are parallelograms and every straight segment TT_1 has the same length |AA_1|.
+- Chord trigonometry beyond right triangles: Recognizing isosceles \triangle AC_1A_1 with legs C_1A = C_1A_1 = AC and vertex angle \alpha = \angle BAC + \angle CAD + \angle DAB (or 2\pi - \alpha when \alpha > \pi, since \alpha can reach nearly 3\pi/2), giving |AA_1| = 2 AC \sin(\alpha/2).
+- Interior-crossing feasibility via acute-angle inequalities: Proving that infinitely many parallel segments TT_1 actually intersect open edges AB, BC_1, and C_1D_1 (using acute faces and trihedral angle inequalities at vertices A and C to show the valid intervals for T overlap in a non-empty open interval).
+
+3. LOAD
+Count above ground: More than 4 ideas above ground (at least 6 distinct ideas above ordinary age-14 ground).
+Verdict: FAIL.
+Why: Although the core metaphor (unfolding faces = chained mirrors) is spot-on, completing parts (a) and (b) honestly requires 3D net orientation tracking, subtle open-interval non-existence logic ("none of minimal length"), trigonometry of angles up to 270 degrees (\sin(\alpha/2)), and a non-trivial feasibility proof explaining why acute faces prevent the straight line from missing the open edges. That is far above the 4-idea ceiling for a first Level for an ordinary 14-year-old.
+
+4. FIT
+Could this be the Boss of the mirror Level? No, not for this first Level (due to load), despite strong thematic alignment.
+Pros:
+- Deepest match to the mirror/billiard mechanism: unfolding across edges is iterated reflection, and part (a) turns directly on equal-angle reflection at every edge.
+- Visually striking result in part (b), where infinitely many different-looking 3D loops unfold into parallel tracks of identical length.
+Cons / what would fail:
+- Proving a negative on an open set: Ordinary 14-year-olds expect a "shortest path" to exist; explaining why no minimum exists because endpoints of edges are disallowed is conceptually slippery and easy to misunderstand.
+- Trigonometry barrier: The formula 2 AC \sin(\alpha/2) with \alpha = \angle BAC + \angle CAD + \angle DAB (which equals 180 degrees even in a regular tetrahedron and can exceed 180 degrees) goes beyond introductory age-14 trigonometry.
+- Hidden edge-crossing obligation: Drawing one neat net diagram makes it look obvious that TT_1 crosses the three inner edges, hiding why acute-angled faces are required at all.
+Suitable game moment: A puzzle moment where a laser beam or glowing elastic band wraps around the four faces of a translucent crystal pyramid, either locking into a family of parallel glowing loops when the crystal's angles match or slipping off a sharp vertex when they do not—paired with unfolding the crystal flat like cardboard.
+
+5. APPROACH SKETCH
+Place \triangle DAB on a plane and unfold \triangle ABC across AB (sending C to C_1), \triangle BCD across BC_1 (sending D to D_1), and \triangle CDA across C_1D_1 (sending A to A_1 and T to T_1), so any loop XYZTX unfolds into a 4-segment path from T on AD to T_1 on A_1D_1. Tracking edge directions across the four rolls shows that ray A_1D_1 is rotated relative to ray AD by \theta = (\angle DAB + \angle BCD) - (\angle CDA + \angle ABC), with -\pi < \theta < \pi because all faces are acute. In part (a), \theta != 0: if an interior path XYZTX had minimal length, fixing three points at a time would force Heron's equal-angle reflection at X, Y, Z, and T, making T-X-Y-Z-T_1 a straight line meeting AD and A_1D_1 at equal oriented angles, forcing \theta = 0, a contradiction. In part (b), \theta = 0: AD and A_1D_1 are parallel and equal, so ATT_1A_1 is a parallelogram and |TT_1| = |AA_1|; in isosceles \triangle AC_1A_1 (with C_1A = C_1A_1 = AC and angle \alpha or 2\pi - \alpha), the chord length is 2 AC \sin(\alpha/2), and acute-face angle bounds guarantee an open interval of points T on AD for which segment TT_1 crosses the interiors of AB, BC_1, and C_1D_1.
