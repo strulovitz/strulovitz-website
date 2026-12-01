@@ -1,0 +1,207 @@
+MODEL: Claude Fable 5.2
+DATE: 2026-12-01
+SOURCE: pasted by Nir.
+NOTE: This is a TRIAGE of all three candidates, NOT the Stage 2 deep plan for
+Candidate A. It does not answer the Stage 2 prompt. It is saved for the record
+only and must not be filed as Claude's Stage 2 answer.
+--------------------------------------------------------------------------------
+Claude Fable 5.2
+
+TRIAGE -- ATTRACT MODE, MIRROR LEVEL -- THREE CANDIDATES
+Basis: worked from the statements as given, no browsing. The three statements
+match the official wording as I remember it; I did not open the links. What I
+say about the Kalva solutions is from memory.
+
+==========================================================================
+CANDIDATE A -- IMO 1973, PROBLEM 4 (soldier, mines, equilateral triangle)
+==========================================================================
+
+1. STATEMENT CHECK
+Solvable, but worded as a story. A Level must state three readings openly:
+- "Check the region" means every point of the triangle comes within distance
+  h/2 of some point of the path (h = altitude, detector = closed disc).
+- The path may end anywhere; it need not return.
+- "The path" is not unique: there are two mirror-image answers.
+No missing condition. I derived the answer below myself:
+length = h(\sqrt{7/3} - 1/2) = a(2\sqrt{7} - \sqrt{3})/4, about 0.89a
+(a = side).
+
+2. HEADLINE IDEA
+Yes, it is the mirror idea: the shortest route from A to a line and on to B
+is found by reflecting B in the line (equal angles). Supporting ideas:
+- Corners B and C are only detected if the path enters the circles of radius
+  h/2 around B and around C.
+- A circle lies entirely beyond its tangent line, so reaching the circle costs
+  at least as much as reaching the line.
+- Triangle inequality, to trim the last h/2.
+- The logic "no path can be shorter, and this one does the job".
+
+3. LOAD
+4 ideas above ground:
+(i) turn "detect" into "the path must reach two circles";
+(ii) mirror / straight line is shortest;
+(iii) swap the circle for its tangent line;
+(iv) lower bound plus the check that the candidate path sweeps the whole
+triangle.
+Pythagoras for the length is ground.
+Verdict: PASS, at the limit of 4, with no slack. Idea (iv) is the fragile one.
+
+4. FIT
+Verdict: usable as a mirror Boss.
+Pros:
+- The story is concrete and the picture is flat (2D).
+- The answer is a visible "bounce" path.
+- The key step is exactly the school idea.
+Cons:
+- The mirror line is not given; it must be constructed (the tangent at the
+  midpoint of an altitude).
+- The statement needs interpreting.
+- The final coverage check is fiddly.
+- The answer contains \sqrt{7} and \sqrt{3}.
+What would fail: the Level if it skips the coverage check or the "which
+circle first" symmetry; then it is not a proof.
+Game moment that suits it: a scanner or light with a fixed radius sweeping a
+floor, or a shot or ball that touches a wall and continues to a target.
+
+5. APPROACH SKETCH
+Let M be the midpoint of the altitude from C, and L the line through M
+parallel to AB. L is tangent at M to the circle around C.
+- Suppose the path first meets the circle around C at X, then reaches the
+  circle around B at Y. Then length \geq AX + XY \geq AX + XB - h/2.
+- AX crosses L at some X', so AX + XB \geq AX' + X'B.
+- Reflecting B in L gives AX' + X'B \geq AM + MB.
+- So length \geq AM + MB - h/2, with AM = MB = a\sqrt{7}/4.
+The path A -> M -> straight toward B, stopping at distance h/2 from B, attains
+this. I checked with coordinates that it covers the triangle: the half nearer
+A lies within h/2 of AM, the other half within h/2 of the second leg, and B
+and C are at exactly h/2.
+
+==========================================================================
+CANDIDATE B -- IMO 1966, PROBLEM 3 (regular tetrahedron, sum of distances)
+==========================================================================
+
+1. STATEMENT CHECK
+Exact, clear, solvable. "Less than ... any other point" is a strict
+inequality, so uniqueness must be proved too. No missing condition.
+
+2. HEADLINE IDEA
+Not really the mirror idea. I know three routes:
+- Symmetry planes. Push P perpendicularly onto the plane through AB and the
+  midpoint of CD; every distance shrinks or stays. For the pair C, D this step
+  is a Heron-type reflection, so reflection appears, but as a helper. The
+  headline is 3D symmetry and projection. I believe this is the Kalva route.
+- Parallel planes. Through each vertex take the plane parallel to the opposite
+  face; these form a larger regular tetrahedron. The sum of distances from a
+  point to its faces is constant (a volume argument), and PA \geq the distance
+  from P to the plane through A. No reflection at all.
+- Vectors. With unit vectors u_i from the centre O to the vertices,
+  \sum |PA_i| \geq \sum PA_i \cdot u_i = 4R. No reflection, and it needs the
+  dot product.
+
+3. LOAD
+More than 4 on the only route that uses reflection:
+(i) the tetrahedron's symmetry planes, opposite edges perpendicular;
+(ii) perpendicular projection onto a plane in space shortens distances;
+(iii) reflection for the pair C, D;
+(iv) a second projection that stays in the first plane, landing on the line
+joining midpoints of opposite edges;
+(v) a final one-variable minimum on that line;
+(vi) strictness.
+The parallel-planes route is shorter (about 4) but has no mirror in it.
+Verdict: FAIL for this Level. Too many ideas, all in 3D.
+
+4. FIT
+Verdict: not usable as the mirror Boss.
+Pros:
+- Short, clean statement.
+- Memorable result ("the centre is the best meeting point").
+Cons:
+- Fully three-dimensional.
+- No reflecting surface in the story.
+- Reflection is at most a sub-step.
+- "Straight line is shortest" is not the key.
+What would fail: the chain GAME MOMENT -> SCHOOL IDEA -> BOSS breaks at the
+last arrow.
+Game moment it would suit (in another Level): a hub equally placed between
+four beacons, or a symmetric crystal with a centre point. Not a reflection.
+
+5. APPROACH SKETCH (mirror-flavoured route)
+Let X be the midpoint of CD and P' the foot of the perpendicular from P to
+plane ABX.
+- P'A \leq PA and P'B \leq PB (leg versus hypotenuse).
+- P'C + P'D \leq PC + PD, by reflecting in the line through P parallel to CD.
+Repeat with the plane through CD and the midpoint Y of AB; the point lands on
+line XY. On XY the sum is 2\sqrt{t^2 + (a/2)^2} + 2\sqrt{(d-t)^2 + (a/2)^2},
+smallest at t = d/2 (one more straight-line argument). That point is the
+centre.
+
+==========================================================================
+CANDIDATE C -- IMO 1971, PROBLEM 4 (closed path on a tetrahedron)
+==========================================================================
+
+1. STATEMENT CHECK
+Exact and solvable as given. Three points to note:
+- The four angles in the condition lie in four different faces.
+- X, Y, Z, T are interior points of the edges. That is why a minimum can fail
+  to exist in (a).
+- I checked the formula in (b) for consistency. With \gamma = the sum of the
+  three face angles at C, the condition gives \alpha + \gamma = 2\pi, so
+  2 AC \sin(\gamma/2) = 2 AC \sin(\alpha/2).
+
+2. HEADLINE IDEA
+Unfolding: lay the faces ABC, BCD, CDA, DAB flat in a chain, and the closed
+path becomes a broken line from X on AB to its copy X' on the copied edge
+A'B'. Straight is shortest. This is a close cousin of the mirror idea
+(unfolding a room to straighten a bounce), though it is unfolding a solid, not
+reflecting in a mirror. Supporting ideas:
+- A zigzag angle chase showing A'B' is parallel to AB exactly when
+  \angle DAB + \angle BCD = \angle CDA + \angle ABC.
+- Equal angles at every crossing, including at X where the path closes.
+- "No minimum exists" (lengths get closer to a value never reached).
+- The chord formula 2R \sin(\alpha/2).
+- Angle-sum bookkeeping.
+- Acute faces keep the straight segments inside the unfolded strip.
+
+3. LOAD
+More than 4:
+(i) unfolding a 3D solid into a strip;
+(ii) straight line in the strip;
+(iii) turning-angle chase to parallelism;
+(iv) the closed-path condition at X;
+(v) non-existence of a minimum;
+(vi) trigonometry, \sin of a half angle;
+(vii) \alpha + \gamma = 2\pi;
+(viii) the role of acuteness.
+Items (v) and (vi) are above ground on their own for most 14-year-olds.
+Verdict: FAIL for this Level.
+
+4. FIT
+Verdict: the idea fits the mirror theme; the problem is too heavy.
+Pros:
+- Unfolding is visual and surprising.
+- It is the mirror trick used three times in a row.
+Cons:
+- 3D.
+- Two-part statement with a condition on four angles.
+- A "there is no shortest path" conclusion.
+- A trigonometric answer.
+- A technical inside-the-strip check. I did not write that check out, so I
+  cannot say how short it is.
+What would fail: the 4-idea limit, and the honesty of the walk-through if (a)
+is hand-waved.
+Game moment it would suit (in a later Level): a paper-craft or papercut world
+that unfolds flat, or a beam bouncing round a room drawn as a row of copied
+rooms.
+
+5. APPROACH SKETCH
+Unfold to the strip A, B, C, D', A', B' (triangles ABC, BCD', CD'A', D'A'B').
+- Path length \geq XX'.
+- Going along A-B-C-D'-A'-B' the turns alternate left and right, so the net
+  rotation from AB to A'B' is
+  (\angle BCD + \angle DAB) - (\angle ABC + \angle CDA).
+- (b) If this is zero, A'B' is a translate of AB. Every XX' then equals AA',
+  a chord in the isosceles triangle ACA', so AA' = 2 AC \sin(\alpha/2). A
+  whole band of parallel segments gives infinitely many shortest paths.
+- (a) If it is not zero, a shortest path would have to be straight in the
+  strip and meet AB and A'B' at matching angles. That forces AB parallel to
+  A'B', a contradiction. So no shortest path exists.
