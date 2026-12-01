@@ -4,15 +4,26 @@ set -euo pipefail
 printf 'REMINDER: run sites-off on the OTHER computer first. Never host from both at the same time (their strulovitz build versions differ, which would break pages).\n'
 
 # PART 09, 9.5: the icon stays and gains ONE line. This does Moodle's hand-over
-# before any service starts. If it REFUSES (the other PC is serving, or the data
-# does not match), we stop here so a second tunnel can never be started.
+# before any service starts.
+# When "am serve on" refuses, 9.5 says Attract Mode keeps "Back soon" and the
+# three other websites start as always. There is ONE measured exception, and it
+# is the disaster the Bible warns about: if the OTHER PC is answering the public
+# address, starting this PC's tunnel too would send visitors to both machines.
+# In that case this PC starts nothing; every website is already being served by
+# the other PC. When the other PC is NOT answering, the websites start here as
+# 9.5 says, with Moodle kept on "Back soon".
 # When "am serve on" itself calls this script, it sets AM_FROM_SERVE=1, so the
 # two never call each other for ever.
 am_bin="$HOME/strulovitz-website/attract-mode/line/.venv/bin/am"
 if [[ "${AM_FROM_SERVE:-0}" != "1" && -x "$am_bin" ]]; then
     if ! "$am_bin" serve on --from-icon; then
-        printf '!!! Attract Mode did not start (the reason is above). No tunnel was started.\n'
-        exit 1
+        public="$(curl -s --max-time 5 https://www.strulovitz.org/hosted-by 2>/dev/null || true)"
+        if [[ -n "$public" && "$public" != *"$(hostname)"* ]]; then
+            printf 'The other computer is serving (%s), so every website keeps working there. Attract Mode did not start here, and no second tunnel was started.\n' "$public"
+            exit 0
+        fi
+        printf 'Attract Mode did not start (the reason is above). Its pages stay on "Back soon"; the other websites start as always.\n'
+        php /var/www/moodle/admin/cli/maintenance.php --enable >/dev/null 2>&1 || true
     fi
 fi
 

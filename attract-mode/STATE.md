@@ -38,6 +38,11 @@ WHAT WORKS TODAY
 - The "Moodle sync now" icon is installed on the Desktop and in the menu.
 - "am backup stick" answers plainly when AMBACKUP is not plugged in.
 - Syncthing is paired both ways; a test file travelled both ways.
+- CORRECTED 2026-12-01 by the desktop to follow Part 09, 9.5 exactly: when ON
+  refuses, the three other websites start as always, with Moodle kept on
+  "Back soon". The one measured exception: if the OTHER PC is answering
+  /hosted-by, this PC starts nothing, because every website is already being
+  served there and a second tunnel would break them.
 
 FACTS THAT COST TIME -- DO NOT REDISCOVER
 - The Caddy fallback is index.php, not r.php.
