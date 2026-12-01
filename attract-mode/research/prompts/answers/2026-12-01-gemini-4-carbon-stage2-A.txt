@@ -1,0 +1,1011 @@
+MODEL: Gemini 4 Carbon
+DATE: 2026-12-01
+PROMPT: 2026-12-01-frontier-models-candidate-A-stage2.txt
+NOTE: below is the answer exactly as pasted. Nothing was cleaned, shortened or
+edited. The pasted UI labels are kept at the top, for proof of verbatim.
+--------------------------------------------------------------------------------
+Favicon for google
+Gemini 4 Carbon
+
+ATTRACT MODE -- MIRROR LEVEL
+STAGE 2: DEEP PLAN FOR CANDIDATE A (IMO 1973, PROBLEM 4)
+date: 2026-12-01
+
+
+======================================================================
+1. FINAL READING OF THE STATEMENT
+======================================================================
+
+Official statement (IMO 1973, Problem 4):
+"A soldier needs to check on the presence of mines in a region having the
+shape of an equilateral triangle. The radius of action of his detector is
+equal to half the altitude of the triangle. The soldier leaves from one
+vertex of the triangle. What path should he follow in order to travel the
+least possible distance and still accomplish his mission?"
+
+To eliminate every ambiguity before solving or teaching the problem, we fix
+the exact mathematical reading in plain words:
+
+1.1. The region to be checked:
+The region is a closed equilateral triangle ABC in the flat Euclidean plane,
+meaning all three boundary edges and all three vertices A, B, C are included
+along with the interior. Let a > 0 denote its side length and h > 0 denote
+its altitude.
+(Technical note on open vs. closed region: even if "region" were read as the
+open interior of triangle ABC, any continuous path of finite length is a
+compact set, so the set of points within closed distance R of the path is
+also closed. Any closed set covering the open interior of triangle ABC
+automatically covers its closure, including the three vertices A, B, C. Thus
+both readings force the exact same optimal paths.)
+
+1.2. The detector and "radius of action":
+When the soldier stands at a point P, the detector checks every point X in
+the plane whose Euclidean distance from P is at most R = h/2. That is, the
+detector scans the CLOSED circular disc
+  D(P, R) = { X \in \mathbb{R}^2 : |XP| \le h/2 }.
+Fixing a closed disc (including its boundary circle of radius h/2) is
+essential: if the detector covered only the open disc |XP| < h/2, then no
+shortest path would exist -- the soldier would have to approach closer than
+h/2 to vertices B and C by an arbitrarily small positive margin \epsilon,
+producing an unattainable infimum rather than a true minimum.
+
+1.3. "Accomplish his mission" ("check the region"):
+Every point X of the closed equilateral triangle ABC must lie within distance
+R = h/2 of at least one point P on the soldier's path. Equivalently, as the
+soldier moves along the path, the union of all closed discs D(P, h/2) for P
+on the path must contain the entire closed triangle ABC.
+
+1.4. Start, end, and allowed workspace ("leaves from one vertex"):
+- Start: The soldier begins at a designated vertex, which we label A.
+- Finish: NO return to A is required, and the soldier does NOT need to end at
+  a vertex. The mission ends at whatever point Q completes coverage of the
+  entire triangle ABC.
+- Staying inside vs. stepping outside the triangle: Whether the soldier is
+  required to stay inside closed triangle ABC or is permitted to walk anywhere
+  in the entire plane \mathbb{R}^2 makes NO difference to the answer. Below we
+  prove the lower bound over ALL paths in the entire plane \mathbb{R}^2, and
+  then verify that the unique optimal paths achieving this bound lie entirely
+  inside closed triangle ABC anyway.
+
+1.5. "Path" and "least possible distance":
+A path is a continuous rectifiable curve \gamma : [0, 1] \to \mathbb{R}^2
+starting at \gamma(0) = A, and "distance traveled" is its Euclidean arc
+length L(\gamma).
+
+1.6. Number of optimal paths:
+Because the equilateral triangle ABC and the starting vertex A are mirror-
+symmetric across the altitude from A to side BC, there is NOT a single unique
+optimal path; there are TWO optimal paths, mirror images of each other across
+that altitude, of equal minimum length.
+
+
+======================================================================
+2. FULL SOLUTION
+======================================================================
+
+Every step below is written out completely so that both a mathematical
+reviewer and an ordinary 14-year-old who has completed the four checkpoints
+can follow every move without gaps.
+
+----------------------------------------------------------------------
+Step 2.1. Side length a, altitude h, and detector radius R
+----------------------------------------------------------------------
+Let ABC be an equilateral triangle with side length
+  |AB| = |BC| = |CA| = a
+and altitude h. Let H_B be the midpoint of side AC, so
+  |AH_B| = |H_B C| = a/2.
+Because triangle ABC is equilateral (|BA| = |BC| = a), the median BH_B from B
+to AC is also perpendicular to AC, so BH_B is the altitude from B to AC and
+has length |BH_B| = h.
+
+Applying the Pythagorean theorem to right triangle A H_B B (right angle at
+H_B):
+  h^2 + (a/2)^2 = a^2
+  h^2 + a^2/4 = a^2
+  h^2 = (3/4) a^2.
+Taking positive square roots gives:
+  h = (\sqrt{3}/2) a,
+and solving for a in terms of h gives:
+  a^2 = (4/3) h^2,   a = (2/\sqrt{3}) h = (2\sqrt{3}/3) h.
+
+The detector's radius of action is half the altitude:
+  R = h/2 = (\sqrt{3}/4) a.
+
+Notice immediately how 2R compares with side length a:
+Because 3 < 4, we have \sqrt{3} < 2, so
+  2R = h = (\sqrt{3}/2) a < (2/2) a = a.
+This strict inequality 2R < a means the diameter of the detector disc is
+strictly shorter than one side of the triangle.
+
+----------------------------------------------------------------------
+Step 2.2. Necessary condition at the corners and forced visit order
+----------------------------------------------------------------------
+For any point Y in the plane, define the closed disc of radius R centered at
+Y:
+  D_Y = { X \in \mathbb{R}^2 : |XY| \le R }.
+Saying that a soldier position P checks point Y (|PY| \le R) is identical to
+saying P \in D_Y.
+
+Let \gamma : [0, 1] \to \mathbb{R}^2 be any continuous rectifiable path with
+\gamma(0) = A that checks every point of closed triangle ABC. In particular:
+- Vertex A is checked immediately at t = 0 because |\gamma(0) A| = |AA| = 0 \le R.
+- Because B \in ABC, there must exist at least one parameter t_1 \in [0, 1]
+  such that P = \gamma(t_1) satisfies |PB| \le R, i.e., P \in D_B.
+- Because C \in ABC, there must exist at least one parameter t_2 \in [0, 1]
+  such that Q = \gamma(t_2) satisfies |QC| \le R, i.e., Q \in D_C.
+
+We now check that discs D_B and D_C have no point in common. Suppose X were
+in both D_B and D_C. By the triangle inequality and Step 2.1:
+  a = |BC| \le |BX| + |XC| \le R + R = 2R < a,
+which is impossible. Therefore D_B \cap D_C = \emptyset, and in particular
+t_1 \ne t_2.
+
+Thus every valid path falls into one of two mirror-image cases:
+- Case 1: t_1 < t_2 (the path visits a point P \in D_B before a point Q \in D_C).
+- Case 2: t_2 < t_1 (the path visits a point in D_C before a point in D_B).
+
+Because reflection across the altitude from A to BC swaps B with C, swaps
+D_B with D_C, fixes A, and preserves all lengths, Case 2 is the exact mirror
+image of Case 1. We analyze Case 1 (0 \le t_1 < t_2 \le 1) first.
+
+Splitting the path at t_1 and t_2, arc length is additive and non-negative:
+  L(\gamma) = L(\gamma|_{[0, t_1]}) + L(\gamma|_{[t_1, t_2]}) + L(\gamma|_{[t_2, 1]})
+            \ge L(\gamma|_{[0, t_1]}) + L(\gamma|_{[t_1, t_2]}).
+Because the straight line segment is the unique shortest curve between two
+points in the plane:
+  L(\gamma|_{[0, t_1]}) \ge |AP|   and   L(\gamma|_{[t_1, t_2]}) \ge |PQ|.
+Therefore:
+  L(\gamma) \ge |AP| + |PQ|,
+with equality if and only if \gamma|_{[0, t_1]} is the straight segment AP,
+\gamma|_{[t_1, t_2]} is the straight segment PQ, and L(\gamma|_{[t_2, 1]}) = 0
+(the soldier stops at Q without moving further).
+
+----------------------------------------------------------------------
+Step 2.3. Stopping at the rim of D_C
+----------------------------------------------------------------------
+Take any P \in D_B and any Q \in D_C. Because D_B \cap D_C = \emptyset, P lies
+strictly outside D_C, so |PC| > R.
+
+By the triangle inequality applied to points P, Q, C, together with |QC| \le R:
+  |PC| \le |PQ| + |QC| \le |PQ| + R.
+Subtracting R from both sides gives:
+  |PQ| \ge |PC| - R.
+Equality holds here if and only if BOTH |PC| = |PQ| + |QC| (meaning Q lies on
+the straight segment PC) AND |QC| = R (meaning Q lies on the boundary circle
+of D_C). Since |PC| > R, there is a unique such point Q on segment PC at
+distance R from C.
+
+Combining this with Step 2.2 gives, for every Case 1 path \gamma:
+  L(\gamma) \ge |AP| + |PC| - R   for some P \in D_B.
+
+----------------------------------------------------------------------
+Step 2.4. The hidden tangent midline m and the mirror unfold
+----------------------------------------------------------------------
+We must now find the minimum of |AP| + |PC| over all points P \in D_B.
+
+Recall from Step 2.1 that BH_B is the altitude from B to AC, perpendicular to
+AC at midpoint H_B, with |BH_B| = h. Let N be the midpoint of segment BH_B, so:
+  |BN| = |NH_B| = h/2 = R.
+
+Draw the straight line m through N parallel to side AC.
+(By similar triangles, scaling triangle BAC from B by factor 1/2 sends A and
+C to the midpoints M_{AB} and M_{BC} of sides AB and BC, and sends H_B to N;
+so line m is the midline of triangle ABC parallel to AC.)
+
+Because BH_B is perpendicular to AC and line m is parallel to AC, segment BN
+is perpendicular to line m at N, and the perpendicular distance from B to line
+m is |BN| = R. Therefore:
+1. Line m is tangent to the boundary circle of disc D_B at point N, so N \in D_B.
+2. Line m divides the plane into two open half-planes: the B-side (containing
+   B) and the AC-side (containing line AC, which lies at perpendicular
+   distance |NH_B| = h/2 on the opposite side of m from B).
+3. Every point P \in D_B has distance at most R from B, so its perpendicular
+   signed height toward AC from B cannot exceed R = |BN|. Hence every point
+   P \in D_B lies either ON line m (only when P = N, since a circle meets its
+   tangent at a single point) or strictly in the open B-side of line m.
+
+Now take ANY point P \in D_B. Because A lies strictly on the AC-side of line m
+and P lies on line m or on the B-side of line m, the straight segment AP must
+intersect line m at some point S (with S = P if P lies on m). Because S lies
+on segment AP:
+  |AP| = |AS| + |SP|.
+
+Reflect vertex A across line m to obtain its mirror image A'. By definition
+of reflection across line m:
+- Line m is the perpendicular bisector of segment AA', so |AS| = |A'S| for
+  every point S on line m.
+- Because line m is parallel to AC at perpendicular distance h/2 from A,
+  segment AA' is perpendicular to line m and therefore ALSO perpendicular to
+  line AC at vertex A, with length
+    |AA'| = 2 \cdot (h/2) = h,
+  and A' lies strictly on the B-side of line m at distance h/2 from m.
+
+Using |AP| = |AS| + |SP| and |AS| = |A'S|, we obtain:
+  |AP| + |PC| = |AS| + |SP| + |PC| = |A'S| + |SP| + |PC|.
+By the straight-line shortest-path property (iterated triangle inequality on
+the broken path A' -> S -> P -> C):
+  |A'S| + |SP| + |PC| \ge |A'C|,
+with equality if and only if S and P both lie on the straight line segment
+A'C in the order A', S, P, C.
+
+Let us check where segment A'C crosses line m, and when equality holds:
+In right triangle A'AC (right angle at A, legs |AC| = a and |AA'| = h):
+- Line m is parallel to leg AC and passes through the midpoint of leg AA'
+  (at height h/2 above AC).
+- Therefore line m bisects hypotenuse A'C at the point directly at height h/2
+  above the midpoint H_B of AC -- which is precisely point N!
+Thus line A'C intersects line m at the single point N.
+
+For equality |A'S| + |SP| + |PC| = |A'C| to hold:
+1. Point S must lie on both line m and segment A'C, forcing S = N.
+2. Point P must lie on segment SC = NC. Because N lies on line m and C lies
+   strictly on the AC-side of line m, every point of segment NC except N
+   itself lies strictly on the AC-side of line m.
+3. Meanwhile, P \in D_B cannot lie strictly on the AC-side of line m.
+Therefore the ONLY point P \in D_B that achieves equality is P = N (and
+consequently S = N)!
+
+----------------------------------------------------------------------
+Step 2.5. Computing the minimum length in terms of a and h
+----------------------------------------------------------------------
+Combining Steps 2.2, 2.3, and 2.4, every valid path \gamma satisfies:
+  L(\gamma) \ge |A'C| - R.
+
+In right triangle A'AC, angle A'AC = 90^\circ, |AC| = a, and |AA'| = h. By
+the Pythagorean theorem:
+  |A'C|^2 = a^2 + h^2,   so   |A'C| = \sqrt{a^2 + h^2}.
+
+Since R = h/2, the lower bound in terms of both a and h is:
+  L_{min} = \sqrt{a^2 + h^2} - h/2.
+
+Expressing L_{min} purely in terms of side length a (using h^2 = (3/4) a^2
+and h/2 = (\sqrt{3}/4) a from Step 2.1):
+  |A'C| = \sqrt{a^2 + (3/4) a^2} = \sqrt{(7/4) a^2} = (\sqrt{7}/2) a,
+  L_{min} = (\sqrt{7}/2) a - (\sqrt{3}/4) a = ((2\sqrt{7} - \sqrt{3})/4) a.
+
+Expressing L_{min} purely in terms of altitude h (using a^2 = (4/3) h^2 from
+Step 2.1):
+  |A'C| = \sqrt{(4/3) h^2 + h^2} = \sqrt{(7/3) h^2} = (\sqrt{21}/3) h,
+  L_{min} = (\sqrt{21}/3) h - (1/2) h = ((2\sqrt{21} - 3)/6) h.
+
+From our equality checks in Steps 2.2, 2.3, and 2.4, a path can achieve
+L(\gamma) = L_{min} ONLY if it is one of two symmetric broken-line paths:
+- Path 1 (Case 1, B before C): Start at A, walk in a straight line to N (the
+  midpoint of altitude BH_B), then turn and walk in a straight line along
+  segment NC toward C, stopping at the point Q on NC at distance R = h/2
+  from C.
+  (Check of individual segment lengths: in right triangles A H_B N and C H_B N
+  with legs a/2 and h/2, |AN| = |NC| = \sqrt{(a/2)^2 + (h/2)^2} = (\sqrt{7}/4) a.
+  Since R = (\sqrt{3}/4) a < (\sqrt{7}/4) a, point Q lies strictly inside
+  segment NC with |NQ| = |NC| - R = ((\sqrt{7} - \sqrt{3})/4) a, and total
+  length |AN| + |NQ| = ((2\sqrt{7} - \sqrt{3})/4) a = L_{min}.)
+- Path 2 (Case 2, C before B): Start at A, walk in a straight line to N' (the
+  midpoint of altitude CH_C from C to AB), then turn and walk in a straight
+  line along segment N'B toward B, stopping at the point Q' on N'B at
+  distance R = h/2 from B.
+
+Note also that A, N, and C all belong to closed triangle ABC, so segments AN
+and NQ (and symmetrically AN' and N'Q') lie completely inside closed triangle
+ABC.
+
+----------------------------------------------------------------------
+Step 2.6. Full coverage proof (sufficiency)
+----------------------------------------------------------------------
+Steps 2.2 through 2.5 prove that NO valid path can be shorter than L_{min},
+and that ONLY Path 1 and Path 2 have length L_{min} while scanning A, B, C.
+We must now prove rigorously that Path 1 (and by mirror symmetry Path 2)
+actually scans EVERY point X of closed equilateral triangle ABC, leaving no
+uncovered gap anywhere in the interior or along the edges.
+
+Place Cartesian coordinates in the plane with origin at H_B (the midpoint of
+AC), x-axis along AC, and positive y-axis along altitude H_B B:
+  H_B = (0, 0),   A = (-a/2, 0),   C = (a/2, 0),   B = (0, h),   N = (0, h/2).
+
+Let us describe all points X = (x, y) belonging to closed triangle ABC:
+- On the left half (-a/2 \le x \le 0), the bottom boundary is segment AH_B
+  (y = 0) and the top boundary is segment AB, which joins (-a/2, 0) to (0, h)
+  and therefore has equation y = h (1 + 2x/a). Thus X = (x, y) with
+  -a/2 \le x \le 0 lies in triangle ABC if and only if
+    0 \le y \le h (1 + 2x/a).
+- On the right half (0 \le x \le a/2), the bottom boundary is segment H_B C
+  (y = 0) and the top boundary is segment BC, which joins (0, h) to (a/2, 0)
+  and therefore has equation y = h (1 - 2x/a). Thus X = (x, y) with
+  0 \le x \le a/2 lies in triangle ABC if and only if
+    0 \le y \le h (1 - 2x/a).
+
+Next, compute the exact coordinates of the stopping point Q = (x_Q, y_Q) on
+segment NC:
+Since |NC| = (\sqrt{7}/4) a and |QC| = R = (\sqrt{3}/4) a, the ratio of |QC|
+to |NC| is:
+  |QC| / |NC| = \sqrt{3/7} < 1.
+Moving a fraction \sqrt{3/7} of the way from C = (a/2, 0) toward N = (0, h/2):
+  x_Q = a/2 + \sqrt{3/7} (0 - a/2) = (1 - \sqrt{3/7})(a/2) > 0,
+  y_Q = 0 + \sqrt{3/7} (h/2 - 0) = \sqrt{3/7} (h/2) > 0.
+Notice that 1 - 2x_Q/a = \sqrt{3/7}, so on top edge BC at x = x_Q, the roof
+height is:
+  h (1 - 2x_Q/a) = \sqrt{3/7} h = 2 y_Q.
+And since |CQ| = R, the Pythagorean theorem on C = (a/2, 0) and Q = (x_Q, y_Q)
+gives the exact identity:
+  (a/2 - x_Q)^2 + y_Q^2 = R^2.
+
+We now divide closed triangle ABC by the vertical lines x = 0 and x = x_Q into
+three regions covering every x \in [-a/2, a/2], and prove every point X = (x, y)
+in each region lies within distance R of Path 1 = AN \cup NQ:
+
+Region 1: Left half-triangle (-a/2 \le x \le 0).
+Here 0 \le 1 + 2x/a \le 1. Segment AN joins A = (-a/2, 0) to N = (0, h/2), so
+the point on segment AN with first coordinate x is:
+  P(x) = (x, y_{AN}(x)),   where   y_{AN}(x) = (h/2)(1 + 2x/a).
+Note that 0 \le y_{AN}(x) \le h/2 = R.
+For any point X = (x, y) of triangle ABC in Region 1, we have:
+  0 \le y \le h (1 + 2x/a) = 2 y_{AN}(x).
+Subtracting y_{AN}(x) throughout gives:
+  -y_{AN}(x) \le y - y_{AN}(x) \le y_{AN}(x),
+which means |y - y_{AN}(x)| \le y_{AN}(x) \le R. Because X and P(x) \in AN
+have the exact same x-coordinate, the Euclidean distance between them is:
+  |X P(x)| = \sqrt{(x - x)^2 + (y - y_{AN}(x))^2} = |y - y_{AN}(x)| \le R.
+Thus every point in Region 1 is checked as the soldier walks along AN.
+
+Region 2: Middle trapezoid (0 \le x \le x_Q).
+Here 0 < 1 - 2x/a \le 1. Segment NC joins N = (0, h/2) to C = (a/2, 0), so
+its height at coordinate x is:
+  y_{NC}(x) = (h/2)(1 - 2x/a).
+Because 0 \le x \le x_Q, the point P(x) = (x, y_{NC}(x)) lies between N and Q,
+and therefore lies ON the soldier's path segment NQ! Also 0 < y_{NC}(x) \le h/2 = R.
+For any point X = (x, y) of triangle ABC in Region 2, we have:
+  0 \le y \le h (1 - 2x/a) = 2 y_{NC}(x).
+Subtracting y_{NC}(x) throughout gives:
+  -y_{NC}(x) \le y - y_{NC}(x) \le y_{NC}(x),
+so |y - y_{NC}(x)| \le y_{NC}(x) \le R. Again X and P(x) \in NQ share the
+same x-coordinate, so:
+  |X P(x)| = |y - y_{NC}(x)| \le R.
+Thus every point in Region 2 is checked as the soldier walks along NQ.
+
+Region 3: Right corner triangle (x_Q \le x \le a/2).
+Here we show that every point X = (x, y) of triangle ABC in Region 3 is
+checked from the SINGLE final stopping point Q = (x_Q, y_Q):
+1. Horizontal bound: Since x_Q \le x \le a/2, subtracting x_Q gives
+     0 \le x - x_Q \le a/2 - x_Q,
+   and squaring these non-negative quantities gives:
+     (x - x_Q)^2 \le (a/2 - x_Q)^2.
+2. Vertical bound: Since X lies in triangle ABC with x \ge x_Q, we have
+   1 - 2x/a \le 1 - 2x_Q/a, and therefore:
+     0 \le y \le h (1 - 2x/a) \le h (1 - 2x_Q/a) = 2 y_Q.
+   Subtracting y_Q throughout gives -y_Q \le y - y_Q \le y_Q, so |y - y_Q| \le y_Q,
+   and squaring gives:
+     (y - y_Q)^2 \le y_Q^2.
+3. Adding the two squared bounds and using (a/2 - x_Q)^2 + y_Q^2 = R^2:
+     |XQ|^2 = (x - x_Q)^2 + (y - y_Q)^2 \le (a/2 - x_Q)^2 + y_Q^2 = R^2,
+   so |XQ| \le R.
+Thus every point in Region 3 is checked at the endpoint Q.
+
+Since [-a/2, 0] \cup [0, x_Q] \cup [x_Q, a/2] = [-a/2, a/2], every point X of
+closed triangle ABC is checked by Path 1 (and by mirror symmetry across the
+altitude from A to BC, also by Path 2).
+
+----------------------------------------------------------------------
+Step 2.7. Final conclusion of the solution
+----------------------------------------------------------------------
+There are exactly two shortest paths starting from vertex A:
+1. Walk in a straight line from A to the midpoint N of the altitude from B to
+   AC, then turn toward C and walk in a straight line along NC, stopping at Q
+   at distance h/2 from C.
+2. Walk in a straight line from A to the midpoint N' of the altitude from C to
+   AB, then turn toward B and walk in a straight line along N'B, stopping at
+   Q' at distance h/2 from B.
+
+Both paths stay entirely inside triangle ABC, check every point of closed
+triangle ABC, and have minimum length:
+  L_{min} = \sqrt{a^2 + h^2} - h/2
+          = ((2\sqrt{7} - \sqrt{3})/4) a
+          = ((2\sqrt{21} - 3)/6) h.
+
+
+======================================================================
+3. CONCEPT MAP AND LOAD
+======================================================================
+
+3.1. The ONE Headline Idea
+THE MIRROR UNFOLD: Reflecting a starting point across a straight line turns a
+two-leg bounce path into one straight segment, simultaneously revealing the
+shortest bounce length and the exact bounce spot where that straight segment
+crosses the line.
+
+3.2. What Counts as "Ground" (Age-14 School Baseline)
+An ordinary 14-year-old (Grade 8 / Year 9) brings from school:
+- Basic plane geometry: triangles, isosceles and equilateral triangle symmetry,
+  midpoints, parallel and perpendicular lines, rectangles, and scaling by 1/2
+  (halfway up a triangle's height is halfway across its width).
+- Circle / disc definition: all points within distance R of a center.
+- Shortest path between two points with no bounce: a straight line segment.
+- The Pythagorean theorem on right triangles: leg_1^2 + leg_2^2 = hyp^2,
+  together with basic square-root arithmetic.
+
+Why Pythagoras counts as GROUND (and not a 5th load item):
+In standard school curricula worldwide, right-triangle Pythagoras is taught by
+age 13--14. Crucially, the entire geometric solution of the Boss lands cleanly
+on \sqrt{a^2 + h^2} - h/2 using ONLY direct Pythagoras on right triangle A'AC
+(with legs a and h). Substituting h = (\sqrt{3}/2) a at the very end to write
+((2\sqrt{7} - \sqrt{3})/4) a is algebraic simplification of an already-found
+answer, not an independent problem-solving step.
+
+3.3. Supporting Ideas ABOVE Ground (Exact Count)
+
+Idea 1 above ground (Headline): THE MIRROR UNFOLD
+Reflecting start point A across line m to twin A' so that A -> S -> C has the
+same length as A' -> S -> C, minimized when A', S, C form one straight line.
+(Taught in Checkpoint 1.)
+
+Idea 2 above ground: THE REACH CIRCLE AND RIM STOP
+Inverting "my scanner of radius R covers target X" into "I must step into the
+circle of radius R centered at X"; seeing that when two targets are farther
+apart than 2R their circles do not overlap (forcing a one-then-the-other order);
+and seeing that heading straight toward the final target C and stopping at its
+circle rim cuts exactly R off the trip to C (|PQ| \ge |PC| - R).
+Why this is ONE idea, not two: For a student, drawing the circle of radius R
+around target C and measuring distance to that circle along the line to C as
+"distance to C minus R" is a single geometric picture -- you cannot use a
+target circle for distance without knowing you stop at its rim.
+(Taught in Checkpoint 2.)
+
+Idea 3 above ground: THE HIDDEN TANGENT FENCE
+Bounding a curved target circle D_B by laying a straight tangent fence m along
+its near rim (parallel to AC, at distance R = h/2 from B): because every point
+of D_B lies on or behind fence m, any path to D_B must cross fence m (and going
+past m is only a detour), so the straight-mirror minimum on m is a lower bound;
+and because the unfolded straight line A'C crosses m right at tangency point N,
+that lower bound actually hits D_B.
+(Taught in Checkpoint 3.)
+
+Idea 4 above ground: THE STRIP SWEEP (COVERAGE CHECK)
+Recognizing that scanning the three corners only proves no shorter path can
+work (lower bound), not that the middle of the triangle has zero blind spots;
+and proving full 2D coverage by slicing the triangle into vertical strips
+perpendicular to AC -- segments AN and NQ pass through the midpoint of every
+strip of height at most 2R = h, while every point in the final corner triangle
+past Q has horizontal and vertical distance from Q no larger than C does, so
+Q's final circle covers it completely.
+(Taught in Checkpoint 4.)
+
+3.4. Firm Load Answer and Verdict
+- FIRM LOAD COUNT ABOVE GROUND: 4.
+- FIRM VERDICT FOR AN ORDINARY 14-YEAR-OLD: PASS (at the hard ceiling of 4/4,
+  with zero slack left over).
+- Explicit caveat on 4 vs. 5: If a particular cohort of 14-year-olds has NOT
+  yet learned right-triangle Pythagoras in school, Pythagoras becomes Idea 5
+  above ground, pushing the load to 5. Under the project's strict cap of 4,
+  that cohort cannot do Candidate A without first teaching Pythagoras in an
+  earlier prerequisite module (nothing inside Candidate A itself can be cut to
+  remove Pythagoras, because even \sqrt{a^2 + h^2} requires it).
+
+
+======================================================================
+4. THE PLAN, IN THE PROJECT'S SHAPE
+======================================================================
+
+----------------------------------------------------------------------
+4.1. Bridge (Game Moment -> Job -> Idea -> Machine)
+----------------------------------------------------------------------
+- MOMENT:
+  Night rain in a quiet game alley (chosen by Nir; no commercial title named
+  here). A bright overhead neon sign hangs on a wall across the street; down
+  on the flat puddle on the asphalt, the player sees the sign glowing upside-
+  down, and as the camera walks forward, the reflection glides smoothly across
+  the water toward the player.
+
+- JOB:
+  For that upside-down glow to sit in the exact right place on the puddle, the
+  game must answer one question for the player's eye and each glowing bulb on
+  the sign: WHERE on the flat water surface does light from the bulb bounce to
+  hit the eye?
+
+- IDEA:
+  Drop an invisible twin of the bulb straight below the water surface by the
+  exact height the real bulb sits above it, then draw ONE straight line from
+  that underground twin to the player's eye. Where that straight line pierces
+  the puddle is the exact bounce spot -- making the two bounce angles equal
+  automatically and making the light's two-leg travel path as short as
+  possible.
+
+- MACHINE:
+  A game engine does not solve a puzzle once; it flips either the camera or
+  the lit world across the water plane into a virtual mirror twin and fires
+  straight sight-lines across hundreds of thousands of screen pixels sixty
+  times every second, painting the entire moving reflection in real time.
+
+----------------------------------------------------------------------
+4.2. Checkpoints (4 Checkpoints, Strict Dependency Order)
+----------------------------------------------------------------------
+
+CHECKPOINT 1
+- Idea: Reflecting the starting point straight across a line turns a two-leg
+  bounce path into one straight line, giving both the shortest total distance
+  and the exact bounce spot.
+- Plain-numbers example: You start at A, 3 m back from a long straight wall.
+  Your partner waits at C, 5 m back from the same wall and 6 m down the wall
+  from you. You must run to touch the wall and then reach C. Place A's mirror
+  twin A' straight behind the wall by 3 m. Now A' to C forms a right triangle:
+  6 m along the wall and 3 + 5 = 8 m across the wall. By Pythagoras,
+  6^2 + 8^2 = 36 + 64 = 100 = 10^2, so the straight line A'C has length 10 m,
+  and where A'C crosses the wall is the unbeatable bounce spot.
+- Name: The Mirror Unfold.
+- One thing the teenager does: Given A at 2 m from a wall, C at 3 m from the
+  same wall, and 12 m apart along the wall, place twin A' at 2 m behind the
+  wall and find the shortest wall-touch run (5^2 + 12^2 = 169 = 13^2 -> 13 m).
+- Likely slip: Subtracting the two distances from the wall (3 - 2 = 1 m)
+  instead of adding them (2 + 3 = 5 m) after flipping A behind the wall, or
+  guessing the bounce must happen halfway along the wall (at 6 m) when A and C
+  sit at different distances from the wall.
+- New words (2): mirror twin, unfold.
+
+CHECKPOINT 2
+- Idea: Scanning a target point with a detector of reach R means stepping onto
+  the closed circle of radius R around that target; when two targets are
+  farther apart than 2R, no single spot scans both (forcing an order), and the
+  shortest finish to the final target heads straight toward it and stops at
+  its circle rim, subtracting R from the center distance.
+- Plain-numbers example: Your scanner has reach R = 3 m. First, if a single
+  beacon C is 10 m away, draw a circle of radius 3 m around C: walking
+  straight toward C and stopping at the rim takes 10 - 3 = 7 m. Next, combine
+  with Checkpoint 1's wall run (unfolded distance to C is 10 m): walk the exact
+  same bounce path toward C and stop where it hits C's 3 m circle rim, cutting
+  the run to 10 - 3 = 7 m. (And if a second beacon B is 8 m from C, two reaches
+  span 3 + 3 = 6 m < 8 m, so their circles do not overlap -- you must visit
+  one circle, then the other.)
+- Name: The Reach Circle.
+- One thing the teenager does: Take Checkpoint 1's 13 m wall bounce toward C,
+  set scanner reach to R = 4 m, place the stopping point on the rim of C's
+  reach circle along the incoming line, and give the new shortest distance
+  (13 - 4 = 9 m).
+- Likely slip: Measuring 4 m perpendicular to the wall instead of 4 m along
+  the slanted line toward C, or forgetting to check 2R against the distance
+  between two targets before assuming you need two visits.
+- New words (2): reach circle, rim stop.
+
+CHECKPOINT 3
+- Idea: When you must visit a round reach circle first (with no wall in the
+  problem), lay a straight tangent fence along the near rim of that circle:
+  because the whole circle sits on or behind the fence, no path to the circle
+  can be shorter than the best bounce off the fence -- and when that best
+  bounce spot lands right where the circle kisses the fence, you have found
+  the shortest path to the circle.
+- Plain-numbers example: Base AC is 8 m wide on the floor (midpoint at 4 m).
+  Beacon B sits centered above AC at height 6 m. Scanner reach is R = 3 m.
+  First check overlap: from B = (4, 6) to C = (8, 0), distance squared is
+  4^2 + 6^2 = 52 > 36 = 6^2 = (2R)^2, so B's and C's circles do not touch.
+  Draw B's reach circle of radius 3 m: its lowest point N sits at height
+  6 - 3 = 3 m right above the midpoint of AC. Lay a horizontal fence m across
+  at height 3 m, touching B's circle at N. Every point of B's circle has
+  height 3 m or more, so any trip from A up to B's circle must at least reach
+  fence m (rising higher into the circle only adds detour!). Now use
+  Checkpoint 1 on fence m: unfold A across height 3 m to A' at height 6 m
+  above A. Right triangle A'AC has base 8 m and height 6 m, so A'C = 10 m
+  (8^2 + 6^2 = 100 = 10^2), and halfway along A'C crosses fence m dead center
+  at N -- touching B's circle! Finish with Checkpoint 2 (stop R = 3 m short of
+  C along NC, where |NC| = \sqrt{4^2 + 3^2} = 5 m so |NQ| = 5 - 3 = 2 m):
+  shortest trip to scan A, B, and C is 10 - 3 = 7 m (5 m from A to N, plus
+  2 m from N to Q).
+- Name: The Tangent Fence.
+- One thing the teenager does: Solve the twin setup with base AC = 6 m, beacon
+  B centered at height 8 m above AC, and reach R = 4 m: place the horizontal
+  tangent fence at height 4 m, unfold A to height 8 m, verify the straight
+  line A'C = 10 m crosses the fence at N = (3, 4) touching B's circle, and
+  subtract R = 4 m at C's rim to get 6 m.
+- Likely slip: Drawing the horizontal fence through the CENTER of B (height
+  8 m) instead of tangent to the NEAR RIM of B's reach circle (height 4 m), or
+  thinking it is a lucky coincidence that A'C hits N rather than seeing that B
+  is centered horizontally between A and C.
+- New words (2): tangent fence, detour.
+
+CHECKPOINT 4
+- Idea: Scanning the three corners only guarantees no shorter path exists; to
+  be certain the whole filled triangle has zero blind spots, slice the
+  triangle into vertical strips from floor AC to roof AB/BC -- wherever your
+  path runs through the midpoint of strips of height at most 2R, reach R
+  sweeps floor-to-roof, and the remaining tip past Q sits inside Q's final
+  circle because every point there has smaller-or-equal horizontal and
+  vertical gaps to Q than C has.
+- Plain-numbers example: Take Checkpoint 3's triangle (base AC = 8 m from
+  x = 0 to x = 8, top B = (4, 6), reach R = 3 m, path A -> N -> Q with
+  N = (4, 3) and Q = (5.6, 1.8) at distance 3 m from C = (8, 0)). Slice
+  vertically! From x = 0 to x = 4 (along AN) and from x = 4 to x = 5.6 (along
+  NQ), every vertical strip from floor AC to roof AB or BC has height at most
+  6 m, and the path walks straight through its exact midpoint (at x = 4, roof
+  is 6 m, N is at 3 m, so 3 m reaches both 0 m and 6 m; at x = 2, roof is 3 m,
+  path is at 1.5 m, easily within 3 m!). What about the right-hand corner
+  triangle from x = 5.6 to x = 8? At x = 5.6, roof BC has height 3.6 m, so
+  Q = (5.6, 1.8) sits halfway up that left edge! Therefore EVERY point in that
+  corner triangle is horizontally closer to Q than C = (8, 0) is (at most
+  2.4 m) AND vertically no farther from Q than C is (at most 1.8 m). Since Q
+  to C is 3 m, Pythagoras guarantees Q's 3 m circle covers the entire corner!
+- Name: The Strip Sweep.
+- One thing the teenager does: Test two candidate blind spots on the base-8,
+  height-6 triangle with R = 3 m -- spot X_1 = (5, 4.5) on roof BC (vertical
+  strip x = 5: path on NQ is at height 2.25 m, vertical gap is 2.25 m \le 3 m)
+  and spot X_2 = (6, 3), the midpoint of side BC past x = 5.6 (horizontal gap
+  from Q is 0.4 m \le 2.4 m, vertical gap from Q is 1.2 m \le 1.8 m, so inside
+  Q's 3 m circle) -- confirming zero blind spots.
+- Likely slip: Believing "if a path scans all three corners of a triangle, it
+  automatically scans the whole inside!" (Counter-picture shown briefly: if a
+  scanner path arced high around the outside or if R were slightly smaller on a
+  wide base, corners could be scanned while leaving an un-scanned pocket near
+  the middle of base AC.)
+- New words (2): blind spot, strip sweep.
+
+----------------------------------------------------------------------
+4.3. Boss (Costume and Close)
+----------------------------------------------------------------------
+- COSTUME (where the idea hides):
+  There is no mirror, puddle, wall, or billiard cushion anywhere in the 1973
+  IMO statement -- only an open equilateral triangle and a circular detector
+  of radius h/2. The mirror hides in thin air as the invisible midline m
+  parallel to side AC, laid tangent to the bottom of corner B's radius-(h/2)
+  reach circle so that touching the round disc turns into bouncing off a
+  straight fence.
+
+- CLOSE (one honest sentence):
+  The same straight line behind a puddle that places a neon sign's reflection
+  on a wet street also finds the hidden midline inside an Olympiad triangle --
+  and once you know where the mirror hides, every step from start to finish is
+  plain geometry you can check for yourself.
+
+----------------------------------------------------------------------
+4.4. Toy Mapping
+----------------------------------------------------------------------
+- Does the existing mirror-bounce toy work, or is a new toy type needed?
+  NO new core toy engine is needed; the existing mirror-bounce interaction
+  ("drag the bounce spot S along the mirror line by hand and watch path length
+  change; then flip on the Machine view to show twin A' and snap to the
+  straight line") maps directly to the Bridge and Checkpoints 1, 2, and 3 with
+  two simple visual overlays:
+  1. Target-ring overlay (Checkpoints 2 and 3): draw the circles of radius R
+     around C (and B), clip the outgoing segment R units short of C at its
+     rim, and display the tangent fence m kissing B's circle at N. As the
+     teenager slides S along fence m by hand, they feel two things click at
+     once at S = N: the length readout hits its minimum AND the bounce point
+     touches B's reach circle.
+  2. Optional footprint shader for Checkpoint 4 (honest engineering boundary):
+     A thin line-length slider alone cannot show 2D area coverage. Either add
+     a lightweight translucent radius-R "paint sweep" ribbon along A -> S -> Q
+     on the existing canvas (so un-swept blind spots glow softly if S is
+     dragged away from N or R is shrunk, and vanish completely at S = N), OR
+     keep Checkpoint 4 as a guided vertical-strip slider diagram rather than a
+     bounce-physics toy. Either option avoids building a new solver architecture.
+
+
+======================================================================
+5. GUIDE OUTLINE (PAGE BY PAGE)
+======================================================================
+
+Every picture item below is a text brief specifying what must be shown and its
+visual kind from the allowed set: drawn, still, photo, painted.
+
+1. QUESTION
+   - Shows: Asks how a game knows the exact spot on a wet alley puddle where
+     an overhead sign reflects into the player's eye as they walk.
+   - Picture (still): Game-style frame of a rain-wet street at night with a
+     bright sign on a wall above and its crisp upside-down reflection in a
+     puddle, one question mark pinned to the bounce spot on the water.
+
+2. JOB
+   - Shows: Strips away the night textures to state the engine's concrete job
+     -- connect bulb to water to eye so the bounce matches real light.
+   - Picture (drawn): Clean side-view diagram of the bulb above, flat water
+     line across the middle, eye on the right, and three candidate bounce
+     paths touching different spots on the water.
+
+3. CHECKPOINT 1: SEE
+   - Shows: Works the plain-numbers wall run (A at 3 m, C at 5 m, 6 m apart
+     along the wall) by flipping A to twin A' at 3 m behind the wall to form a
+     6-8-10 right triangle of length 10 m.
+   - Picture (drawn): Top-down grid diagram showing A, C, the wall, twin A'
+     3 m behind the wall, the dashed 6 m by 8 m right-triangle legs, and the
+     solid straight segment A'C = 10 m crossing the wall at the bounce spot.
+
+4. CHECKPOINT 1: NAME
+   - Shows: Names the idea "The Mirror Unfold" and introduces the two terms
+     mirror twin and unfold, linking shortest two-leg length with equal bounce
+     angles.
+   - Picture (drawn): Split diagram comparing the bent path A -> S -> C above
+     the wall with the straight unfolded segment A' -> S -> C cutting cleanly
+     across the wall, equal angles marked at S.
+
+5. CHECKPOINT 1: TRY
+   - Shows: Interactive prompt asking the student to slide the bounce spot and
+     then unfold A (2 m from wall) to reach C (3 m from wall, 12 m along wall).
+   - Picture (drawn): Interactive toy canvas on a numbered grid with A at
+     height 2, C at height 3 at horizontal mark 12, draggable point S on the
+     wall, and a ghost slot behind the wall for placing A'.
+
+6. CHECKPOINT 1: ANSWER
+   - Shows: Confirms A' sits 2 m behind the wall, giving right-triangle legs
+     5 m and 12 m and shortest bounce distance 13 m, calling out the common
+     subtraction slip (3 - 2 instead of 2 + 3).
+   - Picture (drawn): Completed 5-12-13 right-triangle diagram with the 2 m +
+     3 m = 5 m vertical leg highlighted in one bracket.
+
+7. CHECKPOINT 2: SEE
+   - Shows: Works the R = 3 m scanner example on the 10 m unfolded wall path
+     to C, showing why scanning C means hitting the 3 m circle around C (cutting
+     distance to 10 - 3 = 7 m) and why two targets more than 6 m apart cannot
+     be scanned from one spot.
+   - Picture (drawn): The 6-8-10 wall-unfold diagram from Checkpoint 1 now
+     with a shaded circle of radius 3 m around C, path stopping at rim point Q
+     with segment A'Q = 7 m solid and remaining radius QC = 3 m dotted.
+
+8. CHECKPOINT 2: NAME
+   - Shows: Names "The Reach Circle" and defines reach circle and rim stop.
+   - Picture (drawn): Two-panel diagram: left panel equates "scanner of reach
+     R around you touches C" with "you touch circle of radius R around C";
+     right panel shows two non-overlapping R-circles when target gap exceeds 2R.
+
+9. CHECKPOINT 2: TRY
+   - Shows: Asks the student to take the 13 m unfolded wall trip from
+     Checkpoint 1 with scanner reach R = 4 m, place the rim stop, and give the
+     shortest scan distance.
+   - Picture (drawn): The 5-12-13 wall diagram with a circle of radius 4 m
+     centered at C and a draggable endpoint Q along the incoming path.
+
+10. CHECKPOINT 2: ANSWER
+    - Shows: Confirms Q sits on the rim along A'C at distance 4 m from C,
+      giving 13 - 4 = 9 m, and warns against measuring 4 m straight to the
+      wall instead of along the slanted line to C.
+    - Picture (drawn): Completed diagram contrasting the true 4 m radial cut
+      along A'C (leaving 9 m) against an incorrect vertical 4 m mark.
+
+11. CHECKPOINT 3: SEE
+    - Shows: Solves the base-8, height-6, reach-3 three-beacon setup (A, B, C)
+      by laying horizontal fence m at height 3 m tangent to B's reach circle
+      at N = (4, 3), unfolding A to height 6 m for A'C = 10 m through N, and
+      stopping 3 m short of C for total length 7 m (AN = 5 m, NQ = 2 m).
+    - Picture (drawn): Triangle ABC (base 8, height 6) with B's and C's radius-3
+      circles, horizontal tangent fence m at height 3 kissing B's circle at N,
+      twin A' at (0, 6), straight line A'C = 10 passing through N, and bold
+      path A -> N -> Q of length 5 + 2 = 7.
+
+12. CHECKPOINT 3: NAME
+    - Shows: Names "The Tangent Fence" and defines tangent fence and detour,
+      explaining why crossing past fence m into B's circle can only lengthen
+      the trip and why horizontal symmetry makes A'C hit tangency point N.
+    - Picture (drawn): Close-up around B's circle and tangent fence m comparing
+      the optimal path touching N against a longer dashed path that climbs past
+      fence m to an interior point P of B's circle (showing triangle detour
+      S -> P -> C vs. S -> C).
+
+13. CHECKPOINT 3: TRY
+    - Shows: Prompts the student to place the tangent fence and find the
+      shortest corner-scan path on base AC = 6 m, height of B = 8 m, R = 4 m.
+    - Picture (drawn): Interactive grid showing A = (0, 0), C = (6, 0),
+      B = (3, 8) with radius-4 circles around B and C and a vertical slider
+      to set the height of horizontal fence m.
+
+14. CHECKPOINT 3: ANSWER
+    - Shows: Confirms fence m sits at height 4 m (not 8 m!), unfolding A to
+      height 8 m gives 6-8-10 hypotenuse A'C = 10 m hitting N = (3, 4), and
+      rim stop at C gives 10 - 4 = 6 m.
+    - Picture (drawn): Solved 6-by-8 setup highlighting fence height 4 m,
+      A'C = 10 m through N = (3, 4), and final path length 10 - 4 = 6 m.
+
+15. CHECKPOINT 4: SEE
+    - Shows: Demonstrates on the base-8, height-6, R = 3 triangle why scanning
+      corners alone is not a proof, then proves zero blind spots by slicing
+      into vertical strips (midpoints along AN and NQ for strips up to x = 5.6,
+      plus Q = (5.6, 1.8) covering the right-hand corner triangle to x = 8).
+    - Picture (drawn): Base-8, height-6 triangle shaded in three clean zones:
+      vertical strips on the left and middle with midpoint dots along AN and
+      NQ, and the right-hand end-cap triangle past x = 5.6 enclosed inside Q's
+      radius-3 circle.
+
+16. CHECKPOINT 4: NAME
+    - Shows: Names "The Strip Sweep" and introduces blind spot and strip sweep.
+    - Picture (drawn): Side-by-side contrast: left mini-diagram shows a badly
+      chosen high arch that touches all 3 corner circles while leaving a red
+      un-scanned blind spot on base AC; right mini-diagram shows a vertical
+      strip of height at most 2R covered top-to-bottom from its midpoint.
+
+17. CHECKPOINT 4: TRY
+    - Shows: Asks the student to inspect two suspect points on the base-8,
+      height-6, R = 3 triangle -- roof point (5, 4.5) and edge midpoint (6, 3)
+      -- using the vertical strip slider and Q's horizontal/vertical gaps.
+    - Picture (drawn): Interactive strip-inspector on the base-8, height-6
+      triangle with a movable vertical ruler showing strip roof height, path
+      height, and horizontal/vertical distances to Q = (5.6, 1.8).
+
+18. CHECKPOINT 4: ANSWER
+    - Shows: Confirms strip x = 5 has path height 2.25 m (gap 2.25 m \le 3 m)
+      and point (6, 3) has horizontal gap 0.4 m \le 2.4 m and vertical gap
+      1.2 m \le 1.8 m from Q, proving 100% of the triangle is scanned.
+    - Picture (drawn): Fully shaded green coverage footprint of radius 3 m
+      swept along A -> N -> Q completely covering triangle ABC with both test
+      points checked off.
+
+19. MACHINE
+    - Shows: Connects the hand-worked mirror unfold back to the game engine,
+      showing how flipping the scene across a reflection plane once lets the
+      GPU trace millions of straight pixel rays every second.
+    - Picture (painted): Stylized cutaway view of the rainy game alley showing
+      Both the street scene above the asphalt and the ghostly inverted twin
+      city underneath the street plane, pierced by a fan of straight sight-rays
+      into the player's camera.
+
+20. BOSS: PROBLEM
+    - Shows: Presents the real competition problem -- IMO 1973, Problem 4
+      (Moscow) -- along with the fixed clear rules (equilateral triangle of
+      side a and altitude h, closed detector disc of radius h/2, start at A,
+      stop as soon as every point is scanned, no return required).
+    - Picture (drawn): Clean geometric figure of equilateral triangle ABC of
+      side a and altitude h, starting marker at vertex A, and a sample
+      detector disc of radius h/2 shown beside the altitude for scale.
+
+21. BOSS: STEP 1 (Corner Reach Circles and Forced Order)
+    - Shows: Walks through Step 2.1 and Step 2.2 -- computes h = (\sqrt{3}/2) a
+      from Pythagoras on half the equilateral triangle, notes 2R = h < a so
+      B's and C's radius-(h/2) circles cannot overlap, and shows why any valid
+      path must visit B's circle then C's circle (or the mirror twin C then B).
+    - Picture (drawn): Equilateral triangle ABC placed with AC horizontal at
+      the bottom and B at top height h; disjoint circles of radius h/2 around
+      B and C, showing the gap between them along side BC of length a > h.
+
+22. BOSS: STEP 2 (Revealing the Hidden Tangent Fence)
+    - Shows: Walks through the first half of Step 2.4 -- drops altitude BH_B
+      of length h to midpoint H_B of AC, marks midpoint N at distance h/2
+      below B, and lays midline m parallel to AC tangent to B's circle at N,
+      showing every point of B's circle sits on or above fence m.
+    - Picture (drawn): Equilateral triangle ABC with altitude BH_B bisected at
+      N, midline m drawn boldly parallel to AC touching the bottom of B's
+      circle at N, and the half-plane above m lightly tinted to show B's
+      entire circle sits behind the fence.
+
+23. BOSS: STEP 3 (Unfolding Across the Fence and Stopping at the Rim)
+    - Shows: Walks through Step 2.3 and the second half of Step 2.4 -- reflects
+      A across midline m to twin A' at height h straight above A (forming right
+      triangle A'AC with legs a and h), proves straight line A'C crosses m
+      right at tangency point N, and stops R = h/2 short of C at point Q on NC.
+    - Picture (drawn): Right triangle A'AC (base AC = a, vertical leg AA' = h)
+      overlaid on equilateral triangle ABC, showing hypotenuse A'C passing
+      directly through N = (0, h/2) and bold optimal path A -> N -> Q stopping
+      at C's circle rim.
+
+24. BOSS: STEP 4 (Computing the Exact Minimum Length)
+    - Shows: Walks through Step 2.5 -- applies Pythagoras to right triangle
+      A'AC to get |A'C| = \sqrt{a^2 + h^2}, subtracts R = h/2 to obtain
+      \sqrt{a^2 + h^2} - h/2, and substitutes h^2 = (3/4) a^2 step by step to
+      write ((2\sqrt{7} - \sqrt{3})/4) a and ((2\sqrt{21} - 3)/6) h.
+    - Picture (drawn): Clean side-by-side summary diagram of right triangle
+      A H_B B (legs a/2 and h, hyp a) and right triangle A'AC (legs a and h,
+      hyp \sqrt{a^2 + h^2}) with the subtracted rim radius h/2 marked at C.
+
+25. BOSS: STEP 5 (Sweeping the Strips and Showing Both Twin Paths)
+    - Shows: Walks through Step 2.6 and Step 2.7 -- runs the exact vertical-
+      strip sweep from Checkpoint 4 on equilateral triangle ABC (midpoints on
+      AN for [-a/2, 0], midpoints on NQ for [0, x_Q], and horizontal/vertical
+      comparison to C inside Q's disc for [x_Q, a/2]), then displays both
+      equal-length mirror-image optimal paths A -> N -> Q and A -> N' -> Q'
+      and closes with the Level's honest closing sentence.
+    - Picture (drawn): Two-panel finale: left panel shows the three vertical-
+      sweep regions completely covering ABC along A -> N -> Q; right panel
+      shows upright equilateral triangle ABC with start A and BOTH symmetric
+      optimal broken-line paths drawn in contrasting colors across the central
+      symmetry axis from A.
+
+26. CREDITS
+    - Shows: Credits IMO 1973 Problem 4 (15th International Mathematical
+      Olympiad, Moscow, July 1973), the game clip chosen by Nir, and project
+      notes.
+    - Picture (photo): Archival-style photograph or clean typographic card of
+      a real puddle reflection on wet pavement echoing the opening moment.
+
+
+======================================================================
+6. RISKS AND FIXES
+======================================================================
+
+Risk 1: The hidden mirror line feels "pulled out of a hat."
+- What could fail: In standard reflection puzzles, the mirror wall is visible
+  from the start. If midline m is introduced out of nowhere ("let m be the
+  midline parallel to AC..."), the 14-year-old feels tricked: "How would
+  anyone ever think to draw that line?"
+- How the plan prevents it: Checkpoint 3 builds the line from the circle's
+  own geometry BEFORE unfolding -- "You come up from floor AC to touch B's
+  circle and head back down toward C. What is the lowest, closest part of B's
+  circle facing AC? Its bottom tip N! Lay a horizontal bar across that bottom
+  tip; you MUST rise at least to that bar to reach the circle." Even better,
+  we explicitly explain WHY the unfolded line A'C hits N instead of missing
+  the circle: because B sits centered horizontally between A and C, going
+  halfway across from A' to C lands right under B at N. Mystery becomes logic.
+
+Risk 2: The coverage check either handwaves or bogs down in heavy algebra.
+- What could fail: Published contest sketches often skip coverage or wave at
+  convex hulls of circles, which is dishonest; conversely, computing general
+  point-to-segment perpendicular distances on slanted lines overwhelms a
+  14-year-old.
+- How the plan prevents it: By orienting side AC horizontally, we NEVER need
+  perpendicular distance to a slanted segment! Vertical distance alone bounds
+  Euclidean distance in Regions 1 and 2 (because AN and NQ walk through the
+  exact midpoint of every vertical slice of height at most h = 2R), and
+  Region 3 uses a two-line horizontal-and-vertical comparison against C inside
+  right triangle Q_bottom C Q. Rehearsing this exact slice check on the
+  whole-number (base 8, height 6, R = 3) triangle in Checkpoint 4 makes Boss
+  Step 5 a replay on familiar ground.
+
+Risk 3: Pacing fatigue in Level 1 (4 checkpoints + 5 Boss steps).
+- What could fail: Four full ideas above ground is the maximum allowed load;
+  if every checkpoint invents a brand-new story and coordinate setup, the
+  teenager burns out before reaching the Boss.
+- How the plan prevents it: Tight continuity of setups. Checkpoints 1 and 2
+  share the exact same 6-8-10 / 5-12-13 wall numbers; Checkpoints 3 and 4
+  share the exact same base-8, height-6, R = 3 triangle (where AN = 5, NC = 5,
+  QC = 3, NQ = 2, A'C = 10, path = 7 are all tiny whole numbers!). The Boss is
+  then literally Checkpoint 3 + Checkpoint 4 with base a and height
+  h = (\sqrt{3}/2) a replacing 8 and 6.
+
+Risk 4: Statement ambiguities trip up careful readers.
+- What could fail: A bright teenager asks "Do I have to walk back to A?",
+  "Can I step outside the triangle?", "What if I just graze the edge of the
+  detector range?", or "Why did you pick B first instead of C?"
+- How the plan prevents it: BOSS: PROBLEM states the closed-disc and no-return
+  rules plainly up front; BOSS: STEP 1 highlights the B-first vs. C-first
+  symmetry immediately; BOSS: STEP 3 notes our fence lower bound works even in
+  the open plane outside the triangle while our path stays inside; and BOSS:
+  STEP 5 explicitly displays both mirror-image winning paths.
+
+Risk 5: Radical/surd anxiety at the very end of the Boss.
+- What could fail: An ordinary 14-year-old follows every geometric step up to
+  \sqrt{a^2 + h^2} - h/2 and then freezes when simplifying ((2\sqrt{7} - \sqrt{3})/4) a,
+  mistaking surd arithmetic for not understanding the geometry.
+- How the plan prevents it: BOSS: STEP 4 treats L_{min} = \sqrt{a^2 + h^2} - h/2
+  as the triumphant geometric answer FIRST (identical in shape to 10 - 3 = 7
+  from Checkpoint 3!), and then walks slowly through plugging in h^2 = (3/4) a^2
+  as a calm translation into pure-a and pure-h forms.
+
+Risk 6: The military / landmine framing in a school setting.
+- What could fail: Some schools or parents dislike landmine scenarios for
+  14-year-olds, while changing the problem silently would misrepresent the
+  historical IMO source.
+- How the plan prevents it: Quote the authentic 1973 IMO wording accurately as
+  a historical artifact on BOSS: PROBLEM (crediting Moscow 1973), while using
+  neutral "scanner / buried beacon" wording throughout Checkpoints 2--4 (and,
+  if a school prefers a fully neutral Boss page, offering a side-by-side
+  rescue-rover / buried-sensor phrasing while keeping the original quote in a
+  historical caption).
+
+
+======================================================================
+7. WHAT WOULD MAKE YOU REJECT A
+======================================================================
+
+Even though Candidate A passes mathematically and pedagogically at load 4/4,
+here are the three concrete conditions under which Candidate A should be
+REJECTED:
+
+1. Reject A if the target 14-year-old group does NOT solidly own right-triangle
+   Pythagoras as school ground.
+   Our load count of 4 relies strictly on leg_1^2 + leg_2^2 = hyp^2 being
+   prior school knowledge. If Pythagoras has to be taught inside Level 1, the
+   true load rises to 5 ideas above ground, violating the hard cap of 4 -- and
+   nothing in IMO 1973 Problem 4 can be trimmed to bypass Pythagoras.
+
+2. Reject A if Level 1 playtesting shows that starting the entire project at
+   the 4-idea ceiling is too heavy for a teenager's VERY FIRST Level.
+   Being within reach (load 4) is necessary, not always optimal for Onboarding
+   Level 1. Four checkpoints plus a 5-step Boss is a full workout. If real
+   14-year-olds lose momentum around Checkpoint 3 or 4 on their first contact
+   with Attract Mode, Level 1 needs a lighter Boss whose mirror line is either
+   visible or needs no separate 2D coverage proof, saving a 4-idea Boss for a
+   later Level.
+
+3. Reject A if playtesting shows that Checkpoint 4 (the Strip Sweep coverage
+   check) overshadows the Mirror Unfold headline in the student's memory.
+   In IMO 1973 Problem 4, roughly 60% of the mathematical work is the mirror /
+   tangent-fence lower bound and 40% is the 2D coverage proof. Our vertical-
+   strip midpoint argument makes that 40% as clean and elementary as it can
+   possibly be -- but if teenagers walk away thinking Level 1 was mostly about
+   slicing triangles into strips rather than unfolding reflections, the Boss
+   is fighting the Level's theme instead of serving it.
+
+Final Verdict on Candidate A:
+PASS at Load 4/4 (conditional on right-triangle Pythagoras being in ground).
+Every step of IMO 1973 Problem 4 -- the hidden midline tangent fence, the
+mirror unfold, the rim stop, both exact length formulas, and a gap-free
+elementary coverage proof -- can be walked through rigorously and honestly
+with an ordinary 14-year-old across four clean checkpoints.
