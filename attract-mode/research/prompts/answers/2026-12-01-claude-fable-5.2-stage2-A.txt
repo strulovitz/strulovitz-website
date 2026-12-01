@@ -1,0 +1,563 @@
+MODEL: Claude Fable 5.2
+DATE: 2026-12-01
+PROMPT: 2026-12-01-frontier-models-candidate-A-stage2.txt
+NOTE: below is the answer exactly as pasted. Nothing was cleaned, shortened or
+edited. The model label is kept at the top, for proof of verbatim.
+--------------------------------------------------------------------------------
+Claude Fable 5.2
+
+ATTRACT MODE -- MIRROR LEVEL -- STAGE 2
+DEEP PLAN FOR CANDIDATE A (IMO 1973, PROBLEM 4)
+Worked from the statement only; no browsing and no tools used.
+
+VERDICT IN ONE LINE
+PASS, at the limit: load 4 above ground, on the condition that Pythagoras is
+ground for Nir's readers. Minimum length:
+\sqrt{a^2+h^2} - \frac{h}{2} = \frac{2\sqrt{7}-\sqrt{3}}{4} a \approx 0.89 a.
+
+======================================================================
+1. FINAL READING OF THE STATEMENT
+======================================================================
+
+1.1 The region. The closed equilateral triangle ABC (inside and edge), side a,
+    altitude h. By Pythagoras h^2 + (a/2)^2 = a^2, so h = \frac{\sqrt{3}}{2} a.
+
+1.2 Radius of action. Standing at a point S, the soldier detects every mine at
+    distance \le r from S, where r = h/2 = \frac{\sqrt{3}}{4} a. This is a
+    CLOSED disc: the edge counts.
+    Why closed: with an open disc, corner C would need a path point strictly
+    closer than h/2. Paths could then get as near as you like to the minimum
+    but never reach it, and "what path" would have no answer.
+
+1.3 The path. A continuous path of finite length that starts at vertex A.
+    It may end anywhere; NO return to A is required.
+    The statement does not say whether he may step outside the triangle. It
+    does not matter: the lower bound below holds for every path in the plane,
+    and the best path stays inside the triangle.
+
+1.4 "Check the region". Every point of the triangle must be within distance r
+    of at least one point of the path. A mine could be anywhere, including
+    exactly at a corner.
+
+1.5 "Least possible distance". The length of the path.
+
+1.6 The answer is not one path but TWO, mirror images of each other in the
+    altitude from A, with the same length. Nothing shorter works, and no
+    third path ties.
+
+======================================================================
+2. FULL SOLUTION
+======================================================================
+
+2.0 Notation.
+    Coordinates: A = (0,0), B = (a,0), C = (a/2, h).
+    Midpoints: F = (a/2, 0) of AB, E = (a/4, h/2) of CA, D = (3a/4, h/2) of BC.
+    \ell = the line through E and D, i.e. the line y = h/2 (the half-height
+    line, a midline of the triangle).
+    M = (a/2, h/2): the midpoint of the altitude CF, also the midpoint of ED.
+    r = h/2. D_B, D_C = closed discs of radius r around B and around C.
+    |PQ| = distance from P to Q.
+
+    Ground fact S (straight is shortest): |PQ| \le |PR| + |RQ| for any three
+    points, and a path that passes through P, then R, then Q has length at
+    least |PR| + |RQ|, with equality only if it is the two straight segments.
+
+2.1 Two things every valid path must do.
+    A mine may sit exactly at B, and one exactly at C. So the path contains a
+    point Y with |YB| \le r (Y in D_B) and a point X with |XC| \le r
+    (X in D_C). Walking along the path from A, one of X, Y comes first.
+    Case 1: X comes first (C's disc, then B's). Case 2: Y comes first.
+    The altitude from A is a mirror line of the triangle that fixes A and
+    swaps B and C, so Case 2 is the mirror image of Case 1 and has the same
+    bound. I do Case 1.
+
+2.2 The hidden line.
+    Take any X = (x,y) with |XC| \le h/2. The height difference between two
+    points is never more than their distance, so h - y \le |XC| \le h/2,
+    hence y \ge h/2.
+    In words: to detect corner C the soldier must climb to at least half the
+    height of the triangle. He must reach the line \ell.
+    D_C touches \ell at exactly one point: a point of \ell at distance \le h/2
+    from C must be straight below C, and that point is M (|CM| = h/2).
+
+2.3 The lower bound (Case 1).
+    Step a. The path goes A, then X, then Y. By S,
+        length \ge |AX| + |XY|.
+    Step b (stop short). By S, |XB| \le |XY| + |YB| \le |XY| + r, so
+        |XY| \ge |XB| - \frac{h}{2}.
+    Step c (go no higher than the line). A is at height 0 and X is at height
+    \ge h/2, so the segment AX meets \ell at a point P (P = X if X is on
+    \ell). Then |AX| = |AP| + |PX|, and by S, |PX| + |XB| \ge |PB|. So
+        |AX| + |XB| \ge |AP| + |PB|.
+    Step d (the mirror). Let B' = (a, h) be the mirror image of B in \ell.
+    \ell is the perpendicular bisector of BB', so every point P of \ell has
+    |PB| = |PB'|. By S,
+        |AP| + |PB| = |AP| + |PB'| \ge |AB'|.
+    Step e (the number). Triangle ABB' has a right angle at B, with |AB| = a
+    and |BB'| = h. By Pythagoras |AB'| = \sqrt{a^2+h^2}.
+    Putting a to e together:
+        length \ge |AX| + |XB| - \frac{h}{2} \ge \sqrt{a^2+h^2} - \frac{h}{2}.
+    Case 2 gives the same bound by the mirror symmetry in 2.1.
+    So no valid path is shorter than
+        L_0 = \sqrt{a^2+h^2} - \frac{h}{2}.
+
+2.4 A path of exactly this length.
+    The straight line from A = (0,0) to B' = (a,h) crosses \ell at its
+    midpoint (a/2, h/2) = M. So |AM| + |MB| = |AM| + |MB'| = |AB'|.
+    |AM| = |MB| = \frac{1}{2}\sqrt{a^2+h^2} = \frac{\sqrt{7}}{4} a.
+    Since \frac{\sqrt{3}}{4} a < \frac{\sqrt{7}}{4} a, there is a point N on
+    segment MB with |NB| = r = h/2.
+    PATH 1: straight from A to M, then straight from M toward B, stopping
+    at N.
+        length = |AM| + |MB| - \frac{h}{2} = \sqrt{a^2+h^2} - \frac{h}{2} = L_0.
+    It detects C (|MC| = h/2, edge counts) and B (|NB| = h/2).
+    The two legs make equal angles with \ell at M (both have slope h/a in
+    size, about 40.9 degrees). It is a billiard bounce off \ell.
+    PATH 2: the mirror image of PATH 1 in the altitude from A. It goes from A
+    to the midpoint of the altitude from B, then toward C, stopping h/2 short
+    of C.
+
+2.5 Coverage: PATH 1 really scans the whole triangle.
+    Reaching the corners is necessary, not sufficient, so this needs a proof.
+
+    Corner rule. If a closed disc contains the three corners of a triangle,
+    it contains the whole triangle.
+    Proof. Let O be the centre, and P, Q two points with |OP| \le r and
+    |OQ| \le r. Let T be on segment PQ, and H the foot of the perpendicular
+    from O to line PQ. Then |OT|^2 = |OH|^2 + |HT|^2. T lies between P and Q
+    on the line, so |HT| \le the larger of |HP|, |HQ|. Hence |OT| \le the
+    larger of |OP|, |OQ|, which is \le r. So a disc contains the whole
+    segment between any two of its points.
+    Now take a point Z of triangle PQR. The line from P through Z meets side
+    QR at a point T. T is in the disc (segment QR), so Z is in the disc
+    (segment PT). End of proof.
+    Warning: the rule is about ONE disc at a time. Three corners lying in
+    three different discs prove nothing.
+
+    The three midlines cut ABC into four small equilateral triangles of side
+    a/2: AFE, EDC, DEF, FBD. Three discs of radius r = h/2, each centred on a
+    point of PATH 1, cover them.
+    I compare squares, using r^2 = \frac{h^2}{4} and h^2 = \frac{3}{4} a^2.
+
+    Disc 1, centre K = (a/4, h/4), the midpoint of AM (on the path).
+        |KA|^2 = (a/4)^2 + (h/4)^2 = \frac{a^2+h^2}{16}
+        |KF|^2 = (a/4)^2 + (h/4)^2 = \frac{a^2+h^2}{16}
+        |KE| = h/4
+        \frac{a^2+h^2}{16} \le \frac{h^2}{4} means a^2 \le 3h^2 = \frac{9}{4}a^2. True.
+        h/4 \le h/2. True.
+    So A, F, E are in Disc 1, and triangle AFE is covered.
+
+    Disc 2, centre M (on the path).
+        |MC| = h/2 and |MF| = h/2 (M is the midpoint of CF): exactly on the edge.
+        |ME| = |MD| = a/4 (M is the midpoint of ED, and |ED| = a/2).
+        a/4 \le h/2 means a \le 2h = \sqrt{3} a. True.
+    So C, E, D, F are in Disc 2. The corner rule, applied to EDC and then to
+    DEF, covers both.
+
+    Disc 3, centre N (the end of the path).
+    N has awkward coordinates, so use a helper point L = (3a/4, h/4), the
+    midpoint of MB. L is not on the path; it is only a stepping stone.
+        |LB|^2 = |LF|^2 = (a/4)^2 + (h/4)^2 = \frac{a^2+h^2}{16}, so
+        |LB| = |LF| = \frac{\sqrt{7}}{8} a.
+        |LD| = h/4 (D is straight above L).
+    Since |NB| = \frac{h}{2} = \frac{\sqrt{12}}{8} a \ge \frac{\sqrt{7}}{8} a = |LB|,
+    N lies between M and L, so |NL| = |NB| - |LB|. By S:
+        |NF| \le |NL| + |LF| = |NB| - |LB| + |LB| = |NB| = \frac{h}{2}.
+        |ND| \le |NL| + |LD| = \frac{h}{2} - |LB| + \frac{h}{4} < \frac{h}{2},
+        because |LB| = \frac{1}{4}\sqrt{a^2+h^2} > \frac{h}{4}.
+        |NB| = \frac{h}{2}.
+    So F, B, D are in Disc 3, and triangle FBD is covered.
+
+    All four small triangles are covered, so the whole triangle ABC is.
+    PATH 2 covers it too, by mirror symmetry.
+
+2.6 Why exactly two optimal paths.
+    Suppose a valid Case 1 path has length L_0. Then every inequality in 2.3
+    is an equality.
+    Step d: |AP| + |PB'| = |AB'| forces P on segment AB', so P = M.
+    Step c: |PX| + |XB| = |PB| forces X on segment MB. Every point of MB
+    except M is below height h/2, and X is at height \ge h/2, so X = M.
+    Step b: forces Y on segment MB with |YB| = h/2, so Y = N.
+    Step a: forces the path to be the segments AM and MN and nothing more.
+    So it is PATH 1. Case 2 gives PATH 2.
+
+2.7 Answer.
+    Minimum length
+        L_0 = \sqrt{a^2+h^2} - \frac{h}{2}
+            = \frac{\sqrt{7}}{2} a - \frac{\sqrt{3}}{4} a
+            = \frac{2\sqrt{7}-\sqrt{3}}{4} a \approx 0.8899 a
+            = \left(\frac{\sqrt{21}}{3} - \frac{1}{2}\right) h \approx 1.0275 h.
+    The path: from A straight to the midpoint M of the altitude from C, then
+    straight toward B, stopping at distance h/2 from B. Or its mirror image
+    with B and C swapped.
+    Leg lengths: |AM| = \frac{\sqrt{7}}{4} a \approx 0.661 a,
+                 |MN| = \frac{\sqrt{7}-\sqrt{3}}{4} a \approx 0.229 a.
+    The whole walk is shorter than one side of the triangle.
+
+2.8 Numbers for the Guide (a = 8, so the squares are whole numbers).
+    h^2 = 64 - 16 = 48, h \approx 6.93. r^2 = 12, r \approx 3.46.
+    |AB'|^2 = 64 + 48 = 112, |AB'| \approx 10.58. Minimum \approx 10.58 - 3.46 = 7.12.
+    Coverage: |KA|^2 = |KF|^2 = 4 + 3 = 7 \le 12; |KE|^2 = 3 \le 12;
+    |ME|^2 = |MD|^2 = 4 \le 12; |MC|^2 = |MF|^2 = 12;
+    |LB|^2 = |LF|^2 = 7, |LD|^2 = 3;
+    |NL| = \sqrt{12} - \sqrt{7} \approx 0.82;
+    |NF| \le 0.82 + 2.65 = 3.46; |ND| \le 0.82 + 1.73 = 2.55 \le 3.46.
+    I also computed N directly: with a = 4, |NF|^2 \approx 1.76 and
+    |ND|^2 \approx 0.45, both below r^2 = 3.
+
+2.9 Check against the published answer. I did not open the Kalva page. From
+    memory its value is a(\sqrt{7}/2 - \sqrt{3}/4), which agrees with mine.
+    The coverage argument (three discs, corner rule, helper point L) is my
+    own; I do not know how the published solutions do it.
+
+======================================================================
+3. CONCEPT MAP AND LOAD
+======================================================================
+
+3.1 Headline idea. UNFOLD THE BOUNCE: a path that must touch a line and go on
+    is as long as a path to the mirror twin, and the straight line to the twin
+    is the shortest. Here: |AP| + |PB| = |AP| + |PB'| \ge |AB'|.
+
+3.2 Ground (assumed known at 14).
+    - Equilateral triangle, altitude, midpoint; a circle is all points at one
+      distance from the centre.
+    - Straight is shortest (fact S).
+    - Mirror symmetry as a picture (folding paper).
+    - Pythagoras. I rule it GROUND BUT FRAGILE. It is normally taught at
+      13 to 14, and the Guide prints a one-line reminder where it is used and
+      compares squares only (7 \le 12), with no square-root handling.
+
+3.3 Above ground, in teaching order.
+    Idea 1. Mirror twin: a point and its twin are equally far from every
+            point of the mirror line.
+    Idea 2. Unfold the bounce (the headline): touch-the-line paths, the
+            straight line to the twin, the bounce spot, equal angles.
+    Idea 3. Reach circle: "detect a point" means "step into the circle
+            around it". The nearest point of that circle is straight toward
+            the centre, r short of it. Seen from a floor, that nearest point
+            is the lowest point of the circle. This one idea gives both the
+            stop-short step (2.3 b) and the hidden line (2.2).
+    Idea 4. Corner rule: one disc that holds a triangle's three corners holds
+            the whole triangle. This is the coverage check.
+
+3.4 Firm answer: LOAD = 4. PASS for an ordinary 14-year-old, at the limit.
+
+3.5 Where a stricter counter would say 5, and what I would cut.
+    a. If Pythagoras is NOT ground for Nir's readers, the load is 5. The fix
+       is not to cut the coverage check (that would make the Boss dishonest).
+       Keep the minimum as "the straight line AB' minus h/2", print the
+       number 0.89 a as a stated fact, and do the three disc checks by ruler
+       on a printed scale drawing. That is weaker, and the Guide must say so.
+    b. Idea 3 does two jobs. If testing shows readers treat them as two
+       ideas, keep the floor view (the hidden line) in the checkpoint and
+       move stop-short into a Boss step as plain use of fact S.
+    c. The logic "no path can be shorter than L_0, and here is a path of
+       exactly L_0 that works" is not counted as an idea. It is the shape of
+       the Boss, and Checkpoint 2 already shows it in small. This is a
+       judgment call, and it is the main uncertainty in the count.
+
+======================================================================
+4. THE PLAN, IN THE PROJECT'S SHAPE
+======================================================================
+
+4.1 BRIDGE
+    Moment. A lit object (a lamp, a sign, a character) stands above a flat
+    shiny surface: a wet street, still water, a polished floor. Its
+    upside-down image shows in the surface and shifts when the camera moves.
+    Nir picks the game and the exact moment.
+    Job. For each spot of the shiny surface, the game must decide what the
+    camera sees there: which point of the scene sends light that bounces at
+    that spot into the camera.
+    Idea. Do not chase the bounce. Put a mirror twin of the lamp below the
+    surface, at the same depth as the lamp's height. Draw the straight line
+    from the camera to the twin. Where it crosses the surface is the bounce
+    spot, and the two angles there are equal.
+    Machine. Do it for every lit point, every frame: build the twin world
+    under the surface and draw it through the surface. Honest note for the
+    page: real games use several methods (a flipped copy of the scene, screen
+    tricks, ray tracing). All of them rest on this one mirror rule.
+
+4.2 CHECKPOINTS (four)
+
+    CHECKPOINT 1. Idea: a point and its mirror twin are equally far from any
+    spot on the mirror.
+      Plain numbers. A lamp is 3 squares in front of a mirror line; its twin
+      is 3 squares behind. Take the spot on the mirror 4 squares along from
+      the lamp's foot. Spot to lamp: 3 and 4 give 5. Spot to twin: 3 and 4
+      give 5. It is the same right triangle, flipped.
+      Name. Mirror twin (reflection in a line).
+      The teenager does. Lamp 5 in front, spot 12 along: find both distances
+      (13 and 13).
+      Likely slip. Putting the twin on the same side, or measuring the 3
+      along a slant instead of square to the mirror.
+      New words. Mirror line; twin.
+
+    CHECKPOINT 2. Idea: the shortest touch-the-wall path is the straight line
+    to the twin, folded back.
+      Plain numbers. Wall along the bottom. A is 3 above the wall, B is 3
+      above the wall, 8 apart. Touch the wall, then go to B.
+      Touch under A: 3 + 8.54 = 11.54. Touch at 2 along: 3.61 + 6.71 = 10.32.
+      Touch at 4 along: 5 + 5 = 10.
+      Twin of B is 3 below the wall. Straight line from A to the twin: 8
+      across, 6 down, length 10. It crosses the wall at 4. No touch spot can
+      beat 10, and the spot at 4 reaches it.
+      Name. Unfolding the bounce. The crossing point is the bounce spot; the
+      two angles at the wall are equal.
+      The teenager does. A is 3 above the wall, B is 6 above, 12 apart. Twin
+      of B, straight line (12 across, 9 down, length 15), bounce spot at 4
+      along. Check: 5 + 10 = 15. Compare with touching at 6: 6.71 + 8.49 =
+      15.20.
+      Likely slip. Believing the bounce spot is always halfway. It is halfway
+      only when A and B are equally far from the wall. In the Boss they are,
+      and the reader should know why.
+      New words. Unfold; bounce spot.
+
+    CHECKPOINT 3. Idea: to detect a thing you only need to step into the
+    circle around it, and the nearest point of that circle is straight toward
+    its centre.
+      Plain numbers. A coin is 10 steps away; your detector reaches 4. Walk 6
+      straight at it and stop. Any other point of the circle is farther from
+      you: walk + 4 \ge 10.
+      Same circle seen from a floor: the coin hangs 10 above the floor, reach
+      4. The lowest point of the circle is at height 6, straight under the
+      coin. Another point of the circle, 2.4 sideways and 3.2 below the coin,
+      is at height 6.8. So the detector must be lifted to height 6 at least,
+      and at height 6 exactly one spot works.
+      Name. Reach circle.
+      The teenager does. Coin at height 8, reach 4. How high must the
+      detector get (4, half the height)? On the line at height 4, how many
+      spots detect the coin (one, straight below)? This has the same shape as
+      the Boss.
+      Likely slip. Walking all the way to the coin. Or thinking a coin
+      exactly on the edge of the circle is missed (the edge counts).
+      New words. Reach circle; touch point.
+
+    CHECKPOINT 4. Idea: a round stamp that covers the three corners of a
+    triangle covers all of it.
+      Plain numbers. Stamp of radius 5, centre at (0,0). Corners (4,0),
+      (0,3), (-3,-4) are at distances 4, 3, 5: all within 5, so the whole
+      triangle is under the stamp. Swap the last corner for (4,4): 16 + 16 =
+      32 > 25, so that corner sticks out and the rule says nothing.
+      Why it holds: a circle has no dents, so the straight line between two
+      covered points stays covered.
+      Name. Corner rule.
+      The teenager does. Radius 5, corners (3,4), (-4,3), (0,-5). Covered?
+      (Yes: 25, 25, 25, and the edge counts.)
+      Likely slip. Using two stamps at once: "each corner is under some
+      stamp". The rule needs all three corners under the SAME stamp.
+      New words. Stamp (disc); dent-free (convex).
+
+4.3 BOSS
+    Costume. The problem shows no mirror. The mirror is the half-height line
+    of the triangle, and it appears only when you ask what it takes to detect
+    the top corner. The reach circle around C bottoms out on that line, so
+    the walker must touch it (Checkpoint 3). After that the problem is
+    exactly Checkpoint 2: from A, touch a line, head for B. A and B are
+    equally far from the line, so the bounce spot is the middle, straight
+    under C, which is the one spot on the line that sees C. Then stop short
+    of B (Checkpoint 3) and check the scan with three stamps (Checkpoint 4).
+    Route steps.
+      Step 1. The two far corners: the path must enter C's circle and B's.
+      Step 2. C's circle sits on the half-height line; the path must reach it.
+      Step 3. From wherever it reached, getting into B's circle costs at
+              least (distance to B) minus h/2.
+      Step 4. Unfold: twin B' above B at height h; nothing beats the straight
+              line AB', which is \sqrt{a^2+h^2}. Floor: \sqrt{a^2+h^2} - h/2.
+      Step 5. The path that reaches the floor: A to M to N. It passes right
+              under C. Its mirror twin path does B first, then C.
+      Step 6. Three stamps at K, M, N cover the four small triangles.
+      Step 7. The answer and its size: about 0.89 of one side.
+    Close (one honest sentence). The shortest sweep is the straight line from
+    A to the mirror twin of B, cut short by the detector's reach, and the
+    only hard part was noticing that the mirror is the half-height line
+    nobody drew.
+
+4.4 TOY
+    I know the existing toy only from this prompt: slide the bounce spot by
+    hand, then the machine does it. On that reading, no new toy type is
+    needed for the minimum.
+    - Mirror line = the half-height line \ell. Fixed points A and B. The
+      slider is the bounce spot on \ell. Readout: |AX| + |XB| - h/2.
+    - By hand: the teenager slides the spot and watches the readout fall to
+      its lowest value in the middle. A small light at C is on only while
+      the spot is within h/2 of C. It turns on at the middle and nowhere
+      else on the line.
+    - Machine: the twin B' appears, the straight line AB' is drawn, and it
+      folds back at \ell into the path.
+    - One added layer for the coverage: three fixed circles of radius h/2 at
+      K, M, N, switched on one at a time over the four small triangles. This
+      is drawing circles, not a new mechanic. If the toy cannot draw fixed
+      circles, a small "stamp" toy is needed for Checkpoint 4 and Step 6.
+      Say so to Nir before building.
+    - Optional, only if cheap: let the spot leave the line upward, to show
+      that going higher only adds length.
+
+======================================================================
+5. GUIDE OUTLINE (pages in order; every picture is a text brief)
+======================================================================
+
+ 1. QUESTION. "How does the game know what to paint in the wet street?"
+    Picture: still. The chosen game moment, with a lamp and its image in the
+    surface both visible.
+ 2. JOB. For each spot of the surface, find which light bounces there into
+    the camera.
+    Picture: drawn. Side view with camera, lamp, surface, one bent ray and a
+    question mark at the bounce.
+ 3. CP1 SEE. Lamp 3 in front, twin 3 behind, spot 4 along, both distances 5.
+    Picture: drawn. Squared grid, mirror line, two flipped 3-4-5 triangles.
+ 4. CP1 NAME. Mirror twin.
+    Picture: photo. A real object and its image in still water or a mirror,
+    taken from the side.
+ 5. CP1 TRY. Lamp 5 in front, spot 12 along.
+    Picture: drawn. Empty grid with lamp, mirror line and spot marked.
+ 6. CP1 ANSWER. 13 and 13.
+    Picture: drawn. The same grid with twin and both segments filled in.
+ 7. CP2 SEE. Three touch spots with totals 11.54, 10.32, 10; then the twin
+    and the straight line of length 10.
+    Picture: drawn. Wall, A, B, three bent paths in grey, the straight line
+    to the twin in colour.
+ 8. CP2 NAME. Unfolding the bounce; bounce spot; equal angles.
+    Picture: photo. A ball track off a billiard cushion, or a light beam off
+    a mirror, with both angles visible.
+ 9. CP2 TRY. A at 3, B at 6, 12 apart.
+    Picture: drawn. Grid with wall, A and B only.
+10. CP2 ANSWER. Twin, line of length 15, bounce at 4, check 5 + 10.
+    Picture: drawn. Completed grid, with the "not halfway" note marked.
+11. CP3 SEE. Coin 10 away, reach 4, walk 6; then coin at height 10, lowest
+    point of the circle at height 6.
+    Picture: drawn. Two small panels of the same circle: walker from the
+    side, floor from below.
+12. CP3 NAME. Reach circle; touch point.
+    Picture: painted. A person with a hand-held detector and a faint circle
+    of reach on the ground.
+13. CP3 TRY. Coin at height 8, reach 4.
+    Picture: drawn. Coin, floor, empty space for the circle.
+14. CP3 ANSWER. Height 4, one spot, straight below.
+    Picture: drawn. Circle resting on the half-height line, touch point
+    marked.
+15. CP4 SEE. Stamp radius 5; corners at 4, 3, 5; then the corner (4,4) that
+    sticks out.
+    Picture: drawn. Grid, one circle, two triangles (one inside, one poking
+    out).
+16. CP4 NAME. Corner rule; dent-free.
+    Picture: photo. A round rubber stamp or coin lying over a paper triangle.
+17. CP4 TRY. Corners (3,4), (-4,3), (0,-5).
+    Picture: drawn. Grid with circle and three marked points.
+18. CP4 ANSWER. All exactly 5; covered, edge counts.
+    Picture: drawn. Triangle inscribed in the circle.
+19. MACHINE. The game builds the twin world under the surface, every lamp,
+    every frame.
+    Picture: painted. Cut-away side view with the scene above and its
+    flipped twin below, camera lines running straight to the twins.
+    Second picture: still. The game moment again, now with one lamp, its
+    image and the bounce spot marked.
+20. BOSS: PROBLEM. The official statement word for word, the neutral
+    retelling beside it, and the three fixed readings (edge counts, no
+    return, two mirror answers).
+    Picture: drawn. Triangle with A at bottom left, altitude h, a detector
+    circle of radius h/2 at the start.
+21. BOSS: STEP 1. Reach circles around B and C; the path must enter both.
+    Picture: drawn. Triangle with the two corner circles.
+22. BOSS: STEP 2. C's circle sits on the half-height line; the hidden mirror
+    is found.
+    Picture: drawn. The line \ell appears, touching C's circle at M.
+23. BOSS: STEP 3. Stop short: cost to B's circle is distance to B minus h/2.
+    Picture: drawn. A point X on \ell, segment to B, the last h/2 dashed.
+24. BOSS: STEP 4. Unfold: twin B', straight line AB', Pythagoras reminder,
+    the floor \sqrt{a^2+h^2} - h/2.
+    Picture: drawn. Triangle plus B' above B, right triangle ABB' shaded.
+25. BOSS: STEP 5. The path A to M to N, and its mirror twin path.
+    Picture: drawn. Two small triangles side by side, one path each, equal
+    angles marked at the bounce.
+26. BOSS: STEP 6. Three stamps at K, M, N over four small triangles, with
+    the square comparisons for a = 8.
+    Picture: drawn. Triangle cut by its midlines, three circles, each small
+    triangle tinted by the stamp that covers it, helper point L shown small.
+27. BOSS: STEP 7. The answer, about 0.89 of a side, and the close sentence.
+    Picture: drawn. The final path alone, with its length next to one side
+    for comparison.
+28. CREDITS. IMO 1973 Problem 4 with the official source link; the game and
+    its owners as Nir supplies; picture sources. My memory says the problem
+    was proposed by Yugoslavia. I have not verified that; check before
+    printing or leave it out.
+
+======================================================================
+6. RISKS AND FIXES
+======================================================================
+
+6.1 The hidden mirror looks pulled out of a hat.
+    Fix. It is not introduced as a mirror. Step 2 asks one plain question,
+    "how high must he climb to detect the top corner?", and Checkpoint 3's
+    TRY already answered it with the same ratio (height 8, reach 4). The
+    line is found as a requirement first and is called a mirror only in
+    Step 4.
+
+6.2 "Touch the line anywhere" is not the same as "detect C".
+    Only M works. The proof handles this correctly: the line gives a floor,
+    and the floor's own best path passes through M. The Guide must say this
+    in one sentence in Step 5, and the toy's C-light shows it.
+    Fix for the reader. Step 5 says: "We asked for less than the real job,
+    and the best answer to the easier job does the real job too."
+
+6.3 The path may go above the line.
+    Fix. One sentence in Step 4 (going from the line up and then to B is not
+    shorter than going from the line straight to B). Solution step 2.3 c is
+    the full version.
+
+6.4 The coverage check is skipped or waved through.
+    Fix. It has its own checkpoint and its own Boss page, with three stamps
+    and whole-number squares (7 \le 12, 4 \le 12, 3 \le 12).
+    The third stamp needs the helper point L and one two-hop bound. This is
+    the densest spot of the Level. If testers stall, split Step 6 into two
+    pages (stamps 1 and 2, then stamp 3). Do not drop it.
+
+6.5 Pacing.
+    Four checkpoints at four pages each, plus seven Boss steps, is 28 pages.
+    Steps 1 and 2 can merge if the page budget is tight. Steps 4 and 6
+    should not be merged with anything.
+
+6.6 Statement clarity.
+    The three readings (closed disc, no return, two answers) sit on the
+    BOSS: PROBLEM page, before any step. The official text stays word for
+    word. The readings are labelled as ours.
+
+6.7 The military theme.
+    Mines and a soldier may be unwelcome in a school project. Fix: keep the
+    official statement for honesty, and tell the walk-through as a neutral
+    retelling, for example a searcher with a metal detector checking a
+    triangular field for a lost key. The retelling is labelled as a
+    retelling, and the mathematics does not change.
+
+6.8 Square roots.
+    \sqrt{7} and \sqrt{3} appear only in the final line. Everything before
+    is compared as squares with a = 8. The final number is also given as
+    0.89 a.
+
+6.9 Things I could not check.
+    The existing toy's real abilities; whether Nir's readers have Pythagoras;
+    the proposing country. Each is flagged where it matters.
+
+======================================================================
+7. WHAT WOULD MAKE ME REJECT A
+======================================================================
+
+After the full work I do not reject it. I would reject it if any of these
+turns out true:
+
+ a. Nir's readers have not met Pythagoras, and the ruler-check fallback
+    (3.5 a) is judged not honest enough. Then the load is 5.
+ b. Testing shows Idea 3 is really two ideas for this audience, and moving
+    stop-short into a Boss step (3.5 b) does not rescue it. Then the load
+    is 5.
+ c. The coverage page has to be cut for length. Without it the Boss claims
+    more than it shows.
+ d. The project requires the Boss's mirror to be a visible wall in the
+    story. Here it never is; it has to be found.
+ e. Test readers cannot follow Step 2 to Step 4 (requirement, then floor,
+    then matching path) after the checkpoints. That chain is the real
+    difficulty of this problem, more than any single idea.
+
+VERDICT FOR A: PASS at the limit. Load 4 (mirror twin, unfold the bounce,
+reach circle, corner rule), Pythagoras as fragile ground, coverage proved
+with three discs, two mirror-image optimal paths of length
+\sqrt{a^2+h^2} - \frac{h}{2} = \frac{2\sqrt{7}-\sqrt{3}}{4} a.
