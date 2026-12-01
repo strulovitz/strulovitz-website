@@ -1,0 +1,239 @@
+MODEL: Claude Fable 5.2
+DATE: 2026-12-01
+PROMPT: 2026-12-01-frontier-models-3-imo-candidates.txt
+NOTE: below is the answer exactly as pasted. Nothing was cleaned, shortened or
+edited. The model label is kept at the top, for proof of verbatim.
+--------------------------------------------------------------------------------
+Claude Fable 5.2
+
+TRIAGE -- ATTRACT MODE, MIRROR LEVEL -- THREE CANDIDATES
+(No browsing and no tools used. The three statements agree with the official
+wording as I remember it; I did not open the PDFs, so treat that as memory.
+I remember the Kalva solutions only in outline; everything below is my own
+working. No ranking is given; each candidate has its own verdict.)
+
+==========================================================================
+CANDIDATE A -- IMO 1973, PROBLEM 4 (the soldier and the mine detector)
+==========================================================================
+
+1. STATEMENT CHECK
+Solvable and correct, but the wording is informal. The Level must fix these
+readings:
+- "Check the region" means: every point of the triangle (boundary included)
+  is at distance \leq h/2 from some point of the path, where h is the
+  altitude.
+- The detector reaches distance exactly h/2 (closed disc). With "less than
+  h/2" no shortest path would exist.
+- The path does not have to return or end at any given place.
+- The answer is not unique: there are two mirror-image paths of equal length.
+- "What path" asks for two things: a proof that nothing shorter works, and a
+  check that the proposed path really covers the whole triangle.
+
+2. HEADLINE IDEA
+Yes, it is the mirror idea in its purest form: the shortest route from A to a
+line and on to C is found by reflecting C in the line and drawing a straight
+segment (equal angles at the line).
+Supporting ideas:
+- (S1) Model: the detector is a disc of radius h/2. To check vertices B and
+  C, the path must come within h/2 of each, so it must reach the circles of
+  radius h/2 about B and about C.
+- (S2) The circle about B touches the midline parallel to AC (that line is
+  at distance h/2 from B). So "reach the circle" costs at least as much as
+  "reach the line".
+- (S3) The path may stop h/2 short of C, which gives the "- h/2" in the
+  bound.
+- (S4) Check that the found path covers the whole triangle.
+- Pythagoras, only to give the length as a number.
+
+3. LOAD
+Count above ground: reflection/straight line (1), S1 (2), S2 (3), S3 (4).
+S4 would be a fifth if it is taught as an idea; it can honestly be shown as a
+picture check with three discs. I assume Pythagoras is ground at 14.
+Verdict: PASS, but at the limit (exactly 4, with S4 as a picture check and
+Pythagoras as ground). If either assumption is refused, it is 5 and fails.
+
+4. FIT
+Pros:
+- The key step is exactly "mirror image, equal angles, straight is shortest".
+- It is plane geometry with one triangle, and the answer is a drawable path
+  with a concrete length.
+- The story (a scanner with a radius) is already game-like.
+Cons / what would fail:
+- The mirror line is not given; it must be discovered (S2). This is the
+  hardest step to make feel natural.
+- The statement needs the clarifications in item 1.
+- A full proof needs both directions (lower bound and coverage); skipping
+  coverage leaves a real gap.
+- The military theme may need a neutral retelling.
+Kind of game moment: a character with a circular scan or light radius
+sweeping an area; or a reflection in still water or a wet floor, where the
+shortest "touch the edge and go on" route appears as a straight line to the
+mirrored target; or a one-cushion bank shot.
+
+5. APPROACH SKETCH
+Let M be the midpoint of the altitude from B, and L the midline parallel to
+AC (L passes through M and touches the circle about B there). Say the path
+reaches the circle about B first, at X, and later reaches the circle about C
+at Y. Then
+  length \geq AX + XY \geq AX + XC - h/2.
+Since X is on or beyond L, AX + XC \geq AP + PC for some point P on L.
+Reflect C in L to C'. Then AP + PC = AP + PC' \geq AC', with equality at
+P = M. So the path is A -> M -> toward C, stopping h/2 before C. Its length
+is
+  2 \cdot \sqrt{(a/2)^2 + (h/2)^2} - h/2 = a(\sqrt{7}/2 - \sqrt{3}/4)
+  = h(\sqrt{21}/3 - 1/2) \approx 1.03 h   (a = side).
+I checked with coordinates that this path covers the triangle.
+
+==========================================================================
+CANDIDATE B -- IMO 1966, PROBLEM 3 (centre of a regular tetrahedron)
+==========================================================================
+
+1. STATEMENT CHECK
+Exact, clear, solvable; nothing missing. It is a pure proof problem with a
+strict inequality ("less than ... any other point"). The centre of the
+circumscribed sphere is the centre of the tetrahedron. No ambiguity.
+
+2. HEADLINE IDEA
+Only partly the mirror idea. One route to a proof uses mirror SYMMETRY: the
+tetrahedron has symmetry planes, and moving a point perpendicularly onto a
+symmetry plane does not increase the sum. Inside that step a true Heron-type
+reflection can be used (with a fixed base and a fixed height, the isosceles
+triangle has the smallest sum of the two sides). But:
+- the mirror is a plane in space, not a line that a path bounces off;
+- other standard proofs use no reflection at all (tangent planes at the
+  vertices plus a volume argument; or vectors with a dot product).
+So the mirror idea is available as the key, but it is not forced.
+Supporting ideas for the mirror route:
+- (S1) Seeing a regular tetrahedron in 3D, with its symmetry planes and
+  centre.
+- (S2) Dropping a perpendicular onto a plane shortens the distance to every
+  point of that plane (right triangle in space).
+- (S3) The Heron/isosceles step, or a median inequality.
+- (S4) Two such planes are perpendicular, so two moves land on the line
+  through the midpoints of two opposite edges.
+- (S5) A final step on that line (rotate half of the picture flat, then
+  straight line again).
+- (S6) Care with existence: "the minimum lies on all the planes" assumes a
+  minimum exists.
+
+3. LOAD
+More than 4. I count at least 5 (S1 to S5), all in 3D, plus the logical
+point S6.
+Verdict: FAIL for an ordinary 14-year-old. Too many ideas, and the
+difficulty is spatial rather than "equal angles".
+
+4. FIT
+Pros:
+- Clean, short statement.
+- "The most symmetric point is the best point" is a nice message.
+- A reflection argument does sit at its core.
+Cons / what would fail:
+- It is not a reflected-path problem: no bounce and no equal angles on
+  screen.
+- 3D visualisation is heavy.
+- A rigorous finish needs S4 to S6, or else a tacit existence claim.
+- The idea of "sum of four distances" is itself new to the student.
+Kind of game moment (if it were used elsewhere): a symmetric crystal or a
+room with four lights, with the character at the exact centre; mirror
+symmetry of an object, not a reflection on a surface.
+
+5. APPROACH SKETCH
+Let \Pi be the plane through CD and the midpoint of AB (a mirror plane
+swapping A and B). For P not on \Pi, let P' be the foot of the perpendicular
+from P to \Pi. Then P'C < PC and P'D < PD. Also P'A + P'B \leq PA + PB:
+P and P' lie on a line parallel to AB; reflect B in that line and use the
+straight line. So the sum drops. Repeat with the plane through AB and the
+midpoint of CD (perpendicular to \Pi) to reach the line through the two
+midpoints. On that line the sum is 2(QA + QC), and a rotate-flat plus
+straight-line step gives the midpoint, which is the centre.
+
+==========================================================================
+CANDIDATE C -- IMO 1971, PROBLEM 4 (closed path around a tetrahedron)
+==========================================================================
+
+1. STATEMENT CHECK
+Exact and solvable; a two-part proof problem. Notes:
+- The hypothesis "all faces acute" is essential. It keeps the straightened
+  path crossing each edge at an interior point.
+- The interior-point condition is why (a) says "none of minimal length": the
+  lengths have a greatest lower bound that no allowed path attains.
+- In (b), \alpha is the sum of the three face angles at A. I checked
+  consistency: under the condition in (b), the angle sums at A and at C add
+  to 2\pi, so \sin(\alpha/2) is the same whether measured at A or at C.
+No error found.
+
+2. HEADLINE IDEA
+Yes, it is the mirror / straight-line idea, used repeatedly. Unfold
+neighbouring faces flat about their common edge; the path on the surface
+becomes a path in the plane, and the shortest is straight. Straight in the
+unfolding means equal angles at the edge (the reflection law).
+Supporting ideas:
+- (S1) Unfolding a solid into a net; surface paths become plane paths.
+- (S2) Equal angles at each of the four edge points if the path is shortest.
+- (S3) An angle chase in the four corner triangles turns the four
+  equal-angle conditions into
+  \angle DAB + \angle BCD = \angle CDA + \angle ABC.
+- (S4) In the full unfolding, AB and its copy A'B' are then parallel and
+  equal (a translation), so all straight paths have the same length: there
+  are infinitely many.
+- (S5) "No minimum exists" as a concept.
+- (S6) Chord length with a sine: 2 AC \sin(\alpha/2).
+- (S7) Why acute faces are needed (the unfolded pair of faces is convex).
+
+3. LOAD
+More than 4. I count 6 to 7 (S1 to S7). Two of them, S5 and S6
+(trigonometry), are themselves likely above ground at 14.
+Verdict: FAIL for this first Level. Plainly: too long, two parts, needs sine
+and the subtle idea of a non-attained minimum.
+
+4. FIT
+Pros:
+- The headline is truly "reflection across edges plus straight line", and
+  unfolding is very visual.
+Cons / what would fail:
+- 3D object, four moving points, two-part statement with a condition on
+  four angles.
+- The proof of (a) is by contradiction about existence.
+- The answer formula needs sine.
+- Only a fragment (the equal-angle condition at one edge) is within reach,
+  and that fragment is not the IMO problem.
+Kind of game moment (if it were used later): a hall of mirrors where the
+reflected rooms look like copies laid side by side, or a beam or walker
+going around a faceted solid; a moment that suggests "unfold it and the bent
+path becomes straight".
+
+5. APPROACH SKETCH
+(a) Suppose a shortest path exists. Unfold faces ABC and BCD about BC. The
+flat quadrilateral is convex (acute angles), so if X, Y, Z were not in line,
+moving Y to the crossing of XZ with BC would shorten the path. Hence equal
+angles at Y, and likewise at Z, T, X. Call them y, z, t, x. Then
+\angle ABC = \pi - x - y, \angle BCD = \pi - y - z,
+\angle CDA = \pi - z - t, \angle DAB = \pi - t - x, which forces
+\angle DAB + \angle BCD = \angle CDA + \angle ABC. So if the sums differ, no
+shortest path exists.
+(b) Unfold the faces in a chain starting from edge CD: CDA, DAB, ABC, BCD.
+The three faces around A lie side by side, so C and its copy C' satisfy
+AC = AC' and \angle CAC' = \alpha, giving CC' = 2 AC \sin(\alpha/2). The
+angle condition makes the copy C'D' a translate of CD, so every Z on CD has
+ZZ' = CC'. Each straight segment ZZ' that stays inside the unfolded faces
+(there is a whole range of them) is a shortest path.
+
+==========================================================================
+VERDICTS (each on its own, no comparison)
+==========================================================================
+A: mirror idea is the key: YES. Load: 4 (at the limit; 5 if the coverage
+   check or Pythagoras is counted). PASS, with the statement clarifications
+   in A.1.
+B: mirror idea is the key: PARTLY (a symmetry plane in 3D; other proofs
+   avoid it). Load: more than 4. FAIL.
+C: mirror idea is the key: YES (unfolding). Load: more than 4, including
+   sine and "no minimum". FAIL for this first Level.
+
+UNCERTAINTY
+- Statements and Kalva outlines are from memory, not re-read.
+- The load counts depend on what "ground" includes (I assumed Pythagoras
+  and angle sum of a triangle are ground; sine and 3D symmetry planes are
+  not).
+- The sketches are sketches; details (order of the two circles in A, the
+  final line step in B, validity of the straight segment in C) need full
+  write-ups before use.
