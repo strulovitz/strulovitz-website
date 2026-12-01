@@ -499,5 +499,161 @@ WORDS ADDED TO THE GLOSSARY.
     Boss.
 
 ================================================================================
+ADDITION BY DEEPSEEK V4.1 FLASH 1017 -- BEGIN
+with Nir's permission, 2026-12-01. This is an ADDITION, not a correction.
+================================================================================
+
+11.13 THE SOLUTION CONCEPT SEARCH (RAG) -- DECIDED, NOT BUILT
+
+11.13.1 THE DECISION
+Nir decided on 2026-12-01 that the project will have a local solution concept
+search (RAG) in the future. It is NOT built yet. No agent builds it until Nir
+says so. It must never delay the first Level: the first Level uses the manual
+search already done (IMO 1973/4 and the other candidates).
+Reason: finding a Boss means searching the SOLUTIONS of many problems for a
+concept (reflection, unfold, shortest path, least action, invariant, ...). One
+manual grep worked once (Kalva, two minutes), but it will not scale to many
+concepts, many fields and many sources. The search is a production tool, not
+the product. The tool proposes candidates; two different models solve them
+(D86); Nir chooses the Boss.
+
+11.13.2 WHAT IT IS
+A local index over the solution texts of the books and archives, so that:
+- a query by concept returns candidate problems with the full solution, the
+  steps that contain the concept, the source, the page image and the LaTeX;
+- the Expert receives a clean context pack (statement + solution + tags +
+  source) to solve independently;
+- nothing is read from scratch on every query.
+It is NOT the vault (Part 02), NOT the website, NOT a GUI, NOT a database
+server. The vault stays the only knowledge base (AM-LAW 11).
+
+11.13.3 THE CORPUS (IN THIS ORDER)
+1. The IMO Compendium, 2nd ed. (2011): all IMO problems 1959-2009 with
+   solutions and shortlists. Local PDF; text extracted.
+2. Official IMO shortlists: 1990-2025, with solutions. Local PDFs.
+3. Official IMO problems: every year, for the statement check.
+4. Kalva (John Scholes): the HTML/TeX archive; IMO 1959-2003, IMO shortlist,
+   APMO, Balkan, Junior Balkan, Tournament of Towns, national olympiads,
+   Putnam, IMC. About 4,100 problems, about 2,300 with solutions. Problems
+   have .tex; solutions are HTML.
+5. The five books: EGMO (Evan Chen); Problem-Solving Strategies (Engel);
+   Mathematical Olympiad Challenges and Treasures (Andreescu); The Art and
+   Craft of Problem Solving (Zeitz).
+6. Later, when Nir says: national and junior archives for other fields, and
+   physics/chemistry/biology/CS olympiad sources.
+Books and raw pages live in the big-files folder (Part 01, Place 3), never in
+Git. The index is local and is never committed.
+
+11.13.4 THE READER (MULTI-FORMAT, MATH-AWARE)
+1. PDF text: pdftotext and PyMuPDF. Fast; good for the books.
+2. HTML: BeautifulSoup. Kalva is old frameset HTML; solutions use inline
+   entities (&ang;, &radic;, <sub>, <sup>) which are normalized to LaTeX.
+3. TeX: Kalva's .tex problem files are used directly; no OCR.
+4. OCR only for scanned pages: Tesseract. Not needed for the current six books
+   or Kalva (they extracted as text).
+5. Math OCR for formulas and figures, on selected pages only:
+   - PaddleOCR-VL 0.9B (Apache 2.0), full BF16 (~1.8 GB): primary.
+   - dots.ocr 1.7B (MIT), full BF16 (~3.4 GB): second opinion.
+   - Qwen3.8 27B Q4_K_M (see 11.13.6) for messy figures and diagrams.
+6. Verification: render the produced LaTeX (KaTeX/MathJax) and compare with
+   the page image; flag differences. Never trust one OCR model alone.
+7. The reader stores per chunk: page image, plain text, LaTeX, figure caption,
+   source URL or path, competition, year, problem label, page number.
+
+11.13.5 THE CUTTER AND THE METADATA
+1. Split each source into PROBLEM and SOLUTION records. A solution page that
+   repeats the problem is one record.
+2. Metadata: competition, year, problem label (A1, B1, ...), source URL or
+   path, book and page, page image.
+3. Deduplicate across sources by (competition, year, problem) and by a text
+   hash. The same problem appears in the Compendium, Kalva and the official
+   PDFs; it enters the index once, with all its sources.
+4. Solutions are cut into steps (paragraphs or sentences) but retrieved with
+   the whole solution; the key step is kept.
+
+11.13.6 MODELS, QUANTIZATION AND OFFLOADING
+NIR'S RULE: use the best model; keep it at full precision if it fits;
+quantize only what is too big for the 12 GB card; offload layers to the 62 GB
+RAM; one heavy GPU model at a time. Small models may live on the CPU.
+The exact pins are in config/rag-models. The choices, with reasons:
+1. Embeddings (best quality):
+   - Qwen3-Embedding-8B, Q8_0 (~8.5 GB; Q6_K ~6.5 GB if tight). Best MTEB;
+     Apache 2.0; 32k context. Q4 only as a last resort.
+   - Alternative: Qwen3-Embedding-4B, full BF16 (~8 GB), fits; slightly lower.
+   - Hybrid baseline: BGE-M3, full FP16 (2.2 GB; MIT; 8192 tokens; dense +
+     sparse + ColBERT). Small, so full precision. Use with BM25 and LaTeX.
+2. Reranker:
+   - Qwen3-Reranker-4B, full BF16 (~8 GB): recommended; fast enough.
+   - Qwen3-Reranker-8B, Q8_0 (~8.5 GB): maximum quality, slower.
+   - BGE-reranker-v2-m3, full FP16 (~1.1 GB): fast CPU fallback.
+3. Generator, figure reader and tagger:
+   - Qwen3.8 27B abliterated, Q4_K_M (17.7 GB, installed), with GPU/CPU
+     offload. Q5 or Q6 only if Nir accepts the slower speed. Apache 2.0.
+4. Parsers: PaddleOCR-VL 0.9B and dots.ocr 1.7B, full BF16 (small).
+5. No paid OCR (no Mathpix). No paid API for the index. No Docker. No Node.
+6. Gemma 4 is not installed; do not add it unless Nir decides.
+
+11.13.7 THE INDEX AND THE QUERY
+1. Two indexes, searched together: BM25/LaTeX keywords and dense embeddings;
+   fuse with RRF. This is required because formulas and symbols are exact
+   strings while the concept is meaning.
+2. Optional reranker on the top 20-50 chunks; then the generator reads the
+   top 3-5 and answers with citations.
+3. The concept layer: a fixed taxonomy (reflection, unfold, shortest path,
+   triangle inequality, symmetry, least action, invariant, extremal, ...)
+   plus a one-time LLM tagging pass. Query expansion adds synonyms
+   (reflect/mirror/symmetric/flip/unfold/least path/Heron/Fermat).
+4. Output of a search: candidates, each with statement, source, full solution,
+   the steps tagged with the concept, the page image, the LaTeX, and why it
+   matched. A search by words alone is not enough; the tool shows the steps.
+5. "pack PROBLEM_ID" prints a clean context pack for the Expert chats:
+   statement + full solution + tags + source. Nir pastes it; the Expert solves
+   independently (D86).
+
+11.13.8 ORCHESTRATION (A NORMAL PIPELINE, NOT A HOBBY SCRIPT)
+1. OFFLINE, in batches: parser, cutter, embeddings, tags. Load each model once
+   per batch, not per page; unload when the stage ends.
+2. ONLINE, warm: the generator stays loaded for the session; the small
+   embedder and reranker may live on the CPU, so there is no per-page unload
+   and load. The parser is not needed online.
+3. One heavy GPU model at a time; batch the pages; no GUI (Nir: do not waste
+   time on a GUI). A command-line tool and JSON output are enough.
+4. The same pipeline serves later fields by adding their corpus and their
+   concept list; the code stays one project.
+
+11.13.9 STORAGE, LEGAL AND EVALUATION
+1. Books, page images, extracted text and the index stay in the big-files
+   folder; never Git. Only code, schema and notes go to Git.
+2. No second database: a single-file index (FAISS or LanceDB, embedded) and
+   JSONL metadata; the vault remains the only knowledge base (AM-LAW 11).
+3. Evaluation: 20 known concept queries with hand-checked answers; measure
+   recall and precision; include traps where a word appears only incidentally;
+   two different models check solutions (D86); a check is never weakened.
+
+11.13.10 WHAT NOT TO DO
+1. Do not build it until Nir says.
+2. Do not let it delay the first Level.
+3. Do not build a GUI.
+4. Do not use paid OCR or paid APIs for the index.
+5. Do not commit books, page images, the index or other people's text.
+6. Do not add Docker, Node, a second database or Neo4j.
+7. Do not search only the problem statements; the concept lives in the
+   solutions.
+8. Do not rank candidates for Nir; the tool proposes, the models solve, Nir
+   chooses.
+
+REFERENCES (local, for the next agent)
+- research/sources/2026-12-01-kalva-raw-material.md
+- research/boss-candidates/2026-12-01-mirror-boss-candidates.md
+- research/examples/2026-12-01-example-search-*.md
+- config/rag-models (the pins)
+- config/roles (D82, D86, D88)
+- DECISIONS.md D89
+
+================================================================================
+ADDITION BY DEEPSEEK V4.1 FLASH 1017 -- END
+================================================================================
+
+================================================================================
 END OF PART 11 -- END OF THE BIBLE
 ================================================================================

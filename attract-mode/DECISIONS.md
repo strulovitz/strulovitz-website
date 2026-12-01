@@ -467,3 +467,16 @@ cheaper everyday models (for example DeepSeek V4.1 Flash 1017 and GLM 5.3) may
 take over. This refines D82 for the first Levels; the roles in Part 00, 0.8 do
 not change.
 Decided by: Nir, 2026-12-01.
+
+2026-12-01 -- D89 -- The solution concept search (RAG) is decided, not built
+Nir decided that the project will have a local solution concept search (RAG)
+in the future: an index over the SOLUTION texts of the IMO Compendium, the
+official shortlists, Kalva and the olympiad books, so that a concept
+(reflection, unfold, shortest path, least action, ...) can be searched
+repeatably and the Expert receives clean context packs. It is NOT built now;
+no agent builds it until Nir says; it must not delay the first Level. The full
+decision, corpus, components, models, quantization/offloading rule and
+constraints are written in Part 11, section 11.13, an addition by DeepSeek
+V4.1 Flash 1017 with Nir's permission. The pins are in config/rag-models.
+No GUI. No paid OCR. No Docker. Books and index stay local, never Git.
+Decided by: Nir, 2026-12-01.

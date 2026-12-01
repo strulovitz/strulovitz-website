@@ -1,0 +1,40 @@
+ATTRACT MODE -- THE RAG MODELS (the pins)
+Part 11, 11.13 (addition by DeepSeek V4.1 Flash 1017, with Nir's permission,
+2026-12-01). This is the live pin file for the future solution concept search.
+Nothing here is installed or built yet. One heavy GPU model at a time.
+
+RULE. Use the best model. Keep it at full precision if it fits. Quantize only
+what is too big for the 12 GB card. Offload layers to the 62 GB RAM. Small
+models may live on the CPU. No paid OCR. No paid API. No Docker. No Node.
+
+READER
+PaddleOCR-VL 0.9B          BF16     ~1.8 GB   primary document/formula parser
+dots.ocr 1.7B              BF16     ~3.4 GB   second opinion on hard pages
+Tesseract                  system              only for scanned pages
+
+EMBEDDINGS
+Qwen3-Embedding-8B         Q8_0     ~8.5 GB   best quality; Q6_K ~6.5 if tight
+Qwen3-Embedding-4B         BF16     ~8 GB     alternative, fits; slightly lower
+BGE-M3                     FP16     2.2 GB    hybrid baseline (dense+sparse+ColBERT)
+
+RERANKER
+Qwen3-Reranker-4B          BF16     ~8 GB     recommended
+Qwen3-Reranker-8B          Q8_0     ~8.5 GB   maximum quality, slower
+BGE-reranker-v2-m3         FP16     ~1.1 GB   fast CPU fallback
+
+GENERATOR / FIGURE READER / TAGGER
+Qwen3.8 27B abliterated    Q4_K_M   17.7 GB   installed; GPU/CPU offload
+                            Q5/Q6             only if Nir accepts slower speed
+
+NOT USED
+Mathpix, any paid OCR, any paid embedding/reranking API.
+Gemma 4 (not installed; do not add unless Nir decides).
+Docker, Node, Neo4j, a second database server.
+
+WHY THESE
+Qwen3-Embedding-8B is the MTEB leader of its family (70.58 multilingual,
+75.22 English); the 4B is nearly as good and fits. BGE-M3 is 568M, MIT, 8k,
+and gives dense + sparse + ColBERT for exact symbols. Qwen3-Reranker-4B is the
+quality/speed sweet spot; 8B is slower. Qwen3.8 27B is the strongest local
+vision+text model already on the machine; Q4 with offload is the only way it
+runs on 12 GB.

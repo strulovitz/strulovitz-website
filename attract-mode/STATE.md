@@ -9,6 +9,10 @@ WHAT EXISTS
   (no published book required); and every correction by Nir is a clearly marked
   block immediately BEFORE the corrected place, naming the model and the date,
   saying what he means and why. Nothing is deleted.
+- Part 11, 11.13 (addition by DeepSeek V4.1 Flash 1017, with Nir's permission,
+  2026-12-01): the future RAG solution concept search is decided and fully
+  specified (corpus, reader, cutter, models, quantization/offload, evaluation),
+  but NOT built; no GUI; config/rag-models holds the pins.
 - config/pins (per-PC PHP, uv, ffmpeg; Syncthing 2.1.7; Moodle 5.3) and
   config/roles (EXPERT = GPT 6.2 Sol, WORKHORSE = DeepSeek V4.1 Flash).
 - line/ -- the uv project. "uv run am doctor" passes; 39 self-checks pass.
