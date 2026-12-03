@@ -21,6 +21,22 @@ This file is saved VERBATIM at: attract-mode/bible/part-04.md
 4.1 WHAT A LEVEL IS MADE OF
 --------------------------------------------------------------------------------
 
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: the free course is "Free Play", ONE course for all STEM topics,
+and the paid course is "Insert Coin", ONE course for all STEM topics. The toy and
+the Challenge (the quiz) are separate SCORM packages, both in Insert Coin. The
+Guide is free in Free Play.
+Why: the old wording put each Level in its department's free course and put "the
+Challenge, with the toy" in Insert Coin; that was the old combined design.
+How it now stands: 4.1 is read with this correction and with D103. Wrong wording:
+"A Level is five pieces. The Attract, the Guide and the Walkthrough sit in the
+Level's section of its department's Moodle course. The Challenge, with the toy,
+sits in Insert Coin (Part 08)."
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 A Level is five pieces. The Attract, the Guide and the Walkthrough sit in
 the Level's section of its department's Moodle course. The Challenge,
 with the toy, sits in Insert Coin (Part 08). EVERY

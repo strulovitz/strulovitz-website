@@ -56,6 +56,20 @@ D51. A Challenge may be tried any number of times. The highest
 D52. Badges wait.
 D53. Nobody who bought can see who else bought.
 
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: the toy and the Challenge (the quiz) are separate SCORM packages,
+both in Insert Coin. The free course is Free Play. The category lists Free Play
+first, Insert Coin second.
+Why: the old change item still said "The Challenge, with the toy"; that was the
+old combined design.
+How it now stands: the CHANGES list below is read with this correction. Wrong
+wording: "1. Part 04, section 4.1: ... The Challenge, with the toy, sits in Insert
+Coin."
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 CHANGES. Where an earlier Part disagrees, this section wins.
 1. Part 04, section 4.1: the Attract, the Guide and the
    Walkthrough sit in the Level's section of its department.
