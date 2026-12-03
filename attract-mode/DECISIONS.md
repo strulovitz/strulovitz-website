@@ -856,3 +856,14 @@ another.
 Why: he could not see the button and asked how to let the machine do it.
 This corrects Part 05, 5.12 and 5.13; the marked CORRECTION FROM NIR block stands
 before 5.13. Nothing is deleted. Decided by: Nir, 2026-12-03.
+
+2026-12-03 -- D117 -- A logged-out visitor sees Hebrew by default
+Nir, plainly: the guest account and the site home course are set to Hebrew, so a
+visitor who is not logged in sees Hebrew by default, not English. The guest user's
+language preference must not be English. The language menu stays, but the default
+is Hebrew.
+Why: a logged-out visitor saw English because the guest account had en; the site
+default alone was not enough.
+This corrects Part 08, 8.6; the marked CORRECTION FROM NIR block stands before it.
+Nothing is deleted. The live guest page answers dir="rtl" lang="he", title "ראשי",
+login "התחברות", courses "קורסים". Decided by: Nir, 2026-12-03.

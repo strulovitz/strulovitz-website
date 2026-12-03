@@ -125,8 +125,9 @@ MOODLE LIVE (2026-12-03: FOUR DOORS, ONE KEY)
 - HEBREW: the language pack is INSTALLED; the site default is Hebrew; the admin account and every course page are Hebrew; the live site answers dir="rtl" lang="he"; the UI menus and buttons are Hebrew; no theme change. The content text is still English until we convert it piece by piece, starting with school. D108/D112. English is the source; Hebrew is the local edition for teenagers in
   Israel. The recommended order is in config/hebrew: Claude Fable 5.2 first,
   GPT-6.2 Astra second, Gemini 4 Carbon third; the local Qwen3.8 27B is not a
-  Hebrew specialist. A native reader (Nir or Madie) checks the Hebrew. The Hebrew language pack is INSTALLED; the site default is Hebrew; the admin
-  account and every course page are Hebrew; the live site answers dir="rtl"
+  Hebrew specialist. A native reader (Nir or Madie) checks the Hebrew. The Hebrew language pack is INSTALLED; the site default is Hebrew; the guest
+  account and the site home course are Hebrew; a logged-out visitor sees Hebrew
+  by default; the admin account and every course page are Hebrew; the live site answers dir="rtl"
   lang="he"; the UI menus and buttons are Hebrew; no theme change. The course
   text, category names and course names are still English until we convert them
   piece by piece, starting with the school category. D108/D112. Research done: the way is Site administration > Language >

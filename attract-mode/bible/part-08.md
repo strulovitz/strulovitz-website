@@ -348,6 +348,20 @@ places where an installation behind a tunnel fails.
 ===============================================================================
 CORRECTION FROM NIR -- BEGIN
 written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: the guest account and the site home course are set to Hebrew, so a
+visitor who is not logged in sees Hebrew by default, not English. The guest user's
+language preference must not be English. The language menu stays, but the default
+is Hebrew.
+Why: a logged-out visitor saw English because the guest account had en; the site
+default alone was not enough.
+How it now stands: 8.6 is read with this correction. D117. Wrong wording: the site
+default alone makes every guest see Hebrew.
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
 What Nir means: the Hebrew language pack is INSTALLED. The site default is Hebrew;
 the admin account and every course page are Hebrew; the live site answers
 dir="rtl" lang="he"; the UI menus and buttons are Hebrew; no theme change. The
