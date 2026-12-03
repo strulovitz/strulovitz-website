@@ -13,6 +13,7 @@ import pathlib
 import re
 import shutil
 import socket
+import shutil as _shutil
 import subprocess
 import sys
 import time
@@ -264,6 +265,11 @@ def build_guide(name: str) -> pathlib.Path:
     if upload.exists():
         shutil.rmtree(upload)
     shutil.copytree(out, upload)
+    zip_base = out.parent / "guide"
+    if zip_base.with_suffix(".zip").exists():
+        zip_base.with_suffix(".zip").unlink()
+    shutil.make_archive(str(zip_base), "zip", root_dir=str(out))
+    shutil.copy2(zip_base.with_suffix(".zip"), upload.parent / "guide.zip")
     return out
 
 
@@ -399,7 +405,7 @@ def challenge_html(name: str, questions: list[dict]) -> str:
 <span class="tag">Challenge 🎯</span></header>
 <main>
 <section id="toy" class="page on">
-<p class="words">Play with the lamp and the puddle first. 🪞✨ Slide the spot, then let the machine do it. 🤖 Then start the questions. You can go back and try again as many times as you want. 🙂💪</p>
+<p class="words">Play with the lamp and the puddle first. 🪞✨ Slide the spot, then press Next task ▶️. On Task 3, press Run the machine ▶️. 🤖 Then start the questions. You can go back and try again as many times as you want. 🙂💪</p>
 <div id="toybox"><iframe id="toyframe" title="The mirror-bounce toy"></iframe></div>
 <button id="start">Start the questions ▶️</button>
 </section>
@@ -441,7 +447,7 @@ header { display: flex; gap: 8px; align-items: baseline; border-bottom: 2px soli
 .page { display: none; }
 .page.on { display: block; }
 h2 { font-size: 20px; line-height: 1.25; margin: 8px 0; }
-#toyframe { width: 100%; aspect-ratio: 4 / 3; border: 1px solid #c9d1d9; border-radius: 8px; }
+#toyframe { width: 100%; height: 620px; border: 1px solid #c9d1d9; border-radius: 8px; }
 #qpic img { width: 100%; border: 1px solid #c9d1d9; border-radius: 8px; margin: 6px 0; }
 .words { font-size: 18px; line-height: 1.45; }
 #answers button { display: block; width: 100%; font-size: 18px; min-height: 52px;
@@ -558,6 +564,11 @@ def build_challenge(name: str) -> pathlib.Path:
     if upload.exists():
         shutil.rmtree(upload)
     shutil.copytree(out, upload)
+    zip_base = out.parent / "challenge"
+    if zip_base.with_suffix(".zip").exists():
+        zip_base.with_suffix(".zip").unlink()
+    shutil.make_archive(str(zip_base), "zip", root_dir=str(out))
+    shutil.copy2(zip_base.with_suffix(".zip"), upload.parent / "challenge.zip")
     return out
 
 

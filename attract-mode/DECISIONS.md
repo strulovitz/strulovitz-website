@@ -642,3 +642,27 @@ This adds AM-LAW 20 to Part 00, the one-page laws, and Part 11, 11.8; the marked
 CORRECTION FROM NIR blocks stand before those places. It also corrects Part 04,
 section 4.7. Nothing is deleted.
 Decided by: Nir, 2026-12-03.
+
+2026-12-03 -- D102 -- The first Level is live in Moodle: the free Guide and the paid twin
+Nir, plainly: the first Level is live in Moodle. The category is Attract Mode. The
+free course is Mathematics. The paid course is Insert Coin. The Level section is
+"IMO 1973, Problem 4 — The Soldier and the Detector — Silent Hill 2 (2024) 🎮🪞".
+Mathematics holds the full beginning broadcast (a URL activity, embedded) and the
+Guide (a SCORM package), plus the open no-login Guide at
+https://www.strulovitz.org/am/guide/silent-hill-2/index.html. Insert Coin holds the
+Challenge SCORM package (the toy first, then the ten questions) and is closed to
+guests. This is the Bible's split: Attract, Guide and Walkthrough free; the toy and
+the Challenge paid in Insert Coin (D22, D48, D54). The first Level's Guide is free;
+the toy and the Challenge are paid.
+The default Boost theme is used; no new theme. The category page shows the two
+course images; the category banner is in the category description; the front page
+summary carries the tagline and the links. The official Moodle docs returned 403 to
+our tool, so the exact clicks and settings were tested on the live site, not copied
+from a page.
+Live addresses:
+  https://www.strulovitz.org/course/index.php?categoryid=2
+  https://www.strulovitz.org/course/view.php?id=2
+  https://www.strulovitz.org/course/view.php?id=3
+  https://www.strulovitz.org/am/guide/silent-hill-2/index.html
+The builder is attract-mode/line/moodle/build-first-level.php; it is idempotent and
+never prints or writes a password. Decided by: Nir, 2026-12-03.

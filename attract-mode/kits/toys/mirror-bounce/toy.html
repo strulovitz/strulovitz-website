@@ -30,7 +30,7 @@
   <svg id="stage" viewBox="0 0 400 300" tabindex="0" role="img"></svg>
   <p id="readout"></p>
   <div id="buttons">
-    <button id="machine" type="button" hidden>Run the machine</button>
+    <button id="machine" type="button" disabled>Run the machine (Task 3) ▶</button>
     <button id="reset" type="button">Start again</button>
     <button id="next" type="button">Next task</button>
   </div>
@@ -65,9 +65,9 @@ var LEVEL = {
   labels: { light: "lamp", eye: "eye", twin: "twin lamp" },
   unit: "m",
   tasks: [
-    "Slide the spot until the light from the lamp reaches the eye.",
-    "Now the twin lamp is shown. Find the spot in one move.",
-    "Press the button. The machine does it for the whole sign."
+    "Slide the spot until the light from the lamp reaches the eye. Then press Next task.",
+    "Now the twin lamp is shown. Find the spot in one move. Then press Next task.",
+    "Press Run the machine. The machine does it for the whole sign."
   ]
 };
 /*LEVEL-END*/
@@ -308,7 +308,10 @@ function draw() {
 
   showTask(state.task + 1, LEVEL.tasks.length, LEVEL.tasks[state.task],
            done);
-  machineButton.hidden = (state.task !== 2);
+  machineButton.hidden = false;
+  machineButton.disabled = (state.task !== 2);
+  machineButton.textContent = (state.task === 2) ? "Run the machine ▶" : "Run the machine (Task 3) ▶";
+  nextButton.textContent = (state.task === LEVEL.tasks.length - 1) ? "Last task" : "Next task ▶";
   nextButton.disabled = (state.task === LEVEL.tasks.length - 1);
   stage.setAttribute("aria-label", readout.textContent);
 }

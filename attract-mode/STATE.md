@@ -68,6 +68,21 @@ FACTS THAT COST TIME -- DO NOT REDISCOVER
 - A loopback request to 8084 must send "Host: www.strulovitz.org".
 - Never use pkill -f with a pattern that appears in the command line.
 
+MOODLE LIVE (2026-12-03)
+- Category Attract Mode: https://www.strulovitz.org/course/index.php?categoryid=2
+- Free course Mathematics: https://www.strulovitz.org/course/view.php?id=2
+- Paid course Insert Coin: https://www.strulovitz.org/course/view.php?id=3
+- The Level section: "IMO 1973, Problem 4 — The Soldier and the Detector — Silent
+  Hill 2 (2024) 🎮🪞". Mathematics has the full beginning broadcast (URL activity,
+  embedded) and the Guide (SCORM), plus the open no-login Guide:
+  https://www.strulovitz.org/am/guide/silent-hill-2/index.html . Insert Coin has
+  the Challenge SCORM (toy first, then the ten questions) and is closed to guests.
+- Course images and the category banner are uploaded and show on the category
+  page. The default Boost theme is used; no new theme. The builder is
+  attract-mode/line/moodle/build-first-level.php.
+- The free course has guest access on; Insert Coin does not. The Bible's split
+  stands: Attract/Guide/Walkthrough free; toy/Challenge paid in Insert Coin.
+
 WHAT COMES NEXT
 1. Nir records the one-minute voice sample: "am voice sample" prints the text;
    the recording is private, in attract-mode-files/voice/sample.wav.
