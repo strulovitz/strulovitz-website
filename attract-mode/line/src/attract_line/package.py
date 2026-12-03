@@ -12,6 +12,11 @@ import html
 import pathlib
 import re
 import shutil
+import socket
+import subprocess
+import sys
+import time
+import urllib.request
 
 from . import level
 
@@ -555,11 +560,37 @@ def build_preview(name: str) -> pathlib.Path:
 
 
 def open_preview(name: str) -> int:
+    """Open the Level page over local http, not file://, so the YouTube player
+    is allowed to answer (the file:// origin gives error 153)."""
     import webbrowser
 
     path = build_preview(name)
-    webbrowser.open(path.as_uri())
-    print(f"level-{name}: opened {path}")
+    port_file = pathlib.Path("/tmp/opencode/am-level-port")
+    port = None
+    if port_file.is_file():
+        try:
+            port = int(port_file.read_text().strip())
+            urllib.request.urlopen(f"http://127.0.0.1:{port}/", timeout=1)
+        except Exception:
+            port = None
+    if port is None:
+        s = socket.socket()
+        s.bind(("127.0.0.1", 0))
+        port = s.getsockname()[1]
+        s.close()
+        log = pathlib.Path("/tmp/opencode/am-level-http.log").open("a", encoding="utf-8")
+        subprocess.Popen(
+            [sys.executable, "-m", "http.server", str(port), "--bind", "127.0.0.1",
+             "--directory", str(PACKAGES)],
+            stdout=log, stderr=log, start_new_session=True,
+        )
+        port_file.parent.mkdir(parents=True, exist_ok=True)
+        port_file.write_text(str(port))
+        time.sleep(0.5)
+    url = f"http://127.0.0.1:{port}/level-{name}/preview.html"
+    webbrowser.open(url)
+    print(f"level-{name}: opened {url}")
+    print("The page is served from this PC only; the game video is the full broadcast.")
     return 0
 
 
