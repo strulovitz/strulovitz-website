@@ -2,7 +2,7 @@ ATTRACT MODE -- STATE
 2026-12-03 (golden Level A started), desktop-linux
 
 WHAT EXISTS
-- bible/ (12 files, read in full), DECISIONS.md to D96, tasks/, costs.md,
+- bible/ (12 files, read in full), DECISIONS.md to D101, tasks/, costs.md,
   WORKFLOW-2026-11-28.md, handoffs/.
 - D90: the game video is the full beginning broadcast, embedded whole; no
   exact scene is reached or shown. D91: the golden Level's game is Silent
@@ -10,7 +10,10 @@ WHAT EXISTS
   everything we make goes to Git and is pushed. D93: the video is embedded
   and clickable, never a screenshot. D94: the toy loads live and works. D95:
   every question has a picture, a clear ask and explanations. D96: a stupid
-  rule or model answer is reported, not followed.
+  rule or model answer is reported, not followed. D97: the base-camp vision.
+  D98: the quiz goes back, retries, submits and resets. D99: a like: picture
+  carries the whole scene. D100: the Guide and Challenge links are big buttons.
+  D101: the friendly voice -- emojis and encouragement everywhere.
 - THE GOLDEN LEVEL A: IMO 1973, Problem 4 (the soldier and the detector).
   Game: Silent Hill 2 (2024), Bloober Team, Konami. Video:
   https://www.youtube.com/watch?v=aW7qt7-wqG8
@@ -44,6 +47,11 @@ WHAT WORKS TODAY
 - The game video is the full beginning broadcast, embedded and clickable; the
   Level page opens with the video, never with a still. The toy loads at once
   and draws in a real browser; the first touch moves the spot.
+- The friendly voice: the Level page, the Guide, every question and every
+  explanation use emojis in context and cheer the teenager on. The quiz goes
+  back and forward, lets him try all four answers until the right one, then
+  Submit saves the score; Take it again and Reset start over. The end names the
+  base camp and the mountain.
 - The website half is still live: the desktop serves www in Moodle 5.3.1,
   the laptop is a proven twin, and the two-way drill passed. Do not touch the
   live site or Caddy unless Nir says.

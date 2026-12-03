@@ -367,6 +367,22 @@ one card; read what it names.
 End: commit; push; rewrite STATE.md ; add the line to the bill;
 run "am today" and tell Nir what waits for him.
 
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: the public voice is a friendly person beside the teenager, warm and
+encouraging, with emojis in context everywhere the website speaks: the Level page,
+the Guide, every question, every explanation, every wrong answer, every end, the
+Credits, the buttons. Emojis never enter a formula, a program, a file name, an id,
+a password or a spoken line. Praise is honest; a wrong answer is a step, never a
+failure. The website says "you".
+Why: the teenagers are used to emojis and friendliness; school is dry and lifeless,
+and this website comes to life for them.
+How it now stands: AM-LAW 20 is added, and the one-page laws list below carries it
+as law 20.
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 THE LAWS ON ONE PAGE. The first agent saves the block below as
 attract-mode/bible/laws.md . It reminds. The full text in Part
 00 rules.
@@ -420,6 +436,13 @@ CORRECTION FROM NIR -- END
     19. The Bible wins. A conflict goes to Nir. A correction by Nir
         is a marked block BEFORE the corrected place, naming the model
         and the date, saying what he means and why; nothing is deleted.
+    20. The friendly voice. The website speaks to the teenager as a warm,
+        patient person beside them, with emojis in context everywhere:
+        the Level page, the Guide, every question, every explanation,
+        every wrong answer, every end, the Credits, the buttons. Emojis
+        never enter a formula, a program, a file name, an id, a password
+        or a spoken line. Praise is honest; a wrong answer is a step,
+        never a failure. The website says "you".
 
 --------------------------------------------------------------------------------
 11.9 NIR'S WEEK

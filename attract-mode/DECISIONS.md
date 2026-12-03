@@ -624,3 +624,21 @@ This corrects Part 08, section 8.4; the marked CORRECTION FROM NIR block stands
 before it. The button's look is look.css, chosen by the EXPERT; it is never
 black-on-black. Nothing is deleted.
 Decided by: Nir, 2026-12-03.
+
+2026-12-03 -- D101 -- The friendly voice: emojis and encouragement everywhere
+Nir, plainly: the public voice is a friendly person beside the teenager: warm,
+patient, encouraging, never shaming. Emojis are used in context everywhere the
+website speaks to the teenager -- the Level page, the Guide, every question, every
+explanation, every wrong answer, every end, the Credits, the buttons. Not random
+decoration: each emoji fits the sentence. This gives the website an advantage over
+school, which is dry and lifeless; here the subject comes to life and becomes
+friendly and welcoming. These are teenagers who have difficulty in STEM, not the
+genius kids; the voice must teach and cheer them on. The website says "you", never
+"he" or "she", so girls are not excluded. Emojis never enter a formula, a program,
+a file name, an id, a password or a spoken line for the voice. Praise is honest; a
+wrong answer is a step, never a failure.
+Why: he wants the teenager to feel welcomed and encouraged, not tested and judged.
+This adds AM-LAW 20 to Part 00, the one-page laws, and Part 11, 11.8; the marked
+CORRECTION FROM NIR blocks stand before those places. It also corrects Part 04,
+section 4.7. Nothing is deleted.
+Decided by: Nir, 2026-12-03.

@@ -29,16 +29,16 @@ KITS = AM / "kits"
 
 KIND_TAG = re.compile(r"\((.+)\)")
 TITLES = {
-    1: "The mirror twin: find the distance from the lamp to the spot.",
-    2: "The same distance, seen from the twin.",
-    3: "Unfold the bounce: the shortest path that touches the wall.",
-    4: "Where the bounce lands: the twin line decides the spot.",
-    5: "The reach circle: stop one reach short of the coin.",
-    6: "The touch point: one spot on the line sees the coin.",
-    7: "The stamp: the square of the radius.",
-    8: "The corner: inside the stamp or outside?",
-    9: "The Boss: the shortest sweep of the soldier.",
-    10: "The reach: the square the Boss uses.",
+    1: "The mirror twin 🪞: find the distance from the lamp to the spot. 📏",
+    2: "The same distance, seen from the twin. 🪞🔁",
+    3: "Unfold the bounce 🔁: the shortest path that touches the wall. 📐",
+    4: "Where the bounce lands 🎯: the twin line decides the spot. 🪞",
+    5: "The reach circle ⭕: stop one reach short of the coin. 🪙",
+    6: "The touch point 🎯: one spot on the line sees the coin. ⭕",
+    7: "The stamp 🔵: the square of the radius. 📐",
+    8: "The corner 🔵: inside the stamp or outside? 😮",
+    9: "The Boss 🏆: the shortest sweep of the soldier. 🧭",
+    10: "The reach ⭕: the square the Boss uses. 🧮",
 }
 BRA = re.compile(r"\{([a-z0-9-]+)\}")
 
@@ -68,18 +68,18 @@ def page_tag(kind: str) -> str:
     if match:
         inner = match.group(1).strip()
         if inner.startswith("checkpoint"):
-            return "Checkpoint " + inner.split()[-1] + " of 4"
+            return "Checkpoint " + inner.split()[-1] + " of 4 🎯"
     upper = kind.upper()
     if upper.startswith("QUESTION"):
-        return "The question"
+        return "The question ❓"
     if upper.startswith("JOB"):
-        return "The job"
+        return "The job 🛠️"
     if upper.startswith("MACHINE"):
-        return "The machine"
+        return "The machine ⚙️"
     if upper.startswith("BOSS: PROBLEM") or upper.startswith("BOSS: STEP"):
-        return "The Boss"
+        return "The Boss 🏆"
     if upper.startswith("CREDITS"):
-        return "Credits"
+        return "Credits 📚"
     return kind.title()
 
 
@@ -123,8 +123,8 @@ def guide_html(name: str, pages: list[dict], numbers) -> str:
 <link rel="stylesheet" href="look.css">
 </head>
 <body>
-<header><span class="name">{html.escape(title)}</span>
-<span id="where"></span></header>
+<header><span class="name">📖 {html.escape(title)}</span>
+<span class="tag">Guide 🎯</span><span id="where"></span></header>
 <main id="pages">
 {''.join(blocks)}
 </main>
@@ -331,7 +331,7 @@ function render() {
   else fb.textContent = '';
   document.getElementById('progress').textContent = solved() + ' of ' + QUESTIONS.length + ' solved';
   document.getElementById('back').disabled = i === 0;
-  document.getElementById('next').textContent = i === QUESTIONS.length - 1 ? 'Go to the result' : 'Next';
+  document.getElementById('next').textContent = i === QUESTIONS.length - 1 ? 'Go to the result 🎯' : 'Next ➡️';
 }
 function choose(k) {
   var q = QUESTIONS[i], st = state[i];
@@ -396,12 +396,12 @@ def challenge_html(name: str, questions: list[dict]) -> str:
 </head>
 <body>
 <header><span class="name">{html.escape(title)}</span>
-<span class="tag">Challenge</span></header>
+<span class="tag">Challenge 🎯</span></header>
 <main>
 <section id="toy" class="page on">
-<p class="words">Play with the lamp and the puddle first. Slide the spot, then let the machine do it. Then start the questions. You can go back and try again as many times as you want.</p>
+<p class="words">Play with the lamp and the puddle first. 🪞✨ Slide the spot, then let the machine do it. 🤖 Then start the questions. You can go back and try again as many times as you want. 🙂💪</p>
 <div id="toybox"><iframe id="toyframe" title="The mirror-bounce toy"></iframe></div>
-<button id="start">Start the questions</button>
+<button id="start">Start the questions ▶️</button>
 </section>
 <section id="question" class="page">
 <div class="tag" id="where"></div>
@@ -411,16 +411,16 @@ def challenge_html(name: str, questions: list[dict]) -> str:
 <div id="answers"></div>
 <p id="feedback" class="feedback"></p>
 <p id="progress" class="tag"></p>
-<div class="nav"><button id="back">Back</button><button id="next">Next</button></div>
+<div class="nav"><button id="back">Back ⬅️</button><button id="next">Next ➡️</button></div>
 </section>
 <section id="end" class="page">
-<h2>What you just walked</h2>
-<p class="words">You have walked the base camp of a real IMO problem. The full climb is longer: the real problem asks for the least path for every triangle, not just the numbers we tried. One day, after more training, you may choose to climb the whole mountain. For now you have seen the footsteps, and that is real.</p>
+<h2>What you just walked 🏕️</h2>
+<p class="words">You have walked the base camp of a real IMO problem. 🏕️ The full climb is longer: the real problem asks for the least path for every triangle, not just the numbers we tried. 🏔️ One day, after more training, you may choose to climb the whole mountain. 💪 For now you have seen the footsteps, and that is real. 👣🌟 You got out of your comfort zone, and that is worth something. 😊</p>
 <p id="result" class="result"></p>
 <div id="missed"></div>
 <p id="submitted" class="feedback"></p>
-<button id="submit">Submit and save my score</button>
-<div class="nav"><button id="again" hidden>Take the quiz again</button><button id="reset" hidden>Reset the score and start over</button></div>
+<button id="submit">Submit and save my score ✅</button>
+<div class="nav"><button id="again" hidden>Take the quiz again 🔁</button><button id="reset" hidden>Reset the score and start over 🔄</button></div>
 </section>
 </main>
 <script>window.QUESTIONS = {json.dumps(questions)};</script>
@@ -586,19 +586,19 @@ a.button:active {{ transform: translateY(3px); box-shadow: 0 2px 0 #1b1f24; }}
 </style>
 </head>
 <body>
-<div class="tag">Attract Mode -- a Level</div>
+<div class="tag">Attract Mode -- a Level 🎮✨</div>
 <h1>{html.escape(title)}</h1>
 <iframe class="video" src="https://www.youtube.com/embed/aW7qt7-wqG8" title="Nir's full beginning broadcast of Silent Hill 2" allowfullscreen></iframe>
-<p>Silent Hill 2 (2024), Bloober Team, Konami. Nir's full beginning broadcast is the door. No exact scene is reached or shown.</p>
-<h2>The Guide</h2>
-<p>Pages of text with pictures. The idea, the plain numbers, the four checkpoints, and the Boss: a real problem from IMO 1973.</p>
-<a class="button main" href="guide/index.html">&#9654; Open the Guide</a>
-<h2>The toy and the Challenge</h2>
-<p>The toy is the job of the moment, first by hand, then done by the machine. The Challenge is the scored questions. In Moodle both sit in Insert Coin.</p>
-<a class="button" href="challenge/index.html">&#9654; Open the toy and the Challenge</a>
-<h2>Where this path goes</h2>
-<p>You have walked the base camp of a real IMO problem. The full climb is longer: the real problem asks for the least path for every triangle, not just the numbers we tried. One day, after more training, you may choose to climb the whole mountain. For now you have seen the footsteps, and that is real.</p>
-<p class="tag">Narration: Nir Strulovitz's own voice, made with a voice model. The three Stage 2 plans are credited in the design note; the Level is Nir's.</p>
+<p>Silent Hill 2 (2024), Bloober Team, Konami. 🎮 Nir's full beginning broadcast is the door. 🚪 No exact scene is reached or shown. 🙂</p>
+<h2>The Guide 📖</h2>
+<p>Pages of text with pictures. 📖 The idea, the plain numbers, the four checkpoints, and the Boss: a real problem from IMO 1973. 🧮✨</p>
+<a class="button main" href="guide/index.html">&#9654; Open the Guide 📖</a>
+<h2>The toy and the Challenge 🎮🧩</h2>
+<p>The toy is the job of the moment, first by hand, then done by the machine. 🎮 The Challenge is the scored questions. 📝 In Moodle both sit in Insert Coin. 🪙</p>
+<a class="button" href="challenge/index.html">&#9654; Open the toy and the Challenge 🎮</a>
+<h2>Where this path goes 🏕️🏔️</h2>
+<p>You have walked the base camp of a real IMO problem. 🏕️ The full climb is longer: the real problem asks for the least path for every triangle, not just the numbers we tried. 🏔️ One day, after more training, you may choose to climb the whole mountain. 💪 For now you have seen the footsteps, and that is real. 👣🌟</p>
+<p class="tag">Narration: Nir Strulovitz's own voice, made with a voice model. 🎙️ The three Stage 2 plans are credited in the design note; the Level is Nir's. 📚</p>
 </body>
 </html>
 """

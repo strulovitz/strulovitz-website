@@ -61,7 +61,7 @@ function render() {
   else fb.textContent = '';
   document.getElementById('progress').textContent = solved() + ' of ' + QUESTIONS.length + ' solved';
   document.getElementById('back').disabled = i === 0;
-  document.getElementById('next').textContent = i === QUESTIONS.length - 1 ? 'Go to the result' : 'Next';
+  document.getElementById('next').textContent = i === QUESTIONS.length - 1 ? 'Go to the result 🎯' : 'Next ➡️';
 }
 function choose(k) {
   var q = QUESTIONS[i], st = state[i];

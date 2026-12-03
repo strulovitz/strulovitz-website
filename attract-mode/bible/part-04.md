@@ -602,6 +602,21 @@ T3. The text never points at the picture. It never says: as shown,
 T4. A page has at most 80 words and one thought.
 T5. A sentence has at most 20 words.
 
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: every page of the Guide and every question speaks like a friendly
+person beside the teenager, with emojis in context and encouragement. The voice
+rules below still hold; the friendly voice is added to them. Praise is honest; a
+wrong answer is a step, never a failure. The website says "you", never "he" or
+"she", so girls are not excluded.
+Why: the teenagers are used to emojis and friendliness; school is dry and lifeless,
+and this website comes to life for them.
+How it now stands: 4.7 is read with AM-LAW 20. Every human sentence may carry
+emojis in context; never a formula, a program, a file name, an id or a password.
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 THE VOICE.
 V1. Nir's voice says "I" and "you": one curious person talking to
     another.

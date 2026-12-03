@@ -619,6 +619,46 @@ and never silently:
 Nothing is deleted. The block stays forever, so the next agent sees the
 correction before the words it replaces.
 
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: the public voice is a friendly person beside the teenager: warm,
+patient, encouraging, never shaming. Emojis are used in context everywhere the
+website speaks to the teenager -- the Level page, the Guide, every question, every
+explanation, every wrong answer, every end, the Credits, the buttons. This is not
+random decoration: each emoji fits the sentence. It gives the website an advantage
+over school, which is dry and lifeless; here the subject comes to life and becomes
+friendly and welcoming. These are teenagers who have difficulty in STEM, not the
+genius kids; the voice must teach and cheer them on. He/She is always "you" on the
+website, so girls are not excluded.
+Why: he wants the teenager to feel welcomed and encouraged, not tested and judged.
+How it now stands: AM-LAW 20 is added. The one-page laws list and Part 11, 11.8
+carry it as law 20. The voice rules of Part 04, 4.7 still hold; the friendly voice
+is added to them.
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
+AM-LAW 20 -- THE FRIENDLY VOICE.
+1. The public voice is a friendly person beside the teenager:
+   warm, patient, encouraging, never shaming.
+2. Emojis are used in context everywhere the website speaks to
+   the teenager: the Level page, the Guide, every question,
+   every explanation, every wrong answer, every end, the Credits,
+   the buttons. Not random decoration: each emoji fits the
+   sentence.
+3. Emojis never enter a formula, a program, a file name, an id,
+   a password, or a spoken line for the voice.
+4. Praise is honest. We never say "you solved it" to somebody
+   who read. We cheer the effort, the step, the courage to try.
+5. A wrong answer is a step, not a failure: "Not this one yet
+   🌱" and a hint. The word "wrong" is not used.
+6. The end says the base camp is real and the mountain is there
+   if he chooses it.
+7. The rule applies to every page and every question, from the
+   first Level on.
+8. The website says "you", never "he" or "she", so girls are not
+   excluded.
+
 --------------------------------------------------------------------------------
 0.10 WHAT ATTRACT MODE IS NOT
 --------------------------------------------------------------------------------
