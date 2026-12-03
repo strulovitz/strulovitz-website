@@ -109,7 +109,7 @@ MOODLE LIVE (2026-12-03: FOUR DOORS, ONE KEY)
   course-*.png in packages/images/ and public/images/) and a general 2-3 sentence
   marketing description with emojis. The category page lists the free course above
   the paid course. The default Boost theme is used; no new theme. D106/D107.
-- THE SITE NAME: the Moodle site full name and short name are סטרולוביץ; the browser title and navbar show it. The project heading Attract Mode stays as the studio name. D121. ✅
+- THE SITE NAME: the short name is סטרולוביץ; the long name is סטרולוביץ - קסם ה AI. The long name is the site full name (home H1); the short name is Moodle's short name (browser title and navbar). D122. The project heading Attract Mode stays as the studio name. D121. ✅
 - THE FRONT PAGE: the site home's "Include a topic section" is on (numsections=1),
   and one Text and media area (label) shows the Attract Mode banner, the tagline,
   the four doors and the one payment above the course list. Builder:

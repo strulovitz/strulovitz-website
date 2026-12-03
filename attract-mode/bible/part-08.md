@@ -374,6 +374,21 @@ places where an installation behind a tunnel fails.
 ===============================================================================
 CORRECTION FROM NIR -- BEGIN
 written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: the SHORT website name is סטרולוביץ and stays. The LONG website
+name is סטרולוביץ - קסם ה AI. The long name is the site full name, shown in the
+home page H1; the short name is Moodle's short name, shown in the browser title
+and the navbar. The project and studio heading Attract Mode stays as the project
+name.
+Why: the website is his family name; the long name says what it is.
+How it now stands: Part 01, 1.1 D7 and Part 08, 8.3/8.4 are read with this
+correction. D122. Wrong wording: the site full name and short name are both
+סטרולוביץ.
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
 What Nir means: language autodetection is OFF and the language menu is OFF. A
 private window whose browser speaks English still sees Hebrew, because the site
 default, the guest account and the site home course are Hebrew; the browser's

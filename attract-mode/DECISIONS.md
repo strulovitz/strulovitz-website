@@ -912,3 +912,14 @@ Why: the website is his family name, and the family name is סטרולוביץ.
 This corrects Part 01, 1.1 D7 and Part 08, 8.3/8.4; the marked CORRECTION FROM NIR
 block stands before D7. Nothing is deleted. The live site title is now
 "ראשי | סטרולוביץ" and the navbar shows סטרולוביץ. Decided by: Nir, 2026-12-03.
+
+2026-12-03 -- D122 -- The short website name is סטרולוביץ; the long is סטרולוביץ - קסם ה AI
+Nir, plainly: the SHORT website name is סטרולוביץ and stays. The LONG website name
+is סטרולוביץ - קסם ה AI. The long name is the site full name, shown in the home
+page H1; the short name is Moodle's short name, shown in the browser title and the
+navbar. The project and studio heading Attract Mode stays as the project name.
+Why: the website is his family name; the long name says what it is.
+This corrects Part 01, 1.1 D7 and Part 08, 8.3/8.4; the marked CORRECTION FROM NIR
+blocks stand before those places. Nothing is deleted. The live site has core
+fullname "סטרולוביץ - קסם ה AI" and shortname "סטרולוביץ"; the home H1 shows the
+long name and the browser title/navbar show the short. Decided by: Nir, 2026-12-03.
