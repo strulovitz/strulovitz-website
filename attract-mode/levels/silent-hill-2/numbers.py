@@ -1,0 +1,208 @@
+"""The numbers and points of level-silent-hill-2.
+
+Part 04, section 4.11. Every number a visitor sees is worked out here, and
+every place in a picture is a named POINT. The Guide and the Challenge type
+names in curly brackets, never digits.
+
+The Level is the mirror Level: IMO 1973, Problem 4, with a = 8 so that the
+squares are whole numbers. The toy reuses the lamp and the puddle.
+"""
+
+from __future__ import annotations
+
+from math import sqrt
+
+NUMBERS: dict[str, float] = {
+    # Checkpoint 1: the lamp and its puddle twin.
+    "lamp-up": 3,
+    "twin-down": 3,
+    "spot-along": 4,
+    "lamp-to-spot": sqrt(3**2 + 4**2),
+    "twin-to-spot": sqrt(3**2 + 4**2),
+    "lamp-try-up": 5,
+    "spot-try-along": 12,
+    "lamp-try-distance": sqrt(5**2 + 12**2),
+    "twin-try-distance": sqrt(5**2 + 12**2),
+    # Checkpoint 2: the wall and the two runners.
+    "wall-a-up": 3,
+    "wall-b-up": 3,
+    "wall-apart": 8,
+    "wall-bounce": 4,
+    "wall-under": 3 + sqrt(8**2 + 3**2),
+    "wall-two": 2,
+    "wall-two-a": sqrt(3**2 + 2**2),
+    "wall-two-b": sqrt(6**2 + 3**2),
+    "wall-two-total": sqrt(3**2 + 2**2) + sqrt(6**2 + 3**2),
+    "wall-bounce-a": sqrt(3**2 + 4**2),
+    "wall-bounce-b": sqrt(4**2 + 3**2),
+    "wall-length": sqrt(3**2 + 4**2) + sqrt(3**2 + 4**2),
+    "wall-b-try-up": 6,
+    "wall-try-apart": 12,
+    "wall-try-bounce": 4,
+    "wall-try-a": sqrt(3**2 + 4**2),
+    "wall-try-b": sqrt(6**2 + 8**2),
+    "wall-try-length": sqrt(3**2 + 4**2) + sqrt(6**2 + 8**2),
+    "wall-try-other": sqrt(6**2 + 3**2) + sqrt(6**2 + 6**2),
+    "wall-try-other-at": 6,
+    # Checkpoint 3: the coin and its reach circle.
+    "coin-away": 10,
+    "reach": 4,
+    "walk": 6,
+    "coin-height": 10,
+    "lowest-height": 6,
+    "coin-try-height": 8,
+    "coin-try-lowest": 4,
+    "coin-try-spots": 1,
+    # Checkpoint 4: one stamp over three corners.
+    "stamp-radius": 5,
+    "stamp-square": 25,
+    "corner-a-x": 4,
+    "corner-a-y": 0,
+    "corner-b-x": 0,
+    "corner-b-y": 3,
+    "corner-c-x": -3,
+    "corner-c-y": -4,
+    "corner-a-square": 16,
+    "corner-b-square": 9,
+    "corner-c-square": 25,
+    "poke-x": 4,
+    "poke-y": 4,
+    "poke-square": 32,
+    "try-a-x": 3,
+    "try-a-y": 4,
+    "try-b-x": -4,
+    "try-b-y": 3,
+    "try-c-x": 0,
+    "try-c-y": -5,
+    "try-a-square": 25,
+    "try-b-square": 25,
+    "try-c-square": 25,
+    # The Boss, with a = 8.
+    "boss-a": 8,
+    "boss-b-twin-up": sqrt(48),
+    "boss-h-square": 48,
+    "boss-h": sqrt(48),
+    "boss-r-square": 12,
+    "boss-r": sqrt(12),
+    "boss-line-square": 112,
+    "boss-line": sqrt(112),
+    "boss-min": sqrt(112) - sqrt(12),
+    "boss-min-over-a": (sqrt(112) - sqrt(12)) / 8,
+    "cover-ka-square": 7,
+    "cover-ke-square": 3,
+    "cover-me-square": 4,
+    "cover-mc-square": 12,
+    "cover-lb-square": 7,
+    "cover-ld-square": 3,
+    "cover-nl": sqrt(12) - sqrt(7),
+    "cover-nf": 3.46,
+    "cover-nd": 2.55,
+}
+
+POINTS: dict[str, dict[str, tuple[float, float]]] = {
+    "street": {
+        "street-left": (-1, 0),
+        "street-right": (9, 0),
+        "lamp": (0, 3),
+        "eye": (8, 1),
+        "middle-spot": (4, 0),
+        "spot": (6, 0),
+        "twin": (0, -3),
+    },
+    "wall": {
+        "wall-left": (-1, 0),
+        "wall-right": (13, 0),
+        "a": (0, 3),
+        "b": (8, 3),
+        "a-try": (0, 3),
+        "b-try": (12, 6),
+        "bounce": (4, 0),
+        "bounce-try": (4, 0),
+        "b-twin": (8, -3),
+        "b-try-twin": (12, -6),
+    },
+    "coin": {
+        "coin": (0, 10),
+        "coin-lowest": (0, 6),
+        "coin-try": (0, 8),
+        "coin-try-lowest": (0, 4),
+    },
+    "stamp": {
+        "centre": (0, 0),
+        "corner-a": (4, 0),
+        "corner-b": (0, 3),
+        "corner-c": (-3, -4),
+        "poke": (4, 4),
+        "try-a": (3, 4),
+        "try-b": (-4, 3),
+        "try-c": (0, -5),
+    },
+    "boss": {
+        "a": (0, 0),
+        "b": (8, 0),
+        "c": (4, sqrt(48)),
+        "f": (4, 0),
+        "e": (2, sqrt(48) / 2),
+        "d": (6, sqrt(48) / 2),
+        "m": (4, sqrt(48) / 2),
+        "n": (4 + sqrt(12) * 4 / 8, sqrt(48) / 2 - sqrt(12) * sqrt(48) / 8),
+        "k": (2, sqrt(48) / 4),
+        "l": (6, sqrt(48) / 4),
+        "b-twin": (8, sqrt(48)),
+        "b-reach": (8, sqrt(12)),
+        "c-reach": (4 + sqrt(12), sqrt(48)),
+        "x": (2, sqrt(48) / 2),
+    },
+}
+
+LISTS: dict[str, list[list[float]]] = {
+    "sign": [[2, 2], [2, 3], [2, 4], [3, 4], [4, 4], [4, 3], [4, 2],
+             [3, 2], [5, 2], [6, 3], [5, 4]],
+}
+
+ANSWERS: dict[str, dict[str, float | str]] = {
+    "q1": {"right": 13, "slip": 12, "slip2": 6.5, "near": 12.5},
+    "q2": {"right": 5, "slip": 4, "slip2": 3, "near": 6},
+    "q3": {"right": 15, "slip": 10, "slip2": 12, "near": 14},
+    "q4": {"right": 4, "slip": 6, "slip2": 3, "near": 5},
+    "q5": {"right": 4, "slip": 8, "slip2": 2, "near": 4.5},
+    "q6": {"right": 1, "slip": 2, "slip2": 0, "near": 3},
+    "q7": {"right": 25, "slip": 16, "slip2": 9, "near": 30},
+    "q8": {"right": 32, "slip": 25, "slip2": 16, "near": 36},
+    "q9": {"right": 7.12, "slip": 8, "slip2": 6.93, "near": 7},
+    "q10": {"right": 12, "slip": 7, "slip2": 4, "near": 11},
+}
+
+TOY_TESTS = [
+    {"task": 1, "set": 4, "done": "no", "lightAtEyeHeight": 5.33},
+    {"task": 1, "set": 6, "done": "yes", "lightAtEyeHeight": 8},
+    {"task": 3, "machine": True, "done": "yes", "twins": 11},
+]
+
+
+def main() -> None:
+    print("NUMBERS")
+    for name, value in NUMBERS.items():
+        print(f"{name:24s} {value:g}")
+    print()
+    for scene, points in POINTS.items():
+        print(f"SCENE {scene}")
+        for name, (x, y) in points.items():
+            print(f"{name:16s} {x:g} , {y:g}")
+        print()
+    for name, row in LISTS.items():
+        print(f"LIST {name}")
+        print("  ".join(f"{x:g},{y:g}" for x, y in row))
+        print()
+    for name, row in ANSWERS.items():
+        print(f"ANSWERS {name}")
+        for key, value in row.items():
+            print(f"  {key:8s} {value}")
+        print()
+    print("TOY TESTS")
+    for test in TOY_TESTS:
+        print(" ", test)
+
+
+if __name__ == "__main__":
+    main()

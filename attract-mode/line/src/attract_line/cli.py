@@ -7,7 +7,7 @@ from __future__ import annotations
 
 import sys
 
-from . import doctor, serve
+from . import doctor, level, serve, today, vault
 
 WORDS = {
     "doctor": "checks this PC and prints a plain-language report (Part 01, 1.10)",
@@ -15,9 +15,11 @@ WORDS = {
     "moodle": "update -- the monthly check; a full sync arrives with Part 08",
     "backup": "stick -- the weekly AMBACKUP copy (Part 09, 9.10)",
     "tidy": "lists what could go; deletes nothing without Nir (Part 09, 9.8)",
+    "vault": "check | find WORDS | list -- the cards of Part 02",
+    "level": "check NAME | status NAME -- one Level's workshop (Part 04)",
+    "today": "prints the one list WAITING FOR NIR (Part 11, 11.12)",
     "build": "builds the plain files and course files into work/ (Part 05 -- not built yet)",
     "publish": "builds, tests, then copies into public/ and pushes (Part 05 -- not built yet)",
-    "today": "prints the one list WAITING FOR NIR (Part 11, 11.12 -- not built yet)",
 }
 
 
@@ -48,6 +50,12 @@ def main(argv: list[str] | None = None) -> int:
         return 2
     if word == "tidy":
         return serve.cmd_tidy(rest)
+    if word == "vault":
+        return vault.command(rest)
+    if word == "level":
+        return level.command(rest)
+    if word == "today":
+        return today.main()
     if word in WORDS:
         print(f"am {word}: not built yet. {WORDS[word]}")
         return 3
