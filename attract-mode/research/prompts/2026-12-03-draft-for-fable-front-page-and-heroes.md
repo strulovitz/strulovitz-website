@@ -18,8 +18,10 @@ and private tutoring about how to use AI, for ordinary Israeli teenagers who hav
 difficulty in STEM, for their parents, and for adult hobbyists. Attract Mode is the
 game-studio name and the first part we built, not the whole website. The whole
 website has FOUR categories and EIGHT courses; the common thing is the magic of AI.
-The website speaks Hebrew now. The text-to-image prompts are in English; any text
-inside the images is in Hebrew as much as possible.
+The website speaks Hebrew now in its UI, its categories and its courses. The course
+content text is still English and is being converted piece by piece, starting with
+school; the new front page copy Fable writes is in Hebrew. The text-to-image prompts
+are in English; any text inside the images is in Hebrew as much as possible.
 
 THE BIBLE CONTEXT -- IMPORTANT CORRECTION
 The BIBLE is 90% about Attract Mode because that is where we started. It grew much
@@ -166,7 +168,7 @@ them.
           https://www.youtube.com/watch?v=9rWfXbrj4C4
           "סטרולוביץ - מדריך איך לעבוד עם AI - הדרכה איך להתקין סוכן אופן-קלואו
           חלק 2 OpenClaw agent tutorial"
-          https://www.youtube.com/watch?v=X9cxuW24
+          https://www.youtube.com/watch?v=X9cxuOTGAx8
       (If a printed link is wrong, the truth is the live course; the titles are
       the ones above.)
       The paid course, Simulation Vault, teaches the small projects in more
