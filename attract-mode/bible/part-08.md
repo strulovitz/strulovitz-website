@@ -389,6 +389,21 @@ CORRECTION FROM NIR -- END
 ===============================================================================
 CORRECTION FROM NIR -- BEGIN
 written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: the browser title shows the LONG website name, סטרולוביץ - קסם ה AI,
+on the front page and on every course page. The SHORT website name stays
+סטרולוביץ in the navbar. The built-in Moodle setting sitenameintitle is fullname;
+no PHP is hacked. The project and studio heading Attract Mode stays as the project
+name.
+Why: the long name says what the website is; the short name is the family name in
+the navbar.
+How it now stands: 8.6 and Part 01, 1.1 D7 are read with this correction. D123.
+Wrong wording: the browser title shows the short name only.
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
 What Nir means: language autodetection is OFF and the language menu is OFF. A
 private window whose browser speaks English still sees Hebrew, because the site
 default, the guest account and the site home course are Hebrew; the browser's

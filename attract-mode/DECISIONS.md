@@ -923,3 +923,16 @@ This corrects Part 01, 1.1 D7 and Part 08, 8.3/8.4; the marked CORRECTION FROM N
 blocks stand before those places. Nothing is deleted. The live site has core
 fullname "סטרולוביץ - קסם ה AI" and shortname "סטרולוביץ"; the home H1 shows the
 long name and the browser title/navbar show the short. Decided by: Nir, 2026-12-03.
+
+2026-12-03 -- D123 -- The browser title shows the long website name
+Nir, plainly: the browser title shows the LONG website name, סטרולוביץ - קסם ה AI,
+on the front page and on every course page. The SHORT website name stays
+סטרולוביץ in the navbar. The built-in Moodle setting sitenameintitle is fullname;
+no PHP is hacked. The project and studio heading Attract Mode stays as the project
+name.
+Why: the long name says what the website is; the short name is the family name in
+the navbar.
+This corrects Part 08, 8.6 and Part 01, 1.1 D7; the marked CORRECTION FROM NIR
+block stands before 8.6. Nothing is deleted. The live front page title is
+"ראשי | סטרולוביץ - קסם ה AI"; a course page title is "קורס: Loot & Booty 🏴‍☠️ |
+סטרולוביץ - קסם ה AI". Decided by: Nir, 2026-12-03.
