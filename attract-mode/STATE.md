@@ -76,7 +76,7 @@ MOODLE LIVE (2026-12-03: FOUR DOORS, ONE KEY)
 - Category 🪖 For Military — Cyber through Puzzles (short military):
   https://www.strulovitz.org/course/index.php?categoryid=4
   Loot & Booty 🏴‍☠️ (free, id 5): https://www.strulovitz.org/course/view.php?id=5
-  Pieces of Eight 🧰 (paid, id 6): https://www.strulovitz.org/course/view.php?id=6
+  Pieces of Eight 🪎 (paid, id 6): https://www.strulovitz.org/course/view.php?id=6
 - Category 💼 For Career — Technology through Art (short career):
   https://www.strulovitz.org/course/index.php?categoryid=5
   Open Bench 🛠️ (free, id 7): https://www.strulovitz.org/course/view.php?id=7

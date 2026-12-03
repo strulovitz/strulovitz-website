@@ -774,7 +774,7 @@ from Insert Coin is on Simulation Vault. Nothing is deleted. Decided by: Nir,
 2026-12-03 -- D110 -- The category and course emojis, and the free-above-paid age order
 Nir, plainly: the category names carry their emojis: 🎒 For School, 🪖 For
 Military, 💼 For Career, 💡 For Life. The course names carry their emojis: Free Play
-🎮, Insert Coin 🪙, Loot & Booty 🏴‍☠️, Pieces of Eight 🧰, Open Bench 🛠️,
+🎮, Insert Coin 🪙, Loot & Booty 🏴‍☠️, Pieces of Eight 🪎, Open Bench 🛠️,
 Simulation Vault 🕹️, The 2024 Snapshot 🗞️, Frontiers of Today 🚀. In each
 category the free course stands above the paid. The categories stand in age order:
 school, military, career, startup.
