@@ -936,3 +936,16 @@ This corrects Part 08, 8.6 and Part 01, 1.1 D7; the marked CORRECTION FROM NIR
 block stands before 8.6. Nothing is deleted. The live front page title is
 "ראשי | סטרולוביץ - קסם ה AI"; a course page title is "קורס: Loot & Booty 🏴‍☠️ |
 סטרולוביץ - קסם ה AI". Decided by: Nir, 2026-12-03.
+
+2026-12-03 -- D124 -- The browser title is short again; the long name is in the top header
+Nir, plainly: the BROWSER TITLE goes back to the short website name, like before:
+"ראשי | סטרולוביץ" on the front page and "קורס: ... | סטרולוביץ" on a course page.
+The LONG website name, סטרולוביץ - קסם ה AI, appears in the TOP HEADER, in the same
+row as the top menu, through the navbar brand. No pipe and no English-in-Hebrew mix
+in the browser title. No PHP is hacked; the header text is added through Moodle's
+built-in Additional HTML CSS on the navbar brand.
+Why: the long name mixed with English AI and the pipe broke the browser title; the
+top header is the right place for the long name.
+This corrects Part 08, 8.6; the marked CORRECTION FROM NIR block stands before it.
+Nothing is deleted. The live browser title is "ראשי | סטרולוביץ"; the top header
+shows סטרולוביץ - קסם ה AI. Decided by: Nir, 2026-12-03.
