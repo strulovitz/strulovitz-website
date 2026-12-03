@@ -141,6 +141,25 @@ CORRECTION FROM NIR -- END
 ===============================================================================
 CORRECTION FROM NIR -- BEGIN
 written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: the one payment does NOT have to be in Insert Coin. It can be in
+ANY of the four paid courses. If the user pays money in any one of these courses,
+then all four paid courses are available to him. There is no longer a special
+status to any one paid course (including Insert Coin). The four paid courses are
+peers. Attract Mode stays the project name and the studio; it is not a course and
+not a payment status.
+Why: a payment in one of the four paid courses must unlock all four; no single paid
+course is the special door.
+How it now stands: 0.6, Part 08, 8.4 and 8.8 are read with this correction. Each of
+the four paid courses has its own 5-dollar PayPal instance, and each is meta-
+enrolled from the other three paid courses, so any one payment unlocks all four.
+Wrong wording: "ONE payment in Insert Coin unlocks all four paid courses." and
+"The payment door is Insert Coin."
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
 What Nir means: the category names carry their emojis: 🎒 For School, 🪖 For
 Military, 💼 For Career, 💡 For Life. The course names carry their emojis: Free Play
 🎮, Insert Coin 🪙, Loot & Booty 🏴‍☠️, Pieces of Eight 🪎, Open Bench 🛠️,
