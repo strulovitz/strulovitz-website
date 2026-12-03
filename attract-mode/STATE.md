@@ -85,6 +85,7 @@ MOODLE LIVE (2026-12-03: FOUR DOORS, ONE KEY)
   https://www.strulovitz.org/course/index.php?categoryid=6
   The 2024 Snapshot 🗞️ (free, id 9): https://www.strulovitz.org/course/view.php?id=9
   Frontiers of Today 🚀 (paid, id 10): https://www.strulovitz.org/course/view.php?id=10
+- GLOBAL COURSE ORDER: site course 1, then Free Play 2, Insert Coin 3, Loot & Booty 4, Pieces of Eight 5, Open Bench 6, Simulation Vault 7, The 2024 Snapshot 8, Frontiers of Today 9; Simulation Vault is the 6th course. ✅
 - ONE PAYMENT, FOUR DOORS: the payment door is Insert Coin (id 3). One payment
   of 5 dollars, once, unlocks all four paid courses. The other three paid courses
   are meta-enrolled from Insert Coin (Pieces of Eight, Open Bench, Frontiers of
