@@ -124,9 +124,11 @@ MOODLE LIVE (2026-12-03: FOUR DOORS, ONE KEY)
 - HEBREW: English is the source; Hebrew is the local edition for teenagers in
   Israel. The recommended order is in config/hebrew: Claude Fable 5.2 first,
   GPT-6.2 Astra second, Gemini 4 Carbon third; the local Qwen3.8 27B is not a
-  Hebrew specialist. A native reader (Nir or Madie) checks the Hebrew. The Hebrew
-  language pack and RTL are a later owner act; each course can then be set to
-  Hebrew. D108. Research done: the way is Site administration > Language >
+  Hebrew specialist. A native reader (Nir or Madie) checks the Hebrew. The Hebrew language pack is INSTALLED; the site default is Hebrew; the admin
+  account and every course page are Hebrew; the live site answers dir="rtl"
+  lang="he"; the UI menus and buttons are Hebrew; no theme change. The course
+  text, category names and course names are still English until we convert them
+  piece by piece, starting with the school category. D108/D112. Research done: the way is Site administration > Language >
   Language packs > Hebrew (he) > Install; then Language settings > Default
   language = Hebrew; then each course > Course settings > Language = Hebrew.
   Moodle is UTF-8 and Boost turns RTL by itself. The SCORM packages need
@@ -136,7 +138,7 @@ MOODLE LIVE (2026-12-03: FOUR DOORS, ONE KEY)
   5.3 default Boost theme, how do I install the Hebrew language pack and set the
   whole site, menus, buttons and courses to Hebrew RTL, with UTF-8? Give the
   exact Site administration clicks and the per-course language setting, without
-  changing the theme." Not installed yet; waiting for Nir's word.
+  changing the theme." Installed 2026-12-03; the UI is Hebrew; the content text is still English.
 - The builders: attract-mode/line/moodle/build-first-level.php,
   build-categories.php, build-front-page.php. All idempotent; none prints a
   password.

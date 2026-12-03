@@ -798,3 +798,19 @@ wrong; the home page now shows the eight courses in the order.
 This corrects Part 08, section 8.4; the marked CORRECTION FROM NIR block stands
 before it. The builders build-categories.php and build-front-page.php carry the
 same list. Nothing is deleted. Decided by: Nir, 2026-12-03.
+
+2026-12-03 -- D112 -- The Hebrew language pack is installed; the site and the courses are Hebrew RTL
+Nir, plainly: the Hebrew language pack is installed on the serving PC. The site's
+default language is Hebrew; the admin account is Hebrew; every course page is set
+to Hebrew. Moodle is UTF-8 and the default Boost theme turns RTL by itself; no
+theme change. The visible UI menus and buttons are Hebrew. The course text, the
+category names and the course names are still English until we convert them piece
+by piece, starting with the school category. The English source stays in Git; the
+Hebrew is the local edition. D108.
+Why: local Israeli teenagers are much more likely to want and pay for courses in
+their own language; the friendly Hebrew voice is the advantage over school.
+How it now stands: the live site at https://www.strulovitz.org/ answers with
+dir="rtl" lang="he"; the login and menus are Hebrew. The content text is still
+English and will be converted piece by piece. The five Kali YouTube links are
+still waiting for Loot & Booty. Nothing is deleted. The password was used only in
+memory and is not written into any file. Decided by: Nir, 2026-12-03.
