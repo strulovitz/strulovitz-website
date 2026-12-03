@@ -159,6 +159,23 @@ CORRECTION FROM NIR -- END
 ===============================================================================
 CORRECTION FROM NIR -- BEGIN
 written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: the home page carries the eight courses as a flat ordered list,
+after the four doors: Free Play, Insert Coin, Loot & Booty, Pieces of Eight, Open
+Bench, Simulation Vault, The 2024 Snapshot, Frontiers of Today. Simulation Vault is
+the sixth course. The My courses page is a different page, and Moodle sorts it by
+last access; the home page is the one that carries the order. The global course
+sortorder is 2 to 9, with the site course at 1. The category pages keep the free
+course above the paid.
+Why: he saw Simulation Vault third on My courses and thought the home page was
+wrong; the home page now shows the eight courses in the order.
+How it now stands: 8.4 is read with this correction. Wrong wording: the four-door
+block only names the course pairs and does not carry the flat eight-course list.
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
 What Nir means: the front page and category pages show FOUR categories: school,
 military, career, startup. Each category holds ONE free course above ONE paid
 course. The school pair is Free Play (free) and Insert Coin (paid). The military

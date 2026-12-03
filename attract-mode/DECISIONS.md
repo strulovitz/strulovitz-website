@@ -784,3 +784,17 @@ This corrects Part 00, section 0.6, and Part 08, section 8.4; the marked
 CORRECTION FROM NIR blocks stand before those places. The live Moodle and the
 builders (build-categories.php, build-front-page.php) carry the same names and
 order. Nothing is deleted. Decided by: Nir, 2026-12-03.
+
+2026-12-03 -- D111 -- The home page lists the eight courses in the age order
+Nir, plainly: the home page carries the eight courses as a flat ordered list,
+after the four doors: Free Play, Insert Coin, Loot & Booty, Pieces of Eight, Open
+Bench, Simulation Vault, The 2024 Snapshot, Frontiers of Today. Simulation Vault is
+the sixth course. The My courses page is a different page, and Moodle sorts it by
+last access; the home page is the one that carries the order. The global course
+sortorder is 2 to 9, with the site course at 1. The category pages keep the free
+course above the paid.
+Why: he saw Simulation Vault third on My courses and thought the home page was
+wrong; the home page now shows the eight courses in the order.
+This corrects Part 08, section 8.4; the marked CORRECTION FROM NIR block stands
+before it. The builders build-categories.php and build-front-page.php carry the
+same list. Nothing is deleted. Decided by: Nir, 2026-12-03.

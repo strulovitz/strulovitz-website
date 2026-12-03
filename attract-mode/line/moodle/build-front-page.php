@@ -47,6 +47,16 @@ $html = '<h2>Attract Mode 🎮✨</h2>'
     . ($military ? '<p>🏴‍☠️ <a href="' . $CFG->wwwroot . '/course/index.php?categoryid=' . $military->id . '">For Military — Cyber through Puzzles: Loot &amp; Booty (free) and Pieces of Eight (paid). 🏴‍☠️</a></p>' : '')
     . ($career ? '<p>🛠️ <a href="' . $CFG->wwwroot . '/course/index.php?categoryid=' . $career->id . '">For Career — Technology through Art: Open Bench (free) and Simulation Vault (paid). 🎨</a></p>' : '')
     . ($startup ? '<p>🚀 <a href="' . $CFG->wwwroot . '/course/index.php?categoryid=' . $startup->id . '">For Life — Startup through Inventions: The 2024 Snapshot (free) and Frontiers of Today (paid). 🗞️</a></p>' : '');
+    '<h3>The eight courses, in order 🎮</h3><ol>' .
+    '<li>🎒 <a href="' . $CFG->wwwroot . '/course/view.php?id=2">Free Play 🎮</a> — free</li>' .
+    '<li>🎒 <a href="' . $CFG->wwwroot . '/course/view.php?id=3">Insert Coin 🪙</a> — paid</li>' .
+    '<li>🪖 <a href="' . $CFG->wwwroot . '/course/view.php?id=5">Loot &amp; Booty 🏴‍☠️</a> — free</li>' .
+    '<li>🪖 <a href="' . $CFG->wwwroot . '/course/view.php?id=6">Pieces of Eight 🪎</a> — paid</li>' .
+    '<li>💼 <a href="' . $CFG->wwwroot . '/course/view.php?id=7">Open Bench 🛠️</a> — free</li>' .
+    '<li>💼 <a href="' . $CFG->wwwroot . '/course/view.php?id=8">Simulation Vault 🕹️</a> — paid</li>' .
+    '<li>💡 <a href="' . $CFG->wwwroot . '/course/view.php?id=9">The 2024 Snapshot 🗞️</a> — free</li>' .
+    '<li>💡 <a href="' . $CFG->wwwroot . '/course/view.php?id=10">Frontiers of Today 🚀</a> — paid</li>' .
+    '</ol>';
 
 $existing = $DB->get_record('label', ['course' => SITEID, 'name' => $name]);
 if ($existing) {
