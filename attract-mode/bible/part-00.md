@@ -257,6 +257,23 @@ Supporting ideas repeat across Levels as often as needed
 (AM-LAW 6).
 
 --------------------------------------------------------------------------------
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: the free side is ONE course, "Free Play", not one course per
+department. Inside it are all the STEM topics. The paid side is ONE course,
+"Insert Coin", for all STEM topics. The category Attract Mode lists Free Play
+above Insert Coin. Each course carries a short 2-3 sentence marketing description
+for a first-time visitor, with emojis, saying what the course is, not just its
+first Level.
+Why: a first-time visitor must understand the whole studio, not think it is one
+problem with one game.
+How it now stands: 0.6 and Part 08, sections 8.3 and 8.4 are read with this
+correction. The departments are topics and sections inside Free Play, not separate
+courses. Wrong wording: "In Moodle each department is one free course."
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 0.6 THE STUDIO (THE FRONT DOOR)
 --------------------------------------------------------------------------------
 

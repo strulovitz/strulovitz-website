@@ -178,10 +178,10 @@ if (!$cat) {
     echo "found category Attract Mode id {$cat->id}\n";
 }
 
-$maths = am_ensure_course('mathematics', 'Mathematics', $cat->id,
-    '<h2>How does a mirror know what stands in front of it? 🪞</h2><p>Silent Hill 2 (2024) • Mathematics • IMO 1973, Problem 4 🧮</p><p>This is the free Guide. The toy and the Challenge of this and every problem are in Insert Coin. 🪙</p>', true);
+$maths = am_ensure_course('mathematics', 'Free Play', $cat->id,
+    '<p>Free Play is the open door to the game studio: all the STEM topics — maths, physics, chemistry, biology and computer science — one real game moment and one real olympiad problem at a time. 🎮🧮 Every Level starts from “How did they do that?” and walks you by the hand to the idea, the plain numbers and the Boss. 🌱🏕️ The Guide is free; the toy and the Challenge are the paid parts in Insert Coin. 🪙</p>', true);
 $insert = am_ensure_course('insert-coin', 'Insert Coin', $cat->id,
-    '<h2>Insert Coin 🪙</h2><p>5 dollars, once. The price of one coffee. Yours for ever. ☕</p><p>The toy and the Challenge of every Level. 🎮</p>', false);
+    '<p>Insert Coin is the paid side of the same studio: the toy and the Challenge for every Level, across all the STEM topics. 🎮🎯 5 dollars, once. The price of one coffee. Yours for ever. ☕✨ The Guide stays free in Free Play. 📖</p>', false);
 
 $level_name = 'IMO 1973, Problem 4 — The Soldier and the Detector — Silent Hill 2 (2024) 🎮🪞';
 $free = am_ensure_section($maths, $level_name, '<p>The free Guide and the full beginning broadcast. 🎬</p>');
@@ -234,7 +234,7 @@ $site = $DB->get_record('course', ['id' => SITEID], '*', MUST_EXIST);
 $site->summary = '<h2>Attract Mode 🎮✨</h2><p><img src="' . $catimg . '" alt="Attract Mode" style="max-width:100%;height:auto;border-radius:10px"></p>' .
     '<p><strong>Every school subject works at a game studio.</strong> 🎬🧮</p>' .
     '<p>Play a real game, ask how it was made, and walk the base camp of a real IMO problem. 🏕️🏔️</p>' .
-    '<p><a class="btn btn-primary" href="' . $CFG->wwwroot . '/course/view.php?id=' . $maths->id . '">▶️ Enter Mathematics — the free first Level 🪞</a></p>' .
+    '<p><a class="btn btn-primary" href="' . $CFG->wwwroot . '/course/view.php?id=' . $maths->id . '">▶️ Enter Free Play — the free STEM Levels 🪞</a></p>' .
     '<p><a href="' . $CFG->wwwroot . '/course/view.php?id=' . $insert->id . '">🪙 Insert Coin: the toy and the Challenge</a></p>';
 $site->summaryformat = FORMAT_HTML;
 $DB->update_record('course', $site);

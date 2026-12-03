@@ -182,6 +182,22 @@ SITE PAGES, made by the script from files in Git:
    there is no advertising, and how to have an account deleted.
 6. Co-op -- the paid hour with Nir (Part 10, 10.7).
 
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: the free course is "Free Play", ONE course for all STEM topics,
+with one section for each Level. The paid course is "Insert Coin", ONE course for
+all STEM topics. The category page lists Free Play first and Insert Coin second.
+Each course has a short 2-3 sentence marketing description for a first-time
+visitor, with emojis, saying what the course is.
+Why: the old "one free course per department" made a stranger think the whole site
+was one problem with one game.
+How it now stands: 8.3 and 8.4 are read with this correction. Wrong wording:
+"A DEPARTMENT. One free course. One section for each Level, each
+on its own page."
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 A DEPARTMENT. One free course. One section for each Level, each
 on its own page. The section's title is the hook's question.
 Inside, in this order: the Attract; the Guide; the Walkthrough;

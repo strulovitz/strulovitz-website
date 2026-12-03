@@ -40,7 +40,7 @@ $html = '<h2>Attract Mode 🎮✨</h2>'
     . '<p><img src="' . $CFG->wwwroot . '/am/images/category-attract-mode.png" alt="Attract Mode -- every school subject works at a game studio." style="max-width:100%;height:auto;border-radius:10px"></p>'
     . '<p><strong>Every school subject works at a game studio.</strong> 🎬🧮</p>'
     . '<p>Play a real game, ask how it was made, and walk the base camp of a real IMO problem. 🏕️🏔️</p>'
-    . '<p><a class="btn btn-primary" href="' . $CFG->wwwroot . '/course/view.php?id=2">▶️ Enter Mathematics — the free first Level 🪞</a></p>'
+    . '<p><a class="btn btn-primary" href="' . $CFG->wwwroot . '/course/view.php?id=2">▶️ Enter Free Play — the free STEM Levels 🪞</a></p>'
     . '<p><a href="' . $CFG->wwwroot . '/course/view.php?id=3">🪙 Insert Coin: the toy and the Challenge</a></p>';
 
 $existing = $DB->get_record('label', ['course' => SITEID, 'name' => $name]);

@@ -707,3 +707,18 @@ This corrects Part 08, section 8.4; the marked CORRECTION FROM NIR block stands
 before it. The builder is attract-mode/line/moodle/build-front-page.php. The live
 front page shows the Attract Mode banner, the tagline and the two links above the
 course list. Nothing is deleted. Decided by: Nir, 2026-12-03.
+
+2026-12-03 -- D106 -- Free Play is one free course for all STEM topics, above Insert Coin
+Nir, plainly: the free side is ONE course, "Free Play", not one course per
+department. Inside it are all the STEM topics. The paid side is ONE course,
+"Insert Coin", for all STEM topics. The category Attract Mode lists Free Play
+above Insert Coin. Each course carries a short 2-3 sentence marketing description
+for a first-time visitor, with emojis, saying what the course is, not just its
+first Level.
+Why: a first-time visitor must understand the whole studio, not think it is one
+problem with one game.
+This corrects Part 00, section 0.6, and Part 08, sections 8.3 and 8.4; the marked
+CORRECTION FROM NIR blocks stand before those places. The live Moodle course id 2
+is now "Free Play", above "Insert Coin" (id 3). The builder is
+attract-mode/line/moodle/build-first-level.php. Nothing is deleted.
+Decided by: Nir, 2026-12-03.

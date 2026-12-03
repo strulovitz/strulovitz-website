@@ -73,7 +73,7 @@ MOODLE LIVE (2026-12-03)
 - Free course Mathematics: https://www.strulovitz.org/course/view.php?id=2
 - Paid course Insert Coin: https://www.strulovitz.org/course/view.php?id=3
 - The Level section: "IMO 1973, Problem 4 — The Soldier and the Detector — Silent
-  Hill 2 (2024) 🎮🪞". Mathematics has the full beginning broadcast (URL activity,
+  Hill 2 (2024) 🎮🪞". Free Play has the full beginning broadcast (URL activity,
   embedded, named by game and problem with its year, with 2-3 marketing sentences)
   and the Guide (SCORM). Insert Coin has TWO separate SCORM links: the toy and the
   Challenge (the quiz); it is closed to guests. The old combined Challenge package
@@ -90,6 +90,11 @@ MOODLE LIVE (2026-12-03)
   current draft; Nir will give the exact words and graphics and they will replace
   the label. The default Boost theme does not show the site home summary; the
   label is the visible thing.
+- The free course is ONE course, "Free Play", for all the STEM topics, above
+  "Insert Coin", which is ONE paid course for all the STEM topics. Each course
+  carries a general 2-3 sentence marketing description with emojis, saying what
+  the course is, not just the first Level. The first Level's section stays inside
+  Free Play. D106.
 - The SCORM 404 is fixed: the old-site redirect now catches only root-level HTML,
   so Moodle's pluginfile and SCORM content stay on www. The toy and the quiz are
   separate packages; the old combined Challenge is gone.
