@@ -879,3 +879,14 @@ This corrects Part 08, 8.6; the marked CORRECTION FROM NIR block stands before i
 Nothing is deleted. Verified with a fresh guest session and an English
 Accept-Language: the page answers dir="rtl" lang="he", title "ראשי", login
 "התחברות", courses "קורסים". Decided by: Nir, 2026-12-03.
+
+2026-12-03 -- D119 -- The six Kali Linux tutorials are live in Loot & Booty
+Nir, plainly: Loot & Booty (the military free course) holds SIX Kali Linux
+tutorials, parts 1, 1.5, 2, 3, 4 and 5. Each is one URL activity with its own page,
+embedded (display=1) so the visitor presses play on the YouTube player. The six are
+live in the free course now, in the section "Kali Linux tutorials 🏴‍☠️💻". The
+paid Pieces of Eight holds the deeper puzzles and the scored Challenges. The five in
+D114 is corrected to six.
+Why: the six are the free cyber on-ramp; he gave the six addresses.
+This corrects Part 08, 8.4, and Part 10; the marked CORRECTION FROM NIR block
+stands before the five block. Nothing is deleted. Decided by: Nir, 2026-12-03.

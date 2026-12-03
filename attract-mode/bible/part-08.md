@@ -159,6 +159,19 @@ CORRECTION FROM NIR -- END
 ===============================================================================
 CORRECTION FROM NIR -- BEGIN
 written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: Loot & Booty (the military free course) holds SIX Kali Linux
+tutorials, parts 1, 1.5, 2, 3, 4 and 5, each one URL activity with its own page,
+and the first footsteps. The six addresses are live in the free course now; the
+five in the block below is corrected to six.
+Why: the six are the free cyber on-ramp; he gave the six addresses.
+How it now stands: 8.4 and Part 10 are read with this correction. D119. Wrong
+wording: "the five Kali Linux tutorials".
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
 What Nir means: Loot & Booty (the military free course) holds the five Kali Linux
 tutorials, each one URL activity, and the first footsteps; the five addresses are
 Nir's to bring. The category pictures and the course pictures we made are

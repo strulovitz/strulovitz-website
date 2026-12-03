@@ -15,6 +15,7 @@ require_once($CFG->libdir . '/clilib.php');
 require_once($CFG->libdir . '/filelib.php');
 require_once($CFG->dirroot . '/course/lib.php');
 require_once($CFG->dirroot . '/mod/label/lib.php');
+require_once($CFG->dirroot . '/mod/url/lib.php');
 require_once($CFG->dirroot . '/enrol/meta/lib.php');
 
 $USER = get_admin();
@@ -103,6 +104,24 @@ function am_label(stdClass $course, string $name, string $html): void {
     course_add_cm_to_section($course->id, $cm->id, $section->section);
 }
 
+function am_url(stdClass $course, stdClass $section, string $name, string $url): void {
+    global $DB;
+    if ($DB->get_record('url', ['course' => $course->id, 'name' => $name])) { return; }
+    $module = $DB->get_record('modules', ['name' => 'url'], '*', MUST_EXIST);
+    $rec = (object)['course' => $course->id, 'name' => $name, 'externalurl' => $url,
+        'display' => 1, 'popupwidth' => 1280, 'popupheight' => 720,
+        'intro' => '<p>The full tutorial. Press play. 🎥</p>', 'introformat' => FORMAT_HTML,
+        'timemodified' => time()];
+    $rec->id = url_add_instance($rec, null);
+    $cm = (object)['course' => $course->id, 'module' => $module->id, 'instance' => $rec->id,
+        'section' => 0, 'visible' => 1, 'visibleoncoursepage' => 1, 'added' => time(),
+        'completion' => 0, 'completionview' => 0, 'completionexpected' => 0,
+        'showdescription' => 0, 'groupmode' => 0, 'groupingid' => 0];
+    $cm->id = add_course_module($cm);
+    $DB->update_record('course_modules', $cm);
+    course_add_cm_to_section($course->id, $cm->id, $section->section);
+}
+
 function am_paid_meta(stdClass $course, int $insertid): void {
     global $DB;
     foreach (enrol_get_instances($course->id, false) as $inst) {
@@ -117,7 +136,7 @@ function am_paid_meta(stdClass $course, int $insertid): void {
 }
 
 $school_summary = '<p>For School is the first door of the studio: sciences through gaming. 🏫🎮 Every school subject works at a game studio: maths, physics, chemistry, biology and computer science, one real game moment and one real olympiad problem at a time. 🧮✨ The free course, Free Play, holds the full beginning broadcast and the Guide. 📖 The paid course, Insert Coin, holds the toy and the Challenge for every Level; one payment unlocks all four paid courses. 🪙</p>';
-$military_summary = '<p>For Military is the second door of the studio: cyber through puzzles. 🏴‍☠️💻 The free course, Loot &amp; Booty, holds the five Kali Linux tutorials and the first footsteps. 🎥 The paid course, Pieces of Eight, holds the deeper puzzles and the scored Challenges; one payment unlocks all four paid courses. 🪙</p>';
+$military_summary = '<p>For Military is the second door of the studio: cyber through puzzles. 🏴‍☠️💻 The free course, Loot &amp; Booty, holds the Kali Linux tutorials, parts 1, 1.5, 2, 3, 4 and 5 and the first footsteps. 🎥 The paid course, Pieces of Eight, holds the deeper puzzles and the scored Challenges; one payment unlocks all four paid courses. 🪙</p>';
 $career_summary = '<p>For Career is the third door of the studio: technology through art. 🛠️🎥 The free course, Open Bench, is a binge and marathon vault of makers and DIY sources, for inspiration and a rough idea of how electronics, 3D printing and small projects work. 📚 The paid course, Simulation Vault, teaches the small projects in more detail using simulation software for electronic circuits and 3D printed parts. 🖥️ One payment unlocks all four paid courses. 🪙</p>';
 $startup_summary = '<p>For Life is the fourth door of the studio: startup through inventions. 🚀🗞️ The free course, The 2024 Snapshot, is a time capsule from 2024, when the final printed issues collected what was known about robots, Mars and the rest of technology. 🤖 The paid course, Frontiers of Today, holds the most cutting-edge news and lets the AI test whether the 2024 predictions succeeded and what might happen if we project today\'s innovations into the future. 🔍 One payment unlocks all four paid courses. 🪙</p>';
 
@@ -128,14 +147,25 @@ $startup = am_category('💡 For Life — Startup through Inventions', 'startup'
 
 $free = am_course('free-play', 'Free Play 🎮', $school->id, '<p>Free Play is the open door to the school studio: all the STEM topics — maths, physics, chemistry, biology and computer science — one real game moment and one real olympiad problem at a time. 🎮🧮 Every Level starts from “How did they do that?” and walks you by the hand to the idea, the plain numbers and the Boss. 🌱🏕️ The Guide is free; the toy and the Challenge are the paid parts in Insert Coin. 🪙</p>', true, 2, $IMAGES . '/course-free-play.png');
 $insert = am_course('insert-coin', 'Insert Coin 🪙', $school->id, '<p>Insert Coin is the paid door of the school studio: the toy and the Challenge for every Level, across all the STEM topics. 🎮🎯 5 dollars, once. The price of one coffee. Yours for ever. ☕✨ One payment here unlocks all four paid courses. 🔑</p>', false, 3, $IMAGES . '/course-insert-coin.png');
-$loot = am_course('loot-and-booty', 'Loot & Booty 🏴‍☠️', $military->id, '<p>Loot &amp; Booty is the free door to the military studio: the five Kali Linux tutorials and the first footsteps, one small step at a time. 🏴‍☠️💻 You learn how the tools work by using them, with no promise that you must become an expert. 🧭 The paid course, Pieces of Eight, holds the deeper puzzles and the scored Challenges in Insert Coin. 🪙</p>', true, 4, $IMAGES . '/course-loot-and-booty.png');
+$loot = am_course('loot-and-booty', 'Loot & Booty 🏴‍☠️', $military->id, '<p>Loot &amp; Booty is the free door to the military studio: the Kali Linux tutorials, parts 1, 1.5, 2, 3, 4 and 5 and the first footsteps, one small step at a time. 🏴‍☠️💻 You learn how the tools work by using them, with no promise that you must become an expert. 🧭 The paid course, Pieces of Eight, holds the deeper puzzles and the scored Challenges in Insert Coin. 🪙</p>', true, 4, $IMAGES . '/course-loot-and-booty.png');
 $pieces = am_course('pieces-of-eight', 'Pieces of Eight 🪎', $military->id, '<p>Pieces of Eight is the paid door of the military studio: the deeper puzzles and the scored Challenges for every Level, across all the cyber topics. 🏴‍☠️🎯 One payment in Insert Coin unlocks this and every paid course. 🪙 5 dollars, once. The price of one coffee. Yours for ever. ☕✨</p>', false, 5, $IMAGES . '/course-pieces-of-eight.png');
 $bench = am_course('open-bench', 'Open Bench 🛠️', $career->id, '<p>Open Bench is the free door to the career studio: a binge and marathon vault of makers and DIY sources, for inspiration and a rough idea of how electronics, 3D printing and small projects work. 🛠️🎥 You watch and read the makers in their own words, and you see the first footsteps. 👣 The paid course, Simulation Vault, teaches the small projects in more detail using simulation software. 🖥️</p>', true, 6, $IMAGES . '/course-open-bench.png');
 $vault = am_course('simulation-vault', 'Simulation Vault 🕹️', $career->id, '<p>Simulation Vault is the paid door of the career studio: the small projects in more detail, using simulation software for electronic circuits and 3D printed parts. 🛠️🖥️ One payment in Insert Coin unlocks this and every paid course. 🪙 5 dollars, once. The price of one coffee. Yours for ever. ☕✨</p>', false, 7, $IMAGES . '/course-simulation-vault.png');
 $snapshot = am_course('2024-snapshot', 'The 2024 Snapshot 🗞️', $startup->id, '<p>The 2024 Snapshot is the free door to the startup studio: a time capsule from 2024, when the final printed issues collected what was known about robots, Mars and the rest of technology. 🗞️🤖 You see the world as it looked then, and you keep it beside today. 📸 The paid course, Frontiers of Today, tests those predictions against the present. 🔍</p>', true, 8, $IMAGES . '/course-2024-snapshot.png');
 $frontiers = am_course('frontiers-of-today', 'Frontiers of Today 🚀', $startup->id, '<p>Frontiers of Today is the paid door of the startup studio: the most cutting-edge news of technology, and an AI analysis of whether the 2024 time capsule predicted the present. 🔍🤖 It deduces what might happen if we project today\'s innovations into the future, in each field of STEM. 🚀 One payment in Insert Coin unlocks this and every paid course. 🪙</p>', false, 9, $IMAGES . '/course-frontiers-of-today.png');
 
-am_label($loot, 'Kali Linux tutorials 🏴‍☠️💻', '<p>The five Kali Linux tutorials are placed here when Nir gives their YouTube addresses. 🎥 Each one is a short free lesson: what the tool is, how to use it, and what it teaches about the real thing. 🏴‍☠️✨ The deeper puzzles and the scored Challenges are in Pieces of Eight, the paid course. 🪙</p>');
+am_label($loot, 'Kali Linux tutorials 🏴‍☠️💻', '<p>The Kali Linux tutorials, parts 1, 1.5, 2, 3, 4 and 5, are placed here when Nir gives their YouTube addresses. 🎥 Each one is a short free lesson: what the tool is, how to use it, and what it teaches about the real thing. 🏴‍☠️✨ The deeper puzzles and the scored Challenges are in Pieces of Eight, the paid course. 🪙</p>');
+
+$section = $DB->get_record('course_sections', ['course' => $loot->id, 'section' => 1], '*', MUST_EXIST);
+$videos = [
+    ['סרטלוביץ - חתיכות של שמונה - לינוקס ואינטיליגנציה מלאכותית להאקרים אתיים - חלק 1', 'https://www.youtube.com/watch?v=vyCl6KT0kLU'],
+    ['סרטלוביץ - חתיכות של שמונה - לינוקס ואינטיליגנציה מלאכותית להאקרים אתיים - חלק 1.5', 'https://www.youtube.com/watch?v=TWUnHmyr4oo'],
+    ['סרטלוביץ - חתיכות של שמונה - לינוקס ואינטיליגנציה מלאכותית להאקרים אתיים - חלק 2', 'https://www.youtube.com/watch?v=f8GOqrgazSA'],
+    ['סרטלוביץ - חתיכות של שמונה - לינוקס ואינטיליגנציה מלאכותית להאקרים אתיים - חלק 3', 'https://www.youtube.com/watch?v=OsRILmbRDSs'],
+    ['סרטלוביץ - חתיכות של שמונה - לינוקס ואינטיליגנציה מלאכותית להאקרים אתיים - חלק 4', 'https://www.youtube.com/watch?v=rZXF2Wj8r6s'],
+    ['סרטלוביץ - חתיכות של שמונה - לינוקס ואינטיליגנציה מלאכותית להאקרים אתיים - חלק 5', 'https://www.youtube.com/watch?v=Vwo4RsI8W24'],
+];
+foreach ($videos as [$name, $url]) { am_url($loot, $section, $name, $url); }
 am_label($pieces, 'The first puzzle 🏴‍☠️', '<p>The deeper puzzles and the scored Challenges are being prepared. 🏴‍☠️🎯 The free tutorials are in Loot &amp; Booty. 🎥</p>');
 am_label($bench, 'The makers and DIY sources 📚', '<p>The binge and marathon list of makers and DIY sources is being prepared. 🛠️🎥 The small projects in simulation software are in Simulation Vault, the paid course. 🖥️</p>');
 am_label($vault, 'The first small project 🛠️', '<p>The first small project in simulation software is being prepared. 🛠️🖥️ The free makers and DIY sources are in Open Bench. 📚</p>');

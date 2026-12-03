@@ -100,7 +100,7 @@ MOODLE LIVE (2026-12-03: FOUR DOORS, ONE KEY)
   marketing sentences) and the Guide (SCORM). Insert Coin (id 3) has TWO separate
   SCORM links: the toy and the Challenge (the quiz). The old combined Challenge
   package and the open no-login Guide link were removed. D103/D104.
-- Loot & Booty (military free) is ready with the section "Kali Linux tutorials". D114. The category and course pictures are PLACEHOLDERS; Nir will give the real graphics later. D115. The front page text and pictures are our draft; Nir will give the exact words and graphics later. D105/D115.
+- Loot & Booty (military free) holds the SIX Kali Linux tutorials, parts 1, 1.5, 2, 3, 4 and 5, in the section "Kali Linux tutorials 🏴‍☠️💻", each one URL activity with its own embedded page. D119. The category and course pictures are PLACEHOLDERS; Nir will give the real graphics later. D115. The front page text and pictures are our draft; Nir will give the exact words and graphics later. D105/D115.
   The five YouTube tutorials are placed there when Nir gives their addresses.
   Each is one URL activity; the deeper puzzles and scored Challenges are in
   Pieces of Eight (paid). The career/startup free/paid courses have their own
@@ -160,7 +160,6 @@ WAITING FOR NIR
 - The one-minute voice sample (private; never Git, never a chat).
 - The first research sitting for Silent Hill 2.
 - The upload of the Guide, the toy and the Challenge packages to Moodle.
-- The five Kali Linux YouTube tutorial addresses for Loot & Booty (military free).
 - The Hebrew language pack install and the Hebrew course text (owner act; use the
   model order in config/hebrew, then check with Nir or Madie).
 - D64, the price of a Co-op hour; and the public contact address.
