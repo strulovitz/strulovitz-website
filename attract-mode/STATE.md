@@ -157,8 +157,6 @@ WHAT COMES NEXT
 5. The first research sitting for Silent Hill 2 (Part 03, 3.9): the game
    dossier, from Nir-carried searches.
 
-LAPTOP HAND-OFF: attract-mode/handoffs/2026-12-03-desktop-to-laptop-handover-hebrew-and-four-doors.md (read it first on the laptop). The Moodle-side verify script is attract-mode/line/moodle/verify-after-handover.php; it passed on the desktop 2026-12-03. The hand-over carries the database, filedir, lang and secret; Caddy and the plain files come by Git; the content text is still English and converts piece by piece from school. D124. ✅
-
 WAITING FOR NIR
 - The one-minute voice sample (private; never Git, never a chat).
 - The first research sitting for Silent Hill 2.
