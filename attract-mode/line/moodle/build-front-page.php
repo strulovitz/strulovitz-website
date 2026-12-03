@@ -78,3 +78,22 @@ if ($existing) {
     add_moduleinfo($data, $course);
     echo "added front page label\n";
 }
+
+// The browser title stays the short name; the top header/navbar brand shows the long name.
+$brandcss = '<style>
+.navbar-brand { font-size: 0 !important; }
+.navbar-brand::after {
+  content: "סטרולוביץ - קסם ה AI";
+  font-size: 20px; font-weight: 700; line-height: 1.2;
+  direction: rtl; unicode-bidi: isolate; display: inline-block;
+  white-space: nowrap;
+}
+@media (max-width: 767.98px) {
+  .navbar-brand { display: flex !important; font-size: 0 !important; }
+  .navbar-brand::after { font-size: 15px; font-weight: 700; direction: rtl; unicode-bidi: isolate; display: inline-block; white-space: nowrap; }
+}
+</style>';
+$existinghead = (string)get_config('core', 'additionalhtmlhead');
+if (strpos($existinghead, 'navbar-brand::after') === false) { set_config('additionalhtmlhead', $existinghead . "\n" . $brandcss); }
+
+purge_all_caches();
