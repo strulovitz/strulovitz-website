@@ -1,79 +1,76 @@
 ATTRACT MODE -- STATE
-2026-12-01 (after the two-way drill), desktop-linux
+2026-12-03 (golden Level A started), desktop-linux
 
 WHAT EXISTS
-- bible/ (12 files, read in full by both agents), DECISIONS.md to D87, tasks/,
-  costs.md, WORKFLOW-2026-11-28.md, handoffs/.
-- THE BIBLE NOW CARRIES D86 and D87: a Boss's solution is settled by two
-  DIFFERENT AI models, each solving independently and criticising the other
-  (no published book required); and every correction by Nir is a clearly marked
-  block immediately BEFORE the corrected place, naming the model and the date,
-  saying what he means and why. Nothing is deleted.
-- Part 11, 11.13 (addition by DeepSeek V4.1 Flash 1017, with Nir's permission,
-  2026-12-01): the future RAG solution concept search is decided and fully
-  specified (corpus, reader, cutter, models, quantization/offload, evaluation),
-  but NOT built; no GUI; config/rag-models holds the pins.
+- bible/ (12 files, read in full), DECISIONS.md to D91, tasks/, costs.md,
+  WORKFLOW-2026-11-28.md, handoffs/.
+- D90: the game video is the full beginning broadcast, embedded whole; no
+  exact scene is reached or shown. D91: the golden Level's game is Silent
+  Hill 2 (2024 remake); Nir played and broadcast it on 2026-12-02.
+- THE GOLDEN LEVEL A: IMO 1973, Problem 4 (the soldier and the detector).
+  Game: Silent Hill 2 (2024), Bloober Team, Konami. Video:
+  https://www.youtube.com/watch?v=aW7qt7-wqG8
+- The vault now holds the maths cards of the Level: topic m-topic-reflection;
+  ideas m-distance, m-perpendicular, m-triangle, m-circle, m-equilateral,
+  m-altitude, m-midpoint, m-pythagoras, m-straight-is-shortest,
+  m-equal-angles, m-mirror-twin, m-mirror-unfold, m-reach-circle,
+  m-corner-rule; problem m-imo-1973-4; hook and Level cards.
+- levels/silent-hill-2/: plan.md, numbers.py, guide.md (28 pages), challenge.md
+  (10 questions), attract.md, and pictures/ (22 drawn SVGs + a still).
+- line/src/attract_line/: doctor, serve, vault, level, drawer, package, voice,
+  today. The words: doctor, serve, moodle, backup, tidy, vault, level, voice,
+  today.
+- The packages are built in /home/nir/attract-mode-files/packages/
+  level-silent-hill-2/ : guide/, challenge/ and preview.html. The Guide has
+  the 28 pages and pictures; the Challenge opens the mirror-bounce toy, then
+  the 10 questions.
 - config/pins (per-PC PHP, uv, ffmpeg; Syncthing 2.1.7; Moodle 5.3) and
   config/roles (EXPERT = GPT 6.2 Sol, WORKHORSE = DeepSeek V4.1 Flash).
-- line/ -- the uv project. "uv run am doctor" passes; 39 self-checks pass.
-  Words: serve on/off/sync/status/takeover/nightly/selfcheck (with --dry),
-  moodle update, moodle sync, backup stick, tidy.
-- line/src/attract_line/serve.py -- the Part 09 operations: baton, hand-over,
-  export, load, timers, counts, the public check.
-- hosting/ -- owner-setup.sh, attract-mode.caddy, the four attract timer units,
-  and the one import line in hosting/Caddyfile.
-- hosting/bin/sites-on and sites-off -- each gained ONE line for am serve;
-  install-launchers also installs the "Moodle sync now" icon.
-- site-pages/ (front-page.md, about-nir.md, privacy.md, coop.md, menu.txt),
-  art/studios.md, and the letter of 2026-12-01 to the desktop.
 
-WHAT WORKS TODAY -- THE TWO-WAY DRILL PASSED (2026-12-01)
-- The DESKTOP serves now. www.strulovitz.org is Moodle 5.3.1; /hosted-by says
-  "Served by mint-desktop". pre is the old site on 8081.
-- The LAPTOP is a true, proven twin: it served the public site, then handed the
-  data back. Its tunnel, timers and local Caddy are OFF now.
-- The drill, both ways, with Nir at both screens and the phone:
-    desktop OFF -> export-0001, baton 1 free desktop
-    laptop  ON  -> loaded, counts matched, baton 2 serving laptop
-    public      -> "Served by deb-server", phone showed the same Moodle
-    laptop  OFF -> export-0003, baton 3 free laptop
-    desktop ON  -> loaded, counts matched, baton 4 serving desktop
-    public      -> "Served by mint-desktop", phone showed the same Moodle
-  Every fingerprint matched; every count was accounts 1, paid 0, scores 0.
-- The hand-over and baton are proven: the number only rises, the baton is
-  written last, a wrong fingerprint refuses, and ON refuses while the other PC
-  says serving. Safety: ON also refuses if /hosted-by names the other PC.
-- CORRECTED by the desktop on 2026-12-01: when ON refuses, sites-on follows
-  Part 09, 9.5. If the other PC answers /hosted-by, this PC starts nothing
-  (every site already runs there). Otherwise the three websites start and
-  Moodle stays on "Back soon".
-- The four timers are linked; they start from ON and stop from OFF; each was
-  run once with a log line. Keep-awake is the existing site-nosleep.service.
-- The "Moodle sync now" icon is installed on the Desktop and in the menu.
+WHAT WORKS TODAY
+- "am doctor" passes; "am vault check" passes on 19 cards; "am level check
+  silent-hill-2" passes; "am level pack silent-hill-2" builds both packages
+  and the preview; "am level open silent-hill-2" opens the preview.
+- The Guide's text is filled from numbers.py; every braced name exists; no
+  digit is typed in the Guide or the Challenge; every drawn picture is a
+  well-formed SVG; every page except NAME and CREDITS has a picture and a
+  says line.
+- The game video is the full beginning broadcast, not a short cut; the Level
+  page embeds it whole.
+- The website half is still live: the desktop serves www in Moodle 5.3.1,
+  the laptop is a proven twin, and the two-way drill passed. Do not touch the
+  live site or Caddy unless Nir says.
 
 FACTS THAT COST TIME -- DO NOT REDISCOVER
 - The Caddy fallback is index.php, not r.php.
 - sslproxy stays TRUE; reverseproxy stays UNSET.
 - $CFG->admin is the directory "admin", not the username. The admin is Nir.
 - The laptop's PHP is 8.4 but its pool socket keeps the name
-  php8.3-fpm-attract.sock on purpose, so ONE Caddy block serves both PCs.
-- Moodle 5.x keeps its web root in public/ and reports 5.3.1 (Build 20261112).
+  php8.3-fpm-attract.sock on purpose.
+- Moodle 5.x keeps its web root in public/ and reports 5.3.1.
 - Cloudflare answers a bare Python request with 403; use curl for /hosted-by.
 - Moodle's admin/cli/cron.php has a 60-second tail before it exits.
-- A loopback request to 8084 must send "Host: www.strulovitz.org" or Moodle
-  answers 403.
-- One transient during the laptop's sites-on: "Cannot fast-forward to multiple
-  branches" for strulovitz-website; a direct pull right after was clean and
-  sites-check passed. Watch it, but it broke nothing.
+- A loopback request to 8084 must send "Host: www.strulovitz.org".
+- Never use pkill -f with a pattern that appears in the command line.
 
 WHAT COMES NEXT
-1. The Expert finishes am serve takeover's real load (E2 PARTIAL) and
-   am backup stick's weekly copy.
-2. Then Attract Mode content: the front page text from site-pages/, the
-   departments as courses, and later Insert Coin.
-3. The golden Level of Part 11, 11.6, when Nir names the game.
+1. Nir records the one-minute voice sample: "am voice sample" prints the text;
+   the recording is private, in attract-mode-files/voice/sample.wav.
+2. The voice adapter and the Walkthrough film (Part 06): the Guide's own text,
+   spoken in Nir's cloned voice, with the pictures drawn line by line.
+3. The audits of the golden Level (Part 07): A5, A6, A8, A9, A10, A12.
+4. Nir uploads the two packages to Moodle, and the Level goes live (Part 08).
+5. The first research sitting for Silent Hill 2 (Part 03, 3.9): the game
+   dossier, from Nir-carried searches.
 
 WAITING FOR NIR
+- The one-minute voice sample (private; never Git, never a chat).
+- The first research sitting for Silent Hill 2.
+- The upload of the Guide and Challenge packages to Moodle.
 - D64, the price of a Co-op hour; and the public contact address.
-- Which game for the golden Level (a moment of reflection).
-- Which program he records his games with.
+
+OPEN AND UNCHANGED
+- The Level is planned, not live. No film, no Moodle course, no audits yet.
+- The RAG is decided, not built (D89). No GUI. No paid OCR. No Docker.
+- The unrelated AI Panorama changes in the repo (pipeline/snapshots,
+  ops/pointers) are NOT ours; leave them untouched.
