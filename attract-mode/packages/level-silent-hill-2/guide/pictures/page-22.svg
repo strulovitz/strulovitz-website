@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+<rect x="0" y="0" width="400" height="300" fill="#ffffff"/>
+<circle cx="314.98" cy="276.00" r="126.00" fill="none" stroke="#1b1f24" stroke-width="2"/>
+<circle cx="169.49" cy="24.00" r="126.00" fill="none" stroke="#1b1f24" stroke-width="2"/>
+<line x1="96.75" y1="150.00" x2="242.24" y2="150.00" stroke="#1b1f24" stroke-width="2"/>
+<circle cx="169.49" cy="150.00" r="4" fill="#1b1f24"/>
+<text x="177.49" y="154.00" font-family="system-ui, sans-serif" font-size="14" fill="#1b1f24">M</text>
+</svg>

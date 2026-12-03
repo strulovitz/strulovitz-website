@@ -12,7 +12,7 @@ from . import level
 
 AM = pathlib.Path(__file__).resolve().parents[3]
 LEVEL = "silent-hill-2"
-PACKAGES = pathlib.Path.home() / "attract-mode-files" / "packages" / f"level-{LEVEL}"
+PACKAGES = AM / "packages" / f"level-{LEVEL}"
 
 
 def main() -> int:

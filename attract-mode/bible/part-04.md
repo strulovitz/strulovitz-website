@@ -724,6 +724,23 @@ first page is the toy. Then comes a fixed list of questions.
 
 1. HOW MANY. Two for each checkpoint, and two for the Boss. The
    numbers are in the configuration.
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: every question has an illustration. The ask is a full, clear
+sentence or two, never telegraphic. After a right answer the page says why it is
+right, with the idea (for example Pythagoras) and the numbers. After a wrong
+answer the page says gently why that answer is wrong and gives a hint toward the
+right idea, never the answer itself.
+Why: a beginner must learn from the mistake; a bare yes or no teaches nothing.
+How it now stands: item 2 and item 6 are corrected; every Challenge question
+carries a PICTURE block and an explanation for right and wrong. The wrong answer
+is still a slip first; the hint never names the right answer. Wrong wording:
+"2. TWO KINDS. PICK -- choose one of four. SPOT -- a Boss step is shown; which
+idea does it use?" and "6. WRONG ANSWERS ARE SLIPS FIRST..."
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 2. TWO KINDS.
    PICK -- choose one of four.
    SPOT -- a Boss step is shown; which idea does it use? The

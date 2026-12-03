@@ -502,6 +502,19 @@ model, and it is the golden example of its kind.
 5.12 THE CHALLENGE PLAYER
 --------------------------------------------------------------------------------
 
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: the first page of the Challenge shows the toy live and playable.
+The toy must not be an empty white frame. It must be tested in a real browser on
+both PCs, at phone size (360 wide), and the first touch must do something visible.
+Why: the toy showed empty on Linux; a toy nobody can see is not a toy.
+How it now stands: the old wording "The Challenge package uses the same player.
+Its first page is the toy." is corrected: the toy is loaded at once and works; the
+player waits for the toy before the questions.
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 The Challenge package uses the same player. Its first page is the
 toy. Then comes one question on each page. Every question is four
 large buttons. Nobody types.
@@ -712,6 +725,20 @@ every button.
 5.14 PACKING
 --------------------------------------------------------------------------------
 
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: the packages are the most important thing we make; they are built
+into attract-mode/packages/ in Git, committed and pushed every time. A copy goes
+to the big-files folder for Nir's upload. They are never left only on one PC.
+Why: the old rule put them only in attract-mode-files/packages/, which is not Git
+and does not sync; Nir called that stupid.
+How it now stands: the old wording "builds the two packages into the folder
+attract-mode-files/packages/NAME/" is corrected: the packages are in Git and
+pushed; the big-files copy is only for the upload.
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 The command "am level pack NAME" builds the two packages into the
 folder attract-mode-files/packages/NAME/ . The two PCs copy that
 folder to each other, so Nir finds the packages on whichever PC

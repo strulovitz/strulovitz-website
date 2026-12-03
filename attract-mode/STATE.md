@@ -2,11 +2,15 @@ ATTRACT MODE -- STATE
 2026-12-03 (golden Level A started), desktop-linux
 
 WHAT EXISTS
-- bible/ (12 files, read in full), DECISIONS.md to D91, tasks/, costs.md,
+- bible/ (12 files, read in full), DECISIONS.md to D96, tasks/, costs.md,
   WORKFLOW-2026-11-28.md, handoffs/.
 - D90: the game video is the full beginning broadcast, embedded whole; no
   exact scene is reached or shown. D91: the golden Level's game is Silent
-  Hill 2 (2024 remake); Nir played and broadcast it on 2026-12-02.
+  Hill 2 (2024 remake); Nir played and broadcast it on 2026-12-02. D92:
+  everything we make goes to Git and is pushed. D93: the video is embedded
+  and clickable, never a screenshot. D94: the toy loads live and works. D95:
+  every question has a picture, a clear ask and explanations. D96: a stupid
+  rule or model answer is reported, not followed.
 - THE GOLDEN LEVEL A: IMO 1973, Problem 4 (the soldier and the detector).
   Game: Silent Hill 2 (2024), Bloober Team, Konami. Video:
   https://www.youtube.com/watch?v=aW7qt7-wqG8
@@ -20,10 +24,12 @@ WHAT EXISTS
 - line/src/attract_line/: doctor, serve, vault, level, drawer, package, voice,
   today. The words: doctor, serve, moodle, backup, tidy, vault, level, voice,
   today.
-- The packages are built in /home/nir/attract-mode-files/packages/
-  level-silent-hill-2/ : guide/, challenge/ and preview.html. The Guide has
-  the 28 pages and pictures; the Challenge opens the mirror-bounce toy, then
-  the 10 questions.
+- The packages are built in attract-mode/packages/level-silent-hill-2/ in
+  Git and pushed: guide/, challenge/ and preview.html. A copy is in
+  /home/nir/attract-mode-files/packages/level-silent-hill-2/ for Nir's upload.
+  The Guide has the 28 pages and pictures; the Challenge opens the
+  mirror-bounce toy, then the 10 questions, each with a picture, a clear ask
+  and an explanation for right and wrong.
 - config/pins (per-PC PHP, uv, ffmpeg; Syncthing 2.1.7; Moodle 5.3) and
   config/roles (EXPERT = GPT 6.2 Sol, WORKHORSE = DeepSeek V4.1 Flash).
 
@@ -35,8 +41,9 @@ WHAT WORKS TODAY
   digit is typed in the Guide or the Challenge; every drawn picture is a
   well-formed SVG; every page except NAME and CREDITS has a picture and a
   says line.
-- The game video is the full beginning broadcast, not a short cut; the Level
-  page embeds it whole.
+- The game video is the full beginning broadcast, embedded and clickable; the
+  Level page opens with the video, never with a still. The toy loads at once
+  and draws in a real browser; the first touch moves the spot.
 - The website half is still live: the desktop serves www in Moodle 5.3.1,
   the laptop is a proven twin, and the two-way drill passed. Do not touch the
   live site or Caddy unless Nir says.

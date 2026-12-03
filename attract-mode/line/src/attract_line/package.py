@@ -18,7 +18,8 @@ from . import level
 AM = pathlib.Path(__file__).resolve().parents[3]
 LEVELS = AM / "levels"
 BIG = pathlib.Path.home() / "attract-mode-files"
-PACKAGES = BIG / "packages"
+PACKAGES = AM / "packages"
+UPLOAD = BIG / "packages"
 KITS = AM / "kits"
 
 KIND_TAG = re.compile(r"\((.+)\)")
@@ -69,8 +70,6 @@ def picture_file(name: str, page: dict) -> str | None:
     kind = page["kind"].upper()
     if kind.startswith("NAME") or kind.startswith("CREDITS"):
         return None
-    if page["number"] == 1:
-        return "pictures/page-01.jpg"
     if page["picture"] and any(line.strip().startswith("kind: drawn")
                                for line in page["picture"]):
         return f"pictures/page-{page['number']:02d}.svg"
@@ -244,6 +243,10 @@ def build_guide(name: str) -> pathlib.Path:
     for pattern in ("*.svg", "*.jpg", "*.png"):
         for path in src.glob(pattern):
             shutil.copy2(path, pics / path.name)
+    upload = UPLOAD / f"level-{name}" / "guide"
+    if upload.exists():
+        shutil.rmtree(upload)
+    shutil.copytree(out, upload)
     return out
 
 
@@ -285,6 +288,14 @@ function next() {
   document.getElementById('ask').textContent = q.ask;
   document.getElementById('where').textContent = q.checkpoint + ' -- ' + q.idea;
   document.getElementById('feedback').textContent = '';
+  var pic = document.getElementById('qpic');
+  pic.innerHTML = '';
+  if (q.picture) {
+    var img = document.createElement('img');
+    img.src = 'pictures/page-' + String(q.picture).padStart(2, '0') + '.svg';
+    img.alt = q.picture_says || 'A picture for this question.';
+    pic.appendChild(img);
+  }
   var box = document.getElementById('answers');
   box.innerHTML = '';
   q.options.forEach(function (text, k) {
@@ -301,10 +312,10 @@ function answer(k) {
   buttons.forEach(function (b) { b.disabled = true; });
   if (k === q.correct) {
     score += 1;
-    document.getElementById('feedback').textContent = 'Yes. The right answer is ' + q.options[q.correct] + '.';
+    document.getElementById('feedback').textContent = q.why || ('Yes. The right answer is ' + q.options[q.correct] + '.');
   } else {
     missed.push({ idea: q.idea, checkpoint: q.checkpoint });
-    document.getElementById('feedback').textContent = q.slips[k] || ('Not this one. The right answer is ' + q.options[q.correct] + '.');
+    document.getElementById('feedback').textContent = q.slips[k] || ('Not this one. The right idea is at ' + q.checkpoint + '. Look at the picture and try the steps again.');
   }
   send(false);
   document.getElementById('nextq').hidden = false;
@@ -325,7 +336,7 @@ function end() {
 }
 document.getElementById('start').onclick = function () { document.getElementById('toybox').hidden = true; next(); };
 document.getElementById('nextq').onclick = next;
-window.addEventListener('load', function () { show('toy'); });
+window.addEventListener('load', function () { document.getElementById('toyframe').src = 'toy.html'; show('toy'); });
 """
 
 
@@ -352,6 +363,7 @@ def challenge_html(name: str, questions: list[dict]) -> str:
 </section>
 <section id="question" class="page">
 <div class="tag" id="where"></div>
+<div id="qpic"></div>
 <p id="ask" class="words"></p>
 <div id="answers"></div>
 <p id="feedback" class="feedback"></p>
@@ -381,6 +393,7 @@ header { display: flex; gap: 8px; align-items: baseline; border-bottom: 2px soli
 .page { display: none; }
 .page.on { display: block; }
 #toyframe { width: 100%; aspect-ratio: 4 / 3; border: 1px solid #c9d1d9; border-radius: 8px; }
+#qpic img { width: 100%; border: 1px solid #c9d1d9; border-radius: 8px; margin: 6px 0; }
 .words { font-size: 18px; line-height: 1.45; }
 #answers button { display: block; width: 100%; font-size: 18px; min-height: 52px;
   margin: 8px 0; padding: 8px 14px; border-radius: 8px; border: 2px solid #1b1f24;
@@ -405,6 +418,9 @@ def read_questions(name: str, numbers) -> list[dict]:
         ask = ""
         answers = ""
         after = ""
+        why = ""
+        picture = None
+        picture_says = ""
         slips: dict[int, str] = {}
         for line in body.splitlines():
             line = line.strip()
@@ -414,6 +430,14 @@ def read_questions(name: str, numbers) -> list[dict]:
                 answers = line[8:].strip()
             elif line.startswith("after:"):
                 after = line[6:].strip()
+            elif line.startswith("why:"):
+                why = line[4:].strip()
+            elif line.startswith("picture:"):
+                value = line[8:].strip()
+                if value.startswith("page "):
+                    picture = int(value.split()[-1])
+            elif line.startswith("picture-says:"):
+                picture_says = line[13:].strip()
             elif line.startswith("slip"):
                 label, sentence = line.split(":", 1)
                 slips[len(slips) + 1] = sentence.strip()
@@ -445,6 +469,9 @@ def read_questions(name: str, numbers) -> list[dict]:
             "options": options,
             "correct": correct,
             "after": after,
+            "why": fill(why, numbers),
+            "picture": picture,
+            "picture_says": picture_says,
             "slips": slip_feedback,
             "idea": idea,
             "checkpoint": checkpoint,
@@ -467,6 +494,16 @@ def build_challenge(name: str) -> pathlib.Path:
         manifest("How does a mirror know what stands in front of it? -- Challenge",
                  f"am-level-{name}-challenge"), encoding="utf-8")
     shutil.copy2(KITS / "toys" / "mirror-bounce" / "toy.html", out / "toy.html")
+    pics = out / "pictures"
+    pics.mkdir()
+    src = folder / "pictures"
+    for pattern in ("*.svg", "*.jpg", "*.png"):
+        for path in src.glob(pattern):
+            shutil.copy2(path, pics / path.name)
+    upload = UPLOAD / f"level-{name}" / "challenge"
+    if upload.exists():
+        shutil.rmtree(upload)
+    shutil.copytree(out, upload)
     return out
 
 
@@ -483,7 +520,6 @@ html, body {{ margin: 0; padding: 0; background: #ffffff; color: #1b1f24;
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }}
 body {{ max-width: 760px; margin: 0 auto; padding: 10px 10px 40px; }}
 h1 {{ font-size: 24px; line-height: 1.25; margin: 10px 0; }}
-.still {{ width: 100%; border: 1px solid #c9d1d9; border-radius: 8px; }}
 .video {{ width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 8px; }}
 .tag {{ font-size: 14px; color: #4b5563; }}
 p {{ font-size: 18px; line-height: 1.45; }}
@@ -496,10 +532,8 @@ a.button.main {{ background: #1b1f24; color: #ffffff; }}
 <body>
 <div class="tag">Attract Mode -- a Level</div>
 <h1>{html.escape(title)}</h1>
-<img class="still" src="guide/pictures/page-01.jpg" alt="The game moment from Nir's broadcast: a mirror in a dim room.">
-<h2>The game</h2>
-<p>Silent Hill 2 (2024), Bloober Team, Konami. Nir's full beginning broadcast is the door. No exact scene is reached or shown.</p>
 <iframe class="video" src="https://www.youtube.com/embed/aW7qt7-wqG8" title="Nir's full beginning broadcast of Silent Hill 2" allowfullscreen></iframe>
+<p>Silent Hill 2 (2024), Bloober Team, Konami. Nir's full beginning broadcast is the door. No exact scene is reached or shown.</p>
 <h2>The Guide</h2>
 <p>Pages of text with pictures. The idea, the plain numbers, the four checkpoints, and the Boss: a real problem from IMO 1973.</p>
 <a class="button main" href="guide/index.html">Read the Guide</a>

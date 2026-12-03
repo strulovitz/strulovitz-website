@@ -513,3 +513,56 @@ as false for now, to be corrected from a maker source if one is found. The game
 card is vault/games/game-silent-hill-2.md , state named. The dossier folder is
 research/games/silent-hill-2/ .
 Decided by: Nir, 2026-12-03.
+
+2026-12-03 -- D92 -- Everything we make goes to Git and is pushed every time
+Nir, plainly: everything we make ourselves is committed to Git and pushed every
+time -- the packages, pictures, films, scripts and texts. The most important
+thing we create must be backed up and must reach the other laptop. Only private
+data (Moodle's data, passwords, keys, customers, recordings, the voice sample)
+and other people's works that we may not republish stay out of Git; those live
+in the big-files folder. A file too big for ordinary Git goes into a GitHub
+release, never left only on one PC.
+Why: a finished package that lives only on one PC is not backed up and cannot
+sync. He called the old rule stupid, and he is right.
+This corrects Part 01, sections 1.7 and 1.11, and Part 05, section 5.14. The
+marked CORRECTION FROM NIR blocks stand before those places. Nothing is deleted.
+The private list of AM-LAW 13 is unchanged.
+Decided by: Nir, 2026-12-03.
+
+2026-12-03 -- D93 -- The game video is embedded and clickable; no screenshot
+Nir, plainly: the game video is the thing on the Level's page, embedded and
+clickable. No screenshot or still stands in its place. A still may appear only
+as a picture, never instead of the video.
+Why: he wants the visitor to press the triangle and watch the real broadcast.
+This corrects Part 00, section 0.5, near the D90 block; the marked CORRECTION
+FROM NIR block stands before it. Nothing is deleted.
+Decided by: Nir, 2026-12-03.
+
+2026-12-03 -- D94 -- The toy must load live and work in a real browser
+Nir, plainly: the first page of the Challenge shows the toy live and playable.
+The toy must not be an empty white frame. It must be tested in a real browser on
+both PCs, at phone size (360 wide), and the first touch must do something visible.
+Why: the toy showed empty on Linux; a toy nobody can see is not a toy.
+This corrects Part 05, section 5.12; the marked CORRECTION FROM NIR block stands
+before it. Nothing is deleted.
+Decided by: Nir, 2026-12-03.
+
+2026-12-03 -- D95 -- Every question has a picture, a clear ask and explanations
+Nir, plainly: every Challenge question has an illustration. The ask is a full,
+clear sentence or two, never telegraphic. After a right answer the page says why
+it is right, with the idea (for example Pythagoras) and the numbers. After a
+wrong answer the page says gently why that answer is wrong and gives a hint
+toward the right idea, never the answer itself.
+Why: a beginner must learn from the mistake; a bare yes or no teaches nothing.
+This corrects Part 04, section 4.10; the marked CORRECTION FROM NIR block stands
+before it. Nothing is deleted. A check is never weakened.
+Decided by: Nir, 2026-12-03.
+
+2026-12-03 -- D96 -- A stupid rule or a stupid model answer is reported, not followed
+Nir, plainly: an agent has a brain. If a Part or another model says something
+stupid, the agent says so plainly to Nir and does not follow it. The Bible wins,
+but stupidity is reported, not obeyed.
+Why: he does not want an agent to hide behind a rule or another model.
+This corrects Part 00, AM-LAW 19; the marked CORRECTION FROM NIR block stands
+before it. Nothing is deleted.
+Decided by: Nir, 2026-12-03.

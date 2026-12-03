@@ -157,6 +157,20 @@ none is postponed. Full rules: Part 04.
 ===============================================================================
 CORRECTION FROM NIR -- BEGIN
 written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: the game video is the thing on the page, embedded and clickable.
+No screenshot or still stands in its place. A still may appear only as a picture,
+never instead of the video.
+Why: he wants the user to press the triangle and watch the real broadcast.
+How it now stands: the old wording "THE ATTRACT. About half a minute..." below is
+corrected by D90 and this block: the full beginning broadcast is embedded whole,
+and the page opens with the video, not with a picture of it. The wrong wording is
+quoted again inside the D90 block that follows.
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
 What Nir means: the game video is the door and the gimmick, not the proof of the
 lesson. For each Level he plays the beginning of the game and broadcasts it whole
 to YouTube; that full broadcast is embedded, playable, on the Level's Moodle page.
@@ -531,6 +545,20 @@ vault, the kits, the prompts, the checks. A stranger with any AI
 must be able to add a Level by adding files, and the checks, not
 a person, decide whether it enters.
 
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: an agent has a brain. If a Part or another model says something
+stupid, the agent says so plainly to Nir and does not follow it. The Bible wins,
+but stupidity is reported, not obeyed.
+Why: he does not want an agent to hide behind a rule or another model.
+How it now stands: AM-LAW 19 still says the Bible wins, with this correction.
+Wrong wording: "The Bible wins. A conflict goes to Nir." Read it as: the Bible
+wins, and a stupid rule or a stupid answer from another model is reported to Nir
+before it is followed.
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 AM-LAW 19 -- BIBLE SUPREMACY.
 If code and Bible conflict, the Bible wins. If two Parts
 conflict, Part 00 wins and the conflict is reported to Nir.

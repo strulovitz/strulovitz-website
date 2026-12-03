@@ -1,8 +1,12 @@
 PAGE 1 -- QUESTION
 At the start of the game, a mirror in a dark room shows the room back to you. Later, the wet town shows its lights upside down. Nobody painted those pictures by hand. How does a mirror know what stands in front of it?
 PICTURE
-kind: still
-says: The game moment from Nir's broadcast: a mirror in a dim room, with the room and the person both visible in it.
+kind: drawn
+line: street-left to street-right
+dot: lamp "lamp"
+dot: twin "twin lamp"
+dashed-line: lamp to twin
+says: A flat mirror line with a lamp above it and its twin straight below, the same distance behind the line.
 
 PAGE 2 -- JOB
 Make it smaller: one lamp above a wet street. Light leaves the lamp, hits the street, and bounces into your eye. The job is to find the spot on the street where the bounce happens. Do that for every point of the sign, and you have the reflection.

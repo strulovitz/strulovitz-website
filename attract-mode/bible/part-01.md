@@ -286,6 +286,25 @@ The exact folder names are those of Moodle's own installation guide,
 and they are written into the two machine files. Both PCs use the
 same names.
 
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: everything we make ourselves is committed to Git and pushed every
+time -- the packages, pictures, films, scripts and texts. The most important thing
+we create must be backed up and must reach the other laptop. Only private data
+(Moodle's data, passwords, keys, customers, recordings, the voice sample) and
+other people's works that we may not republish stay out of Git; those live in the
+big-files folder.
+Why: a finished package that lives only on one PC is not backed up and cannot sync.
+He called the old rule stupid, and he is right.
+How it now stands: the old wording "It exists because GitHub refuses large files
+and because the GitHub folder is public" is corrected for our own work. The
+big-files folder still holds other people's books, raw footage and private data;
+the finished work goes to Git. A file too big for ordinary Git goes into a GitHub
+release, never left only on one PC.
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 PLACE 3 -- THE BIG FILES. One ordinary folder in the home folder,
 named attract-mode-files/ . It exists because GitHub refuses large
 files and because the GitHub folder is public. The two PCs copy it to
@@ -460,6 +479,19 @@ This Part defines three words. Other Parts add theirs.
 2. One agent session at a time works in attract-mode/ .
 3. While serving, a PC fetches from GitHub on a timer (Part 09), so
    that work pushed from the other PC appears by itself.
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: our own work goes to Git; only private data and other people's
+works stay out. A file too big for ordinary Git goes into a GitHub release, never
+left unbacked. The 10 MB line is not a reason to leave our own work out.
+Why: the most important thing we create must be backed up and synced to the other
+laptop.
+How it now stands: the old wording "Nothing larger than 10 MB enters Git. Video
+and audio never do." is corrected. The private list of AM-LAW 13 is unchanged.
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 4. Nothing larger than 10 MB enters Git. Video and audio never do.
 5. Notes between agents go into attract-mode/handoffs/ , with the
    date in the file name. Never at the top of the repository.
