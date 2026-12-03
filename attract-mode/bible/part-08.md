@@ -348,6 +348,20 @@ places where an installation behind a tunnel fails.
 ===============================================================================
 CORRECTION FROM NIR -- BEGIN
 written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: language autodetection is OFF and the language menu is OFF. A
+private window whose browser speaks English still sees Hebrew, because the site
+default, the guest account and the site home course are Hebrew; the browser's
+Accept-Language never overrides. The language menu is not the fix and is hidden.
+Why: a logged-out visitor saw English in a private window because autodetection
+followed the browser's English; the site default alone was not enough.
+How it now stands: 8.6 is read with this correction. D118. Wrong wording: the
+language menu is how a guest reaches Hebrew.
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
 What Nir means: the guest account and the site home course are set to Hebrew, so a
 visitor who is not logged in sees Hebrew by default, not English. The guest user's
 language preference must not be English. The language menu stays, but the default

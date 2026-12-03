@@ -867,3 +867,15 @@ default alone was not enough.
 This corrects Part 08, 8.6; the marked CORRECTION FROM NIR block stands before it.
 Nothing is deleted. The live guest page answers dir="rtl" lang="he", title "ראשי",
 login "התחברות", courses "קורסים". Decided by: Nir, 2026-12-03.
+
+2026-12-03 -- D118 -- Language autodetection is off; a private window sees Hebrew
+Nir, plainly: language autodetection is OFF and the language menu is OFF. A private
+window whose browser speaks English still sees Hebrew, because the site default,
+the guest account and the site home course are Hebrew; the browser's
+Accept-Language never overrides. The language menu is not the fix and is hidden.
+Why: a logged-out visitor saw English in a private window because autodetection
+followed the browser's English; the site default alone was not enough.
+This corrects Part 08, 8.6; the marked CORRECTION FROM NIR block stands before it.
+Nothing is deleted. Verified with a fresh guest session and an English
+Accept-Language: the page answers dir="rtl" lang="he", title "ראשי", login
+"התחברות", courses "קורסים". Decided by: Nir, 2026-12-03.
