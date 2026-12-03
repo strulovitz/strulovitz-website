@@ -69,22 +69,22 @@ FACTS THAT COST TIME -- DO NOT REDISCOVER
 - Never use pkill -f with a pattern that appears in the command line.
 
 MOODLE LIVE (2026-12-03: FOUR DOORS, ONE KEY)
-- Category For School — Sciences through Gaming (short school):
+- Category 🎒 For School — Sciences through Gaming (short school):
   https://www.strulovitz.org/course/index.php?categoryid=3
-  Free Play (free, id 2): https://www.strulovitz.org/course/view.php?id=2
-  Insert Coin (paid, id 3): https://www.strulovitz.org/course/view.php?id=3
-- Category For Military — Cyber through Puzzles (short military):
+  Free Play 🎮 (free, id 2): https://www.strulovitz.org/course/view.php?id=2
+  Insert Coin 🪙 (paid, id 3): https://www.strulovitz.org/course/view.php?id=3
+- Category 🪖 For Military — Cyber through Puzzles (short military):
   https://www.strulovitz.org/course/index.php?categoryid=4
-  Loot & Booty (free, id 5): https://www.strulovitz.org/course/view.php?id=5
-  Pieces of Eight (paid, id 6): https://www.strulovitz.org/course/view.php?id=6
-- Category For Career — Technology through Art (short career):
+  Loot & Booty 🏴‍☠️ (free, id 5): https://www.strulovitz.org/course/view.php?id=5
+  Pieces of Eight 🧰 (paid, id 6): https://www.strulovitz.org/course/view.php?id=6
+- Category 💼 For Career — Technology through Art (short career):
   https://www.strulovitz.org/course/index.php?categoryid=5
-  Open Bench (free, id 7): https://www.strulovitz.org/course/view.php?id=7
-  Simulation Vault (paid, id 8): https://www.strulovitz.org/course/view.php?id=8
-- Category For Life — Startup through Inventions (short startup):
+  Open Bench 🛠️ (free, id 7): https://www.strulovitz.org/course/view.php?id=7
+  Simulation Vault 🕹️ (paid, id 8): https://www.strulovitz.org/course/view.php?id=8
+- Category 💡 For Life — Startup through Inventions (short startup):
   https://www.strulovitz.org/course/index.php?categoryid=6
-  The 2024 Snapshot (free, id 9): https://www.strulovitz.org/course/view.php?id=9
-  Frontiers of Today (paid, id 10): https://www.strulovitz.org/course/view.php?id=10
+  The 2024 Snapshot 🗞️ (free, id 9): https://www.strulovitz.org/course/view.php?id=9
+  Frontiers of Today 🚀 (paid, id 10): https://www.strulovitz.org/course/view.php?id=10
 - ONE PAYMENT, FOUR DOORS: the payment door is Insert Coin (id 3). One payment
   of 5 dollars, once, unlocks all four paid courses. The other three paid courses
   are meta-enrolled from Insert Coin (Pieces of Eight, Open Bench, Frontiers of
@@ -117,12 +117,24 @@ MOODLE LIVE (2026-12-03: FOUR DOORS, ONE KEY)
 - THE SCORM 404 is fixed: the old-site redirect now catches only root-level HTML,
   so Moodle's pluginfile and SCORM content stay on www. The toy and the quiz are
   separate packages; the old combined Challenge is gone.
+- D110: the category and course emojis and the free-above-paid age order (school,
+  military, career, startup). The live categories and courses carry them.
 - HEBREW: English is the source; Hebrew is the local edition for teenagers in
   Israel. The recommended order is in config/hebrew: Claude Fable 5.2 first,
   GPT-6.2 Astra second, Gemini 4 Carbon third; the local Qwen3.8 27B is not a
   Hebrew specialist. A native reader (Nir or Madie) checks the Hebrew. The Hebrew
   language pack and RTL are a later owner act; each course can then be set to
-  Hebrew. D108.
+  Hebrew. D108. Research done: the way is Site administration > Language >
+  Language packs > Hebrew (he) > Install; then Language settings > Default
+  language = Hebrew; then each course > Course settings > Language = Hebrew.
+  Moodle is UTF-8 and Boost turns RTL by itself. The SCORM packages need
+  lang="he" dir="rtl" and direction: rtl, with formulas/code kept LTR. The
+  official docs page returned 403 to our tool; the exact clicks are confirmed
+  from Moodle's own language settings. If Nir wants, ask Google AI: "In Moodle
+  5.3 default Boost theme, how do I install the Hebrew language pack and set the
+  whole site, menus, buttons and courses to Hebrew RTL, with UTF-8? Give the
+  exact Site administration clicks and the per-course language setting, without
+  changing the theme." Not installed yet; waiting for Nir's word.
 - The builders: attract-mode/line/moodle/build-first-level.php,
   build-categories.php, build-front-page.php. All idempotent; none prints a
   password.

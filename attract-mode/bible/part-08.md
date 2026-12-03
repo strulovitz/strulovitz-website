@@ -128,6 +128,23 @@ E. WHAT NOBODY CAN DO: write to Nir through the site; see who
 ===============================================================================
 CORRECTION FROM NIR -- BEGIN
 written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: the category names carry their emojis: 🎒 For School, 🪖 For
+Military, 💼 For Career, 💡 For Life. The course names carry their emojis: Free Play
+🎮, Insert Coin 🪙, Loot & Booty 🏴‍☠️, Pieces of Eight 🧰, Open Bench 🛠️,
+Simulation Vault 🕹️, The 2024 Snapshot 🗞️, Frontiers of Today 🚀. In each
+category the free course stands above the paid. The categories stand in age order:
+school, military, career, startup.
+Why: the emojis are the public vocabulary; the teenager sees the door before the
+sentence, and the age order is the order in which a person meets the studio.
+How it now stands: 0.6 and Part 08, 8.4 are read with this correction. Wrong
+wording: the four-door block names the categories without their emojis and the old
+career pair.
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
 What Nir means: the career pair is Open Bench (free) and Simulation Vault (paid).
 The open course is Open Bench; the closed vault is Simulation Vault. The free Open
 Bench holds the makers and DIY sources; the paid Simulation Vault holds the small

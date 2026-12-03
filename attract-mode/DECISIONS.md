@@ -770,3 +770,17 @@ CORRECTION FROM NIR blocks stand before those places. The live career category i
 Open Bench (free, id 7) above Simulation Vault (paid, id 8); the meta enrolment
 from Insert Coin is on Simulation Vault. Nothing is deleted. Decided by: Nir,
 2026-12-03.
+
+2026-12-03 -- D110 -- The category and course emojis, and the free-above-paid age order
+Nir, plainly: the category names carry their emojis: 🎒 For School, 🪖 For
+Military, 💼 For Career, 💡 For Life. The course names carry their emojis: Free Play
+🎮, Insert Coin 🪙, Loot & Booty 🏴‍☠️, Pieces of Eight 🧰, Open Bench 🛠️,
+Simulation Vault 🕹️, The 2024 Snapshot 🗞️, Frontiers of Today 🚀. In each
+category the free course stands above the paid. The categories stand in age order:
+school, military, career, startup.
+Why: the emojis are the public vocabulary; the teenager sees the door before the
+sentence, and the age order is the order in which a person meets the studio.
+This corrects Part 00, section 0.6, and Part 08, section 8.4; the marked
+CORRECTION FROM NIR blocks stand before those places. The live Moodle and the
+builders (build-categories.php, build-front-page.php) carry the same names and
+order. Nothing is deleted. Decided by: Nir, 2026-12-03.
