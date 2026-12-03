@@ -154,6 +154,28 @@ One lesson is called a LEVEL. Every Level has the same FIVE
 PIECES, all five from the first Level on. None is optional and
 none is postponed. Full rules: Part 04.
 
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: the game video is the door and the gimmick, not the proof of the
+lesson. For each Level he plays the beginning of the game and broadcasts it whole
+to YouTube; that full broadcast is embedded, playable, on the Level's Moodle page.
+He does not reach or show one exact scene, and he makes no short cut of it. The
+main thing is the science or maths: the idea, the plain numbers, the Guide, the
+film, the Boss. His own reason: horror games are scary to him, but he played for
+an hour; maths is scary to the teenagers, and he hopes they will give it a chance
+for him; so the two cool worlds are bridged, and "the devil is not so black as he
+is painted" -- it is not as bad as it seems. It is fair, because he got out of his
+comfort zone for them too.
+Why: reaching a chosen scene inside a game would take weeks or months and is
+impossible in almost every game; depending on it would raise false hopes.
+How it now stands: the Attract is the full beginning broadcast, not a half-minute
+clip of one moment. The wrong wording was: "THE ATTRACT. About half a minute of
+Nir's own footage of one moment in one game, ending on the question 'How did they
+do that?'. Free." The Guide, the Walkthrough, the toy and the Challenge stand.
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 1. THE ATTRACT. About half a minute of Nir's own footage of one
    moment in one game, ending on the question "How did they do
    that?". Free.

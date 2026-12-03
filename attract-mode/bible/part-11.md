@@ -163,6 +163,21 @@ d. The plan, the numbers file, the Guide, the Challenge, Nir's
 e. The drawer and the pictures. The page player, the Challenge
    player, the packer, the robots. The golden toy, filled
    (Part 05).
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: the Attract is not recorded as a separate short clip. The game
+video is Nir's full beginning broadcast, uploaded whole and embedded whole. The
+still may be taken from it; the voice and the film of the Guide are as before.
+Why: reaching an exact scene would take weeks or months; the lesson is the main
+thing.
+How it now stands: item f is corrected. Wrong wording: "f. The Attract, recorded.
+The still. The voice. The film (Part 06)." Read instead: f. The full beginning
+broadcast, uploaded and embedded whole. The still, the voice and the film of the
+Guide (Part 06).
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 f. The Attract, recorded. The still. The voice. The film
    (Part 06).
 g. The audits this Level needs (Part 07, and correction 10).
@@ -244,6 +259,28 @@ THE CHOICE. The golden Level is the mirror Level of Part 04:
 light, a flat mirror, the twin. Its toy and three of its film
 pages already exist and were tested.
 
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: the game is chosen for its world and theme, not for a reachable
+moment of reflection. No exact scene or frame is needed. The game video is the
+full beginning broadcast, embedded whole; the reflection may be a story link (the
+game's world shows mirrors, water or an otherworld) or a labelled stretch. The
+Boss still rests on the mirror idea, and the science or maths is the main thing.
+Why: reaching a chosen scene inside a game would take weeks or months and is
+impossible in almost every game; depending on it would raise false hopes. His own
+reason: horror games are scary to him, but he played for an hour; maths is scary
+to the teenagers, and he hopes they will give it a chance for him; so the two cool
+worlds are bridged, and "the devil is not so black as he is painted" -- it is not
+as bad as it seems. It is fair, because he got out of his comfort zone for them
+too.
+How it now stands: the first of the two real things is corrected. Wrong wording:
+"1. A GAME, from Nir, with a moment of reflection: a wet street, still water, a
+mirror." Read instead: 1. A GAME, from Nir, chosen for its world and theme; its
+full beginning broadcast is the door, and no exact scene is reached or shown.
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 IT NEEDS TWO REAL THINGS.
 1. A GAME, from Nir, with a moment of reflection: a wet street,
    still water, a mirror.

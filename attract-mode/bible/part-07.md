@@ -218,6 +218,23 @@ one above it has passed.
 5.  The writer writes guide.md , challenge.md , attract.md .
 6.  am level check NAME
 7.  am level pictures NAME
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: steps 8 and 15 change. There is no printed sheet and no "am
+footage in" cut for the Attract. The game video is Nir's full beginning broadcast,
+uploaded whole to YouTube and embedded whole on the Level's page. The still for
+the Guide may be taken from it. The Walkthrough is uploaded as before.
+Why: no Level may depend on reaching an exact scene; the game is the door, the
+lesson is the main thing.
+How it now stands: wrong wording: "8.  am level sheet NAME -- Nir records; then am
+footage in NAME" and "15. am level upload NAME -- Nir uploads the two films."
+Read instead: 8. Nir uploads his full beginning broadcast to YouTube; the still is
+taken from it; 15. Nir uploads the game video and the Walkthrough. Everything else
+in the line stands.
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 8.  am level sheet NAME -- Nir records; then am footage in NAME
 9.  am level pack NAME draft ; am level try NAME
 10. am level voice NAME
@@ -225,6 +242,18 @@ one above it has passed.
 12. am level audit NAME
 13. am level pack NAME ; am level try NAME
 14. am level film NAME
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: step 15 uploads the game video and the Walkthrough, not "two
+films" in the old sense of a short Attract film.
+Why: the game video is the full beginning broadcast, not a short cut.
+How it now stands: wrong wording: "15. am level upload NAME -- Nir uploads the two
+films." Read instead: 15. am level upload NAME -- Nir uploads the game video and
+the Walkthrough.
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 15. am level upload NAME -- Nir uploads the two films.
 16. Part 08: Nir uploads the two packages to Moodle.
 

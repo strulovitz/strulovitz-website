@@ -325,6 +325,23 @@ fills in the game's name, year and maker.
 4. SEARCH: which engine it runs on, and where that engine's public
    manual is.
 5. SEARCH: detailed technical analyses of the game by others.
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: we do not need a striking place reached in the first minutes. The
+game video is the full beginning broadcast, so no exact scene or place must be
+found. Photo mode may still be asked about for stills and pictures, but it is not
+a requirement for the Attract.
+Why: reaching a chosen scene would take weeks or months and is impossible in
+almost every game.
+How it now stands: request 6 is corrected. Wrong wording: "SEARCH: whether it has
+a photo mode or a free camera, how to open it, and which striking places can be
+reached in the first minutes without skill." Read instead: SEARCH: whether it has
+a photo mode or a free camera, and how to open it, for stills and pictures; no
+striking place must be reached for the Attract.
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 6. SEARCH: whether it has a photo mode or a free camera, how to open
    it, and which striking places can be reached in the first minutes
    without skill.

@@ -480,3 +480,25 @@ constraints are written in Part 11, section 11.13, an addition by DeepSeek
 V4.1 Flash 1017 with Nir's permission. The pins are in config/rag-models.
 No GUI. No paid OCR. No Docker. Books and index stay local, never Git.
 Decided by: Nir, 2026-12-01.
+
+2026-12-03 -- D90 -- The game video is the full beginning broadcast, not a scene
+Nir, plainly: for each Level he plays the beginning of the game and broadcasts it
+whole to YouTube; that full broadcast is embedded, playable, on the Level's Moodle
+page. He does not reach or show one exact scene, and there is no short cut. The
+game is the door and the gimmick; the science or maths is the main thing. His
+reason, in his own words: horror games are scary to him, but he played for an
+hour; maths is scary to the teenagers, and he hopes they will give it a chance for
+him; so the two cool worlds are bridged, and "the devil is not so black as he is
+painted" -- it is not as bad as it seems. It is fair, because he got out of his
+comfort zone for them too.
+This corrects Part 00, section 0.5, item 1; Part 02, section 2.9, items 4 and 5;
+Part 03, section 3.9, item 6; Part 04, sections 4.1 and 4.12; Part 06, section 6.1
+(and the Attract parts that follow it); Part 07, section 7.7, steps 8 and 15; and
+Part 11, sections 11.4, item f, and 11.6. The marked CORRECTION FROM NIR blocks
+stand immediately before those places, written by DeepSeek V4.1 Flash 1017 with
+Nir's permission. Nothing is deleted. The Walkthrough, its voice and its timeline
+are unchanged.
+The first broadcast offered under this rule is Silent Hill 2 (2024 remake):
+https://www.youtube.com/watch?v=aW7qt7-wqG8 . Nir names the game for the golden
+Level when he gives the word to start.
+Decided by: Nir, 2026-12-03.

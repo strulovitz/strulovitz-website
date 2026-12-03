@@ -27,6 +27,25 @@ before, the example shows FORMAT ONLY.
 6.1 WHAT THIS PART MAKES
 --------------------------------------------------------------------------------
 
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: for every Level the game video is the full broadcast of Nir playing
+the beginning of the game, uploaded whole to YouTube and embedded whole on the
+Level's page. There is no printed sheet for it, no choice of takes, no cut, and no
+T1 to T5 or "use it anyway". A still for page 1 of the Guide may be taken from the
+broadcast. The Walkthrough, its voice and its timeline are unchanged.
+Why: reaching an exact scene would take weeks or months and is impossible in
+almost every game; the lesson is the main thing.
+How it now stands: the Attract parts of this Part are corrected; the Walkthrough
+parts stand. Wrong wording: "For every Level: 1. THE ATTRACT: Nir's clip, cut and
+made ready by a script. ... WHAT NIR DOES FOR ONE LEVEL: 1. One recording at the
+game, from a printed sheet. A few minutes. 2. One upload sitting: two films to
+YouTube..." Read instead: the game video is the full beginning broadcast; Nir
+uploads it whole; the still and the Walkthrough are made as before.
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 For every Level:
 1. THE ATTRACT: Nir's clip, cut and made ready by a script.
 2. THE STILL: one frame of that clip, for page 1 of the Guide.

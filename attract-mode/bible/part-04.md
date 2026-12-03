@@ -27,6 +27,22 @@ with the toy, sits in Insert Coin (Part 08). EVERY
 Level has ALL FIVE, from the first Level on. None is optional and
 none is postponed.
 
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: the Attract is the full broadcast of Nir playing the beginning of
+the game, embedded whole on the Level's Moodle page. It is not a clip of one exact
+game moment, and it is not cut short.
+Why: reaching a chosen scene would take weeks or months and is impossible in
+almost every game; the lesson, not the game, is the main thing.
+How it now stands: item 1 is corrected. Wrong wording: "THE ATTRACT. Nir's clip
+of the game moment, ending on the question. On YouTube. Free." Read instead: THE
+ATTRACT. Nir's full beginning-of-game broadcast, on YouTube and embedded whole on
+the Level's page. Free. The Guide, the Walkthrough, the toy and the Challenge
+stand.
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 1. THE ATTRACT. Nir's clip of the game moment, ending on the
    question. On YouTube. Free.
 2. THE GUIDE. Pages of text WITH PICTURES, read by pressing Next.
@@ -765,6 +781,27 @@ CORRECTION FROM NIR -- END
 4.12 THE ATTRACT AND THE WALKTHROUGH
 --------------------------------------------------------------------------------
 
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: there is no attract.md plan of one exact shot, no printed sheet,
+no cut and no 40-word limit for the game video. Nir plays the beginning, broadcasts
+it whole, and that full broadcast is embedded. The game is the door; the science
+or maths is the lesson.
+Why: an exact scene cannot be reached in almost every game, and building the line
+around it would raise false hopes.
+How it now stands: the Attract half of this section is corrected. Wrong wording:
+"THE ATTRACT. Its plan is the file attract.md : where to go in the game, the one
+shot to capture, and Nir's lines. 1. First the moment plays with the game's own
+sound. 2. Nir says one or two sentences that point at the screen. 3. Nir asks the
+hook's question, word for word. Cut. 4. At most 40 spoken words. No school word,
+no name of an idea, no hint of the answer. 5. Nir does not pretend to play well."
+Read instead: the Attract is the full beginning broadcast, used as it is. The
+Walkthrough half of this section stands unchanged; the Guide's own voice rules
+still apply to the Guide and the Walkthrough, never to the game broadcast.
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 THE ATTRACT. Its plan is the file attract.md : where to go in the
 game, the one shot to capture, and Nir's lines.
 1. First the moment plays with the game's own sound.

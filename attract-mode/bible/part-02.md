@@ -351,6 +351,23 @@ PROPERTIES:
 2. link -- tech or story. (AM-LAW 3.)
 3. department -- one name from the list of departments in the
    configuration. It must belong to the idea's field.
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: a hook's "moment" is the beginning of the game as Nir broadcasts
+it, or the game's world and theme, never a scene he must reach. "where" is where
+the broadcast is (its YouTube address), not a route to a place in the game.
+Why: no Level may depend on reaching an exact scene; the game video is the door,
+not the lesson.
+How it now stands: properties 4 and 5 keep their names but change meaning.
+Wrong wording: "4. moment -- one sentence: what is on the screen. 5. where -- how
+Nir reaches that moment without playing well." Read instead: 4. moment -- one
+sentence: what the beginning broadcast shows, or the game's world and theme; 5.
+where -- the broadcast's address, and the plain fact that no skill or reaching is
+needed.
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 4. moment -- one sentence: what is on the screen.
 5. where -- how Nir reaches that moment without playing well.
 6. question -- the "How did they do that?" of this moment, in the
