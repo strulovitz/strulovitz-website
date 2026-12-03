@@ -114,6 +114,23 @@ E. WHAT NOBODY CAN DO: write to Nir through the site; see who
 ===============================================================================
 CORRECTION FROM NIR -- BEGIN
 written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: the front page's static text and pictures sit ABOVE the course
+and category list, in a Text and media area inside the site home's topic section.
+The setting is "Include a topic section" (stored as numsections). The default Boost
+theme does not show the site home summary there; this label is the visible thing.
+The heading and the 2-3 marketing sentences are Nir's own words; the pictures are
+ours.
+Why: the Google AI steps are right for the UI; the site home is a special course,
+so a script sets numsections and adds one label, not the site summary.
+How it now stands: 8.4 is read with this rule. The builder is
+attract-mode/line/moodle/build-front-page.php; the front page shows the banner and
+the text above the course list.
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
 What Nir means: every link to a game video is named by the game and the problem
 with its year, never "watch the video". Under it, 2-3 plain marketing sentences.
 The free course's video link is "Silent Hill 2 (2024) — IMO 1973, Problem 4: The

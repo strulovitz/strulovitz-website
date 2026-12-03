@@ -1,0 +1,65 @@
+<?php
+// ATTRACT MODE -- the front page text and pictures above the course list.
+// Part 08, 8.4. Run from the serving PC, in Linux, as the user that runs
+// Moodle's PHP:
+//   php /home/nir/strulovitz-website/attract-mode/line/moodle/build-front-page.php
+//
+// It turns on the site home's topic section (the "Include a topic section"
+// setting, stored as numsections) and adds one Text and media area (a label)
+// above the course list. It is idempotent. It never prints a password.
+
+define('CLI_SCRIPT', true);
+require('/var/www/moodle/config.php');
+require_once($CFG->libdir . '/clilib.php');
+require_once($CFG->dirroot . '/course/lib.php');
+require_once($CFG->dirroot . '/course/modlib.php');
+
+$USER = get_admin();
+\core\session\manager::set_user($USER);
+
+set_config('numsections', 1);
+
+$course = get_course(SITEID);
+$COURSE = $course;
+$course->numsections = 1;
+update_course($course);
+
+$PAGE = new moodle_page();
+$PAGE->set_context(context_course::instance(SITEID));
+$PAGE->set_course($course);
+$PAGE->set_url('/course/view.php', ['id' => SITEID]);
+$PAGE->set_pagelayout('incourse');
+
+if (!$DB->get_records('course_sections', ['course' => SITEID])) {
+    course_create_section(SITEID, 1);
+}
+$section = $DB->get_record('course_sections', ['course' => SITEID, 'section' => 1], '*', MUST_EXIST);
+
+$name = 'Attract Mode 🎮';
+$html = '<h2>Attract Mode 🎮✨</h2>'
+    . '<p><img src="' . $CFG->wwwroot . '/am/images/category-attract-mode.png" alt="Attract Mode -- every school subject works at a game studio." style="max-width:100%;height:auto;border-radius:10px"></p>'
+    . '<p><strong>Every school subject works at a game studio.</strong> 🎬🧮</p>'
+    . '<p>Play a real game, ask how it was made, and walk the base camp of a real IMO problem. 🏕️🏔️</p>'
+    . '<p><a class="btn btn-primary" href="' . $CFG->wwwroot . '/course/view.php?id=2">▶️ Enter Mathematics — the free first Level 🪞</a></p>'
+    . '<p><a href="' . $CFG->wwwroot . '/course/view.php?id=3">🪙 Insert Coin: the toy and the Challenge</a></p>';
+
+$existing = $DB->get_record('label', ['course' => SITEID, 'name' => $name]);
+if ($existing) {
+    $existing->intro = $html;
+    $existing->introformat = FORMAT_HTML;
+    $existing->timemodified = time();
+    $DB->update_record('label', $existing);
+    echo "updated front page label\n";
+} else {
+    $module = $DB->get_record('modules', ['name' => 'label'], '*', MUST_EXIST);
+    $data = (object)[
+        'modulename' => 'label', 'module' => $module->id, 'course' => SITEID,
+        'section' => 1, 'visible' => 1, 'name' => $name,
+        'introeditor' => ['text' => $html, 'format' => FORMAT_HTML, 'itemid' => 0],
+        'cmidnumber' => '', 'groupmode' => 0, 'groupingid' => 0,
+        'completion' => 0, 'completionview' => 0, 'completionexpected' => 0,
+        'showdescription' => 0, 'downloadcontent' => 1, 'lang' => '',
+    ];
+    add_moduleinfo($data, $course);
+    echo "added front page label\n";
+}

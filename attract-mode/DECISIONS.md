@@ -693,3 +693,17 @@ to enter; the SCORM error "pre.strulovitz.org 404" was the old-site redirect
 catching the package's index.html.
 This corrects Part 08, section 8.4, and the Caddy block in
 attract-mode/hosting/attract-mode.caddy. Decided by: Nir, 2026-12-03.
+
+2026-12-03 -- D105 -- The front page text and pictures are above the course list
+Nir, plainly: the front page's static text and pictures sit ABOVE the course and
+category list, in a Text and media area inside the site home's topic section. The
+setting is "Include a topic section" (stored as numsections). The default Boost
+theme does not show the site home summary there; the label is the visible thing.
+The heading and the 2-3 marketing sentences are Nir's own words; the pictures are
+ours.
+Why: the Google AI steps are right for the UI; the site home is a special course,
+so a script sets numsections and adds one label, not the site summary.
+This corrects Part 08, section 8.4; the marked CORRECTION FROM NIR block stands
+before it. The builder is attract-mode/line/moodle/build-front-page.php. The live
+front page shows the Attract Mode banner, the tagline and the two links above the
+course list. Nothing is deleted. Decided by: Nir, 2026-12-03.

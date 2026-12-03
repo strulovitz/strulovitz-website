@@ -83,6 +83,16 @@ MOODLE LIVE (2026-12-03)
   attract-mode/line/moodle/build-first-level.php.
 - The free course has guest access on; Insert Coin does not. The Bible's split
   stands: Attract/Guide/Walkthrough free; toy/Challenge paid in Insert Coin.
+- THE FRONT PAGE: the site home's "Include a topic section" is on (numsections=1),
+  and one Text and media area (label) shows the Attract Mode banner, the tagline
+  and the two links above the course list. Builder:
+  attract-mode/line/moodle/build-front-page.php. The text and pictures are our
+  current draft; Nir will give the exact words and graphics and they will replace
+  the label. The default Boost theme does not show the site home summary; the
+  label is the visible thing.
+- The SCORM 404 is fixed: the old-site redirect now catches only root-level HTML,
+  so Moodle's pluginfile and SCORM content stay on www. The toy and the quiz are
+  separate packages; the old combined Challenge is gone.
 
 WHAT COMES NEXT
 1. Nir records the one-minute voice sample: "am voice sample" prints the text;
