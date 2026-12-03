@@ -502,3 +502,14 @@ The first broadcast offered under this rule is Silent Hill 2 (2024 remake):
 https://www.youtube.com/watch?v=aW7qt7-wqG8 . Nir names the game for the golden
 Level when he gives the word to start.
 Decided by: Nir, 2026-12-03.
+
+2026-12-03 -- D91 -- The golden Level's game is Silent Hill 2 (2024 remake)
+Nir names Silent Hill 2 (2024 remake) as the game for the golden Level. He
+played it and broadcast the full beginning to YouTube on 2026-12-02:
+https://www.youtube.com/watch?v=aW7qt7-wqG8 . Facts for its card: developer
+Bloober Team, publisher Konami, release 8 October 2024, single-player, Windows
+PC. No photo mode was found in the public pages checked; the card records this
+as false for now, to be corrected from a maker source if one is found. The game
+card is vault/games/game-silent-hill-2.md , state named. The dossier folder is
+research/games/silent-hill-2/ .
+Decided by: Nir, 2026-12-03.
