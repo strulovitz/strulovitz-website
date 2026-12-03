@@ -128,6 +128,20 @@ E. WHAT NOBODY CAN DO: write to Nir through the site; see who
 ===============================================================================
 CORRECTION FROM NIR -- BEGIN
 written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: the career pair is Open Bench (free) and Simulation Vault (paid).
+The open course is Open Bench; the closed vault is Simulation Vault. The free Open
+Bench holds the makers and DIY sources; the paid Simulation Vault holds the small
+projects in simulation software.
+Why: the open course is the open bench, and the closed vault is the simulation
+vault; the old pair had them the other way.
+How it now stands: the career block below is read with this correction. Wrong
+wording: "The career pair is Simulation Vault (free) and Open Bench (paid)."
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
 What Nir means: the front page and category pages show FOUR categories: school,
 military, career, startup. Each category holds ONE free course above ONE paid
 course. The school pair is Free Play (free) and Insert Coin (paid). The military

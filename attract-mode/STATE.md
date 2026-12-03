@@ -79,8 +79,8 @@ MOODLE LIVE (2026-12-03: FOUR DOORS, ONE KEY)
   Pieces of Eight (paid, id 6): https://www.strulovitz.org/course/view.php?id=6
 - Category For Career — Technology through Art (short career):
   https://www.strulovitz.org/course/index.php?categoryid=5
-  Simulation Vault (free, id 7): https://www.strulovitz.org/course/view.php?id=7
-  Open Bench (paid, id 8): https://www.strulovitz.org/course/view.php?id=8
+  Open Bench (free, id 7): https://www.strulovitz.org/course/view.php?id=7
+  Simulation Vault (paid, id 8): https://www.strulovitz.org/course/view.php?id=8
 - Category For Life — Startup through Inventions (short startup):
   https://www.strulovitz.org/course/index.php?categoryid=6
   The 2024 Snapshot (free, id 9): https://www.strulovitz.org/course/view.php?id=9

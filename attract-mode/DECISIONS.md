@@ -757,3 +757,16 @@ GPT-6.2 Astra second, Gemini 4 Carbon third. The local Qwen3.8 27B is not a Hebr
 specialist. This corrects Part 00, section 0.1, and Part 08, section 8.6; the marked
 CORRECTION FROM NIR blocks stand before those places. Nothing is deleted.
 Decided by: Nir, 2026-12-03.
+
+2026-12-03 -- D109 -- The career pair is Open Bench (free) and Simulation Vault (paid)
+Nir, plainly: the career pair is Open Bench (free) and Simulation Vault (paid). The
+open course is Open Bench; the closed vault is Simulation Vault. The free Open Bench
+holds the makers and DIY sources; the paid Simulation Vault holds the small projects
+in simulation software.
+Why: the open course is the open bench, and the closed vault is the simulation
+vault; the old pair had them the other way.
+This corrects Part 00, section 0.6, and Part 08, section 8.4; the marked
+CORRECTION FROM NIR blocks stand before those places. The live career category is
+Open Bench (free, id 7) above Simulation Vault (paid, id 8); the meta enrolment
+from Insert Coin is on Simulation Vault. Nothing is deleted. Decided by: Nir,
+2026-12-03.
