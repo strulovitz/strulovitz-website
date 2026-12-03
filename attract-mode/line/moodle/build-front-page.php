@@ -36,12 +36,17 @@ if (!$DB->get_records('course_sections', ['course' => SITEID])) {
 $section = $DB->get_record('course_sections', ['course' => SITEID, 'section' => 1], '*', MUST_EXIST);
 
 $name = 'Attract Mode 🎮';
+$school = $DB->get_record('course_categories', ['idnumber' => 'school']);
+$military = $DB->get_record('course_categories', ['idnumber' => 'military']);
+$career = $DB->get_record('course_categories', ['idnumber' => 'career']);
+$startup = $DB->get_record('course_categories', ['idnumber' => 'startup']);
 $html = '<h2>Attract Mode 🎮✨</h2>'
     . '<p><img src="' . $CFG->wwwroot . '/am/images/category-attract-mode.png" alt="Attract Mode -- every school subject works at a game studio." style="max-width:100%;height:auto;border-radius:10px"></p>'
-    . '<p><strong>Every school subject works at a game studio.</strong> 🎬🧮</p>'
-    . '<p>Play a real game, ask how it was made, and walk the base camp of a real IMO problem. 🏕️🏔️</p>'
-    . '<p><a class="btn btn-primary" href="' . $CFG->wwwroot . '/course/view.php?id=2">▶️ Enter Free Play — the free STEM Levels 🪞</a></p>'
-    . '<p><a href="' . $CFG->wwwroot . '/course/view.php?id=3">🪙 Insert Coin: the toy and the Challenge</a></p>';
+    . '<p><strong>Every school subject works at a game studio.</strong> 🎬🧮 Four doors, one free and one paid course in each. 🚪 One payment in Insert Coin unlocks all four paid courses. 🪙</p>'
+    . ($school ? '<p>🏫 <a href="' . $CFG->wwwroot . '/course/index.php?categoryid=' . $school->id . '">For School — Sciences through Gaming: Free Play (free) and Insert Coin (paid). 🎮</a></p>' : '')
+    . ($military ? '<p>🏴‍☠️ <a href="' . $CFG->wwwroot . '/course/index.php?categoryid=' . $military->id . '">For Military — Cyber through Puzzles: Loot &amp; Booty (free) and Pieces of Eight (paid). 🏴‍☠️</a></p>' : '')
+    . ($career ? '<p>🛠️ <a href="' . $CFG->wwwroot . '/course/index.php?categoryid=' . $career->id . '">For Career — Technology through Art: Simulation Vault (free) and Open Bench (paid). 🎨</a></p>' : '')
+    . ($startup ? '<p>🚀 <a href="' . $CFG->wwwroot . '/course/index.php?categoryid=' . $startup->id . '">For Life — Startup through Inventions: The 2024 Snapshot (free) and Frontiers of Today (paid). 🗞️</a></p>' : '');
 
 $existing = $DB->get_record('label', ['course' => SITEID, 'name' => $name]);
 if ($existing) {

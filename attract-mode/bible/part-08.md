@@ -128,6 +128,27 @@ E. WHAT NOBODY CAN DO: write to Nir through the site; see who
 ===============================================================================
 CORRECTION FROM NIR -- BEGIN
 written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: the front page and category pages show FOUR categories: school,
+military, career, startup. Each category holds ONE free course above ONE paid
+course. The school pair is Free Play (free) and Insert Coin (paid). The military
+pair is Loot & Booty (free) and Pieces of Eight (paid). The career pair is
+Simulation Vault (free) and Open Bench (paid). The startup pair is The 2024
+Snapshot (free) and Frontiers of Today (paid). The free courses are open to guests;
+the paid courses are closed until paid. ONE payment in Insert Coin unlocks ALL
+FOUR paid courses, through meta enrolment from Insert Coin. Each category and each
+course has its own picture and a short 2-3 sentence marketing description with
+emojis. The front page lists the four doors and the one payment.
+Why: four doors, one key; a first-time visitor must understand the whole studio,
+not think it is one problem with one game.
+How it now stands: 8.4, 8.6 and 8.8 are read with this correction and D106/D107.
+The old "one free course per department" and "one paid course Insert Coin with all
+Challenges" are corrected. Nothing is deleted.
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
 What Nir means: the front page's static text and pictures sit ABOVE the course
 and category list, in a Text and media area inside the site home's topic section.
 The setting is "Include a topic section" (stored as numsections). The default Boost
@@ -260,6 +281,22 @@ places where an installation behind a tunnel fails.
 9. English only.
 
 --------------------------------------------------------------------------------
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: the Hebrew language pack is installed, the site can be switched to
+Hebrew, each course can be set to Hebrew, and RTL works. The English text stays the
+source; the Hebrew is the local edition for teenagers in Israel. The Hebrew text is
+written by a Hebrew-capable model and checked by a native reader (Nir or Madie).
+The recommended order is in config/hebrew: Claude Fable 5.2 first, GPT-6.2 Astra
+second, Gemini 4 Carbon third. The local Qwen3.8 27B is not a Hebrew specialist.
+Why: local Israeli teenagers are much more likely to want and pay for courses in
+their own language; the friendly Hebrew voice is the advantage over school.
+How it now stands: 8.6 is read with this correction. Wrong wording: "Public
+language: English."
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 8.6 THE SETTINGS THAT MATTER
 --------------------------------------------------------------------------------
 
@@ -314,6 +351,25 @@ forgotten password. A home connection cannot deliver mail.
    for parents is Nir's choice. It stands on the Privacy page.
 
 --------------------------------------------------------------------------------
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: there are FOUR paid courses, one in each category. The payment door
+is Insert Coin in school. ONE payment of 5 dollars, once, unlocks ALL FOUR paid
+courses. The other three paid courses are meta-enrolled from Insert Coin: when a
+player pays in Insert Coin, the meta enrolment carries them into Pieces of Eight,
+Open Bench and Frontiers of Today. The free courses stay free and open to guests.
+The highest score still counts; no account sees another. If Nir later wants the
+payment button on all four, a small shared payment/cohort plugin is needed; tell
+him before building it.
+Why: one key for four doors; he does not want four payments.
+How it now stands: 8.6 and 8.8, D48/D54 are read with this correction. Wrong
+wording: "All Challenges are in ONE paid course. Its public name is Insert Coin."
+and "Insert Coin costs 5 US dollars, once. Access is for ever, and includes every
+Challenge added later."
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 8.8 PAYPAL
 --------------------------------------------------------------------------------
 

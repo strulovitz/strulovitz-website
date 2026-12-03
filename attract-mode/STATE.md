@@ -68,36 +68,64 @@ FACTS THAT COST TIME -- DO NOT REDISCOVER
 - A loopback request to 8084 must send "Host: www.strulovitz.org".
 - Never use pkill -f with a pattern that appears in the command line.
 
-MOODLE LIVE (2026-12-03)
-- Category Attract Mode: https://www.strulovitz.org/course/index.php?categoryid=2
-- Free course Mathematics: https://www.strulovitz.org/course/view.php?id=2
-- Paid course Insert Coin: https://www.strulovitz.org/course/view.php?id=3
-- The Level section: "IMO 1973, Problem 4 — The Soldier and the Detector — Silent
-  Hill 2 (2024) 🎮🪞". Free Play has the full beginning broadcast (URL activity,
-  embedded, named by game and problem with its year, with 2-3 marketing sentences)
-  and the Guide (SCORM). Insert Coin has TWO separate SCORM links: the toy and the
-  Challenge (the quiz); it is closed to guests. The old combined Challenge package
-  and the open no-login Guide link were removed. D103/D104.
-- Course images and the category banner are uploaded and show on the category
-  page. The default Boost theme is used; no new theme. The builder is
-  attract-mode/line/moodle/build-first-level.php.
-- The free course has guest access on; Insert Coin does not. The Bible's split
-  stands: Attract/Guide/Walkthrough free; toy/Challenge paid in Insert Coin.
+MOODLE LIVE (2026-12-03: FOUR DOORS, ONE KEY)
+- Category For School — Sciences through Gaming (short school):
+  https://www.strulovitz.org/course/index.php?categoryid=3
+  Free Play (free, id 2): https://www.strulovitz.org/course/view.php?id=2
+  Insert Coin (paid, id 3): https://www.strulovitz.org/course/view.php?id=3
+- Category For Military — Cyber through Puzzles (short military):
+  https://www.strulovitz.org/course/index.php?categoryid=4
+  Loot & Booty (free, id 5): https://www.strulovitz.org/course/view.php?id=5
+  Pieces of Eight (paid, id 6): https://www.strulovitz.org/course/view.php?id=6
+- Category For Career — Technology through Art (short career):
+  https://www.strulovitz.org/course/index.php?categoryid=5
+  Simulation Vault (free, id 7): https://www.strulovitz.org/course/view.php?id=7
+  Open Bench (paid, id 8): https://www.strulovitz.org/course/view.php?id=8
+- Category For Life — Startup through Inventions (short startup):
+  https://www.strulovitz.org/course/index.php?categoryid=6
+  The 2024 Snapshot (free, id 9): https://www.strulovitz.org/course/view.php?id=9
+  Frontiers of Today (paid, id 10): https://www.strulovitz.org/course/view.php?id=10
+- ONE PAYMENT, FOUR DOORS: the payment door is Insert Coin (id 3). One payment
+  of 5 dollars, once, unlocks all four paid courses. The other three paid courses
+  are meta-enrolled from Insert Coin (Pieces of Eight, Open Bench, Frontiers of
+  Today); when the payer is enrolled in Insert Coin, the meta enrolment carries
+  them in. D107. The free courses are open to guests; the paid courses are closed
+  until paid. The payment button is on Insert Coin for now; if Nir wants it on all
+  four, a small shared payment/cohort plugin is needed. The highest score still
+  counts; no account sees another.
+- The first Level's content is in Free Play (id 2): the full beginning broadcast
+  (URL activity, embedded, named by game and problem with its year, with 2-3
+  marketing sentences) and the Guide (SCORM). Insert Coin (id 3) has TWO separate
+  SCORM links: the toy and the Challenge (the quiz). The old combined Challenge
+  package and the open no-login Guide link were removed. D103/D104.
+- Loot & Booty (military free) is ready with the section "Kali Linux tutorials".
+  The five YouTube tutorials are placed there when Nir gives their addresses.
+  Each is one URL activity; the deeper puzzles and scored Challenges are in
+  Pieces of Eight (paid). The career/startup free/paid courses have their own
+  sections and marketing labels, ready for their sources.
+- Every category and every course has its own picture (category-*.png,
+  course-*.png in packages/images/ and public/images/) and a general 2-3 sentence
+  marketing description with emojis. The category page lists the free course above
+  the paid course. The default Boost theme is used; no new theme. D106/D107.
 - THE FRONT PAGE: the site home's "Include a topic section" is on (numsections=1),
-  and one Text and media area (label) shows the Attract Mode banner, the tagline
-  and the two links above the course list. Builder:
+  and one Text and media area (label) shows the Attract Mode banner, the tagline,
+  the four doors and the one payment above the course list. Builder:
   attract-mode/line/moodle/build-front-page.php. The text and pictures are our
   current draft; Nir will give the exact words and graphics and they will replace
   the label. The default Boost theme does not show the site home summary; the
   label is the visible thing.
-- The free course is ONE course, "Free Play", for all the STEM topics, above
-  "Insert Coin", which is ONE paid course for all the STEM topics. Each course
-  carries a general 2-3 sentence marketing description with emojis, saying what
-  the course is, not just the first Level. The first Level's section stays inside
-  Free Play. D106.
-- The SCORM 404 is fixed: the old-site redirect now catches only root-level HTML,
+- THE SCORM 404 is fixed: the old-site redirect now catches only root-level HTML,
   so Moodle's pluginfile and SCORM content stay on www. The toy and the quiz are
   separate packages; the old combined Challenge is gone.
+- HEBREW: English is the source; Hebrew is the local edition for teenagers in
+  Israel. The recommended order is in config/hebrew: Claude Fable 5.2 first,
+  GPT-6.2 Astra second, Gemini 4 Carbon third; the local Qwen3.8 27B is not a
+  Hebrew specialist. A native reader (Nir or Madie) checks the Hebrew. The Hebrew
+  language pack and RTL are a later owner act; each course can then be set to
+  Hebrew. D108.
+- The builders: attract-mode/line/moodle/build-first-level.php,
+  build-categories.php, build-front-page.php. All idempotent; none prints a
+  password.
 
 WHAT COMES NEXT
 1. Nir records the one-minute voice sample: "am voice sample" prints the text;
@@ -113,10 +141,14 @@ WAITING FOR NIR
 - The one-minute voice sample (private; never Git, never a chat).
 - The first research sitting for Silent Hill 2.
 - The upload of the Guide, the toy and the Challenge packages to Moodle.
+- The five Kali Linux YouTube tutorial addresses for Loot & Booty (military free).
+- The Hebrew language pack install and the Hebrew course text (owner act; use the
+  model order in config/hebrew, then check with Nir or Madie).
 - D64, the price of a Co-op hour; and the public contact address.
 
 OPEN AND UNCHANGED
-- The Level is planned, not live. No film, no Moodle course, no audits yet.
+- The first Level is live in Free Play; the other doors are open as shells with
+  their marketing. The film, the audits and the Hebrew editions are still to come.
 - The RAG is decided, not built (D89). No GUI. No paid OCR. No Docker.
 - The unrelated AI Panorama changes in the repo (pipeline/snapshots,
   ops/pointers) are NOT ours; leave them untouched.

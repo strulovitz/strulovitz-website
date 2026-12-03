@@ -165,22 +165,22 @@ function am_ensure_scorm(stdClass $course, stdClass $section, string $name, stri
 $top = core_course_category::top();
 $cat = null;
 foreach ($top->get_children() as $c) {
-    if ($c->name === 'Attract Mode') { $cat = $c; }
+    if ($c->idnumber === 'school') { $cat = $c; }
 }
 if (!$cat) {
     $cat = core_course_category::create((object)[
-        'name' => 'Attract Mode',
+        'name' => 'For School — Sciences through Gaming',
         'description' => '<p>Every school subject works at a game studio. 🎮✨</p>',
         'descriptionformat' => FORMAT_HTML, 'visible' => 1,
     ]);
-    echo "created category Attract Mode id {$cat->id}\n";
+    echo "created category For School id {$cat->id}\n";
 } else {
-    echo "found category Attract Mode id {$cat->id}\n";
+    echo "found category For School id {$cat->id}\n";
 }
 
-$maths = am_ensure_course('mathematics', 'Free Play', $cat->id,
+$maths = am_ensure_course('free-play', 'Free Play 🎮', $cat->id,
     '<p>Free Play is the open door to the game studio: all the STEM topics — maths, physics, chemistry, biology and computer science — one real game moment and one real olympiad problem at a time. 🎮🧮 Every Level starts from “How did they do that?” and walks you by the hand to the idea, the plain numbers and the Boss. 🌱🏕️ The Guide is free; the toy and the Challenge are the paid parts in Insert Coin. 🪙</p>', true);
-$insert = am_ensure_course('insert-coin', 'Insert Coin', $cat->id,
+$insert = am_ensure_course('insert-coin', 'Insert Coin 🪙', $cat->id,
     '<p>Insert Coin is the paid side of the same studio: the toy and the Challenge for every Level, across all the STEM topics. 🎮🎯 5 dollars, once. The price of one coffee. Yours for ever. ☕✨ The Guide stays free in Free Play. 📖</p>', false);
 
 $level_name = 'IMO 1973, Problem 4 — The Soldier and the Detector — Silent Hill 2 (2024) 🎮🪞';
@@ -211,35 +211,15 @@ $cctx = context_course::instance($maths->id);
 $fs->delete_area_files($cctx->id, 'course', 'overviewfiles', 0);
 $fs->create_file_from_pathname([
     'contextid' => $cctx->id, 'component' => 'course', 'filearea' => 'overviewfiles',
-    'itemid' => 0, 'filepath' => '/', 'filename' => 'course-mathematics.png',
-], $AM . '/packages/images/course-mathematics.png');
+    'itemid' => 0, 'filepath' => '/', 'filename' => 'course-free-play.png',
+], $AM . '/packages/images/course-free-play.png');
 $cctx2 = context_course::instance($insert->id);
 $fs->delete_area_files($cctx2->id, 'course', 'overviewfiles', 0);
 $fs->create_file_from_pathname([
     'contextid' => $cctx2->id, 'component' => 'course', 'filearea' => 'overviewfiles',
     'itemid' => 0, 'filepath' => '/', 'filename' => 'course-insert-coin.png',
 ], $AM . '/packages/images/course-insert-coin.png');
-$catctx = context_coursecat::instance($cat->id);
-$fs->delete_area_files($catctx->id, 'coursecat', 'image', 0);
-$fs->create_file_from_pathname([
-    'contextid' => $catctx->id, 'component' => 'coursecat', 'filearea' => 'image',
-    'itemid' => 0, 'filepath' => '/', 'filename' => 'category-attract-mode.png',
-], $CAT_IMG);
-$catimg = $CFG->wwwroot . '/am/images/category-attract-mode.png';
-$cat->description = '<p><img src="' . $catimg . '" alt="Attract Mode -- every school subject works at a game studio." style="max-width:100%;height:auto;border-radius:10px"></p><p><strong>Every school subject works at a game studio.</strong> 🎮✨</p>';
-$cat->descriptionformat = FORMAT_HTML;
-$DB->update_record('course_categories', $cat);
-
-$site = $DB->get_record('course', ['id' => SITEID], '*', MUST_EXIST);
-$site->summary = '<h2>Attract Mode 🎮✨</h2><p><img src="' . $catimg . '" alt="Attract Mode" style="max-width:100%;height:auto;border-radius:10px"></p>' .
-    '<p><strong>Every school subject works at a game studio.</strong> 🎬🧮</p>' .
-    '<p>Play a real game, ask how it was made, and walk the base camp of a real IMO problem. 🏕️🏔️</p>' .
-    '<p><a class="btn btn-primary" href="' . $CFG->wwwroot . '/course/view.php?id=' . $maths->id . '">▶️ Enter Free Play — the free STEM Levels 🪞</a></p>' .
-    '<p><a href="' . $CFG->wwwroot . '/course/view.php?id=' . $insert->id . '">🪙 Insert Coin: the toy and the Challenge</a></p>';
-$site->summaryformat = FORMAT_HTML;
-$DB->update_record('course', $site);
-
-echo "MATHEMATICS " . $CFG->wwwroot . "/course/view.php?id={$maths->id}\n";
+echo "FREE PLAY " . $CFG->wwwroot . "/course/view.php?id={$maths->id}\n";
 echo "INSERT COIN " . $CFG->wwwroot . "/course/view.php?id={$insert->id}\n";
 echo "CATEGORY " . $CFG->wwwroot . "/course/index.php?categoryid={$cat->id}\n";
 echo "OPEN GUIDE " . $OPEN_GUIDE . "\n";

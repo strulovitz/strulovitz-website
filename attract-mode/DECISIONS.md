@@ -722,3 +722,38 @@ CORRECTION FROM NIR blocks stand before those places. The live Moodle course id 
 is now "Free Play", above "Insert Coin" (id 3). The builder is
 attract-mode/line/moodle/build-first-level.php. Nothing is deleted.
 Decided by: Nir, 2026-12-03.
+
+2026-12-03 -- D107 -- Four doors, one key: four categories, one free and one paid course in each
+Nir, plainly: there are FOUR categories, each with its own long name and short
+name: school, military, career, startup. Each category holds ONE free course above
+ONE paid course. The school pair is Free Play (free) and Insert Coin (paid). The
+military pair is Loot & Booty (free) and Pieces of Eight (paid). The career pair is
+Simulation Vault (free) and Open Bench (paid). The startup pair is The 2024
+Snapshot (free) and Frontiers of Today (paid). ONE payment in Insert Coin unlocks
+ALL FOUR paid courses, through meta enrolment from Insert Coin. The free courses are
+open to guests; the paid courses are closed until paid. Each category and each
+course has its own picture and a short 2-3 sentence marketing description with
+emojis. The category page lists the free course above the paid course.
+Why: four doors, one key; a first-time visitor must understand the whole studio,
+not think it is one problem with one game.
+This corrects Part 00, section 0.6, and Part 08, sections 8.3, 8.4 and 8.8; the
+marked CORRECTION FROM NIR blocks stand before those places. Nothing is deleted.
+The builder is attract-mode/line/moodle/build-categories.php. The payment button
+is on Insert Coin for now; if Nir wants it on all four, a small shared
+payment/cohort plugin is needed, and he will say. The highest score still counts;
+no account sees another.
+Decided by: Nir, 2026-12-03.
+
+2026-12-03 -- D108 -- Hebrew is a first-class local edition, not a replacement
+Nir, plainly: the public language is English and Hebrew. English is the source;
+Hebrew is the local edition for teenagers in Israel. The Hebrew text is written by
+a Hebrew-capable model and checked by a native reader (Nir or Madie). Moodle has the
+Hebrew language pack and RTL; each course can be set to Hebrew. The English text
+stays; the Hebrew is a translation and edition, not a replacement.
+Why: local Israeli teenagers are much more likely to want and pay for courses in
+their own language; the friendly Hebrew voice is the advantage over school.
+The recommended Hebrew model order is in config/hebrew: Claude Fable 5.2 first,
+GPT-6.2 Astra second, Gemini 4 Carbon third. The local Qwen3.8 27B is not a Hebrew
+specialist. This corrects Part 00, section 0.1, and Part 08, section 8.6; the marked
+CORRECTION FROM NIR blocks stand before those places. Nothing is deleted.
+Decided by: Nir, 2026-12-03.

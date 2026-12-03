@@ -1,0 +1,22 @@
+ATTRACT MODE -- THE HEBREW VOICE
+Part 00, 0.1; Part 08, 8.6; D108. One file, both PCs.
+Only the EXPERT changes a name here, and writes the reason beside it.
+
+THE ORDER, FOR THE HEBREW TEXT:
+1. Claude Fable 5.2      first. The most natural Israeli Hebrew prose of the three;
+                         keep the teenage voice and the emojis in context.
+2. GPT-6.2 Astra         second. Close, and the best second critic of the Hebrew.
+3. Gemini 4 Carbon       third. Good Hebrew, but the warm teenage voice is less sure.
+
+NOT A HEBREW SPECIALIST: Qwen3.8 27B abliterated, the local model. It may do simple
+Hebrew, but it is not the voice for the local courses.
+
+THE CHECK. The model writes the Hebrew; a native reader (Nir or Madie) reads it
+aloud once and says whether it sounds like a person from here. The English text
+stays the source. The Hebrew is a translation and edition, never a replacement.
+The two-model rule (D86) still holds for a Boss's solution; for the Hebrew text the
+native reader is the check. No paid OCR. No cloud transcription. The Hebrew text is
+kept in Git as plain text; the voice sample stays private.
+
+MOODLE. Install the Hebrew language pack (owner act). Set each course's language to
+Hebrew. RTL works. The English course stays; the Hebrew course is its local edition.

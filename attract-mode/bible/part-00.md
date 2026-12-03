@@ -87,7 +87,24 @@ Home: https://www.strulovitz.org/ , which opens directly in
 Moodle. No separate domain is bought. The project is tied to Nir
 Strulovitz by name, on purpose.
 
-Public language: English.
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: the public language is English and Hebrew. English is the source;
+Hebrew is the local edition for teenagers in Israel. The Hebrew text is written by
+a Hebrew-capable model and checked by a native reader (Nir or Madie). Moodle has
+the Hebrew language pack and RTL; each course can be set to Hebrew. The English
+text stays; the Hebrew is a translation and edition, not a replacement.
+Why: local Israeli teenagers are much more likely to want and pay for courses in
+their own language; the friendly Hebrew voice is the advantage over school.
+How it now stands: Part 00, 0.1 and Part 08, 8.6 are read with this correction. The
+recommended Hebrew model order is in config/hebrew: Claude Fable 5.2 first, GPT-6.2
+Astra second, Gemini 4 Carbon third. The local Qwen3.8 27B is not a Hebrew
+specialist. Wrong wording: "Public language: English."
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
+Public language: English and Hebrew.
 
 The closest precedent is "Pixar in a Box" (Khan Academy with
 Pixar): how films are made, taught with school maths. We evoke
@@ -257,6 +274,28 @@ Supporting ideas repeat across Levels as often as needed
 (AM-LAW 6).
 
 --------------------------------------------------------------------------------
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: there are FOUR categories, each with its own long name and short
+name: school, military, career, startup. Each category holds ONE free course and
+ONE paid course. The school pair is Free Play (free) and Insert Coin (paid). The
+military pair is Loot & Booty (free) and Pieces of Eight (paid). The career pair
+is Simulation Vault (free) and Open Bench (paid). The startup pair is The 2024
+Snapshot (free) and Frontiers of Today (paid). ONE payment in Insert Coin unlocks
+ALL FOUR paid courses, through meta enrolment from Insert Coin. The free courses
+are open to guests; the paid courses are closed until paid. The category page
+lists the free course above the paid course. Each course carries a short 2-3
+sentence marketing description for a first-time visitor, with emojis, saying what
+the course is, not just its first Level.
+Why: four doors, one key; a first-time visitor must understand the whole studio,
+not think it is one problem with one game.
+How it now stands: 0.6 and Part 08, sections 8.3, 8.4 and 8.8 are read with this
+correction and D106/D107. The departments are topics and sections inside these
+courses. Wrong wording: "In Moodle each department is one free course."
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 ===============================================================================
 CORRECTION FROM NIR -- BEGIN
 written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
