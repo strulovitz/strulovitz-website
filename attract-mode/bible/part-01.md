@@ -36,6 +36,20 @@ D6.  MOODLE IS THE WHOLE WEBSITE. A visitor who opens
      page before it, no forwarding, no "click here to enter". Free
      things are Moodle courses open to guests. Paid things are Moodle
      courses that need an account and a PayPal payment.
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: the site's name in Moodle is סטרולוביץ, not "Attract Mode". The
+project name Attract Mode stays as the studio and arcade name; the front page
+heading and the menu may carry Attract Mode as the project, but the Moodle site
+full name and short name are סטרולוביץ. The browser title and navbar show
+סטרולוביץ.
+Why: the website is his family name, and the family name is סטרולוביץ.
+How it now stands: Part 01, 1.1 D7 and Part 08, 8.3/8.4 are read with this
+correction. D121. Wrong wording: "The site's name in Moodle is 'Attract Mode'."
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 D7.  Moodle's address is https://www.strulovitz.org/ . The site's name
      in Moodle is "Attract Mode". There is no separate name for the
      paid area.

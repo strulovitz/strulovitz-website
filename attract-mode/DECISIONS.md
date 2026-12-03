@@ -901,3 +901,14 @@ This corrects Part 00, 0.6, Part 08, 8.4 and D110; the marked CORRECTION FROM NI
 blocks stand before those places. Nothing is deleted. The live course id 6 is now
 "Pieces of Eight 💰"; the category page and the home eight-course list show it.
 Decided by: Nir, 2026-12-03.
+
+2026-12-03 -- D121 -- The Moodle site name is סטרולוביץ
+Nir, plainly: the site's name in Moodle is סטרולוביץ, not "Attract Mode". The
+project name Attract Mode stays as the studio and arcade name; the front page
+heading and the menu may carry Attract Mode as the project, but the Moodle site
+full name and short name are סטרולוביץ. The browser title and navbar show
+סטרולוביץ.
+Why: the website is his family name, and the family name is סטרולוביץ.
+This corrects Part 01, 1.1 D7 and Part 08, 8.3/8.4; the marked CORRECTION FROM NIR
+block stands before D7. Nothing is deleted. The live site title is now
+"ראשי | סטרולוביץ" and the navbar shows סטרולוביץ. Decided by: Nir, 2026-12-03.
