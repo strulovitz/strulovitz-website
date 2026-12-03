@@ -50,6 +50,22 @@ CORRECTION FROM NIR -- END
 3. THE WALKTHROUGH. A film made with Manim: the Guide's own text,
    spoken, with the Guide's own pictures drawn line by line. On
    YouTube. Free.
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: the TOY and the CHALLENGE are separate SCORM packages, each with
+its own link. The toy is not the first page of the Challenge package. The paid
+course Insert Coin holds two links: the toy and the Challenge (the quiz). The free
+course holds the Guide.
+Why: he wants them separate, not combined; the toy is one thing to play with, the
+Challenge is the scored questions.
+How it now stands: 4.1 items 4 and 5, 4.9, 4.10 and Part 05, 5.12 are read with
+this correction. Wrong wording: "4. THE TOY. A small thing to play with: the job
+of the game moment, first by hand, then done by the machine. Paid. It is the first
+page of the Challenge package."
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 4. THE TOY. A small thing to play with: the job of the game
    moment, first by hand, then done by the machine. Paid. It is
    the first page of the Challenge package.

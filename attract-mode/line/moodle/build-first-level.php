@@ -27,7 +27,8 @@ $LEVEL = 'silent-hill-2';
 $VIDEO = 'https://www.youtube.com/watch?v=aW7qt7-wqG8';
 $OPEN_GUIDE = $CFG->wwwroot . '/am/guide/silent-hill-2/index.html';
 $GUIDE_ZIP = $AM . '/packages/level-silent-hill-2/guide.zip';
-$CHALLENGE_ZIP = $AM . '/packages/level-silent-hill-2/challenge.zip';
+$TOY_ZIP = $AM . '/packages/level-silent-hill-2/toy.zip';
+$QUIZ_ZIP = $AM . '/packages/level-silent-hill-2/quiz.zip';
 $CAT_IMG = $AM . '/packages/images/category-attract-mode.png';
 
 function am_course_by_shortname(string $shortname) {
@@ -113,7 +114,7 @@ function am_ensure_url(stdClass $course, stdClass $section, string $name, string
     }
     $rec = (object)['course' => $course->id, 'name' => $name, 'externalurl' => $url,
         'display' => $display, 'popupwidth' => 1280, 'popupheight' => 720,
-        'intro' => '<p>The full beginning broadcast. Press play. 🎮</p>',
+        'intro' => '<p>One hour of Silent Hill 2 (2024) opens the door: a mirror in the dark, and the wet town upside down. 🎮🪞 This Level is the base camp of a real IMO problem, walked step by step, with no promise that you must solve it. 🏕️🏔️ The Guide is free here; the toy and the Challenge are the paid parts in Insert Coin. 🪙</p>',
         'introformat' => FORMAT_HTML, 'timemodified' => time()];
     $rec->id = url_add_instance($rec, null);
     $cm = am_make_cm($course, 'url');
@@ -191,17 +192,18 @@ am_ensure_label($maths, $free, 'The Level',
     '<p>Play Silent Hill 2 (2024) for one hour, then ask: <strong>how does a mirror know what stands in front of it?</strong> 🎮👀</p>' .
     '<p>This Level is the base camp of a real IMO problem. You walk the footsteps: the mirror twin, the unfold, the reach circle, the corner rule. At the end you will see the whole mountain, and you can decide if you want to climb it one day. 🏕️🏔️</p>' .
     '<p><strong>Free here:</strong> the full beginning broadcast and the Guide. 📖 <strong>Paid in Insert Coin:</strong> the toy and the Challenge. 🪙</p>');
-am_ensure_url($maths, $free, '▶️ Watch the full beginning broadcast', $VIDEO, 1);
-am_ensure_url($maths, $free, '📖 Read the Guide (no login)', $OPEN_GUIDE, 0);
+am_ensure_url($maths, $free, 'Silent Hill 2 (2024) — IMO 1973, Problem 4: The Soldier and the Detector 🎮🪞', $VIDEO, 1);
 am_ensure_scorm($maths, $free, '📖 Guide — How does a mirror know what stands in front of it?',
     $GUIDE_ZIP, '<p>The free Guide: the idea, the plain numbers, the four checkpoints and the Boss. 🪞✨</p>');
 
 am_ensure_label($insert, $paid, 'The toy and the Challenge',
-    '<h2>Insert Coin 🪙</h2><p>This is the paid half of the Level: the toy first, then the ten questions. 🎮🎯</p>' .
+    '<h2>Insert Coin 🪙</h2><p>This is the paid half of the Level. The toy and the Challenge are separate links. 🎮🎯</p>' .
     '<p>5 dollars, once. The price of one coffee. Yours for ever. ☕✨</p>' .
-    '<p>The Guide stays free in Mathematics. This is the toy and the Challenge. 💪</p>');
-am_ensure_scorm($insert, $paid, '🎮 Challenge — How does a mirror know what stands in front of it?',
-    $CHALLENGE_ZIP, '<p>The toy and the ten questions. 🎮🎯</p>');
+    '<p>The Guide stays free in Mathematics. 💪</p>');
+am_ensure_scorm($insert, $paid, '🎮 The Toy — Silent Hill 2 (2024) / IMO 1973, Problem 4',
+    $TOY_ZIP, '<p>The toy is the job of the moment: slide the spot, then let the machine do it. 🎮✨</p>');
+am_ensure_scorm($insert, $paid, '🎯 The Challenge — Silent Hill 2 (2024) / IMO 1973, Problem 4',
+    $QUIZ_ZIP, '<p>The ten scored questions. 🎯 You can go back and try again as many times as you want. 🙂💪</p>');
 
 // Course and category pictures.
 $fs = get_file_storage();

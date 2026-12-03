@@ -520,6 +520,22 @@ model, and it is the golden example of its kind.
 ===============================================================================
 CORRECTION FROM NIR -- BEGIN
 written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: the TOY and the CHALLENGE are separate SCORM packages, each with
+its own link. The toy is not the first page of the Challenge package. The paid
+course Insert Coin holds two links: the toy and the Challenge (the quiz). The free
+course holds the Guide.
+Why: he wants them separate, not combined.
+How it now stands: the old wording below, "The Challenge package uses the same
+player. Its first page is the toy. Then comes one question on each page," is
+corrected: the toy is its own package; the Challenge package is the quiz alone.
+The D94 block below still says the toy must load live and work; that is true of
+the toy package.
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
 What Nir means: the first page of the Challenge shows the toy live and playable.
 The toy must not be an empty white frame. It must be tested in a real browser on
 both PCs, at phone size (360 wide), and the first touch must do something visible.

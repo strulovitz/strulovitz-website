@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<manifest identifier="am-level-silent-hill-2-challenge" version="1.2"
+<manifest identifier="am-level-silent-hill-2-toy" version="1.2"
   xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
   xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2"
   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -8,17 +8,15 @@
   <metadata><schema>ADL SCORM</schema><schemaversion>1.2</schemaversion></metadata>
   <organizations default="am-org">
     <organization identifier="am-org">
-      <title>How does a mirror know what stands in front of it? -- Challenge</title>
+      <title>The toy -- How does a mirror know what stands in front of it?</title>
       <item identifier="am-item" identifierref="am-resource">
-        <title>How does a mirror know what stands in front of it? -- Challenge</title>
+        <title>The toy -- How does a mirror know what stands in front of it?</title>
       </item>
     </organization>
   </organizations>
   <resources>
-    <resource identifier="am-resource" type="webcontent" adlcp:scormtype="sco" href="index.html">
-      <file href="index.html"/>
-      <file href="player.js"/>
-      <file href="look.css"/>
+    <resource identifier="am-resource" type="webcontent" adlcp:scormtype="sco" href="toy.html">
+      <file href="toy.html"/>
     </resource>
   </resources>
 </manifest>

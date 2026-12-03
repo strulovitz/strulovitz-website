@@ -97,15 +97,10 @@ function submit() {
   document.getElementById('reset').hidden = false;
 }
 function again() { i = 0; fresh(); show('question'); render(); }
-function reset() { fresh(); i = 0; try { localStorage.removeItem('am-challenge-score'); } catch (e) {} document.getElementById('toybox').hidden = false; show('toy'); }
-document.getElementById('start').onclick = function () { document.getElementById('toybox').hidden = true; startQuestions(); };
+function reset() { fresh(); i = 0; try { localStorage.removeItem('am-challenge-score'); } catch (e) {} show('question'); render(); }
 document.getElementById('back').onclick = back;
 document.getElementById('next').onclick = next;
 document.getElementById('submit').onclick = submit;
 document.getElementById('again').onclick = again;
 document.getElementById('reset').onclick = reset;
-window.addEventListener('load', function () {
-  document.getElementById('toyframe').src = 'toy.html';
-  fresh();
-  show('toy');
-});
+window.addEventListener('load', function () { fresh(); i = 0; show('question'); render(); });

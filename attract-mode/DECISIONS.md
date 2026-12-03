@@ -666,3 +666,30 @@ Live addresses:
   https://www.strulovitz.org/am/guide/silent-hill-2/index.html
 The builder is attract-mode/line/moodle/build-first-level.php; it is idempotent and
 never prints or writes a password. Decided by: Nir, 2026-12-03.
+
+2026-12-03 -- D103 -- The toy and the Challenge are separate SCORM packages
+Nir, plainly: the TOY and the CHALLENGE are separate SCORM packages, each with its
+own link. The toy is not the first page of the Challenge package. The paid course
+Insert Coin holds two links: the toy and the Challenge (the quiz). The free course
+holds the Guide. The old combined Challenge package is gone.
+Why: he wants them separate, not combined; the toy is one thing to play with, the
+Challenge is the scored questions.
+This corrects Part 04, section 4.1, and Part 05, section 5.12; the marked
+CORRECTION FROM NIR blocks stand before those places. The packer now builds
+guide.zip, toy.zip and quiz.zip; the builder is
+attract-mode/line/moodle/build-first-level.php. Nothing is deleted from the
+content; the old combined package was retired. Decided by: Nir, 2026-12-03.
+
+2026-12-03 -- D104 -- The game video link is named by game and problem, with marketing
+Nir, plainly: every link to a game video is named by the game and the problem with
+its year, never "watch the video". Under it, 2-3 plain marketing sentences. The
+free course's video link is "Silent Hill 2 (2024) — IMO 1973, Problem 4: The
+Soldier and the Detector". The "Read the Guide (no login)" link was removed; the
+Guide is the SCORM package in the free course. The server fix: the old-site HTML
+redirect now catches only root pages, so Moodle's pluginfile and SCORM content are
+not sent to pre.
+Why: the name tells the visitor what the thing is; the marketing makes them want
+to enter; the SCORM error "pre.strulovitz.org 404" was the old-site redirect
+catching the package's index.html.
+This corrects Part 08, section 8.4, and the Caddy block in
+attract-mode/hosting/attract-mode.caddy. Decided by: Nir, 2026-12-03.

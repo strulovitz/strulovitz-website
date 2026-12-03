@@ -213,9 +213,13 @@ nav button:disabled { opacity: 0.4; }
 """
 
 
-def manifest(title: str, identifier: str) -> str:
+def manifest(title: str, identifier: str, files: list[str] | None = None,
+             launch: str = "index.html") -> str:
+    if files is None:
+        files = ["index.html", "player.js", "look.css"]
+    file_lines = "\n".join(f'      <file href="{html.escape(f)}"/>' for f in files)
     return f"""<?xml version="1.0" encoding="UTF-8"?>
-<manifest identifier="{identifier}" version="1.2"
+<manifest identifier="{html.escape(identifier)}" version="1.2"
   xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
   xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2"
   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -231,10 +235,8 @@ def manifest(title: str, identifier: str) -> str:
     </organization>
   </organizations>
   <resources>
-    <resource identifier="am-resource" type="webcontent" adlcp:scormtype="sco" href="index.html">
-      <file href="index.html"/>
-      <file href="player.js"/>
-      <file href="look.css"/>
+    <resource identifier="am-resource" type="webcontent" adlcp:scormtype="sco" href="{html.escape(launch)}">
+{file_lines}
     </resource>
   </resources>
 </manifest>
@@ -252,9 +254,11 @@ def build_guide(name: str) -> pathlib.Path:
     (out / "index.html").write_text(guide_html(name, pages, numbers), encoding="utf-8")
     (out / "player.js").write_text(guide_js(), encoding="utf-8")
     (out / "look.css").write_text(look_css(), encoding="utf-8")
+    pic_names = sorted(p.name for p in (folder / "pictures").glob("*") if p.suffix.lower() in (".svg", ".jpg", ".png"))
+    guide_files = ["index.html", "player.js", "look.css"] + ["pictures/" + n for n in pic_names]
     (out / "imsmanifest.xml").write_text(
         manifest("How does a mirror know what stands in front of it? -- Guide",
-                 f"am-level-{name}-guide"), encoding="utf-8")
+                 f"am-level-{name}-guide", guide_files), encoding="utf-8")
     pics = out / "pictures"
     pics.mkdir()
     src = folder / "pictures"
@@ -273,8 +277,8 @@ def build_guide(name: str) -> pathlib.Path:
     return out
 
 
-def challenge_js() -> str:
-    return """'use strict';
+def challenge_js(with_toy: bool = True) -> str:
+    js = """'use strict';
 var QUESTIONS = window.QUESTIONS || [];
 var i = 0, state = [], submitted = false;
 function fresh() {
@@ -386,12 +390,22 @@ window.addEventListener('load', function () {
   show('toy');
 });
 """
+    if not with_toy:
+        js = js.replace("document.getElementById('start').onclick = function () { document.getElementById('toybox').hidden = true; startQuestions(); };\n", "")
+        js = js.replace("window.addEventListener('load', function () {\n  document.getElementById('toyframe').src = 'toy.html';\n  fresh();\n  show('toy');\n});", "window.addEventListener('load', function () { fresh(); i = 0; show('question'); render(); });")
+        js = js.replace("function reset() { fresh(); i = 0; try { localStorage.removeItem('am-challenge-score'); } catch (e) {} document.getElementById('toybox').hidden = false; show('toy'); }", "function reset() { fresh(); i = 0; try { localStorage.removeItem('am-challenge-score'); } catch (e) {} show('question'); render(); }")
+    return js
 
 
-def challenge_html(name: str, questions: list[dict]) -> str:
+def challenge_html(name: str, questions: list[dict], with_toy: bool = True) -> str:
     import json
 
     title = "How does a mirror know what stands in front of it?"
+    toy_html = """<section id="toy" class="page on">
+<p class="words">Play with the lamp and the puddle first. 🪞✨ Slide the spot, then press Next task ▶️. On Task 3, press Run the machine ▶️. 🤖 Then start the questions. You can go back and try again as many times as you want. 🙂💪</p>
+<div id="toybox"><iframe id="toyframe" title="The mirror-bounce toy"></iframe></div>
+<button id="start">Start the questions ▶️</button>
+</section>""" if with_toy else '<section id="toy" class="page"></section>'
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -404,11 +418,7 @@ def challenge_html(name: str, questions: list[dict]) -> str:
 <header><span class="name">{html.escape(title)}</span>
 <span class="tag">Challenge 🎯</span></header>
 <main>
-<section id="toy" class="page on">
-<p class="words">Play with the lamp and the puddle first. 🪞✨ Slide the spot, then press Next task ▶️. On Task 3, press Run the machine ▶️. 🤖 Then start the questions. You can go back and try again as many times as you want. 🙂💪</p>
-<div id="toybox"><iframe id="toyframe" title="The mirror-bounce toy"></iframe></div>
-<button id="start">Start the questions ▶️</button>
-</section>
+{toy_html}
 <section id="question" class="page">
 <div class="tag" id="where"></div>
 <h2 id="title"></h2>
@@ -572,6 +582,63 @@ def build_challenge(name: str) -> pathlib.Path:
     return out
 
 
+
+def build_toy(name: str) -> pathlib.Path:
+    folder = LEVELS / name
+    out = PACKAGES / f"level-{name}" / "toy"
+    if out.exists():
+        shutil.rmtree(out)
+    out.mkdir(parents=True)
+    shutil.copy2(KITS / "toys" / "mirror-bounce" / "toy.html", out / "toy.html")
+    (out / "imsmanifest.xml").write_text(
+        manifest("The toy -- How does a mirror know what stands in front of it?",
+                 f"am-level-{name}-toy", ["toy.html"], "toy.html"), encoding="utf-8")
+    upload = UPLOAD / f"level-{name}" / "toy"
+    if upload.exists():
+        shutil.rmtree(upload)
+    shutil.copytree(out, upload)
+    zip_base = out.parent / "toy"
+    if zip_base.with_suffix(".zip").exists():
+        zip_base.with_suffix(".zip").unlink()
+    shutil.make_archive(str(zip_base), "zip", root_dir=str(out))
+    shutil.copy2(zip_base.with_suffix(".zip"), upload.parent / "toy.zip")
+    return out
+
+
+def build_quiz(name: str) -> pathlib.Path:
+    folder = LEVELS / name
+    numbers = level.load_numbers(folder)
+    questions = read_questions(name, numbers)
+    out = PACKAGES / f"level-{name}" / "quiz"
+    if out.exists():
+        shutil.rmtree(out)
+    out.mkdir(parents=True)
+    (out / "index.html").write_text(challenge_html(name, questions, with_toy=False), encoding="utf-8")
+    (out / "player.js").write_text(challenge_js(with_toy=False), encoding="utf-8")
+    (out / "look.css").write_text(challenge_look(), encoding="utf-8")
+    pics = out / "pictures"
+    pics.mkdir()
+    src = folder / "pictures"
+    for pattern in ("*.svg", "*.jpg", "*.png"):
+        for path in src.glob(pattern):
+            shutil.copy2(path, pics / path.name)
+    pic_names = sorted(p.name for p in pics.glob("*"))
+    files = ["index.html", "player.js", "look.css"] + ["pictures/" + n for n in pic_names]
+    (out / "imsmanifest.xml").write_text(
+        manifest("The Challenge -- How does a mirror know what stands in front of it?",
+                 f"am-level-{name}-quiz", files), encoding="utf-8")
+    upload = UPLOAD / f"level-{name}" / "quiz"
+    if upload.exists():
+        shutil.rmtree(upload)
+    shutil.copytree(out, upload)
+    zip_base = out.parent / "quiz"
+    if zip_base.with_suffix(".zip").exists():
+        zip_base.with_suffix(".zip").unlink()
+    shutil.make_archive(str(zip_base), "zip", root_dir=str(out))
+    shutil.copy2(zip_base.with_suffix(".zip"), upload.parent / "quiz.zip")
+    return out
+
+
 def preview_html(name: str) -> str:
     title = "How does a mirror know what stands in front of it?"
     return f"""<!doctype html>
@@ -606,7 +673,8 @@ a.button:active {{ transform: translateY(3px); box-shadow: 0 2px 0 #1b1f24; }}
 <a class="button main" href="guide/index.html">&#9654; Open the Guide 📖</a>
 <h2>The toy and the Challenge 🎮🧩</h2>
 <p>The toy is the job of the moment, first by hand, then done by the machine. 🎮 The Challenge is the scored questions. 📝 In Moodle both sit in Insert Coin. 🪙</p>
-<a class="button" href="challenge/index.html">&#9654; Open the toy and the Challenge 🎮</a>
+<a class="button" href="quiz/index.html">&#9654; Open the Challenge 🎯</a>
+<a class="button" href="toy/index.html">&#9654; Open the toy 🎮</a>
 <h2>Where this path goes 🏕️🏔️</h2>
 <p>You have walked the base camp of a real IMO problem. 🏕️ The full climb is longer: the real problem asks for the least path for every triangle, not just the numbers we tried. 🏔️ One day, after more training, you may choose to climb the whole mountain. 💪 For now you have seen the footsteps, and that is real. 👣🌟</p>
 <p class="tag">Narration: Nir Strulovitz's own voice, made with a voice model. 🎙️ The three Stage 2 plans are credited in the design note; the Level is Nir's. 📚</p>
@@ -667,12 +735,14 @@ def command(argv: list[str]) -> int:
         return open_preview(name)
     try:
         guide = build_guide(name)
-        challenge = build_challenge(name)
+        toy = build_toy(name)
+        quiz = build_quiz(name)
         preview = build_preview(name)
     except Exception as exc:
         print(f"level-{name}: the pack stopped: {exc}")
         return 1
     print(f"level-{name}: the Guide is in {guide}")
-    print(f"level-{name}: the Challenge is in {challenge}")
+    print(f"level-{name}: the toy is in {toy}")
+    print(f"level-{name}: the Challenge (quiz) is in {quiz}")
     print(f"level-{name}: the Level page is {preview}")
     return 0

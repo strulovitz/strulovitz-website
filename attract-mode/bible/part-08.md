@@ -114,6 +114,20 @@ E. WHAT NOBODY CAN DO: write to Nir through the site; see who
 ===============================================================================
 CORRECTION FROM NIR -- BEGIN
 written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: every link to a game video is named by the game and the problem
+with its year, never "watch the video". Under it, 2-3 plain marketing sentences.
+The free course's video link is "Silent Hill 2 (2024) — IMO 1973, Problem 4: The
+Soldier and the Detector".
+Why: the name tells the visitor what the thing is; the marketing makes them want
+to enter.
+How it now stands: 8.4 is read with this rule. The video link's name and its
+description are filled from the Level's own words.
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
 What Nir means: every link that opens the Guide or the Challenge is a large button
 with a border and a shadow, and its words say what it does -- "Open the Guide",
 "Open the toy and the Challenge". Never plain text and never a black bar that does

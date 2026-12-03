@@ -28,10 +28,10 @@ WHAT EXISTS
   today. The words: doctor, serve, moodle, backup, tidy, vault, level, voice,
   today.
 - The packages are built in attract-mode/packages/level-silent-hill-2/ in
-  Git and pushed: guide/, challenge/ and preview.html. A copy is in
+  Git and pushed: guide/, toy/, quiz/ and preview.html. A copy is in
   /home/nir/attract-mode-files/packages/level-silent-hill-2/ for Nir's upload.
-  The Guide has the 28 pages and pictures; the Challenge opens the
-  mirror-bounce toy, then the 10 questions, each with a picture, a clear ask
+  The Guide has the 28 pages and pictures. The toy is its own package; the
+  Challenge is the quiz alone, 10 questions, each with a picture, a clear ask
   and an explanation for right and wrong.
 - config/pins (per-PC PHP, uv, ffmpeg; Syncthing 2.1.7; Moodle 5.3) and
   config/roles (EXPERT = GPT 6.2 Sol, WORKHORSE = DeepSeek V4.1 Flash).
@@ -74,9 +74,10 @@ MOODLE LIVE (2026-12-03)
 - Paid course Insert Coin: https://www.strulovitz.org/course/view.php?id=3
 - The Level section: "IMO 1973, Problem 4 — The Soldier and the Detector — Silent
   Hill 2 (2024) 🎮🪞". Mathematics has the full beginning broadcast (URL activity,
-  embedded) and the Guide (SCORM), plus the open no-login Guide:
-  https://www.strulovitz.org/am/guide/silent-hill-2/index.html . Insert Coin has
-  the Challenge SCORM (toy first, then the ten questions) and is closed to guests.
+  embedded, named by game and problem with its year, with 2-3 marketing sentences)
+  and the Guide (SCORM). Insert Coin has TWO separate SCORM links: the toy and the
+  Challenge (the quiz); it is closed to guests. The old combined Challenge package
+  and the open no-login Guide link were removed. D103/D104.
 - Course images and the category banner are uploaded and show on the category
   page. The default Boost theme is used; no new theme. The builder is
   attract-mode/line/moodle/build-first-level.php.
@@ -96,7 +97,7 @@ WHAT COMES NEXT
 WAITING FOR NIR
 - The one-minute voice sample (private; never Git, never a chat).
 - The first research sitting for Silent Hill 2.
-- The upload of the Guide and Challenge packages to Moodle.
+- The upload of the Guide, the toy and the Challenge packages to Moodle.
 - D64, the price of a Co-op hour; and the public contact address.
 
 OPEN AND UNCHANGED

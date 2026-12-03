@@ -16,14 +16,16 @@ PACKAGES = AM / "packages" / f"level-{LEVEL}"
 
 
 def main() -> int:
-    packed = (PACKAGES / "guide" / "index.html").is_file() and (
-        PACKAGES / "challenge" / "index.html"
-    ).is_file()
+    packed = (
+        (PACKAGES / "guide" / "index.html").is_file()
+        and (PACKAGES / "toy" / "toy.html").is_file()
+        and (PACKAGES / "quiz" / "index.html").is_file()
+    )
     print("WAITING FOR NIR")
     print("1. CARRY   the first research sitting for Silent Hill 2 (Part 03, 3.9)")
     print("2. RECORD  the voice sample, about one minute (Part 06, 6.6)")
     if packed:
-        print("3. UPLOAD  the Guide and Challenge packages to Moodle (Part 08)")
+        print("3. UPLOAD  the Guide, the toy and the Challenge packages to Moodle (Part 08)")
     else:
         print("3. MAKE    the packages: run 'am level pack silent-hill-2'")
         print("4. UPLOAD  nothing yet: the packages are not built")
