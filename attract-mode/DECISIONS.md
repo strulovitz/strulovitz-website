@@ -814,3 +814,45 @@ dir="rtl" lang="he"; the login and menus are Hebrew. The content text is still
 English and will be converted piece by piece. The five Kali YouTube links are
 still waiting for Loot & Booty. Nothing is deleted. The password was used only in
 memory and is not written into any file. Decided by: Nir, 2026-12-03.
+
+2026-12-03 -- D113 -- The old-site redirect is root-only, so SCORM stays on www
+Nir, plainly: the old-site redirect catches only root-level HTML pages, not
+Moodle's pluginfile.php, mod/scorm, course, theme or any other internal path. So a
+SCORM package's index.html stays on www and the player works; the old root pages
+still arrive at pre. The Caddy matcher is the equivalent of ^/[^/]+[.]html$.
+Why: the broad *.html redirect sent the SCORM package's index.html to pre and the
+player showed 404.
+This corrects Part 01, 1.4; Part 09, 9.5 and Part 11, 11.5; the marked
+CORRECTION FROM NIR blocks stand before those places. Nothing is deleted. Decided
+by: Nir, 2026-12-03.
+
+2026-12-03 -- D114 -- Loot & Booty holds the five Kali Linux tutorials
+Nir, plainly: Loot & Booty (the military free course) holds the five Kali Linux
+tutorials, each one URL activity, and the first footsteps. The five addresses are
+Nir's to bring; they are placed in the free course when he gives them. The paid
+Pieces of Eight holds the deeper puzzles and the scored Challenges. The military
+free course is ready with the section "Kali Linux tutorials".
+Why: the five tutorials are the free cyber on-ramp; the paid course is the deeper
+work.
+This corrects Part 08, 8.4, and Part 10; the marked CORRECTION FROM NIR block
+stands before 8.4. Nothing is deleted. The five links are still waiting. Decided
+by: Nir, 2026-12-03.
+
+2026-12-03 -- D115 -- The category and course pictures are placeholders
+Nir, plainly: the category pictures and the course pictures we made are
+PLACEHOLDERS; Nir will give the real graphics later. The names and descriptions
+are final; the pictures are not. The front page text and pictures are also our
+draft; Nir will give the exact words and graphics later.
+Why: he is making the graphics himself.
+This corrects Part 08, 8.4 and 8.6; the marked CORRECTION FROM NIR blocks stand
+before those places. Nothing is deleted. Decided by: Nir, 2026-12-03.
+
+2026-12-03 -- D116 -- The machine button is visible from Task 1
+Nir, plainly: the machine button is visible from Task 1, disabled and saying "Run
+the machine (Task 3) ▶"; on Task 3 it is enabled and says "Run the machine ▶"; the
+task line says "Task N of 3" and tells the reader to press Next task. The toy never
+hides the machine button. The machine runs for the whole sign, one twin after
+another.
+Why: he could not see the button and asked how to let the machine do it.
+This corrects Part 05, 5.12 and 5.13; the marked CORRECTION FROM NIR block stands
+before 5.13. Nothing is deleted. Decided by: Nir, 2026-12-03.

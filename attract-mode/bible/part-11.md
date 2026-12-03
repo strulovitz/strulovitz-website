@@ -245,6 +245,20 @@ THE WAY BACK. If step 4 does not hold by the evening, www is
 pointed back at port 8081 and the redirects are switched off.
 Moodle stays installed, and nothing is lost. Another day.
 
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: the old-site redirect catches only root-level HTML pages, not
+Moodle's pluginfile.php, mod/scorm, course, theme or any other internal path. So a
+SCORM package's index.html stays on www and the player works; the old root pages
+still arrive at pre. The Caddy matcher is the equivalent of ^/[^/]+[.]html$.
+Why: the broad *.html redirect sent the SCORM package's index.html to pre and the
+player showed 404.
+How it now stands: 11.5 is read with this correction. D113. Wrong wording: the
+old redirect caught every .html path.
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 OLD LINKS. A link to a page inside the old site still arrives,
 through its redirect. A link to the home page itself opens
 Attract Mode. So for the first months the front page carries

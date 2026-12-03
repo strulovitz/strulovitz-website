@@ -159,6 +159,22 @@ CORRECTION FROM NIR -- END
 ===============================================================================
 CORRECTION FROM NIR -- BEGIN
 written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: Loot & Booty (the military free course) holds the five Kali Linux
+tutorials, each one URL activity, and the first footsteps; the five addresses are
+Nir's to bring. The category pictures and the course pictures we made are
+PLACEHOLDERS; Nir will give the real graphics later. The names and descriptions
+are final; the pictures are not.
+Why: the five tutorials are the free cyber on-ramp; he is making the graphics
+himself.
+How it now stands: 8.4, 8.6 and Part 10 are read with this correction. D114/D115.
+Wrong wording: the free military course has no ready section for the five
+tutorials; the pictures are final.
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
 What Nir means: the home page carries the eight courses as a flat ordered list,
 after the four doors: Free Play, Insert Coin, Loot & Booty, Pieces of Eight, Open
 Bench, Simulation Vault, The 2024 Snapshot, Frontiers of Today. Simulation Vault is
@@ -329,6 +345,21 @@ places where an installation behind a tunnel fails.
 9. English only.
 
 --------------------------------------------------------------------------------
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: the Hebrew language pack is INSTALLED. The site default is Hebrew;
+the admin account and every course page are Hebrew; the live site answers
+dir="rtl" lang="he"; the UI menus and buttons are Hebrew; no theme change. The
+course text, category names and course names are still English until we convert
+them piece by piece, starting with school. The English source stays in Git; the
+Hebrew is the local edition.
+Why: local Israeli teenagers; he approved our Hebrew.
+How it now stands: 8.6 is read with this correction. D108/D112. Wrong wording:
+the pack was only planned, not installed.
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 ===============================================================================
 CORRECTION FROM NIR -- BEGIN
 written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.

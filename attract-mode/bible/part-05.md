@@ -625,6 +625,20 @@ HOW IT WORKS.
 How often a Challenge may be started again is Part 08's business.
 
 --------------------------------------------------------------------------------
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: the machine button is visible from Task 1, disabled and saying
+"Run the machine (Task 3) ▶"; on Task 3 it is enabled and says "Run the machine
+▶"; the task line says "Task N of 3" and tells the reader to press Next task. The
+toy never hides the machine button. The machine runs for the whole sign, one twin
+after another.
+Why: he could not see the button and asked how to let the machine do it.
+How it now stands: 5.12 and 5.13 are read with this correction. Wrong wording:
+the button was hidden until Task 3.
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 5.13 THE GOLDEN TOY, AND HOW TO COPY IT
 --------------------------------------------------------------------------------
 

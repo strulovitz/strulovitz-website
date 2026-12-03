@@ -136,6 +136,21 @@ changes those to pre. While Moodle is being set up, www may look
 unfinished for some hours. Nir has accepted that. Undoing Switch Day
 is pointing www back at port 8081.
 
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: the old-site redirect catches only root-level HTML pages, not
+Moodle's pluginfile.php, mod/scorm, course, theme or any other internal path. So a
+SCORM package's index.html stays on www and the player works; the old root pages
+still arrive at pre. The Caddy matcher is the equivalent of
+^/[^/]+[.]html$ (one path segment).
+Why: the broad *.html redirect sent the SCORM package's index.html to pre and the
+player showed 404.
+How it now stands: Part 01, 1.4; Part 09, 9.5 and Part 11, 11.5 are read with this
+correction. Wrong wording: the old redirect caught every .html path.
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 THE OLD SITE INSIDE MOODLE. Nothing of the old site is rebuilt inside
 Moodle. Moodle gets an "About Nir" page and plain links to the
 Prequels. The 3D projects keep running exactly as they are, at pre.

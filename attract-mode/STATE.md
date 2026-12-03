@@ -100,7 +100,7 @@ MOODLE LIVE (2026-12-03: FOUR DOORS, ONE KEY)
   marketing sentences) and the Guide (SCORM). Insert Coin (id 3) has TWO separate
   SCORM links: the toy and the Challenge (the quiz). The old combined Challenge
   package and the open no-login Guide link were removed. D103/D104.
-- Loot & Booty (military free) is ready with the section "Kali Linux tutorials".
+- Loot & Booty (military free) is ready with the section "Kali Linux tutorials". D114. The category and course pictures are PLACEHOLDERS; Nir will give the real graphics later. D115. The front page text and pictures are our draft; Nir will give the exact words and graphics later. D105/D115.
   The five YouTube tutorials are placed there when Nir gives their addresses.
   Each is one URL activity; the deeper puzzles and scored Challenges are in
   Pieces of Eight (paid). The career/startup free/paid courses have their own
@@ -116,12 +116,13 @@ MOODLE LIVE (2026-12-03: FOUR DOORS, ONE KEY)
   current draft; Nir will give the exact words and graphics and they will replace
   the label. The default Boost theme does not show the site home summary; the
   label is the visible thing.
+- The toy machine button is visible from Task 1, disabled and saying "Run the machine (Task 3) ▶"; on Task 3 it is enabled and says "Run the machine ▶"; the task line says "Task N of 3" and tells the reader to press Next task. D116. The toy never hides the machine button.
 - THE SCORM 404 is fixed: the old-site redirect now catches only root-level HTML,
   so Moodle's pluginfile and SCORM content stay on www. The toy and the quiz are
   separate packages; the old combined Challenge is gone.
 - D110: the category and course emojis and the free-above-paid age order (school,
   military, career, startup). The live categories and courses carry them.
-- HEBREW: English is the source; Hebrew is the local edition for teenagers in
+- HEBREW: the language pack is INSTALLED; the site default is Hebrew; the admin account and every course page are Hebrew; the live site answers dir="rtl" lang="he"; the UI menus and buttons are Hebrew; no theme change. The content text is still English until we convert it piece by piece, starting with school. D108/D112. English is the source; Hebrew is the local edition for teenagers in
   Israel. The recommended order is in config/hebrew: Claude Fable 5.2 first,
   GPT-6.2 Astra second, Gemini 4 Carbon third; the local Qwen3.8 27B is not a
   Hebrew specialist. A native reader (Nir or Madie) checks the Hebrew. The Hebrew language pack is INSTALLED; the site default is Hebrew; the admin
