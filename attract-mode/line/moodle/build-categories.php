@@ -158,12 +158,12 @@ am_label($loot, 'Kali Linux tutorials 🏴‍☠️💻', '<p>The Kali Linux tut
 
 $section = $DB->get_record('course_sections', ['course' => $loot->id, 'section' => 1], '*', MUST_EXIST);
 $videos = [
-    ['סרטלוביץ - חתיכות של שמונה - לינוקס ואינטיליגנציה מלאכותית להאקרים אתיים - חלק 1', 'https://www.youtube.com/watch?v=vyCl6KT0kLU'],
-    ['סרטלוביץ - חתיכות של שמונה - לינוקס ואינטיליגנציה מלאכותית להאקרים אתיים - חלק 1.5', 'https://www.youtube.com/watch?v=TWUnHmyr4oo'],
-    ['סרטלוביץ - חתיכות של שמונה - לינוקס ואינטיליגנציה מלאכותית להאקרים אתיים - חלק 2', 'https://www.youtube.com/watch?v=f8GOqrgazSA'],
-    ['סרטלוביץ - חתיכות של שמונה - לינוקס ואינטיליגנציה מלאכותית להאקרים אתיים - חלק 3', 'https://www.youtube.com/watch?v=OsRILmbRDSs'],
-    ['סרטלוביץ - חתיכות של שמונה - לינוקס ואינטיליגנציה מלאכותית להאקרים אתיים - חלק 4', 'https://www.youtube.com/watch?v=rZXF2Wj8r6s'],
-    ['סרטלוביץ - חתיכות של שמונה - לינוקס ואינטיליגנציה מלאכותית להאקרים אתיים - חלק 5', 'https://www.youtube.com/watch?v=Vwo4RsI8W24'],
+    ['סטרולוביץ - חתיכות של שמונה - לינוקס ואינטיליגנציה מלאכותית להאקרים אתיים - חלק 1', 'https://www.youtube.com/watch?v=vyCl6KT0kLU'],
+    ['סטרולוביץ - חתיכות של שמונה - לינוקס ואינטיליגנציה מלאכותית להאקרים אתיים - חלק 1.5', 'https://www.youtube.com/watch?v=TWUnHmyr4oo'],
+    ['סטרולוביץ - חתיכות של שמונה - לינוקס ואינטיליגנציה מלאכותית להאקרים אתיים - חלק 2', 'https://www.youtube.com/watch?v=f8GOqrgazSA'],
+    ['סטרולוביץ - חתיכות של שמונה - לינוקס ואינטיליגנציה מלאכותית להאקרים אתיים - חלק 3', 'https://www.youtube.com/watch?v=OsRILmbRDSs'],
+    ['סטרולוביץ - חתיכות של שמונה - לינוקס ואינטיליגנציה מלאכותית להאקרים אתיים - חלק 4', 'https://www.youtube.com/watch?v=rZXF2Wj8r6s'],
+    ['סטרולוביץ - חתיכות של שמונה - לינוקס ואינטיליגנציה מלאכותית להאקרים אתיים - חלק 5', 'https://www.youtube.com/watch?v=Vwo4RsI8W24'],
 ];
 foreach ($videos as [$name, $url]) { am_url($loot, $section, $name, $url); }
 am_label($pieces, 'The first puzzle 🏴‍☠️', '<p>The deeper puzzles and the scored Challenges are being prepared. 🏴‍☠️🎯 The free tutorials are in Loot &amp; Booty. 🎥</p>');
