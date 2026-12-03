@@ -1,0 +1,549 @@
+"""The packer: a Level's Guide and Challenge become two closed packages.
+
+Part 05, section 5.14. The Guide holds the pages and their pictures. The
+Challenge holds the toy first, then the fixed questions. Both are SCORM 1.2,
+and both open straight from the disk. Nothing calls an address outside the
+package, except the beacon and the links in the Credits.
+"""
+
+from __future__ import annotations
+
+import html
+import pathlib
+import re
+import shutil
+
+from . import level
+
+AM = pathlib.Path(__file__).resolve().parents[3]
+LEVELS = AM / "levels"
+BIG = pathlib.Path.home() / "attract-mode-files"
+PACKAGES = BIG / "packages"
+KITS = AM / "kits"
+
+KIND_TAG = re.compile(r"\((.+)\)")
+BRA = re.compile(r"\{([a-z0-9-]+)\}")
+
+
+def fill(text: str, numbers) -> str:
+    def one(match):
+        name = match.group(1)
+        value = numbers.NUMBERS.get(name)
+        if value is None:
+            return match.group(0)
+        if isinstance(value, float):
+            return f"{value:g}"
+        return str(value)
+
+    return BRA.sub(one, text)
+
+
+def says_of(picture: list[str]) -> str:
+    for line in picture:
+        if line.strip().startswith("says:"):
+            return line.strip()[5:].strip()
+    return ""
+
+
+def page_tag(kind: str) -> str:
+    match = KIND_TAG.search(kind)
+    if match:
+        inner = match.group(1).strip()
+        if inner.startswith("checkpoint"):
+            return "Checkpoint " + inner.split()[-1] + " of 4"
+    upper = kind.upper()
+    if upper.startswith("QUESTION"):
+        return "The question"
+    if upper.startswith("JOB"):
+        return "The job"
+    if upper.startswith("MACHINE"):
+        return "The machine"
+    if upper.startswith("BOSS: PROBLEM") or upper.startswith("BOSS: STEP"):
+        return "The Boss"
+    if upper.startswith("CREDITS"):
+        return "Credits"
+    return kind.title()
+
+
+def picture_file(name: str, page: dict) -> str | None:
+    kind = page["kind"].upper()
+    if kind.startswith("NAME") or kind.startswith("CREDITS"):
+        return None
+    if page["number"] == 1:
+        return "pictures/page-01.jpg"
+    if page["picture"] and any(line.strip().startswith("kind: drawn")
+                               for line in page["picture"]):
+        return f"pictures/page-{page['number']:02d}.svg"
+    if page["picture"] and any(line.strip().startswith("kind: still")
+                               for line in page["picture"]):
+        return f"pictures/page-{page['number']:02d}.jpg"
+    return None
+
+
+def guide_html(name: str, pages: list[dict], numbers) -> str:
+    blocks = []
+    for page in pages:
+        text = fill("\n".join(page["body"]).strip(), numbers)
+        tag = page_tag(page["kind"])
+        pic = picture_file(name, page)
+        image = ""
+        if pic:
+            says = html.escape(says_of(page["picture"]), quote=True)
+            image = (f'<figure><img src="{pic}" alt="{says}" '
+                     f'title="{says}"></figure>')
+        blocks.append(
+            f'<section class="page" data-n="{page["number"]}">'
+            f'<div class="tag">{html.escape(tag)}</div>'
+            f'{image}<div class="words">{html.escape(text)}</div>'
+            f'</section>'
+        )
+    title = "How does a mirror know what stands in front of it?"
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{html.escape(title)} -- Guide</title>
+<link rel="stylesheet" href="look.css">
+</head>
+<body>
+<header><span class="name">{html.escape(title)}</span>
+<span id="where"></span></header>
+<main id="pages">
+{''.join(blocks)}
+</main>
+<nav><button id="back">Back</button><span id="counter"></span>
+<button id="next">Next</button></nav>
+<script src="player.js"></script>
+</body>
+</html>
+"""
+
+
+def guide_js() -> str:
+    return """'use strict';
+var pages = Array.prototype.slice.call(document.querySelectorAll('.page'));
+var i = 0;
+function api() {
+  var w = window;
+  while (w) {
+    if (w.API) return w.API;
+    if (w.parent === w) break;
+    w = w.parent;
+  }
+  return null;
+}
+function remember(n) {
+  try {
+    var a = api();
+    if (a) {
+      a.LMSInitialize('');
+      a.LMSSetValue('cmi.core.lesson_location', String(n));
+      if (n === pages.length - 1) a.LMSSetValue('cmi.core.lesson_status', 'completed');
+      a.LMSCommit('');
+    } else {
+      localStorage.setItem('am-guide-page', String(n));
+    }
+  } catch (e) {}
+}
+function show(n) {
+  i = Math.max(0, Math.min(pages.length - 1, n));
+  pages.forEach(function (p, k) { p.classList.toggle('on', k === i); });
+  document.getElementById('counter').textContent = (i + 1) + ' / ' + pages.length;
+  var tag = pages[i].querySelector('.tag');
+  document.getElementById('where').textContent = tag ? tag.textContent : '';
+  document.getElementById('back').disabled = i === 0;
+  document.getElementById('next').disabled = i === pages.length - 1;
+  remember(i);
+}
+document.getElementById('back').onclick = function () { show(i - 1); };
+document.getElementById('next').onclick = function () { show(i + 1); };
+try {
+  var a = api(), start = 0;
+  if (a) { a.LMSInitialize(''); start = parseInt(a.LMSGetValue('cmi.core.lesson_location'), 10) || 0; }
+  else { start = parseInt(localStorage.getItem('am-guide-page'), 10) || 0; }
+  show(start);
+} catch (e) { show(0); }
+"""
+
+
+def look_css() -> str:
+    return """html, body { margin: 0; padding: 0; background: #ffffff; color: #1b1f24;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+body { max-width: 720px; margin: 0 auto; padding: 8px 8px 76px; }
+header { display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap;
+  border-bottom: 2px solid #1b1f24; padding: 6px 4px; }
+.name { font-weight: 700; font-size: 18px; }
+#where { font-size: 14px; color: #4b5563; }
+.page { display: none; padding: 12px 4px; }
+.page.on { display: block; }
+.tag { font-size: 14px; color: #4b5563; margin-bottom: 6px; }
+figure { margin: 0 0 10px 0; }
+figure img { width: 100%; height: auto; border: 1px solid #c9d1d9;
+  border-radius: 8px; background: #ffffff; }
+.words { font-size: 18px; line-height: 1.45; white-space: pre-wrap; }
+nav { position: fixed; left: 0; right: 0; bottom: 0; background: #ffffff;
+  border-top: 2px solid #1b1f24; display: flex; gap: 8px; align-items: center;
+  justify-content: space-between; padding: 8px; max-width: 720px; margin: 0 auto; }
+nav button { font-size: 18px; min-height: 48px; min-width: 96px; padding: 8px 16px;
+  border-radius: 8px; border: 2px solid #1b1f24; background: #ffffff; color: #1b1f24; }
+nav button:disabled { opacity: 0.4; }
+#counter { font-size: 16px; }
+@media (min-width: 720px) {
+  .page.on { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; align-items: start; }
+  .page.on .tag { grid-column: 1 / -1; }
+}
+"""
+
+
+def manifest(title: str, identifier: str) -> str:
+    return f"""<?xml version="1.0" encoding="UTF-8"?>
+<manifest identifier="{identifier}" version="1.2"
+  xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
+  xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd
+    http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata><schema>ADL SCORM</schema><schemaversion>1.2</schemaversion></metadata>
+  <organizations default="am-org">
+    <organization identifier="am-org">
+      <title>{html.escape(title)}</title>
+      <item identifier="am-item" identifierref="am-resource">
+        <title>{html.escape(title)}</title>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="am-resource" type="webcontent" adlcp:scormtype="sco" href="index.html">
+      <file href="index.html"/>
+      <file href="player.js"/>
+      <file href="look.css"/>
+    </resource>
+  </resources>
+</manifest>
+"""
+
+
+def build_guide(name: str) -> pathlib.Path:
+    folder = LEVELS / name
+    numbers = level.load_numbers(folder)
+    pages = level.parse_pages((folder / "guide.md").read_text(encoding="utf-8"))
+    out = PACKAGES / f"level-{name}" / "guide"
+    if out.exists():
+        shutil.rmtree(out)
+    out.mkdir(parents=True)
+    (out / "index.html").write_text(guide_html(name, pages, numbers), encoding="utf-8")
+    (out / "player.js").write_text(guide_js(), encoding="utf-8")
+    (out / "look.css").write_text(look_css(), encoding="utf-8")
+    (out / "imsmanifest.xml").write_text(
+        manifest("How does a mirror know what stands in front of it? -- Guide",
+                 f"am-level-{name}-guide"), encoding="utf-8")
+    pics = out / "pictures"
+    pics.mkdir()
+    src = folder / "pictures"
+    for pattern in ("*.svg", "*.jpg", "*.png"):
+        for path in src.glob(pattern):
+            shutil.copy2(path, pics / path.name)
+    return out
+
+
+def challenge_js() -> str:
+    return """'use strict';
+var QUESTIONS = window.QUESTIONS || [];
+var i = -1, score = 0, missed = [];
+function api() {
+  var w = window;
+  while (w) { if (w.API) return w.API; if (w.parent === w) break; w = w.parent; }
+  return null;
+}
+function send(done) {
+  try {
+    var a = api();
+    if (a) {
+      a.LMSInitialize('');
+      a.LMSSetValue('cmi.core.score.raw', String(Math.round(score * 100 / QUESTIONS.length)));
+      a.LMSSetValue('cmi.core.lesson_status', done ? 'completed' : 'incomplete');
+      a.LMSCommit('');
+    } else {
+      localStorage.setItem('am-challenge-score', String(score));
+    }
+  } catch (e) {}
+}
+function show(id) {
+  ['toy', 'question', 'end'].forEach(function (k) {
+    document.getElementById(k).classList.toggle('on', k === id);
+  });
+}
+function start() {
+  document.getElementById('toyframe').src = 'toy.html';
+  show('toy');
+}
+function next() {
+  i += 1;
+  if (i >= QUESTIONS.length) { end(); return; }
+  var q = QUESTIONS[i];
+  document.getElementById('ask').textContent = q.ask;
+  document.getElementById('where').textContent = q.checkpoint + ' -- ' + q.idea;
+  document.getElementById('feedback').textContent = '';
+  var box = document.getElementById('answers');
+  box.innerHTML = '';
+  q.options.forEach(function (text, k) {
+    var b = document.createElement('button');
+    b.textContent = text;
+    b.onclick = function () { answer(k); };
+    box.appendChild(b);
+  });
+  show('question');
+}
+function answer(k) {
+  var q = QUESTIONS[i];
+  var buttons = document.getElementById('answers').querySelectorAll('button');
+  buttons.forEach(function (b) { b.disabled = true; });
+  if (k === q.correct) {
+    score += 1;
+    document.getElementById('feedback').textContent = 'Yes. The right answer is ' + q.options[q.correct] + '.';
+  } else {
+    missed.push({ idea: q.idea, checkpoint: q.checkpoint });
+    document.getElementById('feedback').textContent = q.slips[k] || ('Not this one. The right answer is ' + q.options[q.correct] + '.');
+  }
+  send(false);
+  document.getElementById('nextq').hidden = false;
+}
+function end() {
+  var n = QUESTIONS.length;
+  var box = document.getElementById('result');
+  box.textContent = score + ' of ' + n;
+  var list = document.getElementById('missed');
+  list.innerHTML = '';
+  missed.forEach(function (m) {
+    var p = document.createElement('p');
+    p.textContent = m.idea + ' -- ' + m.checkpoint + ' of the Guide shows the way.';
+    list.appendChild(p);
+  });
+  send(true);
+  show('end');
+}
+document.getElementById('start').onclick = function () { document.getElementById('toybox').hidden = true; next(); };
+document.getElementById('nextq').onclick = next;
+window.addEventListener('load', function () { show('toy'); });
+"""
+
+
+def challenge_html(name: str, questions: list[dict]) -> str:
+    import json
+
+    title = "How does a mirror know what stands in front of it?"
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{html.escape(title)} -- Challenge</title>
+<link rel="stylesheet" href="look.css">
+</head>
+<body>
+<header><span class="name">{html.escape(title)}</span>
+<span class="tag">Challenge</span></header>
+<main>
+<section id="toy" class="page on">
+<p class="words">Play with the lamp and the puddle first. Slide the spot, then let the machine do it. Then start the questions.</p>
+<div id="toybox"><iframe id="toyframe" title="The mirror-bounce toy"></iframe></div>
+<button id="start">Start the questions</button>
+</section>
+<section id="question" class="page">
+<div class="tag" id="where"></div>
+<p id="ask" class="words"></p>
+<div id="answers"></div>
+<p id="feedback" class="feedback"></p>
+<button id="nextq" hidden>Next</button>
+</section>
+<section id="end" class="page">
+<p class="words">Your result</p>
+<p id="result" class="result"></p>
+<div id="missed"></div>
+</section>
+</main>
+<script>window.QUESTIONS = {json.dumps(questions)};</script>
+<script src="player.js"></script>
+</body>
+</html>
+"""
+
+
+def challenge_look() -> str:
+    return """html, body { margin: 0; padding: 0; background: #ffffff; color: #1b1f24;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+body { max-width: 720px; margin: 0 auto; padding: 8px 8px 24px; }
+header { display: flex; gap: 8px; align-items: baseline; border-bottom: 2px solid #1b1f24;
+  padding: 6px 4px; margin-bottom: 10px; flex-wrap: wrap; }
+.name { font-weight: 700; font-size: 18px; }
+.tag { font-size: 14px; color: #4b5563; }
+.page { display: none; }
+.page.on { display: block; }
+#toyframe { width: 100%; aspect-ratio: 4 / 3; border: 1px solid #c9d1d9; border-radius: 8px; }
+.words { font-size: 18px; line-height: 1.45; }
+#answers button { display: block; width: 100%; font-size: 18px; min-height: 52px;
+  margin: 8px 0; padding: 8px 14px; border-radius: 8px; border: 2px solid #1b1f24;
+  background: #ffffff; color: #1b1f24; text-align: left; }
+#answers button:disabled { opacity: 0.55; }
+button { font-size: 18px; min-height: 48px; padding: 8px 16px; border-radius: 8px;
+  border: 2px solid #1b1f24; background: #ffffff; color: #1b1f24; }
+.feedback { font-size: 18px; min-height: 1.4em; }
+.result { font-size: 32px; font-weight: 700; }
+"""
+
+
+def read_questions(name: str, numbers) -> list[dict]:
+    folder = LEVELS / name
+    text = (folder / "challenge.md").read_text(encoding="utf-8")
+    blocks = re.split(r"^QUESTION\s+(\d+)\s+--\s+PICK\s*(?:\((.*?)\))?$", text, flags=re.M)
+    out: list[dict] = []
+    for k in range(1, len(blocks), 3):
+        number = int(blocks[k])
+        where = (blocks[k + 1] or "the Boss").strip()
+        body = blocks[k + 2]
+        ask = ""
+        answers = ""
+        after = ""
+        slips: dict[int, str] = {}
+        for line in body.splitlines():
+            line = line.strip()
+            if line.startswith("ask:"):
+                ask = line[4:].strip()
+            elif line.startswith("answers:"):
+                answers = line[8:].strip()
+            elif line.startswith("after:"):
+                after = line[6:].strip()
+            elif line.startswith("slip"):
+                label, sentence = line.split(":", 1)
+                slips[len(slips) + 1] = sentence.strip()
+        row = numbers.ANSWERS.get(answers, {})
+        if not row:
+            continue
+        right = row["right"]
+        values = [right, row.get("slip"), row.get("slip2"), row.get("near")]
+        values = [v for v in values if v is not None]
+        values = sorted(set(values), key=lambda v: (isinstance(v, str), v))
+        options = [str(v) for v in values]
+        correct = options.index(str(right))
+        slip_by_value = {row.get("slip"): slips.get(1, ""),
+                         row.get("slip2"): slips.get(2, "")}
+        slip_feedback = [slip_by_value.get(v, "") for v in values]
+        idea = "The idea"
+        checkpoint = "The checkpoint"
+        if where.startswith("checkpoint"):
+            n = where.split()[-1]
+            based = {"1": "Mirror twin", "2": "Unfold the bounce",
+                     "3": "Reach circle", "4": "Corner rule"}
+            idea = based.get(n, "The idea")
+            checkpoint = "Checkpoint " + n
+        else:
+            idea = "The Boss"
+            checkpoint = "The Boss"
+        out.append({
+            "ask": fill(ask, numbers),
+            "options": options,
+            "correct": correct,
+            "after": after,
+            "slips": slip_feedback,
+            "idea": idea,
+            "checkpoint": checkpoint,
+        })
+    return out
+
+
+def build_challenge(name: str) -> pathlib.Path:
+    folder = LEVELS / name
+    numbers = level.load_numbers(folder)
+    questions = read_questions(name, numbers)
+    out = PACKAGES / f"level-{name}" / "challenge"
+    if out.exists():
+        shutil.rmtree(out)
+    out.mkdir(parents=True)
+    (out / "index.html").write_text(challenge_html(name, questions), encoding="utf-8")
+    (out / "player.js").write_text(challenge_js(), encoding="utf-8")
+    (out / "look.css").write_text(challenge_look(), encoding="utf-8")
+    (out / "imsmanifest.xml").write_text(
+        manifest("How does a mirror know what stands in front of it? -- Challenge",
+                 f"am-level-{name}-challenge"), encoding="utf-8")
+    shutil.copy2(KITS / "toys" / "mirror-bounce" / "toy.html", out / "toy.html")
+    return out
+
+
+def preview_html(name: str) -> str:
+    title = "How does a mirror know what stands in front of it?"
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{html.escape(title)} | Attract Mode</title>
+<style>
+html, body {{ margin: 0; padding: 0; background: #ffffff; color: #1b1f24;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }}
+body {{ max-width: 760px; margin: 0 auto; padding: 10px 10px 40px; }}
+h1 {{ font-size: 24px; line-height: 1.25; margin: 10px 0; }}
+.still {{ width: 100%; border: 1px solid #c9d1d9; border-radius: 8px; }}
+.video {{ width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 8px; }}
+.tag {{ font-size: 14px; color: #4b5563; }}
+p {{ font-size: 18px; line-height: 1.45; }}
+a.button {{ display: block; font-size: 18px; min-height: 48px; margin: 10px 0;
+  padding: 12px 16px; border-radius: 8px; border: 2px solid #1b1f24;
+  background: #ffffff; color: #1b1f24; text-align: center; text-decoration: none; }}
+a.button.main {{ background: #1b1f24; color: #ffffff; }}
+</style>
+</head>
+<body>
+<div class="tag">Attract Mode -- a Level</div>
+<h1>{html.escape(title)}</h1>
+<img class="still" src="guide/pictures/page-01.jpg" alt="The game moment from Nir's broadcast: a mirror in a dim room.">
+<h2>The game</h2>
+<p>Silent Hill 2 (2024), Bloober Team, Konami. Nir's full beginning broadcast is the door. No exact scene is reached or shown.</p>
+<iframe class="video" src="https://www.youtube.com/embed/aW7qt7-wqG8" title="Nir's full beginning broadcast of Silent Hill 2" allowfullscreen></iframe>
+<h2>The Guide</h2>
+<p>Pages of text with pictures. The idea, the plain numbers, the four checkpoints, and the Boss: a real problem from IMO 1973.</p>
+<a class="button main" href="guide/index.html">Read the Guide</a>
+<h2>The toy and the Challenge</h2>
+<p>The toy is the job of the moment, first by hand, then done by the machine. The Challenge is the scored questions. In Moodle both sit in Insert Coin.</p>
+<a class="button" href="challenge/index.html">Open the toy and the Challenge</a>
+<p class="tag">Narration: Nir Strulovitz's own voice, made with a voice model. The three Stage 2 plans are credited in the design note; the Level is Nir's.</p>
+</body>
+</html>
+"""
+
+
+def build_preview(name: str) -> pathlib.Path:
+    out = PACKAGES / f"level-{name}"
+    out.mkdir(parents=True, exist_ok=True)
+    path = out / "preview.html"
+    path.write_text(preview_html(name), encoding="utf-8")
+    return path
+
+
+def open_preview(name: str) -> int:
+    import webbrowser
+
+    path = build_preview(name)
+    webbrowser.open(path.as_uri())
+    print(f"level-{name}: opened {path}")
+    return 0
+
+
+def command(argv: list[str]) -> int:
+    if len(argv) < 2 or argv[0] not in ("pack", "open"):
+        print("am level pack NAME | open NAME")
+        return 2
+    name = argv[1]
+    if argv[0] == "open":
+        return open_preview(name)
+    try:
+        guide = build_guide(name)
+        challenge = build_challenge(name)
+        preview = build_preview(name)
+    except Exception as exc:
+        print(f"level-{name}: the pack stopped: {exc}")
+        return 1
+    print(f"level-{name}: the Guide is in {guide}")
+    print(f"level-{name}: the Challenge is in {challenge}")
+    print(f"level-{name}: the Level page is {preview}")
+    return 0

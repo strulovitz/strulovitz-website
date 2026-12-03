@@ -170,6 +170,12 @@ def command(argv: list[str]) -> int:
     if argv[0] == "pictures" and len(argv) > 1:
         from . import drawer
         return drawer.command(["pictures", argv[1]])
+    if argv[0] == "pack" and len(argv) > 1:
+        from . import package
+        return package.command(["pack", argv[1]])
+    if argv[0] == "open" and len(argv) > 1:
+        from . import package
+        return package.command(["open", argv[1]])
     if argv[0] == "check" and len(argv) > 1:
         fails = check(argv[1])
         if fails:

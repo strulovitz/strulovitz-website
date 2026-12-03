@@ -12,14 +12,21 @@ from . import level
 
 AM = pathlib.Path(__file__).resolve().parents[3]
 LEVEL = "silent-hill-2"
+PACKAGES = pathlib.Path.home() / "attract-mode-files" / "packages" / f"level-{LEVEL}"
 
 
 def main() -> int:
+    packed = (PACKAGES / "guide" / "index.html").is_file() and (
+        PACKAGES / "challenge" / "index.html"
+    ).is_file()
     print("WAITING FOR NIR")
     print("1. CARRY   the first research sitting for Silent Hill 2 (Part 03, 3.9)")
     print("2. RECORD  the voice sample, about one minute (Part 06, 6.6)")
-    print("3. MAKE    nothing yet: the pictures and the toy are built by the line")
-    print("4. UPLOAD  nothing yet: the packages are not built")
+    if packed:
+        print("3. UPLOAD  the Guide and Challenge packages to Moodle (Part 08)")
+    else:
+        print("3. MAKE    the packages: run 'am level pack silent-hill-2'")
+        print("4. UPLOAD  nothing yet: the packages are not built")
     print()
     print("The game video is already on YouTube and stands on the Level card:")
     print("  https://www.youtube.com/watch?v=aW7qt7-wqG8")

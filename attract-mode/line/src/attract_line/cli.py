@@ -7,7 +7,7 @@ from __future__ import annotations
 
 import sys
 
-from . import doctor, level, serve, today, vault
+from . import doctor, level, serve, today, vault, voice
 
 WORDS = {
     "doctor": "checks this PC and prints a plain-language report (Part 01, 1.10)",
@@ -16,7 +16,8 @@ WORDS = {
     "backup": "stick -- the weekly AMBACKUP copy (Part 09, 9.10)",
     "tidy": "lists what could go; deletes nothing without Nir (Part 09, 9.8)",
     "vault": "check | find WORDS | list -- the cards of Part 02",
-    "level": "check NAME | status NAME -- one Level's workshop (Part 04)",
+    "level": "check NAME | status NAME | pictures NAME | pack NAME | open NAME (Part 04)",
+    "voice": "sample | test -- the one minute of reading for Nir's cloned voice (Part 06)",
     "today": "prints the one list WAITING FOR NIR (Part 11, 11.12)",
     "build": "builds the plain files and course files into work/ (Part 05 -- not built yet)",
     "publish": "builds, tests, then copies into public/ and pushes (Part 05 -- not built yet)",
@@ -54,6 +55,8 @@ def main(argv: list[str] | None = None) -> int:
         return vault.command(rest)
     if word == "level":
         return level.command(rest)
+    if word == "voice":
+        return voice.main(rest)
     if word == "today":
         return today.main()
     if word in WORDS:
