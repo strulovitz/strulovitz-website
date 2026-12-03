@@ -51,7 +51,7 @@ $html = '<h2>Attract Mode 🎮✨</h2>'
     '<li>🎒 <a href="' . $CFG->wwwroot . '/course/view.php?id=2">Free Play 🎮</a> — free</li>' .
     '<li>🎒 <a href="' . $CFG->wwwroot . '/course/view.php?id=3">Insert Coin 🪙</a> — paid</li>' .
     '<li>🪖 <a href="' . $CFG->wwwroot . '/course/view.php?id=5">Loot &amp; Booty 🏴‍☠️</a> — free</li>' .
-    '<li>🪖 <a href="' . $CFG->wwwroot . '/course/view.php?id=6">Pieces of Eight 🪎</a> — paid</li>' .
+    '<li>🪖 <a href="' . $CFG->wwwroot . '/course/view.php?id=6">Pieces of Eight 💰</a> — paid</li>' .
     '<li>💼 <a href="' . $CFG->wwwroot . '/course/view.php?id=7">Open Bench 🛠️</a> — free</li>' .
     '<li>💼 <a href="' . $CFG->wwwroot . '/course/view.php?id=8">Simulation Vault 🕹️</a> — paid</li>' .
     '<li>💡 <a href="' . $CFG->wwwroot . '/course/view.php?id=9">The 2024 Snapshot 🗞️</a> — free</li>' .

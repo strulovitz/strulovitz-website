@@ -128,6 +128,19 @@ E. WHAT NOBODY CAN DO: write to Nir through the site; see who
 ===============================================================================
 CORRECTION FROM NIR -- BEGIN
 written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: the Pieces of Eight course emoji is the Money Bag 💰, because the
+treasure chest 🪎 does not display correctly. Each course keeps its own unique
+emoji: Free Play 🎮, Insert Coin 🪙, Loot & Booty 🏴‍☠️, Pieces of Eight 💰, Open Bench
+🛠️, Simulation Vault 🕹️, The 2024 Snapshot 🗞️, Frontiers of Today 🚀.
+Why: the true treasure chest emoji is newer than the fonts; it showed as a box.
+How it now stands: 0.6, Part 08, 8.4 and D110 are read with this correction. D120.
+Wrong wording: "Pieces of Eight 🪎".
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
 What Nir means: the category names carry their emojis: 🎒 For School, 🪖 For
 Military, 💼 For Career, 💡 For Life. The course names carry their emojis: Free Play
 🎮, Insert Coin 🪙, Loot & Booty 🏴‍☠️, Pieces of Eight 🪎, Open Bench 🛠️,

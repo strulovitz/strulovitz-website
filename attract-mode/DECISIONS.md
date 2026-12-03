@@ -890,3 +890,14 @@ D114 is corrected to six.
 Why: the six are the free cyber on-ramp; he gave the six addresses.
 This corrects Part 08, 8.4, and Part 10; the marked CORRECTION FROM NIR block
 stands before the five block. Nothing is deleted. Decided by: Nir, 2026-12-03.
+
+2026-12-03 -- D120 -- The Pieces of Eight course emoji is the Money Bag 💰
+Nir, plainly: the Pieces of Eight course emoji is the Money Bag 💰, because the
+treasure chest 🪎 does not display correctly. Each course keeps its own unique
+emoji: Free Play 🎮, Insert Coin 🪙, Loot & Booty 🏴‍☠️, Pieces of Eight 💰, Open Bench
+🛠️, Simulation Vault 🕹️, The 2024 Snapshot 🗞️, Frontiers of Today 🚀.
+Why: the true treasure chest emoji is newer than the fonts; it showed as a box.
+This corrects Part 00, 0.6, Part 08, 8.4 and D110; the marked CORRECTION FROM NIR
+blocks stand before those places. Nothing is deleted. The live course id 6 is now
+"Pieces of Eight 💰"; the category page and the home eight-course list show it.
+Decided by: Nir, 2026-12-03.
