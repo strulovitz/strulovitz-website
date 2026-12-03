@@ -756,6 +756,28 @@ CORRECTION FROM NIR -- END
    sentence says kindly what happened: "That is what you get if you ..." The
    word "wrong" is not used.
 7. A question may have a drawn picture, by the rules of 4.8.
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: the Challenge is for learning, not for a bad feeling. The teenager
+can go back to any question and change an answer as often as he wants; he can try
+all four until he reaches the right one. A wrong answer is never locked: it says
+gently what went wrong and hints at the idea, never the answer. The score is the
+number of questions solved at the final Submit, not the first try. At the end there
+is a Submit button that saves the score; after it, he can take the quiz again, and
+a Reset button clears the local saved score and starts over. Moodle keeps the
+highest score (D51). Every question shows "Step N of 10", a title saying what this
+step does and how it fits, and a picture. The player cheers him; it never shames
+him. The end says plainly that this was the base camp and the hard climb continues.
+Why: these are teenagers who have difficulty in STEM; the quiz must teach and
+encourage, not punish.
+How it now stands: item 8 is corrected, and item 7's picture and item 5's score
+are read with this block. Wrong wording: "8. THE SCORE is the number of right
+answers out of all. It goes to Moodle. How often it may be retried is Part 08's
+business."
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 8. THE SCORE is the number of right answers out of all. It goes to
    Moodle. How often it may be retried is Part 08's business.
 

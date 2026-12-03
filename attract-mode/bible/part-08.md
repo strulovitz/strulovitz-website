@@ -111,6 +111,20 @@ E. WHAT NOBODY CAN DO: write to Nir through the site; see who
    else bought; find Maya's real name.
 
 --------------------------------------------------------------------------------
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: every link that opens the Guide or the Challenge is a large button
+with a border and a shadow, and its words say what it does -- "Open the Guide",
+"Open the toy and the Challenge". Never plain text and never a black bar that does
+not look like a button. The visitor must not have to guess that it can be pressed.
+Why: the Guide is the thing he worked hardest on; a visitor must see at once that
+it opens.
+How it now stands: 8.4 is read with this rule. The button's look is one file,
+look.css, chosen by the EXPERT; it is never black-on-black.
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 8.4 THE LAYOUT
 --------------------------------------------------------------------------------
 

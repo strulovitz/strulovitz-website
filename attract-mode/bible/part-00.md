@@ -132,6 +132,31 @@ together. This clause is a design input with four consequences:
    the front page, so that success here brings visitors to them.
 
 --------------------------------------------------------------------------------
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: this is the vision of the whole project. The ordinary teenager who
+has difficulty in school cannot climb Everest or walk the Annapurna Circuit. But
+he can walk the base camp: the small trek that takes him by the hand, shows him
+the footsteps, where to climb and how, and lets him see the real thing as much as
+he can. A Level is that base camp for one real STEM problem. At the end, the Level
+says plainly: this was the base camp; the hard climb continues from there; one day,
+after more training, he may choose to climb the whole mountain. It is fair,
+because Nir got out of his comfort zone for the teenagers; he hopes they will give
+the maths a chance for him. The point is not to make him feel bad; it is to teach
+him and cheer him on.
+Why: he wants the teenager to see the real thing, not a school exercise in a game
+costume, and not to feel that the quiz is endless.
+How it now stands: 0.4 and 0.5 are read with this vision. The Level's closing words
+may speak of the base camp and the mountain; the public names of the parts stay the
+game studio's words (AM-LAW 15, corrected below). Wrong wording: "THE ORDINARY
+TEENAGER ... Not the strongest student in the school. Not the olympiad candidate.
+The household step-stool, not the fireman's ladder." The teenager is still not the
+olympiad candidate; the base camp is the honest place for him, and the mountain is
+named only as what he may choose later.
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 0.4 WHO IT IS FOR
 --------------------------------------------------------------------------------
 
@@ -513,6 +538,23 @@ AM-LAW 14 -- THE ADULT ACCOUNT LAW.
 5. Nir never takes control of a customer's computer, and nobody
    comes to Nir's home.
 
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: the public names of the parts stay studio and arcade words. But the
+vision may speak of the base camp, the trek and the mountain in the Level's closing
+words, because that is how the teenager understands the real thing. No mountain
+replaces the studio words; it appears only as the closing picture of what he has
+walked.
+Why: the mountain is the honest image of the real STEM problem; the studio words
+keep the parts clear.
+How it now stands: the old "No mountains, treks, camps, summits, dojos or belts
+appear anywhere the public can see" is corrected: the mountain and the base camp
+may appear in the closing words of a Level and in the Bible's vision, never as a
+name for a part.
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 AM-LAW 15 -- THE ONE METAPHOR LAW.
 The public vocabulary is the game studio and the arcade:
 Departments, Levels, the Attract, the Guide, Checkpoints, the

@@ -137,7 +137,7 @@ def overlaps(a, b) -> bool:
 def draw_frame(page: dict, numbers) -> tuple[str, dict]:
     parsed = parse_picture(page["picture"])
     if parsed["kind"] != "drawn":
-        return "", parsed
+        return "", parsed, parsed["shapes"]
     shapes = []
     if parsed["like"] is not None:
         earlier = next((p for p in page["earlier"] if p["number"] == parsed["like"]), None)
@@ -148,7 +148,7 @@ def draw_frame(page: dict, numbers) -> tuple[str, dict]:
     names = names_of(shapes)
     scene = choose_scene(sorted(names), numbers)
     if scene is None:
-        return "", parsed
+        return "", parsed, shapes
     points = numbers.POINTS[scene]
     scale, minx, miny = frame(points)
 
@@ -172,15 +172,22 @@ def draw_frame(page: dict, numbers) -> tuple[str, dict]:
     parts = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {STAGE_W} {STAGE_H}" width="{STAGE_W}" height="{STAGE_H}">',
              f'<rect x="0" y="0" width="{STAGE_W}" height="{STAGE_H}" fill="#ffffff"/>']
     labels = []
+    seen_labels: set[tuple[float, float, str]] = set()
     for shape in shapes:
         if shape["kind"] == "dot":
             x, y = place(points[shape["at"]], scale, minx, miny)
             parts.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="{DOT_R}" fill="#1b1f24"/>')
             if shape.get("label"):
-                labels.append((x, y, shape["label"]))
+                key = (round(x, 1), round(y, 1), shape["label"])
+                if key not in seen_labels:
+                    seen_labels.add(key)
+                    labels.append((x, y, shape["label"]))
         elif shape["kind"] == "text":
             x, y = place(points[shape["at"]], scale, minx, miny)
-            labels.append((x, y, shape["text"]))
+            key = (round(x, 1), round(y, 1), shape["text"])
+            if key not in seen_labels:
+                seen_labels.add(key)
+                labels.append((x, y, shape["text"]))
         elif shape["kind"] in ("line", "dashed-line", "arrow"):
             x1, y1 = place(points[shape["from"]], scale, minx, miny)
             x2, y2 = place(points[shape["to"]], scale, minx, miny)
@@ -233,7 +240,7 @@ def draw_frame(page: dict, numbers) -> tuple[str, dict]:
         if "_points" in s:
             plain["points"] = [list(p) for p in s["_points"]]
         final["shapes"].append(plain)
-    return "\n".join(parts), final
+    return "\n".join(parts), final, shapes
 
 
 def pictures(name: str) -> list[str]:
@@ -250,7 +257,7 @@ def pictures(name: str) -> list[str]:
         if not page["picture"]:
             seen.append({"number": page["number"], "shapes": []})
             continue
-        svg, final = draw_frame(page, numbers)
+        svg, final, resolved = draw_frame(page, numbers)
         kind = parse_picture(page["picture"])["kind"]
         if kind == "drawn":
             if not svg:
@@ -260,8 +267,7 @@ def pictures(name: str) -> list[str]:
                 (out_dir / f"page-{page['number']:02d}.json").write_text(
                     json.dumps(final, indent=2), encoding="utf-8"
                 )
-        seen.append({"number": page["number"],
-                     "shapes": parse_picture(page["picture"])["shapes"]})
+        seen.append({"number": page["number"], "shapes": resolved})
     return fails
 
 

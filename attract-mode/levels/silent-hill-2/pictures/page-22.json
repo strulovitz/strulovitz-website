@@ -4,6 +4,66 @@
   "says": "The triangle with the two circles, and the half-height line through E and D touching C's circle at M.",
   "shapes": [
     {
+      "kind": "shape",
+      "points": [
+        [
+          24.0,
+          276.0
+        ],
+        [
+          314.9845356715714,
+          276.0
+        ],
+        [
+          169.4922678357857,
+          24.0
+        ]
+      ]
+    },
+    {
+      "kind": "dot",
+      "at": [
+        24.0,
+        276.0
+      ],
+      "label": "A"
+    },
+    {
+      "kind": "dot",
+      "at": [
+        314.9845356715714,
+        276.0
+      ],
+      "label": "B"
+    },
+    {
+      "kind": "dot",
+      "at": [
+        169.4922678357857,
+        24.0
+      ],
+      "label": "C"
+    },
+    {
+      "kind": "dot",
+      "at": [
+        169.4922678357857,
+        150.0
+      ],
+      "label": "M"
+    },
+    {
+      "kind": "line",
+      "from": [
+        169.4922678357857,
+        24.0
+      ],
+      "to": [
+        169.4922678357857,
+        150.0
+      ]
+    },
+    {
       "kind": "circle",
       "centre": [
         314.9845356715714,

@@ -1,18 +1,24 @@
 'use strict';
 var QUESTIONS = window.QUESTIONS || [];
-var i = -1, score = 0, missed = [];
+var i = 0, state = [], submitted = false;
+function fresh() {
+  state = QUESTIONS.map(function () { return { chosen: null, solved: false }; });
+  submitted = false;
+  var note = document.getElementById('submitted');
+  if (note) note.textContent = '';
+}
 function api() {
   var w = window;
   while (w) { if (w.API) return w.API; if (w.parent === w) break; w = w.parent; }
   return null;
 }
-function send(done) {
+function send(score) {
   try {
     var a = api();
     if (a) {
       a.LMSInitialize('');
       a.LMSSetValue('cmi.core.score.raw', String(Math.round(score * 100 / QUESTIONS.length)));
-      a.LMSSetValue('cmi.core.lesson_status', done ? 'completed' : 'incomplete');
+      a.LMSSetValue('cmi.core.lesson_status', 'completed');
       a.LMSCommit('');
     } else {
       localStorage.setItem('am-challenge-score', String(score));
@@ -24,17 +30,14 @@ function show(id) {
     document.getElementById(k).classList.toggle('on', k === id);
   });
 }
-function start() {
-  document.getElementById('toyframe').src = 'toy.html';
-  show('toy');
+function solved() {
+  return state.filter(function (st) { return st.solved; }).length;
 }
-function next() {
-  i += 1;
-  if (i >= QUESTIONS.length) { end(); return; }
-  var q = QUESTIONS[i];
-  document.getElementById('ask').textContent = q.ask;
+function render() {
+  var q = QUESTIONS[i], st = state[i];
+  document.getElementById('title').textContent = 'Step ' + (i + 1) + ' of ' + QUESTIONS.length + ' -- ' + q.title;
   document.getElementById('where').textContent = q.checkpoint + ' -- ' + q.idea;
-  document.getElementById('feedback').textContent = '';
+  document.getElementById('ask').textContent = q.ask;
   var pic = document.getElementById('qpic');
   pic.innerHTML = '';
   if (q.picture) {
@@ -48,39 +51,61 @@ function next() {
   q.options.forEach(function (text, k) {
     var b = document.createElement('button');
     b.textContent = text;
-    b.onclick = function () { answer(k); };
+    if (st.chosen === k) b.className = st.solved ? 'right' : 'wrong';
+    b.onclick = function () { choose(k); };
     box.appendChild(b);
   });
-  show('question');
+  var fb = document.getElementById('feedback');
+  if (st.solved) fb.textContent = q.why;
+  else if (st.chosen !== null) fb.textContent = q.slips[st.chosen] || ('Not this one. Look at the picture. The idea is at ' + q.checkpoint + '.');
+  else fb.textContent = '';
+  document.getElementById('progress').textContent = solved() + ' of ' + QUESTIONS.length + ' solved';
+  document.getElementById('back').disabled = i === 0;
+  document.getElementById('next').textContent = i === QUESTIONS.length - 1 ? 'Go to the result' : 'Next';
 }
-function answer(k) {
-  var q = QUESTIONS[i];
-  var buttons = document.getElementById('answers').querySelectorAll('button');
-  buttons.forEach(function (b) { b.disabled = true; });
-  if (k === q.correct) {
-    score += 1;
-    document.getElementById('feedback').textContent = q.why || ('Yes. The right answer is ' + q.options[q.correct] + '.');
-  } else {
-    missed.push({ idea: q.idea, checkpoint: q.checkpoint });
-    document.getElementById('feedback').textContent = q.slips[k] || ('Not this one. The right idea is at ' + q.checkpoint + '. Look at the picture and try the steps again.');
-  }
-  send(false);
-  document.getElementById('nextq').hidden = false;
+function choose(k) {
+  var q = QUESTIONS[i], st = state[i];
+  if (st.solved) return;
+  st.chosen = k;
+  if (k === q.correct) st.solved = true;
+  render();
 }
-function end() {
-  var n = QUESTIONS.length;
-  var box = document.getElementById('result');
-  box.textContent = score + ' of ' + n;
+function back() { if (i > 0) { i -= 1; render(); } }
+function next() { if (i < QUESTIONS.length - 1) { i += 1; render(); } else { result(); } }
+function startQuestions() { i = 0; fresh(); show('question'); render(); }
+function result() {
+  document.getElementById('result').textContent = 'You solved ' + solved() + ' of ' + QUESTIONS.length + '.';
   var list = document.getElementById('missed');
   list.innerHTML = '';
-  missed.forEach(function (m) {
-    var p = document.createElement('p');
-    p.textContent = m.idea + ' -- ' + m.checkpoint + ' of the Guide shows the way.';
-    list.appendChild(p);
+  QUESTIONS.forEach(function (q, k) {
+    if (!state[k].solved) {
+      var p = document.createElement('p');
+      p.textContent = q.checkpoint + ' -- ' + q.idea + ': the Guide shows the way.';
+      list.appendChild(p);
+    }
   });
-  send(true);
+  document.getElementById('submit').hidden = false;
+  document.getElementById('again').hidden = true;
+  document.getElementById('reset').hidden = true;
   show('end');
 }
-document.getElementById('start').onclick = function () { document.getElementById('toybox').hidden = true; next(); };
-document.getElementById('nextq').onclick = next;
-window.addEventListener('load', function () { document.getElementById('toyframe').src = 'toy.html'; show('toy'); });
+function submit() {
+  send(solved());
+  document.getElementById('submitted').textContent = 'Saved. You solved ' + solved() + ' of ' + QUESTIONS.length + '. You can take it again.';
+  document.getElementById('submit').hidden = true;
+  document.getElementById('again').hidden = false;
+  document.getElementById('reset').hidden = false;
+}
+function again() { i = 0; fresh(); show('question'); render(); }
+function reset() { fresh(); i = 0; try { localStorage.removeItem('am-challenge-score'); } catch (e) {} document.getElementById('toybox').hidden = false; show('toy'); }
+document.getElementById('start').onclick = function () { document.getElementById('toybox').hidden = true; startQuestions(); };
+document.getElementById('back').onclick = back;
+document.getElementById('next').onclick = next;
+document.getElementById('submit').onclick = submit;
+document.getElementById('again').onclick = again;
+document.getElementById('reset').onclick = reset;
+window.addEventListener('load', function () {
+  document.getElementById('toyframe').src = 'toy.html';
+  fresh();
+  show('toy');
+});

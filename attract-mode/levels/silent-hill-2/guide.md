@@ -245,6 +245,7 @@ like: page 25
 says: The final path from A to M to N, drawn alone, with its length beside one side of the triangle.
 
 PAGE 28 -- CREDITS
+This is the base camp of a real IMO problem. The full climb is longer; one day, after more training, you may choose it. For now you have seen the footsteps, and that is real.
 Game: Silent Hill 2 (2024), Bloober Team, Konami. The full beginning broadcast: https://www.youtube.com/watch?v=aW7qt7-wqG8
 Problem: IMO 1973, Problem 4. Official statement: https://www.imo-official.org/assets/documents/problems/1973/1973_eng.pdf
 The three Stage 2 plans and the design review are credited in the design note; the Level is Nir's.

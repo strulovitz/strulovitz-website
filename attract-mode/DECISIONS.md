@@ -566,3 +566,61 @@ Why: he does not want an agent to hide behind a rule or another model.
 This corrects Part 00, AM-LAW 19; the marked CORRECTION FROM NIR block stands
 before it. Nothing is deleted.
 Decided by: Nir, 2026-12-03.
+
+2026-12-03 -- D97 -- The vision: the base camp, not the summit
+Nir, plainly: the ordinary teenager who has difficulty in school cannot climb
+Everest or walk the Annapurna Circuit. But he can walk the base camp: the small
+trek that takes him by the hand, shows him the footsteps, where to climb and how,
+and lets him see the real thing as much as he can. A Level is that base camp for
+one real STEM problem. At the end, the Level says plainly: this was the base camp;
+the hard climb continues from there; one day, after more training, he may choose
+to climb the whole mountain. It is fair, because Nir got out of his comfort zone
+for the teenagers; he hopes they will give the maths a chance for him. The point
+is not to make him feel bad; it is to teach him and cheer him on.
+Why: he wants the teenager to see the real thing, not a school exercise in a game
+costume, and not to feel that the quiz is endless. The mountain is the honest image
+of the real STEM problem; the studio words keep the parts clear.
+This corrects Part 00, sections 0.4 and 0.5, and AM-LAW 15; the marked CORRECTION
+FROM NIR blocks stand before those places. Nothing is deleted.
+Decided by: Nir, 2026-12-03.
+
+2026-12-03 -- D98 -- The quiz teaches: go back, retry, submit, take it again
+Nir, plainly: the Challenge is for learning, not for a bad feeling. The teenager
+can go back to any question and change an answer as often as he wants; he can try
+all four until he reaches the right one. A wrong answer is never locked: it says
+gently what went wrong and hints at the idea, never the answer. The score is the
+number of questions solved at the final Submit, not the first try. At the end there
+is a Submit button that saves the score; after it, he can take the quiz again, and
+a Reset button clears the local saved score and starts over. Moodle keeps the
+highest score (D51). Every question shows "Step N of 10", a title saying what this
+step does and how it fits, and a picture. The player cheers him; it never shames
+him. The end says plainly that this was the base camp and the hard climb continues.
+Why: these are teenagers who have difficulty in STEM; the quiz must teach and
+encourage, not punish.
+This corrects Part 04, section 4.10, and Part 05, section 5.12; the marked
+CORRECTION FROM NIR blocks stand before those places. Nothing is deleted.
+Decided by: Nir, 2026-12-03.
+
+2026-12-03 -- D99 -- A like: picture carries the whole earlier picture
+Nir, plainly: a "like: page N" picture must start from the WHOLE picture of page N,
+not only the shapes that page added. The frame must hold all points of the scene,
+so the reader always sees the whole scene the text talks about. A crop that hides a
+named point is a mistake, never a design.
+Why: he saw a picture that spoke of B but showed only X and M; that was not a
+zoom, it was a lost part.
+This corrects Part 05, section 5.7; the marked CORRECTION FROM NIR block stands
+before it. The drawer code is fixed to carry the resolved shapes of the earlier
+page. Nothing is deleted. A check is never weakened.
+Decided by: Nir, 2026-12-03.
+
+2026-12-03 -- D100 -- The Guide and Challenge links are large buttons
+Nir, plainly: every link that opens the Guide or the Challenge is a large button
+with a border and a shadow, and its words say what it does -- "Open the Guide",
+"Open the toy and the Challenge". Never plain text and never a black bar that does
+not look like a button. The visitor must not have to guess that it can be pressed.
+Why: the Guide is the thing he worked hardest on; a visitor must see at once that
+it opens.
+This corrects Part 08, section 8.4; the marked CORRECTION FROM NIR block stands
+before it. The button's look is look.css, chosen by the EXPERT; it is never
+black-on-black. Nothing is deleted.
+Decided by: Nir, 2026-12-03.

@@ -28,6 +28,18 @@ UPLOAD = BIG / "packages"
 KITS = AM / "kits"
 
 KIND_TAG = re.compile(r"\((.+)\)")
+TITLES = {
+    1: "The mirror twin: find the distance from the lamp to the spot.",
+    2: "The same distance, seen from the twin.",
+    3: "Unfold the bounce: the shortest path that touches the wall.",
+    4: "Where the bounce lands: the twin line decides the spot.",
+    5: "The reach circle: stop one reach short of the coin.",
+    6: "The touch point: one spot on the line sees the coin.",
+    7: "The stamp: the square of the radius.",
+    8: "The corner: inside the stamp or outside?",
+    9: "The Boss: the shortest sweep of the soldier.",
+    10: "The reach: the square the Boss uses.",
+}
 BRA = re.compile(r"\{([a-z0-9-]+)\}")
 
 
@@ -258,19 +270,25 @@ def build_guide(name: str) -> pathlib.Path:
 def challenge_js() -> str:
     return """'use strict';
 var QUESTIONS = window.QUESTIONS || [];
-var i = -1, score = 0, missed = [];
+var i = 0, state = [], submitted = false;
+function fresh() {
+  state = QUESTIONS.map(function () { return { chosen: null, solved: false }; });
+  submitted = false;
+  var note = document.getElementById('submitted');
+  if (note) note.textContent = '';
+}
 function api() {
   var w = window;
   while (w) { if (w.API) return w.API; if (w.parent === w) break; w = w.parent; }
   return null;
 }
-function send(done) {
+function send(score) {
   try {
     var a = api();
     if (a) {
       a.LMSInitialize('');
       a.LMSSetValue('cmi.core.score.raw', String(Math.round(score * 100 / QUESTIONS.length)));
-      a.LMSSetValue('cmi.core.lesson_status', done ? 'completed' : 'incomplete');
+      a.LMSSetValue('cmi.core.lesson_status', 'completed');
       a.LMSCommit('');
     } else {
       localStorage.setItem('am-challenge-score', String(score));
@@ -282,17 +300,14 @@ function show(id) {
     document.getElementById(k).classList.toggle('on', k === id);
   });
 }
-function start() {
-  document.getElementById('toyframe').src = 'toy.html';
-  show('toy');
+function solved() {
+  return state.filter(function (st) { return st.solved; }).length;
 }
-function next() {
-  i += 1;
-  if (i >= QUESTIONS.length) { end(); return; }
-  var q = QUESTIONS[i];
-  document.getElementById('ask').textContent = q.ask;
+function render() {
+  var q = QUESTIONS[i], st = state[i];
+  document.getElementById('title').textContent = 'Step ' + (i + 1) + ' of ' + QUESTIONS.length + ' -- ' + q.title;
   document.getElementById('where').textContent = q.checkpoint + ' -- ' + q.idea;
-  document.getElementById('feedback').textContent = '';
+  document.getElementById('ask').textContent = q.ask;
   var pic = document.getElementById('qpic');
   pic.innerHTML = '';
   if (q.picture) {
@@ -306,42 +321,64 @@ function next() {
   q.options.forEach(function (text, k) {
     var b = document.createElement('button');
     b.textContent = text;
-    b.onclick = function () { answer(k); };
+    if (st.chosen === k) b.className = st.solved ? 'right' : 'wrong';
+    b.onclick = function () { choose(k); };
     box.appendChild(b);
   });
-  show('question');
+  var fb = document.getElementById('feedback');
+  if (st.solved) fb.textContent = q.why;
+  else if (st.chosen !== null) fb.textContent = q.slips[st.chosen] || ('Not this one. Look at the picture. The idea is at ' + q.checkpoint + '.');
+  else fb.textContent = '';
+  document.getElementById('progress').textContent = solved() + ' of ' + QUESTIONS.length + ' solved';
+  document.getElementById('back').disabled = i === 0;
+  document.getElementById('next').textContent = i === QUESTIONS.length - 1 ? 'Go to the result' : 'Next';
 }
-function answer(k) {
-  var q = QUESTIONS[i];
-  var buttons = document.getElementById('answers').querySelectorAll('button');
-  buttons.forEach(function (b) { b.disabled = true; });
-  if (k === q.correct) {
-    score += 1;
-    document.getElementById('feedback').textContent = q.why || ('Yes. The right answer is ' + q.options[q.correct] + '.');
-  } else {
-    missed.push({ idea: q.idea, checkpoint: q.checkpoint });
-    document.getElementById('feedback').textContent = q.slips[k] || ('Not this one. The right idea is at ' + q.checkpoint + '. Look at the picture and try the steps again.');
-  }
-  send(false);
-  document.getElementById('nextq').hidden = false;
+function choose(k) {
+  var q = QUESTIONS[i], st = state[i];
+  if (st.solved) return;
+  st.chosen = k;
+  if (k === q.correct) st.solved = true;
+  render();
 }
-function end() {
-  var n = QUESTIONS.length;
-  var box = document.getElementById('result');
-  box.textContent = score + ' of ' + n;
+function back() { if (i > 0) { i -= 1; render(); } }
+function next() { if (i < QUESTIONS.length - 1) { i += 1; render(); } else { result(); } }
+function startQuestions() { i = 0; fresh(); show('question'); render(); }
+function result() {
+  document.getElementById('result').textContent = 'You solved ' + solved() + ' of ' + QUESTIONS.length + '.';
   var list = document.getElementById('missed');
   list.innerHTML = '';
-  missed.forEach(function (m) {
-    var p = document.createElement('p');
-    p.textContent = m.idea + ' -- ' + m.checkpoint + ' of the Guide shows the way.';
-    list.appendChild(p);
+  QUESTIONS.forEach(function (q, k) {
+    if (!state[k].solved) {
+      var p = document.createElement('p');
+      p.textContent = q.checkpoint + ' -- ' + q.idea + ': the Guide shows the way.';
+      list.appendChild(p);
+    }
   });
-  send(true);
+  document.getElementById('submit').hidden = false;
+  document.getElementById('again').hidden = true;
+  document.getElementById('reset').hidden = true;
   show('end');
 }
-document.getElementById('start').onclick = function () { document.getElementById('toybox').hidden = true; next(); };
-document.getElementById('nextq').onclick = next;
-window.addEventListener('load', function () { document.getElementById('toyframe').src = 'toy.html'; show('toy'); });
+function submit() {
+  send(solved());
+  document.getElementById('submitted').textContent = 'Saved. You solved ' + solved() + ' of ' + QUESTIONS.length + '. You can take it again.';
+  document.getElementById('submit').hidden = true;
+  document.getElementById('again').hidden = false;
+  document.getElementById('reset').hidden = false;
+}
+function again() { i = 0; fresh(); show('question'); render(); }
+function reset() { fresh(); i = 0; try { localStorage.removeItem('am-challenge-score'); } catch (e) {} document.getElementById('toybox').hidden = false; show('toy'); }
+document.getElementById('start').onclick = function () { document.getElementById('toybox').hidden = true; startQuestions(); };
+document.getElementById('back').onclick = back;
+document.getElementById('next').onclick = next;
+document.getElementById('submit').onclick = submit;
+document.getElementById('again').onclick = again;
+document.getElementById('reset').onclick = reset;
+window.addEventListener('load', function () {
+  document.getElementById('toyframe').src = 'toy.html';
+  fresh();
+  show('toy');
+});
 """
 
 
@@ -362,22 +399,28 @@ def challenge_html(name: str, questions: list[dict]) -> str:
 <span class="tag">Challenge</span></header>
 <main>
 <section id="toy" class="page on">
-<p class="words">Play with the lamp and the puddle first. Slide the spot, then let the machine do it. Then start the questions.</p>
+<p class="words">Play with the lamp and the puddle first. Slide the spot, then let the machine do it. Then start the questions. You can go back and try again as many times as you want.</p>
 <div id="toybox"><iframe id="toyframe" title="The mirror-bounce toy"></iframe></div>
 <button id="start">Start the questions</button>
 </section>
 <section id="question" class="page">
 <div class="tag" id="where"></div>
+<h2 id="title"></h2>
 <div id="qpic"></div>
 <p id="ask" class="words"></p>
 <div id="answers"></div>
 <p id="feedback" class="feedback"></p>
-<button id="nextq" hidden>Next</button>
+<p id="progress" class="tag"></p>
+<div class="nav"><button id="back">Back</button><button id="next">Next</button></div>
 </section>
 <section id="end" class="page">
-<p class="words">Your result</p>
+<h2>What you just walked</h2>
+<p class="words">You have walked the base camp of a real IMO problem. The full climb is longer: the real problem asks for the least path for every triangle, not just the numbers we tried. One day, after more training, you may choose to climb the whole mountain. For now you have seen the footsteps, and that is real.</p>
 <p id="result" class="result"></p>
 <div id="missed"></div>
+<p id="submitted" class="feedback"></p>
+<button id="submit">Submit and save my score</button>
+<div class="nav"><button id="again" hidden>Take the quiz again</button><button id="reset" hidden>Reset the score and start over</button></div>
 </section>
 </main>
 <script>window.QUESTIONS = {json.dumps(questions)};</script>
@@ -397,6 +440,7 @@ header { display: flex; gap: 8px; align-items: baseline; border-bottom: 2px soli
 .tag { font-size: 14px; color: #4b5563; }
 .page { display: none; }
 .page.on { display: block; }
+h2 { font-size: 20px; line-height: 1.25; margin: 8px 0; }
 #toyframe { width: 100%; aspect-ratio: 4 / 3; border: 1px solid #c9d1d9; border-radius: 8px; }
 #qpic img { width: 100%; border: 1px solid #c9d1d9; border-radius: 8px; margin: 6px 0; }
 .words { font-size: 18px; line-height: 1.45; }
@@ -404,8 +448,12 @@ header { display: flex; gap: 8px; align-items: baseline; border-bottom: 2px soli
   margin: 8px 0; padding: 8px 14px; border-radius: 8px; border: 2px solid #1b1f24;
   background: #ffffff; color: #1b1f24; text-align: left; }
 #answers button:disabled { opacity: 0.55; }
+#answers button.right { background: #d1fae5; border-color: #065f46; }
+#answers button.wrong { background: #fee2e2; border-color: #991b1b; }
 button { font-size: 18px; min-height: 48px; padding: 8px 16px; border-radius: 8px;
   border: 2px solid #1b1f24; background: #ffffff; color: #1b1f24; }
+.nav { display: flex; gap: 8px; flex-wrap: wrap; margin: 10px 0; }
+.nav button { flex: 1 1 auto; }
 .feedback { font-size: 18px; min-height: 1.4em; }
 .result { font-size: 32px; font-weight: 700; }
 """
@@ -478,6 +526,7 @@ def read_questions(name: str, numbers) -> list[dict]:
             "picture": picture,
             "picture_says": picture_says,
             "slips": slip_feedback,
+            "title": TITLES.get(number, "The idea"),
             "idea": idea,
             "checkpoint": checkpoint,
         })
@@ -528,10 +577,12 @@ h1 {{ font-size: 24px; line-height: 1.25; margin: 10px 0; }}
 .video {{ width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 8px; }}
 .tag {{ font-size: 14px; color: #4b5563; }}
 p {{ font-size: 18px; line-height: 1.45; }}
-a.button {{ display: block; font-size: 18px; min-height: 48px; margin: 10px 0;
-  padding: 12px 16px; border-radius: 8px; border: 2px solid #1b1f24;
-  background: #ffffff; color: #1b1f24; text-align: center; text-decoration: none; }}
-a.button.main {{ background: #1b1f24; color: #ffffff; }}
+a.button {{ display: block; font-size: 20px; font-weight: 700; min-height: 56px;
+  margin: 12px 0; padding: 14px 18px; border-radius: 10px; border: 3px solid #1b1f24;
+  background: #ffffff; color: #1b1f24; text-align: center; text-decoration: none;
+  box-shadow: 0 5px 0 #1b1f24; }}
+a.button.main {{ background: #f2c14e; color: #1b1f24; }}
+a.button:active {{ transform: translateY(3px); box-shadow: 0 2px 0 #1b1f24; }}
 </style>
 </head>
 <body>
@@ -541,10 +592,12 @@ a.button.main {{ background: #1b1f24; color: #ffffff; }}
 <p>Silent Hill 2 (2024), Bloober Team, Konami. Nir's full beginning broadcast is the door. No exact scene is reached or shown.</p>
 <h2>The Guide</h2>
 <p>Pages of text with pictures. The idea, the plain numbers, the four checkpoints, and the Boss: a real problem from IMO 1973.</p>
-<a class="button main" href="guide/index.html">Read the Guide</a>
+<a class="button main" href="guide/index.html">&#9654; Open the Guide</a>
 <h2>The toy and the Challenge</h2>
 <p>The toy is the job of the moment, first by hand, then done by the machine. The Challenge is the scored questions. In Moodle both sit in Insert Coin.</p>
-<a class="button" href="challenge/index.html">Open the toy and the Challenge</a>
+<a class="button" href="challenge/index.html">&#9654; Open the toy and the Challenge</a>
+<h2>Where this path goes</h2>
+<p>You have walked the base camp of a real IMO problem. The full climb is longer: the real problem asks for the least path for every triangle, not just the numbers we tried. One day, after more training, you may choose to climb the whole mountain. For now you have seen the footsteps, and that is real.</p>
 <p class="tag">Narration: Nir Strulovitz's own voice, made with a voice model. The three Stage 2 plans are credited in the design note; the Level is Nir's.</p>
 </body>
 </html>

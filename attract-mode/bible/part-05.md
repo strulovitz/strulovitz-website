@@ -333,6 +333,21 @@ the names. A new chart is built by the EXPERT after a KIT GAP.
 5.7 HOW THE SCRIPT DRAWS
 --------------------------------------------------------------------------------
 
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: a "like: page N" picture must start from the WHOLE picture of page
+N, not only the shapes that page added. The frame must hold all points of the
+scene, so the reader always sees the whole scene the text talks about. A crop that
+hides a named point is a mistake, never a design.
+Why: he saw a picture that spoke of B but showed only X and M; that was not a
+zoom, it was a lost part.
+How it now stands: the old wording "like: page N starts from the picture of page N
+and adds to it" is confirmed and made exact: the whole earlier picture, every
+shape it inherited, is copied. The frame is the whole scene.
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 1. THE FRAME of a picture is the frame of its SCENE: the smallest
    box that holds ALL the points of the scene, with a margin. The
    scale is the same across and up, so shapes and angles are
@@ -519,6 +534,23 @@ The Challenge package uses the same player. Its first page is the
 toy. Then comes one question on each page. Every question is four
 large buttons. Nobody types.
 
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
+What Nir means: the Challenge player has Back and Next, so the teenager can return
+to any question. A wrong answer stays open; he can try the other answers until the
+right one. The score is counted at Submit, not on the first try. After Submit he
+can take the quiz again; a Reset clears the local saved score. The first page is
+the toy; every question has a picture, a "Step N of 10" title and a gentle
+explanation.
+Why: learning, not punishment; he must not feel trapped or that the quiz is
+endless.
+How it now stands: the old "The Challenge package uses the same player ... Then
+comes one question on each page" is corrected by this block and by the block
+before it. The toy still comes first.
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 HOW THE WRITER WRITES A QUESTION (format only):
 
     QUESTION 1 -- PICK (checkpoint 1)
