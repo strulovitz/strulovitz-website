@@ -1,0 +1,46 @@
+{
+  "scene": "coin",
+  "page": 11,
+  "says": "A coin with a circle of reach around it, and the lowest point of that circle marked straight below the coin.",
+  "shapes": [
+    {
+      "kind": "circle",
+      "centre": [
+        24.0,
+        24.0
+      ],
+      "rim": [
+        24.0,
+        192.0
+      ],
+      "r": 168.0
+    },
+    {
+      "kind": "dot",
+      "at": [
+        24.0,
+        24.0
+      ],
+      "label": "coin"
+    },
+    {
+      "kind": "dot",
+      "at": [
+        24.0,
+        192.0
+      ],
+      "label": "lowest point"
+    },
+    {
+      "kind": "line",
+      "from": [
+        24.0,
+        24.0
+      ],
+      "to": [
+        24.0,
+        192.0
+      ]
+    }
+  ]
+}

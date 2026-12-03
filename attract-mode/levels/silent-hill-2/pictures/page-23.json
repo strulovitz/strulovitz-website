@@ -1,0 +1,45 @@
+{
+  "scene": "boss",
+  "page": 23,
+  "says": "The triangle with the half-height line, one point X on it, and the segment from X to B.",
+  "shapes": [
+    {
+      "kind": "line",
+      "from": [
+        96.74613391789285,
+        150.0
+      ],
+      "to": [
+        242.23840175367854,
+        150.0
+      ]
+    },
+    {
+      "kind": "dot",
+      "at": [
+        169.4922678357857,
+        150.0
+      ],
+      "label": "M"
+    },
+    {
+      "kind": "dot",
+      "at": [
+        96.74613391789285,
+        150.0
+      ],
+      "label": "X"
+    },
+    {
+      "kind": "line",
+      "from": [
+        96.74613391789285,
+        150.0
+      ],
+      "to": [
+        314.9845356715714,
+        276.0
+      ]
+    }
+  ]
+}

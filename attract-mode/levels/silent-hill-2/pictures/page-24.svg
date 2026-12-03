@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+<rect x="0" y="0" width="400" height="300" fill="#ffffff"/>
+<circle cx="96.75" cy="150.00" r="4" fill="#1b1f24"/>
+<line x1="96.75" y1="150.00" x2="314.98" y2="276.00" stroke="#1b1f24" stroke-width="2"/>
+<circle cx="314.98" cy="24.00" r="4" fill="#1b1f24"/>
+<line x1="24.00" y1="276.00" x2="314.98" y2="24.00" stroke="#1b1f24" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="104.75" y="154.00" font-family="system-ui, sans-serif" font-size="14" fill="#1b1f24">X</text>
+<text x="322.98" y="28.00" font-family="system-ui, sans-serif" font-size="14" fill="#1b1f24">twin B</text>
+</svg>

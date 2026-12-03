@@ -1,0 +1,37 @@
+{
+  "scene": "boss",
+  "page": 27,
+  "says": "The final path from A to M to N, drawn alone, with its length beside one side of the triangle.",
+  "shapes": [
+    {
+      "kind": "line",
+      "from": [
+        24.0,
+        276.0
+      ],
+      "to": [
+        169.4922678357857,
+        150.0
+      ]
+    },
+    {
+      "kind": "line",
+      "from": [
+        169.4922678357857,
+        150.0
+      ],
+      "to": [
+        232.49226783578567,
+        259.1192008768393
+      ]
+    },
+    {
+      "kind": "dot",
+      "at": [
+        232.49226783578567,
+        259.1192008768393
+      ],
+      "label": "N"
+    }
+  ]
+}

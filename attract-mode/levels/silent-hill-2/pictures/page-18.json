@@ -1,0 +1,60 @@
+{
+  "scene": "stamp",
+  "page": 18,
+  "says": "The picture of page 17, with the triangle drawn inside the circle.",
+  "shapes": [
+    {
+      "kind": "circle",
+      "centre": [
+        136.0,
+        136.0
+      ],
+      "rim": [
+        220.0,
+        24.0
+      ],
+      "r": 140.0
+    },
+    {
+      "kind": "dot",
+      "at": [
+        220.0,
+        24.0
+      ],
+      "label": "A"
+    },
+    {
+      "kind": "dot",
+      "at": [
+        24.0,
+        52.0
+      ],
+      "label": "B"
+    },
+    {
+      "kind": "dot",
+      "at": [
+        136.0,
+        276.0
+      ],
+      "label": "C"
+    },
+    {
+      "kind": "shape",
+      "points": [
+        [
+          220.0,
+          24.0
+        ],
+        [
+          24.0,
+          52.0
+        ],
+        [
+          136.0,
+          276.0
+        ]
+      ]
+    }
+  ]
+}

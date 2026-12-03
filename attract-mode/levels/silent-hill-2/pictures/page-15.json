@@ -1,0 +1,68 @@
+{
+  "scene": "stamp",
+  "page": 15,
+  "says": "A circle with a triangle inside it, and one other corner outside the circle.",
+  "shapes": [
+    {
+      "kind": "circle",
+      "centre": [
+        136.0,
+        136.0
+      ],
+      "rim": [
+        248.0,
+        136.0
+      ],
+      "r": 112.0
+    },
+    {
+      "kind": "shape",
+      "points": [
+        [
+          248.0,
+          136.0
+        ],
+        [
+          136.0,
+          52.0
+        ],
+        [
+          52.0,
+          248.0
+        ]
+      ]
+    },
+    {
+      "kind": "dot",
+      "at": [
+        248.0,
+        136.0
+      ],
+      "label": "A"
+    },
+    {
+      "kind": "dot",
+      "at": [
+        136.0,
+        52.0
+      ],
+      "label": "B"
+    },
+    {
+      "kind": "dot",
+      "at": [
+        52.0,
+        248.0
+      ],
+      "label": "C"
+    },
+    {
+      "kind": "dot",
+      "at": [
+        248.0,
+        24.0
+      ],
+      "label": "poking corner"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "scene": "stamp",
+  "page": 17,
+  "says": "A circle, and three corners placed around it, with the triangle not yet drawn.",
+  "shapes": [
+    {
+      "kind": "circle",
+      "centre": [
+        136.0,
+        136.0
+      ],
+      "rim": [
+        220.0,
+        24.0
+      ],
+      "r": 140.0
+    },
+    {
+      "kind": "dot",
+      "at": [
+        220.0,
+        24.0
+      ],
+      "label": "A"
+    },
+    {
+      "kind": "dot",
+      "at": [
+        24.0,
+        52.0
+      ],
+      "label": "B"
+    },
+    {
+      "kind": "dot",
+      "at": [
+        136.0,
+        276.0
+      ],
+      "label": "C"
+    }
+  ]
+}

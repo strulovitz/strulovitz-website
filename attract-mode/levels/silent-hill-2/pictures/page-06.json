@@ -1,0 +1,64 @@
+{
+  "scene": "street",
+  "page": 6,
+  "says": "The picture of page 5, with the twin lamp added below the line and both paths drawn.",
+  "shapes": [
+    {
+      "kind": "line",
+      "from": [
+        24.0,
+        170.39999999999998
+      ],
+      "to": [
+        376.0,
+        170.39999999999998
+      ]
+    },
+    {
+      "kind": "dot",
+      "at": [
+        59.2,
+        64.79999999999998
+      ],
+      "label": "lamp"
+    },
+    {
+      "kind": "dot",
+      "at": [
+        270.40000000000003,
+        170.39999999999998
+      ],
+      "label": "spot"
+    },
+    {
+      "kind": "dot",
+      "at": [
+        59.2,
+        276.0
+      ],
+      "label": "twin lamp"
+    },
+    {
+      "kind": "line",
+      "from": [
+        59.2,
+        64.79999999999998
+      ],
+      "to": [
+        270.40000000000003,
+        170.39999999999998
+      ]
+    },
+    {
+      "kind": "dashed-line",
+      "from": [
+        270.40000000000003,
+        170.39999999999998
+      ],
+      "to": [
+        59.2,
+        276.0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "scene": "street",
+  "page": 2,
+  "says": "A lamp above a flat street and an eye lower down. One bent ray leaves the lamp, touches the street, and climbs to the eye.",
+  "shapes": [
+    {
+      "kind": "line",
+      "from": [
+        24.0,
+        170.39999999999998
+      ],
+      "to": [
+        376.0,
+        170.39999999999998
+      ]
+    },
+    {
+      "kind": "dot",
+      "at": [
+        59.2,
+        64.79999999999998
+      ],
+      "label": "lamp"
+    },
+    {
+      "kind": "dot",
+      "at": [
+        340.8,
+        135.2
+      ],
+      "label": "eye"
+    },
+    {
+      "kind": "dot",
+      "at": [
+        200.0,
+        170.39999999999998
+      ],
+      "label": ""
+    },
+    {
+      "kind": "line",
+      "from": [
+        59.2,
+        64.79999999999998
+      ],
+      "to": [
+        200.0,
+        170.39999999999998
+      ]
+    },
+    {
+      "kind": "line",
+      "from": [
+        200.0,
+        170.39999999999998
+      ],
+      "to": [
+        340.8,
+        135.2
+      ]
+    }
+  ]
+}

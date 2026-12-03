@@ -1,0 +1,64 @@
+{
+  "scene": "wall",
+  "page": 7,
+  "says": "A wall along the bottom, A and B above it, and one bent path that touches the wall between them.",
+  "shapes": [
+    {
+      "kind": "line",
+      "from": [
+        24.0,
+        150.0
+      ],
+      "to": [
+        318.0,
+        150.0
+      ]
+    },
+    {
+      "kind": "dot",
+      "at": [
+        45.0,
+        87.0
+      ],
+      "label": "A"
+    },
+    {
+      "kind": "dot",
+      "at": [
+        213.0,
+        87.0
+      ],
+      "label": "B"
+    },
+    {
+      "kind": "dot",
+      "at": [
+        129.0,
+        150.0
+      ],
+      "label": "touch spot"
+    },
+    {
+      "kind": "line",
+      "from": [
+        45.0,
+        87.0
+      ],
+      "to": [
+        129.0,
+        150.0
+      ]
+    },
+    {
+      "kind": "line",
+      "from": [
+        129.0,
+        150.0
+      ],
+      "to": [
+        213.0,
+        87.0
+      ]
+    }
+  ]
+}
