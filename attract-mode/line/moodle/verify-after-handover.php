@@ -104,8 +104,10 @@ if ($free) {
   check('Free Play has the video', $DB->get_record('url', ['course' => $free->id]) !== false);
   check('Free Play has the Guide SCORM', $DB->get_record('scorm', ['course' => $free->id]) !== false);
 }
+$site_home = $DB->get_record('course', ['id' => SITEID], '*', MUST_EXIST);
+check('the site home course summary carries the eight-course list', strpos($site_home->summary, 'The eight courses') !== false && strpos($site_home->summary, 'Simulation Vault') !== false);
 $site_label = $DB->get_record('label', ['course' => SITEID, 'name' => 'Attract Mode 🎮']);
-check('the site home label carries the eight-course list', $site_label && strpos($site_label->intro, 'The eight courses') !== false && strpos($site_label->intro, 'Simulation Vault') !== false);
+check('the site home label carries the default front page', $site_label && strpos($site_label->intro, 'STRULOVITZ FRONT PAGE') !== false);
 check('the open no-login Guide link is gone', $DB->get_record('url', ['name' => '📖 Read the Guide (no login)']) === false);
 
 echo "\n";

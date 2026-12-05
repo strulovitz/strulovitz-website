@@ -11,10 +11,11 @@ pass the switcher checks, the correct style colours and picture folders. Two
 things found: (1) a real ON bug -- copy_data_parts copied the live data folder to
 itself, so the hand-over filedir/lang/secret were never copied in; fixed to copy
 hand-over -> dataroot, lang/he copied and caches purged, so the Hebrew UI works;
-(2) the verify check "the site home label carries the eight-course list" is stale:
-the eight-course list is in the site home COURSE SUMMARY (as on the desktop),
-while the label holds the default anime front page; the check looks in the label.
-Everything else in verify-after-handover.php passes. The ON "pull failed" warning
+(2) the verify check "the site home label carries the eight-course list" was
+stale: the eight-course list is in the site home COURSE SUMMARY (as on the
+desktop), while the label holds the default anime front page. Corrected with
+Nir's permission: the check now reads the site home course summary for the list
+and the label for the front page. verify-after-handover.php passes all checks. The ON "pull failed" warning
 was a timing race with attract-fetch-sync; `git pull --ff-only` says already up to
 date. D126 (the payment text says Insert Coin only) is still pending from
 2026-12-03. Nothing was committed from the Moodle database or private files.
