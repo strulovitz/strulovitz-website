@@ -1,0 +1,38 @@
+{
+  "default_style": "impressionist",
+  "styles": {
+    "impressionist": {
+      "heading": "#24507a",
+      "soft": "#f6f1e4",
+      "label": "אימפרסיוניזם",
+      "emoji": "🎨"
+    },
+    "heroes": {
+      "heading": "#a3151c",
+      "soft": "#eef1f8",
+      "label": "גיבורי-על",
+      "emoji": "🦸"
+    },
+    "anime": {
+      "heading": "#2e6b4a",
+      "soft": "#eef7ee",
+      "label": "אנימה",
+      "emoji": "🌸"
+    }
+  },
+  "urls": {
+    "impressionist": {
+      "front": "https://www.strulovitz.org/mod/page/view.php?id=37",
+      "about": "https://www.strulovitz.org/mod/page/view.php?id=38"
+    },
+    "heroes": {
+      "front": "https://www.strulovitz.org/mod/page/view.php?id=39",
+      "about": "https://www.strulovitz.org/mod/page/view.php?id=40"
+    },
+    "anime": {
+      "front": "https://www.strulovitz.org/mod/page/view.php?id=41",
+      "about": "https://www.strulovitz.org/mod/page/view.php?id=42"
+    }
+  },
+  "pictures_root": "https://www.strulovitz.org/am/images/pages"
+}
