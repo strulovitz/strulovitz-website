@@ -4,7 +4,7 @@ import json
 import re
 from pathlib import Path
 
-DEFAULT_STYLE = "heroes"
+DEFAULT_STYLE = "anime"
 
 PICTURES_ROOT = "https://www.strulovitz.org/am/images/pages"
 ROOT_URL = "https://www.strulovitz.org/"
