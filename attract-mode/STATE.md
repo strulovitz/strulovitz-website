@@ -1,5 +1,23 @@
 ATTRACT MODE -- STATE
-2026-12-03 (golden Level A started), desktop-linux
+2026-12-05 (laptop twin of the three styles), laptop-linux
+
+2026-12-05: laptop twin of the three styles. Desktop Websites OFF at 17:54
+(export-0007, baton 7 free); laptop Websites ON at 17:57 (baton 8 serving).
+build-three-styles.php run: the six Pages are cmid 37 to 42 (identical to the
+desktop), the site home label is the default anime front page and allowstealth=1;
+the 12 category/course images are set; 25 JPG + 25 PNG per style are present.
+Live over the internet answers from deb-server; the home page and all six Pages
+pass the switcher checks, the correct style colours and picture folders. Two
+things found: (1) a real ON bug -- copy_data_parts copied the live data folder to
+itself, so the hand-over filedir/lang/secret were never copied in; fixed to copy
+hand-over -> dataroot, lang/he copied and caches purged, so the Hebrew UI works;
+(2) the verify check "the site home label carries the eight-course list" is stale:
+the eight-course list is in the site home COURSE SUMMARY (as on the desktop),
+while the label holds the default anime front page; the check looks in the label.
+Everything else in verify-after-handover.php passes. The ON "pull failed" warning
+was a timing race with attract-fetch-sync; `git pull --ff-only` says already up to
+date. D126 (the payment text says Insert Coin only) is still pending from
+2026-12-03. Nothing was committed from the Moodle database or private files.
 
 WHAT EXISTS
 - bible/ (12 files, read in full), DECISIONS.md to D101, tasks/, costs.md,

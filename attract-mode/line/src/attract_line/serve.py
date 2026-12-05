@@ -311,14 +311,14 @@ def export_db(dest: pathlib.Path, cfg: dict | None = None) -> tuple[int, str]:
     return 0, "exported " + dest.name
 
 
-def copy_data_parts(dest_root: pathlib.Path) -> tuple[int, str]:
+def copy_data_parts(src_root: pathlib.Path, dest_root: pathlib.Path) -> tuple[int, str]:
     """Copy only what Part 09, 9.6 names: the stored files, the language
     folder and "secret". Never caches, sessions, locks or temp."""
     dest_root.mkdir(parents=True, exist_ok=True)
     rsync = shutil.which("rsync")
     copied = []
     for part in ("filedir", "lang", "secret"):
-        src = MOODLE_DATA / part
+        src = src_root / part
         if not src.exists():
             continue
         dst = dest_root / part
@@ -547,7 +547,7 @@ def cmd_off(rest: list[str]) -> int:
         return 1
     fp = sha256(dest)
     say("  " + msg + " (" + _size(dest) + ")")
-    code, msg = copy_data_parts(HANDOVER / "moodledata")
+    code, msg = copy_data_parts(MOODLE_DATA, HANDOVER / "moodledata")
     if code != 0:
         say("FAILED to copy the data folder: " + msg)
         return 1
@@ -691,7 +691,7 @@ def cmd_on(rest: list[str]) -> int:
             say("Nothing was replaced beyond what the loader had already done; the safety copy is in place.")
             return 1
         say("  " + lmsg)
-        code, cmsg = copy_data_parts(MOODLE_DATA)
+        code, cmsg = copy_data_parts(HANDOVER / "moodledata", MOODLE_DATA)
         if code != 0:
             say("FAILED to copy the data parts in: " + cmsg)
             return 1
@@ -781,7 +781,7 @@ def cmd_nightly(rest: list[str]) -> int:
     if code != 0:
         log("nightly", "export failed: " + msg)
         return 1
-    code, msg = copy_data_parts(HANDOVER / "moodledata")
+    code, msg = copy_data_parts(MOODLE_DATA, HANDOVER / "moodledata")
     c = counts()
     baton = read_baton()
     if baton and (baton.get("pc") == pc_name()) and baton.get("state") == "serving":
