@@ -52,6 +52,28 @@ THREE WARNINGS ABOUT THIS REPOSITORY (read these first)
    be undone.
 
 --------------------------------------------------------------------------------
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-06, with Nir's permission.
+What Nir means: the WEBSITE is Strulovitz - magic of AI (סטרולוביץ - קסם ה AI),
+including the old projects. Attract Mode is only ONE section/project inside it
+(the game-studio courses). Internal names (the folder attract-mode, Moodle Page
+names, label names) may stay; the user does not see them. User-visible names must
+be the website name: the website heading, the sign-up page, the email sender,
+subject and body, the receipts, and the PayPal window. Never call the whole
+website Attract Mode. The site full name is the long name; the short name is
+סטרולוביץ. The project Attract Mode keeps its name where it means this one
+section.
+Why: a parent or child who sees "Attract Mode" in an email gets confused and
+worried; they know Strulovitz.
+How it now stands: this block is the naming rule; D136. The six style Pages 37-42
+and the site-home block stay as they are; no builder is run for a naming change.
+The PayPal brand name is set to the website name. A real sign-up email is tested
+before anyone pays; the test message that said "Attract Mode" was a one-off, not a
+site setting. Nothing is deleted.
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 0.1 WHAT ATTRACT MODE IS
 --------------------------------------------------------------------------------
 

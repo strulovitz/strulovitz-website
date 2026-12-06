@@ -1032,3 +1032,19 @@ old Insert Coin PayPal rows.
 Why: the hub moved the payment to One Coin; the hand-over must compare the same
 thing on both computers.
 This adds to Part 09, 9.4, COUNTS. Nothing is deleted. Decided by: Nir, 2026-12-06.
+
+2026-12-06 -- D136 -- The website name is Strulovitz - magic of AI; Attract Mode is one section
+Nir, plainly: the WEBSITE is Strulovitz - magic of AI (סטרולוביץ - קסם ה AI),
+including the old projects. Attract Mode is only ONE section/project inside it
+(the game-studio courses). Internal names (the folder attract-mode, Moodle Page
+names, label names) may stay; the user does not see them. User-visible names must
+be the website name: the website heading, the sign-up page, the email sender,
+subject and body, the receipts, and the PayPal window. Never call the whole
+website Attract Mode. The site full name is the long name; the short name is
+סטרולוביץ. The project Attract Mode keeps its name where it means this one
+section.
+Why: a parent or child who sees "Attract Mode" in an email gets confused and
+worried; they know Strulovitz.
+This adds the marked block at the top of Part 00 and changes only the PayPal brand
+name; the six style Pages 37-42 and all site content stay as they are. Nothing is
+deleted. Decided by: Nir, 2026-12-06.
