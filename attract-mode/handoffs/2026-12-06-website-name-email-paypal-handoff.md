@@ -102,20 +102,45 @@ WHAT NOT TO CHANGE
 - Do not rename the six Pages or the site-home label "Attract Mode 🎮".
 - Do not change the templates or generated files for naming.
 - Do not rebuild the three styles.
-- Do not touch One Coin, the fee, the meta links, the Gmail settings, the privacy
-  overrides or the paid count; they are the payment build and are working.
+- Do not turn the general privacy switches back ON; they are OFF by decision:
+  messaging, usecomments, enableblogs, enablenotes, enablebadges,
+  enablewebservices, enablemobilewebservice.
+- Do not remove the Hebrew "do not close the browser" warning from One Coin or
+  its payment description.
+- Do not touch One Coin, the fee, the meta links, the Gmail settings or the paid
+  count except to verify them; they are the payment build and are working.
 
-CURRENT PAYMENT STATE (unchanged)
-- One Coin 🔑 course id 11, fee 16.50 ILS, four meta links (Insert Coin, Pieces of
-  Eight, Simulation Vault, Frontiers of Today).
-- Payment account id 1; PayPal gateway id 1 disabled until the Live keys.
-- Gmail SMTP: smtp.gmail.com:587, TLS, nir.strulovitz@gmail.com; App Password set
-  by Nir.
-- Sign-up is still OFF until the Cloudflare Managed Challenge on /login/signup.php.
+CURRENT PAYMENT STATE (2026-12-06, after Fable's review)
+- One Coin 🔑 course id 11, fee 16.50 ILS, no end date; four meta links (Insert
+  Coin, Pieces of Eight, Simulation Vault, Frontiers of Today).
+- Payment account id 1; PayPal gateway id 1 ENABLED; environment Live; brand
+  name "Strulovitz - magic of AI"; Client ID and Secret stored (not shown).
+- Gmail SMTP: smtp.gmail.com:587, TLS; App Password set by Nir; the confirmation
+  email was delivered to a working outside mailbox.
+- Sign-up is ON: registerauth=email; Cloudflare Managed Challenge on
+  /login/signup.php. Password rule: at least 8 characters, with a capital letter,
+  a small letter and a number; a symbol is not required.
 - Privacy: students cannot see participants or profiles on One Coin and the four
-  paid courses.
+  paid courses. The general switches are OFF (messaging, comments, blogs, notes,
+  badges, web services, mobile app); web-service tokens = 0.
+- One Coin's page and payment description carry the Hebrew warning: after
+  payment, do not close the browser; wait until the site returns and the courses
+  open.
 - Hand-over "paid" counts One Coin enrolments.
+- The test account is kept; the pay-window re-check after the switches is pending.
+- The custom Privacy source (site-pages/privacy.md) was updated. The live
+  "Privacy" link is Moodle's data privacy summary; the custom page is not live.
+- fetch-and-sync ran at 17:00 and every ten minutes; One Coin, the fee and the
+  four meta links are unchanged. verify-after-handover.php now checks One Coin,
+  not Insert Coin.
+
+MANUAL FIXES
+- Paid but not enrolled: in Moodle, open One Coin > Participants > Enrol users,
+  choose the buyer, role Student, enrol. The four paid courses open by meta.
+- Refund: refund the payment in PayPal; then One Coin > Participants > Unenrol
+  the buyer. The four paid courses lose access. Do not delete the account.
 
 REPORT BACK
 One short message: the site names, the brand name, the Page IDs 37-42, the
-home/switcher checks, and the email From/subject/body result. No secrets.
+home/switcher checks, the privacy switches, and the email From/subject/body
+result. No secrets.

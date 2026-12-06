@@ -12,6 +12,8 @@ email address is in this file.
 - Sign-up page: https://www.strulovitz.org/login/signup.php returns HTTP 200.
 - Fields: username, password, email, email2, firstname, lastname; city and country
   are optional. No adult tick box and no age check.
+- Password rule: at least 8 characters, with a capital letter, a small letter and
+  a number; a symbol is not required.
 - The Hebrew instructions are in Moodle's auth_instructions field (the text Nir
   gave).
 - No reCAPTCHA (auth_email/recaptcha=0). Cloudflare has a custom rule
@@ -36,18 +38,14 @@ email address is in this file.
 - profilesforenrolledusersonly=1 (profiles only for enrolled users).
 - The only forums in those five courses are the default Announcements / news
   forums; there are no student discussion forums.
-- GAP: the general site privacy switches are still ON, contrary to Part 08, 8.6:
-  - messaging=1
-  - usecomments=1
-  - enableblogs=1
-  - enablenotes=1
-  - enablebadges=1
-  - enablewebservices=1
-  - enablemobilewebservice=1
-  These should be OFF before real users. This report does not change them; it
-  asks for the review/decision first.
+- The general site privacy switches are now OFF (2026-12-06, after Fable's review):
+  messaging=0, usecomments=0, enableblogs=0, enablenotes=0, enablebadges=0,
+  enablewebservices=0, enablemobilewebservice=0.
+- Web-service tokens: 0 (nothing of ours used them).
+- The custom Privacy source (site-pages/privacy.md) was updated to match. The live
+  "Privacy" link is Moodle's data privacy summary page; the custom page is not
+  live yet.
 - allowaccountssameemail=0 (Moodle rejects duplicate email addresses).
-- The Privacy page text should match these switches after they are changed.
 
 3. PAYPAL
 - PayPal account type: Business. The account eligibility page shows
@@ -68,6 +66,9 @@ email address is in this file.
   country must be changed from the default US to Israel), first/last name, ZIP,
   mobile, "you confirm you're 18 or older", and "Pay ₪16.50". No card details
   were entered and no payment was made.
+- The One Coin page and the payment description now carry the Hebrew warning:
+  after payment, do not close the browser; wait until the site returns and the
+  courses open.
 - The price shown is 16.50 ILS; the public text is "5 דולר (16.50 ₪)".
 - The real purchase by another person has not been done yet.
 
@@ -79,11 +80,23 @@ email address is in this file.
   section) are unchanged.
 
 5. WHAT REMAINS
-- Decide/fix the general privacy switches above before real users.
+- The pay-window re-check after turning the switches off: pending. The test
+  account is kept; it has no paid access.
 - The real sign-up form by a person (parents) and the 16.50 ILS purchase.
 - The hand-over to the desktop and the check there.
 - The paper receipt after the payment.
-- Keep the test account for now, until Nir says otherwise.
 - This report is for Fable's review before the parents pay.
+
+6. SYNC AND VERIFY
+- fetch-and-sync ran at 17:00 and every ten minutes; One Coin id 11, the 16.50
+  ILS fee and the four meta links are unchanged after the sync.
+- verify-after-handover.php was corrected to check the four paid courses against
+  One Coin, not Insert Coin.
+
+7. MANUAL FIXES (one line each)
+- Paid but not enrolled: in Moodle, open One Coin > Participants > Enrol users,
+  choose the buyer, role Student, enrol. The four paid courses open by meta.
+- Refund: refund the payment in PayPal; then One Coin > Participants > Unenrol
+  the buyer. The four paid courses lose access. Do not delete the account.
 
 END

@@ -1,7 +1,6 @@
 PRIVACY -- SOURCE (Part 11, 11.4)
-Written 2026-11-28. A draft. It describes what the site WILL keep when it is
-live, and the Bible's rules about it (AM-LAWS 13 and 14, Part 08, 8.6, Part
-10, 10.7). It must not claim that an untested Moodle setting is already on.
+Written 2026-11-28; updated 2026-12-06. The settings described below are now in
+force. The contact address is still pending.
 
 --------------------------------------------------------------------------------
 THE TEXT
@@ -19,8 +18,11 @@ WHAT IS KEPT
 
 WHAT IS NOT KEPT
 - No advertising, and no advertising profiles.
-- No messages, no forums, no comments: there is nowhere on this site to write
-  to another visitor.
+- No messages, no comments, no personal blogs or notes, no badges, no mobile
+  app and no outside web services: there is nowhere on this site to write to
+  another visitor.
+- The only forum is a one-way announcements notice board from the studio; it
+  is not a place where visitors write to each other.
 - Nobody who bought can see who else bought, and profiles are not public.
 - No outside analytics. A page may ask for one tiny file that records only
   which page was reached and when.

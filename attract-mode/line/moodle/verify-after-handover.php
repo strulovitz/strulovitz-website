@@ -78,11 +78,11 @@ foreach ($expected as $shortname => $want) {
   check("course {$shortname} sort order is {$want['sort']}", (int)$c->sortorder === $want['sort'], 'it is ' . $c->sortorder);
   check("course {$shortname} guest access is " . ($want['guest'] ? 'on' : 'off'), guest_on($c) === $want['guest']);
 }
-$insert = course_by_shortname('insert-coin');
-if ($insert && $insert->id) {
-  foreach (['pieces-of-eight', 'simulation-vault', 'frontiers-of-today'] as $shortname) {
+$onecoin = $DB->get_record('course', ['idnumber' => 'am-membership']);
+if ($onecoin && $onecoin->id) {
+  foreach (['insert-coin', 'pieces-of-eight', 'simulation-vault', 'frontiers-of-today'] as $shortname) {
     $c = course_by_shortname($shortname);
-    check("{$shortname} is meta-enrolled from Insert Coin", $c && has_meta($c, (int)$insert->id));
+    check("{$shortname} is meta-enrolled from One Coin", $c && has_meta($c, (int)$onecoin->id));
   }
 }
 
