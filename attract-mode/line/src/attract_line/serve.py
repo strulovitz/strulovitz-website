@@ -226,10 +226,11 @@ def counts() -> dict[str, int]:
     queries = {
         # Every real account except the guest (id 1); the admin is included.
         "accounts": f"SELECT COUNT(*) FROM {p}user WHERE deleted = 0 AND id <> 1",
-        # Anyone actually enrolled through a payment method, active.
+        # Anyone actually enrolled in the One Coin hub, active. D135.
         "paid": ("SELECT COUNT(DISTINCT ue.userid) FROM {p}user_enrolments ue "
                  "JOIN {p}enrol e ON e.id = ue.enrolid "
-                 "WHERE e.enrol IN ('payment','paypal') AND ue.status = 0").format(p=p),
+                 "JOIN {p}course c ON c.id = e.courseid "
+                 "WHERE c.idnumber = 'am-membership' AND ue.status = 0").format(p=p),
         # A Challenge score as Moodle's SCORM stores it.
         "scores": (f"SELECT COUNT(*) FROM {p}scorm_scoes_track "
                    "WHERE element = 'cmi.core.score.raw'"),

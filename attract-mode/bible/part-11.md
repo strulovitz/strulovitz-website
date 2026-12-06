@@ -43,6 +43,17 @@ D72. Models are used as 11.7 says.
 D73. Work is cut into task cards. "am today" lists what waits
      for Nir.
 D74. The bill: what each session and each Level cost.
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-06, with Nir's permission.
+What Nir means: payment opens to the public NOW, not after three Levels. One
+Coin 🔑 is the pay course; the first test is a real purchase. D130.
+Why: Nir wants a stranger to be able to pay today.
+How it now stands: D75 is read with this block. Wrong wording: "Insert Coin opens
+to the public when three Levels are live."
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 D75. Insert Coin opens to the public when three Levels are
      live.
 D76. The Bible is folded (11.10). After that, a change is

@@ -432,6 +432,20 @@ There are two ways in, and they lead to the same Levels:
    to the Levels whose first checkpoints are fractions.
 
 --------------------------------------------------------------------------------
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-06, with Nir's permission.
+What Nir means: the paid hub course is One Coin 🔑 (course 11), not Insert Coin.
+The price is 16.50 ILS, shown to the public as "5 דולר (16.50 ₪)". The four paid
+courses (Insert Coin, Pieces of Eight, Simulation Vault, Frontiers of Today) each
+meta-link to One Coin; One Coin points to nothing. Payment opens to the public
+now; the first test is one real purchase.
+Why: one coin, all doors, forever; Moodle refuses circular meta links.
+How it now stands: 0.7 is read with this block and D127, D130, D131, D132. Wrong
+wording: "ONE course, INSERT COIN: 5 US dollars, once, for ever."
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 0.7 FREE AND PAID
 --------------------------------------------------------------------------------
 

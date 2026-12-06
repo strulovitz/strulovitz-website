@@ -518,6 +518,25 @@ language: English."
 ===============================================================================
 CORRECTION FROM NIR -- END
 ===============================================================================
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-06, with Nir's permission.
+What Nir means: sign-up is simple and in Hebrew. Moodle's built-in email sign-up
+with email confirmation is on. The sign-up page carries only the Hebrew
+instructions text Nir gave; there is NO adult tick box and NO Moodle age check.
+Cloudflare puts a Managed Challenge on /login/signup.php to stop robots. Accounts
+still belong to an adult, and the teenager is still a nickname (AM-LAW 14); the
+rule is in the words, not in a tick box. D53 applies to One Coin: the student
+role may not see the participants list or other profiles (moodle/course:
+viewparticipants and moodle/user:viewdetails are prohibited on One Coin).
+Why: robots must not use our Gmail to send confirmation mails to strangers, and a
+beginner parent must not face extra hurdles.
+How it now stands: 8.6 Accounts items 3 and 4, and the PRIVACY list, are read with
+this block. D133, D134. Wrong wording: "To sign up, one box must be ticked: I am
+an adult... Moodle's own age check is switched on."
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 8.6 THE SETTINGS THAT MATTER
 --------------------------------------------------------------------------------
 
@@ -555,6 +574,20 @@ PROGRESS. In Insert Coin, each Challenge gets a tick when it
 has a score. The Grades page lists the scores.
 
 --------------------------------------------------------------------------------
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-06, with Nir's permission.
+What Nir means: mail is sent through Gmail SMTP from nir.strulovitz@gmail.com.
+Set smtp.gmail.com, port 587, TLS, username nir.strulovitz@gmail.com; the no-reply
+and From address are the same Gmail address. Nir types the Google App Password
+himself into Moodle's outgoing mail page; the agent never sees it. Then run test
+T5 of 8.10.
+Why: a home PC cannot deliver mail by itself, and this is the free account Nir has.
+How it now stands: 8.7 is read with this block. D128. Wrong wording: "An outside
+mail service sends it... The sender is no-reply@strulovitz.org."
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 8.7 EMAIL
 --------------------------------------------------------------------------------
 
@@ -605,6 +638,24 @@ How it now stands: 8.6 and 8.8, D48/D54 are read with this correction. Wrong
 wording: "All Challenges are in ONE paid course. Its public name is Insert Coin."
 and "Insert Coin costs 5 US dollars, once. Access is for ever, and includes every
 Challenge added later."
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-06, with Nir's permission.
+What Nir means: the paid hub course is public now and is called One Coin 🔑
+(course 11). The price is 16.50 ILS, shown to the public as "5 דולר (16.50 ₪)".
+The four paid courses (Insert Coin, Pieces of Eight, Simulation Vault, Frontiers
+of Today) each meta-link to One Coin; One Coin points to nothing. There is no
+pretend-money step: the first test is one real purchase (about 2 ILS fee if
+refunded), and payment opens to the public now. One Coin's page lists what is
+inside each paid course today and ends "כל מה שיתווסף בעתיד כלול ✨".
+Why: Nir wants the real thing today; the sandbox only delays. D129, D130, D131,
+D132. Moodle refuses circular meta links.
+How it now stands: 8.4 and 8.8 are read with this block and D127. The old "Insert
+Coin is the payment door" is replaced by One Coin. Wrong wording: "Insert Coin
+costs 5 US dollars... ONE payment in Insert Coin unlocks all four."
 ===============================================================================
 CORRECTION FROM NIR -- END
 ===============================================================================

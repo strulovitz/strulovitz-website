@@ -966,3 +966,69 @@ door and is superseded.
 This corrects Part 00, 0.6, Part 08, 8.4 and 8.8; the marked CORRECTION FROM NIR
 blocks stand before those places. It supersedes the D126 state note and the
 payment wording of D107. Nothing is deleted. Decided by: Nir, 2026-12-06.
+
+2026-12-06 -- D128 -- Mail is sent through Gmail SMTP from nir.strulovitz@gmail.com
+Nir, plainly: set Moodle to smtp.gmail.com, port 587, TLS, username
+nir.strulovitz@gmail.com. The no-reply and From address are the same Gmail
+address. Nir types the Google App Password himself into Moodle's outgoing mail
+page; the agent never sees it. Then run test T5 of 8.10.
+Why: a home PC cannot deliver mail by itself, and this is the free account Nir has.
+This corrects Part 08, 8.7; the marked CORRECTION FROM NIR block stands before it.
+Nothing is deleted. Decided by: Nir, 2026-12-06.
+
+2026-12-06 -- D129 -- No pretend money; real purchase only
+Nir, plainly: skip the PayPal sandbox. The first test is one real purchase of
+16.50 ILS by another person, and it is refunded; the fee is about 2 ILS.
+Why: Nir wants the real thing today; the sandbox only delays.
+This corrects Part 08, 8.8 item 4; the marked block stands before it. Nothing is
+deleted. Decided by: Nir, 2026-12-06.
+
+2026-12-06 -- D130 -- Payment opens to the public now
+Nir, plainly: payment opens to the public now, not after three Levels. One Coin
+is the pay course; the first test is a real purchase.
+Why: Nir wants a stranger to be able to pay today.
+This corrects Part 11, D75; the marked block stands before it. Nothing is
+deleted. Decided by: Nir, 2026-12-06.
+
+2026-12-06 -- D131 -- The price is 16.50 ILS, shown as "5 דולר (16.50 ₪)"
+Nir, plainly: the price is 16.50 ILS. The public text shows "5 דולר (16.50 ₪)".
+Why: shekels are cleaner for an Israeli buyer; the dollar is a familiar anchor.
+This corrects Part 00, 0.7 and Part 08, 8.8; the marked blocks stand before them.
+Nothing is deleted. Decided by: Nir, 2026-12-06.
+
+2026-12-06 -- D132 -- The pay course's public name is One Coin 🔑
+Nir, plainly: course 11 is renamed One Coin 🔑 (shortname one-coin). It holds the
+16.50 ILS payment. The four paid courses (Insert Coin, Pieces of Eight,
+Simulation Vault, Frontiers of Today) each meta-link to One Coin; One Coin points
+to nothing. Its page lists what is inside each paid course today and ends with
+"כל מה שיתווסף בעתיד כלול ✨". The public texts are the Hebrew lines Nir gave.
+Why: one coin, all doors, forever; Moodle refuses circular meta links.
+This corrects Part 08, 8.4 and 8.8 and D127; the marked blocks stand before them.
+Nothing is deleted. Decided by: Nir, 2026-12-06.
+
+2026-12-06 -- D133 -- Sign-up is simple, in Hebrew, with email confirmation
+Nir, plainly: Moodle's built-in email sign-up with email confirmation is on. The
+sign-up page carries only the Hebrew instructions text Nir gave: no adult tick
+box and no Moodle age check. Cloudflare puts a Managed Challenge on
+/login/signup.php to stop robots. Accounts still belong to an adult, and the
+teenager is still a nickname (AM-LAW 14); the rule is in the words, not in a tick
+box.
+Why: robots must not use our Gmail to send confirmation mails to strangers, and a
+beginner parent must not face extra hurdles.
+This corrects Part 08, 8.6, Accounts items 3 and 4; the marked block stands before
+it. Nothing is deleted. Decided by: Nir, 2026-12-06.
+
+2026-12-06 -- D134 -- D53 applies to One Coin
+Nir, plainly: a buyer must not see the participants list or other profiles in One
+Coin. The student role is prohibited from moodle/course:viewparticipants and
+moodle/user:viewdetails on One Coin.
+Why: D53 says nobody who bought can see who else bought.
+This adds to Part 08, 8.6, PRIVACY; the marked block stands before it. Nothing is
+deleted. Decided by: Nir, 2026-12-06.
+
+2026-12-06 -- D135 -- The hand-over "paid" count counts One Coin enrolments
+Nir, plainly: the hand-over count named "paid" counts One Coin enrolments, not the
+old Insert Coin PayPal rows.
+Why: the hub moved the payment to One Coin; the hand-over must compare the same
+thing on both computers.
+This adds to Part 09, 9.4, COUNTS. Nothing is deleted. Decided by: Nir, 2026-12-06.

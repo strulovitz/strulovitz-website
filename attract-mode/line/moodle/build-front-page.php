@@ -40,9 +40,12 @@ $school = $DB->get_record('course_categories', ['idnumber' => 'school']);
 $military = $DB->get_record('course_categories', ['idnumber' => 'military']);
 $career = $DB->get_record('course_categories', ['idnumber' => 'career']);
 $startup = $DB->get_record('course_categories', ['idnumber' => 'startup']);
+$membership = $DB->get_record('course', ['idnumber' => 'am-membership']);
 $html = '<h2>Attract Mode 🎮✨</h2>'
     . '<p><img src="' . $CFG->wwwroot . '/am/images/category-attract-mode.png" alt="Attract Mode -- every school subject works at a game studio." style="max-width:100%;height:auto;border-radius:10px"></p>'
-    . '<p><strong>Every school subject works at a game studio.</strong> 🎬🧮 Four doors, one free and one paid course in each. 🚪 One payment of 16.50 ILS opens all four paid courses. 🪙</p>'
+    . '<p><strong>Every school subject works at a game studio.</strong> 🎬🧮</p>'
+    . '<p>5 דולר 💵 (16.50 ₪), פעם אחת, כמו כוס קפה ☕<br>לא משנה איזה קורס בתשלום משך אתכם: משלמים פעם אחת, וכל ארבעת הקורסים בתשלום נפתחים 🔑🔑🔑🔑</p>'
+    . '<p><a class="btn btn-primary" href="' . $CFG->wwwroot . '/enrol/index.php?id=' . ($membership ? $membership->id : 11) . '">🪙 להכניס מטבע ולפתוח את כל הארבעה</a></p>'
     . ($school ? '<p>🏫 <a href="' . $CFG->wwwroot . '/course/index.php?categoryid=' . $school->id . '">For School — Sciences through Gaming: Free Play (free) and Insert Coin (paid). 🎮</a></p>' : '')
     . ($military ? '<p>🏴‍☠️ <a href="' . $CFG->wwwroot . '/course/index.php?categoryid=' . $military->id . '">For Military — Cyber through Puzzles: Loot &amp; Booty (free) and Pieces of Eight (paid). 🏴‍☠️</a></p>' : '')
     . ($career ? '<p>🛠️ <a href="' . $CFG->wwwroot . '/course/index.php?categoryid=' . $career->id . '">For Career — Technology through Art: Open Bench (free) and Simulation Vault (paid). 🎨</a></p>' : '')
