@@ -1,6 +1,18 @@
 ATTRACT MODE -- STATE
 2026-12-06 (payment design fixed to the hub; live payment build in progress), laptop-linux
 
+2026-12-06 EVENING -- HAND-OVER TO THE DESKTOP (in progress)
+- The first real buyer (Nir's father) signed up, paid the 16.50 ILS price and got
+  the four paid courses. The payment is real.
+- Laptop Websites OFF: export-0011.sql.gz; counts accounts 4, paid 1, scores 0;
+  baton written LAST: number 11, state free, pc laptop; the other PC has it.
+- The desktop must click Websites ON and read
+  handoffs/2026-12-06-desktop-handover-test-handoff.md.
+- Privacy switches OFF; web-service tokens 0; the Hebrew no-close warning is on
+  One Coin and its fee description; sign-up ON; gateway enabled; test account
+  confirmed; Pages 37-42.
+- The small PayPal balance stays in PayPal; Fable's withdrawal answer is saved.
+
 2026-12-06: D127 -- the payment design is the hub, not the circle. One Membership
 course holds the 16.50 ILS payment; the four paid courses each meta-link to it;
 each of the four summaries carries a "Pay once, open all four" link. Moodle
