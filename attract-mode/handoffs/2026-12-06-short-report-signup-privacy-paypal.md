@@ -83,7 +83,7 @@ email address is in this file.
 - The real sign-up form by a person (parents) and the 16.50 ILS purchase.
 - The hand-over to the desktop and the check there.
 - The paper receipt after the payment.
-- Remove the test account later, only with Nir's word.
+- Keep the test account for now, until Nir says otherwise.
 - This report is for Fable's review before the parents pay.
 
 END
