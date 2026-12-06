@@ -1,13 +1,17 @@
 ATTRACT MODE -- STATE
-2026-12-06 (payment design fixed to the hub; live payment build in progress), laptop-linux
+2026-12-06 (evening: desktop verified; payment live; all 80 hand-over checks pass), desktop-linux
 
-2026-12-06 EVENING -- HAND-OVER TO THE DESKTOP (in progress)
+2026-12-06 EVENING -- HAND-OVER TO THE DESKTOP (DONE -- verified on the desktop)
 - The first real buyer (Nir's father) signed up, paid the 16.50 ILS price and got
   the four paid courses. The payment is real.
 - Laptop Websites OFF: export-0011.sql.gz; counts accounts 4, paid 1, scores 0;
   baton written LAST: number 11, state free, pc laptop; the other PC has it.
-- The desktop must click Websites ON and read
-  handoffs/2026-12-06-desktop-handover-test-handoff.md.
+- DESKTOP ON at 20:10: export-0011 loaded, counts matched, baton number 12
+  serving, /hosted-by says mint-desktop. All 80 hand-over checks pass.
+- Fault found and fixed: the payment build had made Moodle renumber the course
+  sortorders; set back to the documented order 2 to 9 (D111), check unchanged.
+  Switching PCs will not renumber; only a future category/course builder can.
+- Full record: handoffs/2026-12-06-desktop-verified-handover-done.md.
 - Privacy switches OFF; web-service tokens 0; the Hebrew no-close warning is on
   One Coin and its fee description; sign-up ON; gateway enabled; test account
   confirmed; Pages 37-42.
