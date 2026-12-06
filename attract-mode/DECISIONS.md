@@ -949,3 +949,20 @@ top header is the right place for the long name.
 This corrects Part 08, 8.6; the marked CORRECTION FROM NIR block stands before it.
 Nothing is deleted. The live browser title is "ראשי | סטרולוביץ"; the top header
 shows סטרולוביץ - קסם ה AI. Decided by: Nir, 2026-12-03.
+
+2026-12-06 -- D127 -- The payment design is the hub, not the circle
+Nir, plainly: ONE course called Membership holds the 16.50 ILS payment (Enrolment
+on payment). The four paid courses each have ONE "Course meta link" pointing to
+Membership. A payment in Membership enrolls the buyer in all four by meta
+enrolment. The pay button is not inside the four; each of the four course
+summaries carries a "Pay once, open all four" link to /enrol/index.php?id=
+(Membership course id). Membership points to nothing.
+The price is 16.50 ILS (the public text says 5 dollars, 16.50 ILS). Access is for
+as long as the site operates.
+Why: Moodle refuses circular meta links. The old wording "each of the four paid
+courses has its own PayPal instance and is meta-enrolled from the other three" is
+a circle and does not work; "the payment door is Insert Coin" is a single special
+door and is superseded.
+This corrects Part 00, 0.6, Part 08, 8.4 and 8.8; the marked CORRECTION FROM NIR
+blocks stand before those places. It supersedes the D126 state note and the
+payment wording of D107. Nothing is deleted. Decided by: Nir, 2026-12-06.

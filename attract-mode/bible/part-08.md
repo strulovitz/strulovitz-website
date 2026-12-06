@@ -139,6 +139,29 @@ Wrong wording: "Pieces of Eight 🪎".
 CORRECTION FROM NIR -- END
 ===============================================================================
 ===============================================================================
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-06, with Nir's permission.
+What Nir means: the payment design is the HUB. ONE course called Membership holds
+the 16.50 ILS payment (Enrolment on payment). The four paid courses each have ONE
+"Course meta link" pointing to Membership. A visitor pays once in Membership and
+is enrolled in all four by meta enrolment. The pay button is not inside the four
+courses; each of the four course summaries carries a "Pay once, open all four"
+link to /enrol/index.php?id=(Membership course id).
+Why: Moodle refuses circular meta links. The old wording "each of the four paid
+courses has its own PayPal instance and is meta-enrolled from the other three"
+is a circle and does not work. The hub is one-way: the four point to Membership,
+and Membership points to nothing.
+How it now stands: this block supersedes every payment wording below, including
+"ONE payment in Insert Coin unlocks all four" and "each is meta-enrolled from the
+other three". Part 00, 0.6, 8.8 and STATE.md are read with this block. D127.
+Wrong wording: "Each of the four paid courses has its own 5-dollar PayPal instance,
+and each is meta-enrolled from the other three paid courses." and "ONE payment in
+Insert Coin unlocks all four paid courses."
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
+===============================================================================
 CORRECTION FROM NIR -- BEGIN
 written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.
 What Nir means: the one payment does NOT have to be in Insert Coin. It can be in
@@ -549,6 +572,23 @@ forgotten password. A home connection cannot deliver mail.
    for parents is Nir's choice. It stands on the Privacy page.
 
 --------------------------------------------------------------------------------
+===============================================================================
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-06, with Nir's permission.
+What Nir means: this block corrects the "payment door is Insert Coin" and "the
+other three are meta-enrolled from Insert Coin" wording below. The design is the
+HUB: one Membership course holds the 16.50 ILS payment; the four paid courses each
+meta-link to Membership; each of the four summaries carries a "Pay once, open all
+four" link. The four point to Membership; Membership points to nothing.
+Why: Moodle refuses circular meta links; the old wording was a circle or a single
+special door.
+How it now stands: superseded by the hub block above and D127. Wrong wording: "The
+payment door is Insert Coin in school" and "The other three paid courses are
+meta-enrolled from Insert Coin".
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 ===============================================================================
 CORRECTION FROM NIR -- BEGIN
 written by: DeepSeek V4.1 Flash 1017, 2026-12-03, with Nir's permission.

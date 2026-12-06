@@ -1,5 +1,13 @@
 ATTRACT MODE -- STATE
-2026-12-05 (laptop twin of the three styles), laptop-linux
+2026-12-06 (payment design fixed to the hub; live payment build in progress), laptop-linux
+
+2026-12-06: D127 -- the payment design is the hub, not the circle. One Membership
+course holds the 16.50 ILS payment; the four paid courses each meta-link to it;
+each of the four summaries carries a "Pay once, open all four" link. Moodle
+refuses circular meta links. The old legacy PayPal + circular meta rows are to be
+removed through Moodle's API before the build. The DB was backed up to
+attract-mode-files/handover/backup-2026-12-06-before-payment.sql.gz (outside Git).
+The live DB matches export-0009 row for row; the 11:08 read was a transient view.
 
 2026-12-05: laptop twin of the three styles. Desktop Websites OFF at 17:54
 (export-0007, baton 7 free); laptop Websites ON at 17:57 (baton 8 serving).
@@ -104,17 +112,17 @@ MOODLE LIVE (2026-12-03: FOUR DOORS, ONE KEY)
   https://www.strulovitz.org/course/index.php?categoryid=6
   The 2024 Snapshot 🗞️ (free, id 9): https://www.strulovitz.org/course/view.php?id=9
   Frontiers of Today 🚀 (paid, id 10): https://www.strulovitz.org/course/view.php?id=10
-- D126 PENDING (live text): the one payment does NOT have to be in Insert Coin; it can be in ANY of the four paid courses; a payment in any one unlocks all four; the four paid courses are peers; no paid course is special; Attract Mode is the project name, not a course or a payment status. The live instances are already peers (each of the four paid has a 5-dollar PayPal instance and meta from the other three); the visible English text still says One payment in Insert Coin and must be fixed fresh, with the built-in settings and no PHP hack, then verified and pushed. The earlier live attempt failed on a wrong path before touching the database; no text was changed. Fix it when Nir is fresh. D126. ⏳
+- D127 (2026-12-06): the payment design is the HUB. ONE Membership course holds the 16.50 ILS payment; the four paid courses each have a "Course meta link" to Membership; each of the four summaries carries a "Pay once, open all four" link. Membership points to nothing. Moodle refuses circular meta links, so the old "each meta-enrolled from the other three" wording is dead. The old legacy PayPal + circular meta rows must be removed through Moodle's API before building. D126 is superseded by D127. ⏳
 - HOME PAGE: the eight courses are a flat ordered list below the four doors: Free Play, Insert Coin, Loot & Booty, Pieces of Eight, Open Bench, Simulation Vault, The 2024 Snapshot, Frontiers of Today; Simulation Vault is the 6th. The My courses page is a different page and Moodle sorts it by last access; the home page is the one that carries the order. D111. ✅
 - GLOBAL COURSE ORDER: site course 1, then Free Play 2, Insert Coin 3, Loot & Booty 4, Pieces of Eight 5, Open Bench 6, Simulation Vault 7, The 2024 Snapshot 8, Frontiers of Today 9; Simulation Vault is the 6th course. ✅
-- ONE PAYMENT, FOUR DOORS: the payment door is Insert Coin (id 3). One payment
-  of 5 dollars, once, unlocks all four paid courses. The other three paid courses
-  are meta-enrolled from Insert Coin (Pieces of Eight, Open Bench, Frontiers of
-  Today); when the payer is enrolled in Insert Coin, the meta enrolment carries
-  them in. D107. The free courses are open to guests; the paid courses are closed
-  until paid. The payment button is on Insert Coin for now; if Nir wants it on all
-  four, a small shared payment/cohort plugin is needed. The highest score still
-  counts; no account sees another.
+- ONE PAYMENT, FOUR DOORS (D127): the payment is the hub. One Membership course
+  holds the 16.50 ILS payment. The four paid courses (Insert Coin, Pieces of Eight,
+  Simulation Vault, Frontiers of Today) each meta-link to Membership. A payment in
+  Membership enrolls the buyer in all four. The pay button is in Membership; each
+  of the four summaries carries a "Pay once, open all four" link. The four point to
+  Membership; Membership points to nothing. D127 supersedes D107/D126. The free
+  courses are open to guests; the paid courses are closed until paid. The highest
+  score still counts; no account sees another.
 - The first Level's content is in Free Play (id 2): the full beginning broadcast
   (URL activity, embedded, named by game and problem with its year, with 2-3
   marketing sentences) and the Guide (SCORM). Insert Coin (id 3) has TWO separate
