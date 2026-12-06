@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>סטרולוביץ - קסם ה-AI - טכניון - חנוכה</title>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;900&family=Secular+One&display=swap" rel="stylesheet">
+<style>
+  @page { size: 148mm 210mm; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #777; }
+  body {
+    font-family: Heebo, Arial, sans-serif; color: #111;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  .page {
+    width: 148mm; height: 209.6mm; margin: 8mm auto; padding: 6mm;
+    background: #fff; display: flex; flex-direction: column; gap: 2mm;
+    overflow: hidden; line-height: 1.32;
+    font-size: 8.2pt;   /* <<< THE ONE KNOB: make smaller (8pt) if the bottom is cut or the picture is too thin */
+    box-shadow: 0 2mm 8mm rgba(0,0,0,.5);
+  }
+  @media print { html, body { background: #fff; } .page { margin: 0; box-shadow: none; } }
+
+  .disp { font-family: 'Secular One', Heebo, Arial, sans-serif; font-weight: 400; }
+
+  /* picture */
+  .hero { position: relative; flex: 1 1 0; min-height: 30mm; border-radius: 3mm; overflow: hidden; background: #d9d9d9; }
+  .hero img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 50%; filter: grayscale(1); }
+  .brand {
+    position: absolute; left: 0; right: 0; bottom: 0; padding: 7mm 4mm 1.5mm;
+    background: linear-gradient(to top, rgba(0,0,0,.9) 45%, rgba(0,0,0,0));
+    color: #fff; font-size: 2em; text-align: center; letter-spacing: .02em; text-shadow: 0 0 2mm #000;
+  }
+  .badge {
+    position: absolute; top: 2.5mm; left: 2.5mm; width: 21mm; height: 21mm; border-radius: 50%;
+    background: #111; color: #fff; border: .6mm solid #fff; box-shadow: 0 0 0 .5mm #111;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    transform: rotate(-12deg); line-height: 1; text-align: center;
+  }
+  .badge b { font-size: 2.1em; font-weight: 400; }
+  .badge span { font-size: 1.02em; font-weight: 900; margin-top: .7mm; }
+
+  /* headline */
+  .head { text-align: center; padding: .5mm 1mm 0; }
+  h1 { font-size: 2.1em; line-height: 1.12; text-wrap: balance; }
+  .sub { font-size: 1.12em; font-weight: 500; margin-top: 1mm; color: #222; text-wrap: balance; }
+  .sub b { font-weight: 900; }
+
+  /* 8 inventions */
+  .free { border: .5mm solid #111; border-radius: 2.4mm; overflow: hidden; }
+  .bar { background: #111; color: #fff; font-size: 1.36em; padding: .8mm 3mm 1.1mm; text-align: center; }
+  .grid {
+    display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(4, auto);
+    grid-auto-flow: column; column-gap: 4mm; padding: .8mm 3mm 1mm; background: #f3f3f3;
+  }
+  .item { display: flex; gap: 1.6mm; align-items: flex-start; padding: 1mm 0; border-bottom: .2mm solid #b5b5b5; }
+  .item:nth-child(4n) { border-bottom: 0; }
+  .item svg { flex: 0 0 4.2mm; width: 4.2mm; height: 7.7mm; margin-top: .2mm; }
+  .item b { font-weight: 900; font-size: 1.07em; }
+
+  /* the sufganiyah to Venus */
+  .venus { border: .8mm solid #111; border-radius: 2.4mm; overflow: hidden; }
+  .venus .bar svg { width: 4.6mm; height: 4.6mm; vertical-align: -0.7mm; margin-left: 1.2mm; }
+  .venus .in { padding: 1.2mm 3mm 1.4mm; background: #e4e4e4; }
+  .vgrid { list-style: none; display: grid; grid-template-columns: 1fr 1fr; column-gap: 4mm; margin-top: .8mm; }
+  .vgrid li { padding: .5mm 0; border-top: .2mm solid #999; }
+  .vgrid b { font-weight: 900; }
+
+  /* call to action */
+  .notes { text-align: center; padding: 0 1mm; }
+  .notes b { font-weight: 900; }
+
+  /* contact */
+  .foot { background: #111; color: #fff; border-radius: 2.4mm; padding: 1.2mm 3mm 1.6mm; text-align: center; }
+  .foot .l1 { font-size: 1.36em; }
+  .foot .l2 { display: flex; justify-content: center; gap: 4mm; font-size: 1.1em; font-weight: 500; }
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="c" viewBox="0 0 12 22">
+    <path d="M6 0C6 0 1.5 5 1.5 8.4a4.5 4.5 0 0 0 9 0C10.5 5 6 0 6 0z" fill="#111"/>
+    <path d="M6 4.6C6 4.6 4 7.2 4 8.9a2 2 0 0 0 4 0C8 7.2 6 4.6 6 4.6z" fill="#fff"/>
+    <rect x="5.6" y="12" width=".8" height="1.6" fill="#111"/>
+    <rect x="3.4" y="13.4" width="5.2" height="8.6" rx="1" fill="#8a8a8a"/>
+  </symbol>
+  <symbol id="d" viewBox="0 0 12 12">
+    <ellipse cx="6" cy="6.6" rx="5.6" ry="4.6" fill="#fff"/>
+    <circle cx="6" cy="4.9" r="1.7" fill="#777"/>
+  </symbol>
+</svg>
+
+<div class="page">
+
+  <!-- PICTURE: put the image file next to this HTML file, with this exact name -->
+  <div class="hero">
+    <img src="technion-hanukkah.png" alt="כאן התמונה: technion-hanukkah.png">
+    <div class="badge disp"><b>חינם!</b><span>קוד פתוח</span></div>
+    <div class="brand disp">סטרולוביץ · קסם ה-AI</div>
+  </div>
+
+  <div class="head">
+    <h1 class="disp">8 נרות. 8 המצאות. והשמש שהדליק את כולן: AI</h1>
+    <p class="sub">משפחה של פרויקטים שמשנים את העולם, מאת <b>ניר סטרולוביץ</b> מחיפה: לשעבר מפתח תוכנה בצה"ל ובאלביט, עשר שנים פעיל נגד AI, והיום בונה איתו. <b>הכול עובד. הכול חינם. הכול בקוד פתוח.</b></p>
+  </div>
+
+  <div class="free">
+    <div class="bar disp">רצות עכשיו: <bdi dir="ltr">www.strulovitz.org</bdi> · כל הקוד: <bdi dir="ltr">github.com/strulovitz</bdi></div>
+    <div class="grid">
+      <div class="item"><svg><use href="#c"/></svg><p><b><bdi dir="ltr">Crystal Balls</bdi></b> אלגוריתם חיזוי חדש לחדשות של 32 מדינות: שיטת התנע והרוח, שיטת ניוטון בשפה טבעית. כל תחזית נחתמת ב-git מראש. מנצח את אותו מודל בלי השיטה: 83 מול 39.</p></div>
+      <div class="item"><svg><use href="#c"/></svg><p><b><bdi dir="ltr">Second Opinion</bdi></b> גלובוס של הרפואה מ-42 ספרי לימוד. כחול: מהתסמין לתרופה. צהוב: מהתרופה לתופעות הלוואי. כל אור הוא ציטוט, עם מספר עמוד.</p></div>
+      <div class="item"><svg><use href="#c"/></svg><p><b><bdi dir="ltr">Hive</bdi></b> מחשבים ביתיים הופכים ל-AI מבוזר אחד, ושום מידע לא יוצא מהבניין. פותר את בעיית ה-alignment בארכיטקטורה, ב-3 דרכים: בלי מוח מאוחד, בלי דאטה-סנטר, בלי כלים אוטונומיים.</p></div>
+      <div class="item"><svg><use href="#c"/></svg><p><b><bdi dir="ltr">Ghost</bdi></b> עומק פיזי אמיתי, כמו הולוגרמה: שלושה מסכים ושש קופסאות CD ב-45 מעלות, בהשראת <bdi dir="ltr">Pepper's Ghost</bdi>. השכבות נוצרות ב-AI מקומי.</p></div>
+      <div class="item"><svg><use href="#c"/></svg><p><b><bdi dir="ltr">AI Models in 4-D</bdi></b> כל מודלי ה-AI ככדורים בתוך טסרקט אחד: חוכמה, מהירות, מחיר וממד רביעי. רואים את כל הפשרות בבת אחת, גם ב-VR.</p></div>
+      <div class="item"><svg><use href="#c"/></svg><p><b><bdi dir="ltr">AI Panorama</bdi></b> מגזין AI שהוא מפה בארבעה ממדים. כל כתבה נכתבה 8 פעמים, בידי 8 מודלים שונים, מאותם מקורות. משווים בעצמכם.</p></div>
+      <div class="item"><svg><use href="#c"/></svg><p><b><bdi dir="ltr">Peak Together</bdi></b> השערת רימן היא האוורסט. מטפסים עם Descent, Quake ו-Homeworld, שנבנו מחדש כדי ללמד את המתמטיקה. לשניים, על מסך אחד.</p></div>
+      <div class="item"><svg><use href="#c"/></svg><p><b><bdi dir="ltr">Learnime</bdi></b> ויקיפדיה של אנימה: כל אחד תורם דבר קטן, ויחד נבנות סדרות מדע בדיוני קשה, עם פיזיקה ואסטרונומיה אמיתיות.</p></div>
+    </div>
+  </div>
+
+  <div class="venus">
+    <div class="bar disp"><svg><use href="#d"/></svg>הסופגנייה שתגיע לנוגה: המצאה אחת, אתגר לכל פקולטה</div>
+    <div class="in">
+      <p>ההמצאה הגדולה הבאה, שנבנה יחד: סופגניות ענק מפלסטיק ממוחזר, מלאות מתאן, שנורות לחלל ומרחפות בשמי כוכב הלכת נוגה. הסיפור המלא בעמוד "אודות" באתר.</p>
+      <ul class="vgrid">
+        <li><b>חומרים:</b> אי הזבל הופך לכדורי ענק חלולים</li>
+        <li><b>כימיה:</b> המילוי הוא מתאן, במקום ריבה</li>
+        <li><b>חשמל:</b> קטפולטה אלקטרומגנטית סולארית</li>
+        <li><b>אווירונוטיקה:</b> עיר שמרחפת בענני נוגה</li>
+        <li><b>מכונות:</b> רובוטים מגלפים, ההפך מהדפסת 3D</li>
+        <li><b>פיזיקה:</b> נחיתה רכה של מטען כבד על מאדים</li>
+        <li><b>ביולוגיה:</b> חמצן מציאנובקטריה</li>
+        <li><b>ומה הפקולטה שלכם מוסיפה?</b></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="notes">
+    <p><b>בואו להריץ, לעשות fork, לתת כוכב, לתרום, או להזמין אותי להרצאה.</b> רוצים לבנות כך בעצמכם? שיעור פרטי ב-AI, <span style="display:inline-block; white-space:nowrap;">50 ₪ לשעה</span>.</p>
+  </div>
+
+  <div class="foot">
+    <div class="l1 disp">חג אורים שמח! · ניר סטרולוביץ · <span dir="ltr">0544-752626</span></div>
+    <div class="l2"><span dir="ltr">nir.strulovitz@gmail.com</span><span dir="ltr">www.strulovitz.org</span><span dir="ltr">github.com/strulovitz</span></div>
+  </div>
+
+</div>
+</body>
+</html>
