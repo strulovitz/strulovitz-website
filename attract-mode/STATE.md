@@ -9,6 +9,19 @@ removed through Moodle's API before the build. The DB was backed up to
 attract-mode-files/handover/backup-2026-12-06-before-payment.sql.gz (outside Git).
 The live DB matches export-0009 row for row; the 11:08 read was a transient view.
 
+2026-12-06 (later): the hub is built in Moodle. Membership course id 11 in hidden
+category 7; fee instance 47 at 16.50 ILS; one meta link from each of the four paid
+courses to 11; "Pay once, open all four" link in the four summaries; the old
+circular meta + legacy PayPal rows deleted through the Moodle API; enrol_fee,
+enrol_meta and paygw_paypal enabled; payment account 1 ("Attract Mode PayPal"),
+gateway 1 disabled waiting for the Live keys. Test user testpayer (id 4) reached
+the Membership pay page. Front page wording changed to "One payment of 16.50 ILS
+opens all four". BLOCKED: no outgoing mail (smtphosts empty, no sendmail/msmtp, no
+MX for strulovitz.org), so self-registration (registerauth empty) cannot send the
+confirmation email. Waiting for Nir: a mail service and its SMTP details (the
+password typed by Nir into Moodle), the Live PayPal Client ID/Secret in the
+gateway form, and the contact address for receipts.
+
 2026-12-05: laptop twin of the three styles. Desktop Websites OFF at 17:54
 (export-0007, baton 7 free); laptop Websites ON at 17:57 (baton 8 serving).
 build-three-styles.php run: the six Pages are cmid 37 to 42 (identical to the
