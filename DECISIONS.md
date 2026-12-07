@@ -798,3 +798,31 @@ database stores the concept prompts the moment the edition arrives ($0 extra),
 and the law is in the Bible as Part 06 addition 6.9.5. The old second-pass
 stage (concept_prompts.py) is retired for all new stories - it may only be
 used for pre-2026-09-09 editions missing prompts, and only if Nir says so.
+
+DECISION 27 - A MODEL HANDOFF CONTINUES THE SAME WORLD (THE SEAT)
+Date: 2026-12-07
+Decided by: Nir, in chat, while preparing the third edition with a new roster:
+"didn't i explicitly say that we treat the new model as a continuation of the
+one that worked until today?" He then granted permission to correct the Bible:
+"you have my permission... i wrote the BIBLE... i am like GOD in this project".
+
+Ruling: replacing a model on the roster does not create a new, empty galaxy.
+The new model takes over the SEAT of the model it replaces and CONTINUES that
+seat's world. The seat owns one galaxy containing every edition ever written
+under it, across all its writers. So when the new writer adds 6 new stories to
+a seat that already has 11, the seat's galaxy grows to 17 (11 + 6); the new
+stories may link to the inherited ones and those links must render; and the
+new writer is shown the seat's own terms, tags and story titles so the
+encyclopedia continues under the same names and slugs. Bylines stay honest:
+each edition keeps the real model that wrote it; only the seat and its world
+persist. There are still eight separate worlds - each now has a memory longer
+than any one model's tenure.
+
+The eight continuations for this edition: Claude Sonnet 5 -> Claude Sonnet 5.5;
+Gemini 3.7 Flash -> Gemini 4 Hydrogen; GPT 5.6 Terra -> GPT 6.1 Terra;
+Grok 4.6 -> MiniMax M4 (xAI seat); Kimi K2.6 -> Kimi K3.1 Pro;
+Qwen 3.8 Max -> Qwen4 Max; GLM 5.3 -> GLM 5.4; DeepSeek V4 Pro -> Step 5
+(DeepSeek seat).
+
+Law location: Bible Part 10, addition 10.10 (2026-12-07). It extends Part 02,
+2.11: the world belongs to the seat, not to the individual model.
