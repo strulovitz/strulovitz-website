@@ -310,6 +310,47 @@ received concept prompts, and only if Nir says so - it must never be run for
 new stories, by any agent, ever.
 
 --------------------------------------------------------------------------------
+ADDITION 2026-12-07 (Nir's explicit permission given in chat): 6.9.6 NO MISSING
+PICTURE, NO SILENT GAP - THE QUEUE, THREE TRIES, AND A CLEAR REPORT
+--------------------------------------------------------------------------------
+
+This is law added later; nothing above it was deleted. Nir approved it on
+2026-12-07: "this is the way i always want us to work."
+
+THE RULE
+Every edition must carry the painter's direction for the article AND for every
+encyclopedia entry (6.9.5). If a model does not supply one, the machine does
+NOT invent it, does NOT substitute a placeholder, and does NOT quietly leave
+the space empty. Nir: "i do NOT want to remain with nothing there."
+
+WHAT HAPPENS INSTEAD
+1. THE MISSING ITEM GOES BACK INTO THE WAITING QUEUE. It is NOT retried
+   immediately. It waits for the next pass, or about an hour, in case the
+   provider had a temporary fault - a short outage, a rate limit, a broken
+   deploy on their side. Retrying the same model back-to-back lowers our
+   chance of success; giving it time raises it.
+2. MAXIMUM THREE ATTEMPTS in total, each separated by that wait. Never a
+   tight loop, never endless retries.
+3. IF IT STILL FAILS AFTER THREE: nothing is faked and nothing is left blank.
+   The machine reports it to Nir at the END, in plain words and SHORT -
+   naming exactly which story, which model (or seat), and which picture is
+   missing (the article's picture, or the picture for a named idea) - so Nir
+   can supply that prompt himself in OpenRouter or wherever he chooses. The
+   report must be clear enough that Nir understands precisely what is missing
+   until he provides it. Not a wall of text. Not speed-reading.
+4. THE SAME RULE COVERS THE PAINTER. If the local image model (FLUX) fails to
+   render a picture (out of memory, a black frame, a garbled result), that
+   item also goes to the back of the queue, waits, is tried again, and is
+   reported the same way after three failures. A failed picture is never a
+   silent hole.
+
+WHY (Nir's reasoning, kept for the record)
+Temporary problems on a provider's side are common and usually pass. A patient
+retry in a queue catches those; an instant retry does not. And when something
+genuinely cannot be produced, the owner must be told clearly and briefly what
+to fill in by hand - never left to discover an empty space later.
+
+--------------------------------------------------------------------------------
 6.10 THE GOLDEN SET AND THE NIGHTLY CANARY (QUALITY WITHOUT A CODER)
 --------------------------------------------------------------------------------
 

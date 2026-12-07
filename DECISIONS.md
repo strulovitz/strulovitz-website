@@ -826,3 +826,21 @@ Qwen 3.8 Max -> Qwen4 Max; GLM 5.3 -> GLM 5.4; DeepSeek V4 Pro -> Step 5
 
 Law location: Bible Part 10, addition 10.10 (2026-12-07). It extends Part 02,
 2.11: the world belongs to the seat, not to the individual model.
+
+DECISION 28 - A MISSING PICTURE PROMPT IS NEVER FAKED OR LEFT BLANK
+Date: 2026-12-07
+Decided by: Nir, in chat, while preparing the third edition: "if an AI model
+did not give you a prompt... i do not want to 'forget about it'... i do NOT
+want to remain with nothing there," and then "maximum 3 times ... put him later
+in that line ... report it back to me ... short and clear."
+
+Ruling: if a reporter omits the painter's prompt for the article or for any
+encyclopedia entry, the machine does not invent one, does not use a
+placeholder, and does not publish an empty slot. The missing item goes back
+into the waiting queue and is retried LATER (next pass, or about an hour),
+never instantly, for a maximum of three attempts with a gap between them. If
+it still fails, the machine reports it to Nir at the end, short and plain,
+naming exactly the story, the model/seat, and which picture is missing, so Nir
+can supply it himself (OpenRouter or wherever). The same
+queue/three-tries/clear-report rule covers failures of the local painter
+(FLUX). Law location: Bible Part 06, addition 6.9.6.
