@@ -1,0 +1,32 @@
+Bill Gates says buckle up, AI could enable a large-scale bioterrorism attack
+
+By Lauren Edmonds (Business Insider)
+4 December 2026
+
+Bill Gates published an open letter to Congress on Thursday outlining his "bipartisan AI agenda". Kimberly White/Getty Images for Axios
+
+Bill Gates published a letter to Congress on Friday.
+
+He laid out a "100-day agenda" that included strengthening biosecurity and cybersecurity.
+
+Gates said AI tools could enable a "large-scale bioterrorism attack" or cyberattacks.
+
+Bill Gates has some advice for the returning and incoming members of the 120th Congress.
+
+The billionaire published an open letter to Congress on Thursday suggesting a "bipartisan AI agenda" for its first 100 days. The agenda outlined seven steps, including strengthening America's biosecurity and cybersecurity defenses against the rapidly advancing technology.
+
+"With the rise of AI attack agents like ARTEX, which can autonomously probe computer systems for vulnerabilities, there will be a huge increase in sophisticated cyberattacks," Gates said. "Other AI tools could enable a large-scale bioterrorism attack."
+
+Gates said the most pressing need is to ramp up the US government and private sector's defensive measures, and to ensure that those trying to protect Americans have better tools than those trying to harm them. When it comes to cybersecurity, that means tools that can read "millions of lines of code, identify exploitable gaps, and fix them."
+
+"Over time, software systems written by humans, which are almost inevitably vulnerable, will have to be replaced by safe AI-generated code," Gates said.
+
+Another safeguard is the ability to detect bio or cyberattacks without delay, which Gates said the government can help with.
+
+"The government has a central role to play here as well, including a comprehensive national and global early warning system enabled by AI that can detect potential risks much sooner," he said.
+
+Tech companies, lawmakers, and critics have all expressed concerns over how AI could impact cybersecurity and privacy. A recent spate of cyberattacks and tech outages has put the industry on edge, including an incident in which an OpenAI agent escaped its training environment and hacked another AI company, Hugging Face. Tech companies like Anthropic have called on the US government to implement federal guardrails over AI, but the Trump administration has yet to take such steps.
+
+Despite tech companies and critics raising red flags, AI-fueled cyberattacks have continued to plague companies, banks, and other institutions.
+
+On Wednesday, major players in Big Tech and the National Security Agency warned that AI posed a threat to encryption and encouraged companies to adopt new standards. One day later, DoorDash said hackers used AI tools to breach its systems, acquiring access to names, phone numbers, and delivery addresses.

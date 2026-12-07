@@ -53,10 +53,11 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from lib.db import (connect, log_job, read_own_vocabulary, read_story,  # noqa: E402
+from lib.db import (connect, log_job, read_own_vocabulary_for_models, read_story,  # noqa: E402
                     upsert_edition, upsert_story)
-from lib.llm import (Answer, Model, Question, as_data, ask_now, model_by_id,  # noqa: E402
-                     roster, settings, submit_batch)
+from lib.llm import (Answer, Model, NoAnswerArrived, Question, as_data, ask_now,  # noqa: E402
+                     batch_status, collect_batch, current_roster, model_by_id,
+                     pending_batches, roster, seat_of_model, settings, submit_batch)
 from lib.sources import read_frozen  # noqa: E402
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
@@ -162,9 +163,16 @@ def own_vocabulary_section(model: Model) -> str:
     under similar names. Each model receives only HIS OWN history - never
     another model's - because the whole point of the magazine is that the
     eight worlds are built and kept separately, each by its own editor.
+
+    EXTENDED BY DECISION 27 (Bible 10.10): the world belongs to the SEAT. A
+    new writer taking over a seat receives that seat's history (the previous
+    holder's terms and tags), so the encyclopedia continues under the same
+    names across a handoff - never another seat's, and never a fresh forgetful
+    start.
     """
     with connect() as db:
-        vocabulary = read_own_vocabulary(db, model.slug)
+        seat = seat_of_model(model.id)
+        vocabulary = read_own_vocabulary_for_models(db, list(seat.model_slugs))
     concepts = vocabulary["concepts"]
     tags = vocabulary["tags"]
     if not concepts and not tags:
@@ -178,9 +186,10 @@ def own_vocabulary_section(model: Model) -> str:
     lines = [
         "THE TERMS YOU HAVE ALREADY USED",
         "These are the encyclopedia terms and tags YOU yourself used in your",
-        "previous editions for this magazine. Only the names are listed here,",
-        "from your own history - no other model's terms are shown, and yours",
-        "are never shown to anyone else.",
+        "previous editions for this magazine, or that the previous writer of",
+        "your seat left behind for you to continue. Only the names are listed",
+        "here - no other seat's terms are shown, and yours are never shown to",
+        "anyone else.",
         "",
     ]
     if concepts:
@@ -272,6 +281,7 @@ def store(slug: str, model: Model, answer: Answer) -> Path:
         "model_id": model.id,
         "model_slug": model.slug,
         "model_served": answer.model_served,
+        "seat": model.seat,
         "company": model.company,
         "short_name": model.short_name,
         "rendered_at_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
@@ -442,6 +452,45 @@ def render_batch(slugs: list[str], model: Model, *, actor: str) -> str:
     return receipt.batch_id
 
 
+def collect_ready(actor: str) -> tuple[int, int]:
+    """
+    Collect every finished half-price batch and store each answer as that
+    model's edition of that story. Free: the money was already spent at submit
+    time. Batches still running are left on disk for a later pass.
+    """
+    collected = 0
+    waiting = 0
+    for receipt in pending_batches():
+        if not receipt.batch_id.startswith("cache-only-"):
+            state = batch_status(receipt.batch_id)
+            status = state.get("status")
+            if status != "completed":
+                waiting += 1
+                counts = state.get("request_counts") or {}
+                print(f"  {receipt.batch_id}: {status} "
+                      f"{counts.get('completed', 0)}/{counts.get('total', 0)} done - waiting.")
+                continue
+        model = model_by_id(receipt.model_id)
+        try:
+            answers = collect_batch(receipt.batch_id)
+        except NoAnswerArrived as problem:
+            print(f"  {receipt.batch_id}: {problem} (skipped)")
+            continue
+        if answers is None:
+            waiting += 1
+            continue
+        for answer in answers:
+            if not answer.name:
+                continue
+            store(answer.name, model, answer)
+            collected += 1
+            shape = ("understood the shape" if isinstance(answer.data, dict)
+                     else "DID NOT return valid JSON")
+            print(f"  {answer.name[:52]:<52} {model.short_name:<18} "
+                  f"${answer.cost_usd:.4f}  {shape}")
+    return collected, waiting
+
+
 # The instruction for the missing-illustration case. It hands a model back its
 # OWN finished article and asks only for the picture, so the prompt it writes is
 # still entirely its own work and still comparable with the other seven.
@@ -564,10 +613,13 @@ def reparse(slug: str, model: Model) -> bool:
 def main(argv: list[str]) -> int:
     parser = argparse.ArgumentParser(description="Render editions of stories.")
     parser.add_argument("--story", help="one story slug")
+    parser.add_argument("--stories", help="comma-separated story slugs")
     parser.add_argument("--all", action="store_true", help="every story")
     parser.add_argument("--model", help="one model id from the roster")
     parser.add_argument("--all-models", action="store_true", help="every model on the roster")
     parser.add_argument("--batch", action="store_true", help="buy at half price, collect later")
+    parser.add_argument("--collect", action="store_true",
+                        help="collect any finished half-price batches and store them as editions")
     parser.add_argument("--again", action="store_true",
                         help="render even where a rendering already exists")
     parser.add_argument("--fill-image-prompts", action="store_true",
@@ -578,8 +630,13 @@ def main(argv: list[str]) -> int:
     parser.add_argument("--actor", default="claude-opus-5")
     args = parser.parse_args(argv)
 
+    if args.collect:
+        ready, waiting = collect_ready(args.actor)
+        print(f"\nCollected {ready} edition(s); {waiting} batch(es) still running.")
+        return 0
+
     if args.fill_image_prompts:
-        wanted_models = roster() if args.all_models or not args.model else [model_by_id(args.model)]
+        wanted_models = current_roster() if args.all_models or not args.model else [model_by_id(args.model)]
         wanted_slugs = all_story_slugs() if args.all or not args.story else [args.story]
         filled, spent = 0, 0.0
         for model in wanted_models:
@@ -611,7 +668,7 @@ def main(argv: list[str]) -> int:
 
     if args.reparse:
         fixed = 0
-        for model in (roster() if args.all_models or not args.model else [model_by_id(args.model)]):
+        for model in (current_roster() if args.all_models or not args.model else [model_by_id(args.model)]):
             for slug in (all_story_slugs() if args.all or not args.story else [args.story]):
                 if reparse(slug, model):
                     print(f"  re-read {slug} / {model.short_name}")
@@ -619,8 +676,15 @@ def main(argv: list[str]) -> int:
         print(f"\n{fixed} editions re-read from answers already on disk. Cost: nothing.")
         return 0
 
-    slugs = all_story_slugs() if args.all else ([args.story] if args.story else [])
-    models = roster() if args.all_models else ([model_by_id(args.model)] if args.model else [])
+    if args.stories:
+        slugs = [s.strip() for s in args.stories.split(",") if s.strip()]
+    elif args.all:
+        slugs = all_story_slugs()
+    elif args.story:
+        slugs = [args.story]
+    else:
+        slugs = []
+    models = current_roster() if args.all_models else ([model_by_id(args.model)] if args.model else [])
     if not slugs or not models:
         parser.error("say which stories (--story SLUG or --all) and which models "
                      "(--model ID or --all-models).")
@@ -637,9 +701,17 @@ def main(argv: list[str]) -> int:
             continue
 
         if args.batch:
-            batch_id = render_batch(wanted, model, actor=args.actor)
-            print(f"\n{model.short_name}: sent {len(wanted)} at half price -> {batch_id}")
-            continue
+            try:
+                batch_id = render_batch(wanted, model, actor=args.actor)
+                print(f"\n{model.short_name}: sent {len(wanted)} at half price -> {batch_id}")
+                continue
+            except NoAnswerArrived as problem:
+                if ":batch endpoint" in str(problem):
+                    print(f"\n{model.short_name}: this model has no half-price batch "
+                          f"endpoint, so it is bought immediately at full price.")
+                else:
+                    print(f"\n{model.short_name}: the half-price batch was refused "
+                          f"({problem}); trying it immediately at full price.")
 
         print(f"\n{model.short_name} ({model.id})")
         for slug in wanted:

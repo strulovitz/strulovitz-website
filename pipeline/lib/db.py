@@ -567,6 +567,7 @@ def _edition_properties(story: dict, rendering: dict) -> dict[str, Any]:
         "story_title": story.get("title", ""),
         "model_id": rendering.get("model_id", ""),
         "model_slug": rendering.get("model_slug", ""),
+        "seat": rendering.get("seat", ""),
         "model_served": rendering.get("model_served", ""),
         "company": rendering.get("company", ""),
         "short_name": rendering.get("short_name", ""),
@@ -770,13 +771,17 @@ def upsert_edition(driver: Driver, story: dict, rendering: dict,
     return eid
 
 
-def read_editions_for_model(driver: Driver, model_slug: str) -> list[dict[str, Any]]:
+def read_editions_for_models(driver: Driver, model_slugs: list[str]) -> list[dict[str, Any]]:
     """
-    Every edition one model produced, in story order, shaped EXACTLY like the
-    file-based reader it replaced (stages/layout.py read_editions), so that
-    switching the pipeline to the database could be verified by rebuilding
-    the galaxies and comparing them byte for byte. Part 01 1.5 iron rule 3:
-    every stage reads through Neo4j - this is how layout.py reads now.
+    Every edition produced by ANY of the given models, in story order, shaped
+    EXACTLY like the file-based reader it replaced (stages/layout.py
+    read_editions), so that switching the pipeline to the database could be
+    verified by rebuilding the galaxies and comparing them byte for byte.
+    Part 01 1.5 iron rule 3: every stage reads through Neo4j.
+
+    This is what makes a SEAT work (Decision 27, Bible 10.10): pass every model
+    that ever held one seat and you get that seat's whole world across the
+    handoff, old stories and new together.
 
     Returns one dict per edition: the rendering's own fields (cost, tokens,
     produced prose and choices...) plus the story context (title, published,
@@ -784,12 +789,12 @@ def read_editions_for_model(driver: Driver, model_slug: str) -> list[dict[str, A
     """
     with driver.session() as session:
         records = session.run(
-            "MATCH (e:Edition {model_slug: $model_slug}) "
+            "MATCH (e:Edition) WHERE e.model_slug IN $model_slugs "
             "MATCH (s:Story)-[:HAS_EDITION]->(e) "
             "OPTIONAL MATCH (s)-[:HAS_SOURCE]->(src:Source) "
             "RETURN e, s, collect(distinct src) AS sources "
             "ORDER BY s.slug",
-            model_slug=model_slug,
+            model_slugs=list(model_slugs),
         ).data()
     editions: list[dict[str, Any]] = []
     for row in records:
@@ -843,6 +848,11 @@ def read_editions_for_model(driver: Driver, model_slug: str) -> list[dict[str, A
     return editions
 
 
+def read_editions_for_model(driver: Driver, model_slug: str) -> list[dict[str, Any]]:
+    """One model's own editions (kept for callers that still want one writer)."""
+    return read_editions_for_models(driver, [model_slug])
+
+
 def upsert_concept_image_prompt(driver: Driver, story_slug: str, model_slug: str,
                                concept_slug: str, prompt: str,
                                *, cost_usd: float, asked_at_utc: str,
@@ -867,7 +877,7 @@ def upsert_concept_image_prompt(driver: Driver, story_slug: str, model_slug: str
         )
 
 
-def read_own_vocabulary(driver: Driver, model_slug: str) -> dict[str, Any]:
+def read_own_vocabulary_for_models(driver: Driver, model_slugs: list[str]) -> dict[str, Any]:
     """
     One model's own past vocabulary: every encyclopedia term and every tag HE
     HIMSELF used across all HIS editions - and nobody else's. Nir, 2026-09-09:
@@ -888,20 +898,27 @@ def read_own_vocabulary(driver: Driver, model_slug: str) -> dict[str, Any]:
     """
     with driver.session() as session:
         concepts = session.run(
-            "MATCH (e:Edition {model_slug: $model})-[:WROTE_CONCEPT]->(c:Concept) "
+            "MATCH (e:Edition) WHERE e.model_slug IN $models "
+            "MATCH (e)-[:WROTE_CONCEPT]->(c:Concept) "
             "RETURN DISTINCT c.slug AS slug, c.term AS term "
             "ORDER BY toLower(c.term)",
-            model=model_slug,
+            models=list(model_slugs),
         ).data()
         tags = session.run(
-            "MATCH (e:Edition {model_slug: $model})-[:CHOSE_TAG]->(t:Tag) "
+            "MATCH (e:Edition) WHERE e.model_slug IN $models "
+            "MATCH (e)-[:CHOSE_TAG]->(t:Tag) "
             "RETURN DISTINCT t.slug AS slug ORDER BY t.slug",
-            model=model_slug,
+            models=list(model_slugs),
         ).data()
     return {
         "concepts": [{"slug": c["slug"], "term": c["term"]} for c in concepts],
         "tags": [t["slug"] for t in tags],
     }
+
+
+def read_own_vocabulary(driver: Driver, model_slug: str) -> dict[str, Any]:
+    """One model's own past vocabulary (kept for single-writer callers)."""
+    return read_own_vocabulary_for_models(driver, [model_slug])
 
 
 def read_concepts_for_model(driver: Driver, model_slug: str) -> list[dict[str, Any]]:

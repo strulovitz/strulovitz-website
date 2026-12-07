@@ -1,0 +1,63 @@
+{
+ "slug": "2026-11-16-ai-rewrites-itself",
+ "title": "The control illusion",
+ "created_at_utc": "2026-12-07T21:53:36+00:00",
+ "language": "en",
+ "source_count": 4,
+ "total_words": 12332,
+ "sources": [
+  {
+   "kind": "article",
+   "url": "https://rikiyat.github.io/blog/weight-space-programming/",
+   "title": "Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights",
+   "byline": "Rikiya Takehi; Jayden Teoh; Alex Zhang; Omar Khattab",
+   "published": "2026-11-02",
+   "fingerprint": "867809e01067c1d6673ea9984b9b13bee3c18b52aec6eb8ad3911f24d3b8a3b5",
+   "fetched_at_utc": "2026-12-07T21:53:33+00:00",
+   "site": "rikiyat.github.io",
+   "words": 3612,
+   "note": "",
+   "text_file": "rikiyat-github-io-sparks-of-weight-space-programming-llms-can-natively-867809e0.txt"
+  },
+  {
+   "kind": "article",
+   "url": "https://hackernoon.com/ai-can-now-read-and-rewrite-neural-network-weights-heres-why-it-matters",
+   "title": "AI Can Now Read and Rewrite Neural Network Weights. Here's Why It Matters | HackerNoon",
+   "byline": "Thomas Cherickal",
+   "published": "2026-11-10",
+   "fingerprint": "e9b3d673d9337c5a35c3419ecadd55f5db8f72bb07d27cb3092f5fab6e0ebefe",
+   "fetched_at_utc": "2026-12-07T21:53:09+00:00",
+   "site": "hackernoon.com",
+   "words": 7430,
+   "note": "",
+   "text_file": "hackernoon-com-ai-can-now-read-and-rewrite-neural-network-weights-here-e9b3d673.txt"
+  },
+  {
+   "kind": "article",
+   "url": "https://digg.com/ai/x8e31ws4",
+   "title": "An AI model rewrote its own weights—and got better, researchers say",
+   "byline": "",
+   "published": "2026-11-20",
+   "fingerprint": "acc1da4eb3d859f2836a63e9ce9dfcdcff4c92ff6ae1fcf376ef6453bd3a96d6",
+   "fetched_at_utc": "2026-12-07T21:51:12+00:00",
+   "site": "digg.com",
+   "words": 363,
+   "note": "",
+   "text_file": "digg-com-an-ai-model-rewrote-its-own-weights-and-got-better-researcher-acc1da4e.txt"
+  },
+  {
+   "kind": "pasted",
+   "url": "https://www.rdworldonline.com/university-of-illinois-team-says-a-27b-open-weight-ai-model-can-edit-its-own-weights-to-improve-math-accuracy-and-repair-a-damaged-copy/",
+   "title": "University of Illinois team says a 27B open-weight AI model can edit its own weights to improve math accuracy",
+   "byline": "Brian Buntz",
+   "published": "2026-11-24",
+   "fingerprint": "cd1e0601ca65ce9e9316c309cac227dc250be871b8b3252120758aff71342186",
+   "fetched_at_utc": "2026-12-07T21:52:41+00:00",
+   "site": "rdworldonline.com",
+   "words": 927,
+   "note": "Pasted by hand (site returned 403). Article body saved; social-share buttons removed.",
+   "text_file": "rdworldonline-com-university-of-illinois-team-says-a-27b-open-weight-a-cd1e0601.txt"
+  }
+ ],
+ "failed_links": []
+}

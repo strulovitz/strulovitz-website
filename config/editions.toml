@@ -23,6 +23,14 @@
 # unrelated things is telling the reader something true about itself, and that
 # is the product, not a bug.
 #
+# THE SEAT (DECISIONS.md decision 27, Bible Part 10 addition 10.10)
+# A "seat" is a persistent place on the masthead. When a model is replaced by a
+# newer model, the new one CONTINUES that seat's world: it inherits the seat's
+# stories, tags, links and encyclopedia and adds its new stories on top. The
+# old stories keep the byline of the old model; only the seat and its world
+# persist. So every model below names the seat it sits in, and exactly one
+# model per seat has "current = true" (the writer holding the seat today).
+#
 # WHY NOTHING IS CHECKED OR CORRECTED (DECISIONS.md decision 16)
 # If a model writes nonsense, we publish the nonsense as that model's edition.
 # The reader notices, switches edition, and sees instantly which model can be
@@ -30,25 +38,20 @@
 # the site. No agent ever edits a model's output, retries because the answer
 # looked poor, or picks the best of several attempts.
 #
-# HOW TO ADD A MODEL LATER (this is meant to be easy, on purpose)
-# Add a [[model]] block below with its OpenRouter id and a short honest note
-# about why it is here, then run:
-#     python3 pipeline/run.py --fill
-# The machine notices the new model has an empty cell for every story that
-# already exists, and fills exactly those. Nothing already done is redone.
+# HOW TO ADD A MODEL LATER
+# Add a [[model]] block with its OpenRouter id, its company, its short name,
+# the seat it sits in, and "current = true". If it continues an existing seat,
+# give it that seat's id and set the previous holder's "current = false".
 #
-# HOW TO ADD A STORY LATER
-# Put the source links in content/inbox.txt and run the same command. The
-# machine notices the new story has an empty cell for every model and fills
-# exactly those. Same command, both directions.
+# HOW TO ADD A STORY LATER (same command, both directions)
+# Put the source links in content/inbox.txt and run make_story, then render.
 
 
 [grid]
 # The model whose edition a visitor sees when they arrive without choosing.
+# The value is a MODEL id; the site resolves it to its seat.
 # Nir: "people identify AI with GPT (those who do not know the field)."
-# Changing the face of the whole site is this one line. The folder structure is
-# perfectly symmetrical, so no model has a privileged position on disk.
-default_model = "openai/gpt-5.6-terra"
+default_model = "openai/gpt-6.1-terra"
 
 # Buy everything at half price by not demanding a fast answer. OpenRouter's
 # batch service is the identical model and the identical weights, billed at
@@ -57,11 +60,7 @@ default_model = "openai/gpt-5.6-terra"
 use_batch = true
 
 # Minimum independent sources before a story may be written at all
-# (DECISIONS.md decision 13, and bible/part-00.md LAW 7). Nir, on why this is
-# not negotiable even for the best story imaginable: "if a story is only from
-# one source, even if it is the most amazing story, like new aliens came and
-# handed us AGI, i cannot publish it, because i can get sued and lose all my
-# money."
+# (DECISIONS.md decision 13, and bible/part-00.md LAW 7).
 minimum_sources = 2
 
 # A ceiling on how much a model may write in one answer. This is a guard
@@ -74,84 +73,175 @@ language = "en"
 
 
 # ------------------------------------------------------------------------------
-# THE ROSTER. One model per company, deliberately: the MIDDLE of the spectrum -
-# too big for anyone to run at home, but not the frontier flagships whose price
-# would make a magazine impossible. Prices below are dollars per million tokens
-# as of the price snapshot of 2026-08-21, before the 50% batch discount, and
-# they are a comment for humans: the real cost of every call is measured from
-# what OpenRouter actually charges and written into the job ledger.
+# THE ROSTER.
+#
+# The EIGHT WRITERS HOLDING THEIR SEATS TODAY ("current = true") are listed
+# first, each right beside the seat it continues. Then the models that held
+# those seats before ("current = false") are kept, so the seat can read its own
+# history and the old editions keep their honest bylines. Price notes are
+# dollars per million tokens, before the 50% batch discount, for humans only:
+# the real cost of every call is measured from what OpenRouter charges.
 # ------------------------------------------------------------------------------
+
+# --- The current writers (the new team of the third edition, 2026-12-07) ----
+
+[[model]]
+id = "openai/gpt-6.1-terra"
+company = "OpenAI"
+short_name = "GPT-6.1 Terra"
+seat = "openai"
+current = true
+price_note = "1.00 in / 5.00 out"
+why = "Continues the OpenAI seat from GPT-5.6 Terra. Also the site's default face."
+
+[[model]]
+id = "anthropic/claude-sonnet-5.5"
+company = "Anthropic"
+short_name = "Claude Sonnet 5.5"
+seat = "anthropic"
+current = true
+price_note = "2.00 in / 10.00 out"
+why = "Continues the Anthropic seat from Claude Sonnet 5."
+
+[[model]]
+id = "google/gemini-4-hydrogen"
+company = "Google"
+short_name = "Gemini 4 Hydrogen"
+seat = "google"
+current = true
+price_note = "1.50 in / 7.50 out"
+why = "Continues the Google seat from Gemini 3.7 Flash. Still cheap."
+
+[[model]]
+id = "minimax/minimax-m4"
+company = "MiniMax"
+short_name = "MiniMax M4"
+seat = "xai"
+current = true
+price_note = "0.80 in / 3.10 out"
+why = "Takes the seat Grok 4.6 held. A rising star at a magazine price."
+
+[[model]]
+id = "stepfun/step-5"
+company = "StepFun"
+short_name = "Step 5"
+seat = "deepseek"
+current = true
+price_note = "1.00 in / 2.70 out"
+why = "Takes the seat DeepSeek V4 Pro held."
+
+[[model]]
+id = "z-ai/glm-5.4"
+company = "Z.ai"
+short_name = "GLM 5.4"
+seat = "zai"
+current = true
+price_note = "1.40 in / 4.40 out"
+why = "Continues the Z.ai seat from GLM 5.3. Unlike GLM 5.3 it accepts a strict JSON shape."
+
+[[model]]
+id = "qwen/qwen4-max"
+company = "Alibaba"
+short_name = "Qwen4 Max"
+seat = "alibaba"
+current = true
+price_note = "1.425 in / 4.275 out"
+why = "Continues the Alibaba seat from Qwen 3.8 Max."
+
+[[model]]
+id = "moonshotai/kimi-k3.1-pro"
+company = "Moonshot"
+short_name = "Kimi K3.1 Pro"
+seat = "moonshot"
+current = true
+price_note = "0.253 in / 8.10 out"
+why = "Continues the Moonshot seat from Kimi K2.6 (the general K3.1 line, not coding-only)."
+
+
+# --- The previous holders of those seats (kept as the seat's history) --------
 
 [[model]]
 id = "openai/gpt-5.6-terra"
 company = "OpenAI"
 short_name = "GPT-5.6 Terra"
+seat = "openai"
+current = false
 price_note = "2.00 in / 12.00 out"
-why = "OpenAI's MIDDLE tier of the current 5.6 generation. Sol is the big one, Luna is the small one. This is also the site's default face."
+why = "Held the OpenAI seat before GPT-6.1 Terra. Its editions stay, with its byline."
 
 [[model]]
 id = "anthropic/claude-sonnet-5"
 company = "Anthropic"
 short_name = "Claude Sonnet 5"
+seat = "anthropic"
+current = false
 price_note = "2.00 in / 10.00 out"
-why = "Anthropic's middle model. Nir: Opus 5 and Fable are expensive."
+why = "Held the Anthropic seat before Claude Sonnet 5.5."
 
 [[model]]
 id = "google/gemini-3.7-flash"
 company = "Google"
 short_name = "Gemini 3.7 Flash"
+seat = "google"
+current = false
 price_note = "0.38 in / 1.88 out"
-why = "Relatively new, and by far the cheapest on the roster. Nir on Google: 'this whole company i hate them so much' - it is here for the comparison, not from affection."
+why = "Held the Google seat before Gemini 4 Hydrogen."
 
 [[model]]
 id = "x-ai/grok-4.6"
 company = "xAI"
 short_name = "Grok 4.6"
+seat = "xai"
+current = false
 price_note = "2.00 in / 6.00 out"
-why = "xAI's current model at a price a magazine can carry."
+why = "Held the seat that MiniMax M4 now holds."
 
 [[model]]
 id = "deepseek/deepseek-v4-pro-0813"
 company = "DeepSeek"
 short_name = "DeepSeek V4 Pro"
+seat = "deepseek"
+current = false
 price_note = "1.19 in / 3.56 out"
-why = "Cheap enough to include despite being their Pro line. A million tokens of context."
+why = "Held the seat that Step 5 now holds."
 
 [[model]]
 id = "z-ai/glm-5.3"
 company = "Z.ai"
 short_name = "GLM 5.3"
+seat = "zai"
+current = false
 price_note = "1.40 in / 4.40 out"
-why = "Chosen over GLM 5.2 because of all the post-training it received - the more interesting of the two."
-# The only model on the roster that cannot be handed a strict JSON shape to fill
-# in. It is asked for JSON in words instead, and which way each model was asked
-# is recorded, so the record stays honest.
+why = "Held the Z.ai seat before GLM 5.4."
+# GLM 5.3 could not be handed a strict JSON shape; it was asked in words.
 structured_outputs = false
 
 [[model]]
 id = "qwen/qwen3.8-max"
 company = "Alibaba"
 short_name = "Qwen 3.8 Max"
+seat = "alibaba"
+current = false
 price_note = "2.00 in / 6.00 out"
-why = "Still a reasonable price and more interesting than the smaller Qwens."
+why = "Held the Alibaba seat before Qwen4 Max."
 
 [[model]]
 id = "moonshotai/kimi-k2.6"
 company = "Moonshot"
 short_name = "Kimi K2.6"
+seat = "moonshot"
+current = false
 price_note = "0.94 in / 3.96 out"
-why = "Moonshot's newest GENERAL model below frontier-priced K3. Nir first asked for K2.7, then corrected himself when it turned out the only K2.7 on sale is coding-only."
+why = "Held the Moonshot seat before Kimi K3.1 Pro."
 
 
 # ------------------------------------------------------------------------------
 # DELIBERATELY NOT ON THE ROSTER, so that no future agent 'helpfully' adds them.
 # ------------------------------------------------------------------------------
 # FREE MODELS. Nir: "i do not want things that are free and later disappear."
-# ANYTHING RUNNABLE AT HOME - Mistral Small and its kind. If a local-model
-#   edition ever happens, it is its own clearly-labelled thing, not mixed in
-#   with models nobody can run in a house.
+# ANYTHING RUNNABLE AT HOME - Mistral Small and its kind.
 # REJECTED BY NAME: inclusionai/ling-2.6-1t, tencent/hy3, meituan/longcat-2.0,
 #   the bytedance seed models, nvidia/nemotron ("not strong at all"),
 #   anthropic/claude-haiku-4.5 ("who use this? nobody").
-# THE FRONTIER FLAGSHIPS: Kimi K3, GPT-5.6 Sol, Opus-class models. A whole
-#   magazine cannot be run through them at a price Nir will accept.
+# THE FRONTIER FLAGSHIPS: the biggest tier (Kimi K3 flagship, GPT Sol, Opus-class)
+#   stays out - a whole magazine cannot be run through them at a price Nir accepts.

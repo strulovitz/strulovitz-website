@@ -96,7 +96,10 @@ def main() -> int:
             stories_stored += 1
 
         for story, story_folder in stories_on_disk:
-            for edition_folder in sorted((story_folder / "editions").iterdir()):
+            editions_dir = story_folder / "editions"
+            if not editions_dir.is_dir():
+                continue  # a story staged but not yet written by any model
+            for edition_folder in sorted(editions_dir.iterdir()):
                 rendering_path = edition_folder / "rendering.json"
                 if not rendering_path.exists():
                     continue

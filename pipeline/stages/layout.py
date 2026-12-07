@@ -59,8 +59,8 @@ import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from lib.db import connect, log_job, read_editions_for_model  # noqa: E402
-from lib.llm import Model, model_by_id, roster  # noqa: E402
+from lib.db import connect, log_job, read_editions_for_models  # noqa: E402
+from lib.llm import Seat, model_by_id, seat_of_model, seats  # noqa: E402
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 STORIES = REPO_ROOT / "content" / "stories"
@@ -105,19 +105,16 @@ def w_for_story(published: str, today: date | None = None) -> float:
     return W_FRESH_NEWS + (W_SETTLED_NEWS - W_FRESH_NEWS) * settled
 
 
-def read_editions(model: Model) -> list[dict]:
+def read_editions(seat: Seat) -> list[dict]:
     """
-    Every rendering this model produced, in story order - READ FROM THE
-    DATABASE, not from files. Nir, 2026-09-03: "do exactly what the Bible
-    says." Part 01 1.5 iron rule 3: "Every stage reads and writes THROUGH
-    Neo4j; files on disk are caches and exports, never truth." Until today
-    this function read rendering.json files directly, which violated LAW 5
-    - the same shapes flow through db.py's reader now (the reader was built
-    to return this function's exact old output, so the switch was verified
-    by rebuilding every galaxy and comparing it to the file-fed build).
+    Every rendering produced under this SEAT, across all its writers, in story
+    order - READ FROM THE DATABASE, not from files. Decision 27 / Bible 10.10:
+    a seat's world lives across model handoffs, so the old holder's stories and
+    the new holder's stories are one galaxy. Part 01 1.5 iron rule 3: every
+    stage reads through Neo4j; files on disk are caches and exports, never truth.
     """
     with connect() as db:
-        return read_editions_for_model(db, model.slug)
+        return read_editions_for_models(db, list(seat.model_slugs))
 
 
 def build_graph(editions: list[dict]) -> tuple[nx.Graph, dict[str, dict]]:
@@ -312,7 +309,7 @@ def place(graph: nx.Graph, nodes: dict[str, dict]) -> dict[str, tuple[float, flo
             for index, node in enumerate(graph.nodes)}
 
 
-def align_to_previous(model: Model, placed: dict[str, tuple[float, float, float]]
+def align_to_previous(seat_id: str, placed: dict[str, tuple[float, float, float]]
                       ) -> dict[str, tuple[float, float, float]]:
     """
     Rotate a freshly-built galaxy to sit as close as possible to its own
@@ -324,7 +321,7 @@ def align_to_previous(model: Model, placed: dict[str, tuple[float, float, float]
     positions, and refuse any solution that MIRRORS the world, because a
     mirrored map wrecks spatial memory without looking wrong.
     """
-    previous_path = GALAXIES / f"{model.slug}.json"
+    previous_path = GALAXIES / f"{seat_id}.json"
     if not previous_path.exists():
         return placed
     try:
@@ -354,15 +351,15 @@ def align_to_previous(model: Model, placed: dict[str, tuple[float, float, float]
     return {node: tuple(float(v) for v in turned[index]) for index, node in enumerate(placed)}
 
 
-def build_galaxy(model: Model) -> dict | None:
-    """One model's whole world, ready for the browser."""
-    editions = read_editions(model)
+def build_galaxy(seat: Seat) -> dict | None:
+    """One SEAT's whole world, across every writer who held it."""
+    editions = read_editions(seat)
     if not editions:
         return None
 
     graph, nodes = build_graph(editions)
     settle_concepts(nodes)
-    placed = align_to_previous(model, place(graph, nodes))
+    placed = align_to_previous(seat.id, place(graph, nodes))
 
     for node_id, (x, y, z) in placed.items():
         nodes[node_id].update(x=x, y=y, z=z)
@@ -376,10 +373,13 @@ def build_galaxy(model: Model) -> dict | None:
     stories = [n for n in nodes.values() if n["kind"] == "story"]
     concepts = [n for n in nodes.values() if n["kind"] == "concept"]
     return {
-        "model_id": model.id,
-        "model_slug": model.slug,
-        "short_name": model.short_name,
-        "company": model.company,
+        "model_id": seat.current.id,
+        "model_slug": seat.id,
+        "seat": seat.id,
+        "current_writer": seat.current.slug,
+        "writers": [m.slug for m in seat.models],
+        "short_name": seat.current.short_name,
+        "company": seat.current.company,
         "built_at_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "layout_seed": RANDOM_SEED,
         "w_meaning": "raw news at -1, part of the record at 0, the encyclopedia at +0.7",
@@ -417,30 +417,39 @@ def settle_concepts(nodes: dict[str, dict]) -> None:
 
 
 def main(argv: list[str]) -> int:
-    parser = argparse.ArgumentParser(description="Build each edition's own galaxy.")
-    parser.add_argument("--model", help="one model id; the default is every model")
+    parser = argparse.ArgumentParser(description="Build each seat's own galaxy.")
+    parser.add_argument("--seat", help="one seat id; the default is every seat")
+    parser.add_argument("--model", help="a model id whose seat should be built")
     parser.add_argument("--actor", default="claude-opus-5")
     args = parser.parse_args(argv)
 
-    models = [model_by_id(args.model)] if args.model else roster()
+    if args.seat:
+        chosen = [s for s in seats() if s.id == args.seat]
+        if not chosen:
+            parser.error(f"There is no seat {args.seat!r} in the roster.")
+    elif args.model:
+        chosen = [seat_of_model(args.model)]
+    else:
+        chosen = seats()
     GALAXIES.mkdir(parents=True, exist_ok=True)
 
     built: list[str] = []
-    print(f"{'MODEL':<20}{'STORIES':>8}{'IDEAS':>7}{'LINKS':>7}   the shape of its world")
-    for model in models:
-        galaxy = build_galaxy(model)
+    print(f"{'SEAT':<22}{'STORIES':>8}{'IDEAS':>7}{'LINKS':>7}   the shape of its world")
+    for seat in chosen:
+        galaxy = build_galaxy(seat)
         if galaxy is None:
-            print(f"{model.short_name:<20}{'-':>8}{'-':>7}{'-':>7}   nothing written yet")
+            print(f"{seat.current.short_name:<22}{'-':>8}{'-':>7}{'-':>7}   nothing written yet")
             continue
-        (GALAXIES / f"{model.slug}.json").write_text(
+        (GALAXIES / f"{seat.id}.json").write_text(
             json.dumps(galaxy, ensure_ascii=False, indent=1), encoding="utf-8"
         )
         counts = galaxy["counts"]
         density = counts["links"] / max(1, counts["stories"] + counts["concepts"])
-        print(f"{model.short_name:<20}{counts['stories']:>8}{counts['concepts']:>7}"
+        print(f"{seat.current.short_name:<22}{counts['stories']:>8}{counts['concepts']:>7}"
               f"{counts['links']:>7}   {density:.1f} links per node")
-        built.append(model.slug)
+        built.append(seat.id)
 
+    remove_stale_galaxies()
     write_index()
     copy_to_site()
 
@@ -449,42 +458,57 @@ def main(argv: list[str]) -> int:
             with connect() as db:
                 log_job(db, action_type="layout", actor=args.actor,
                         plain_words=(
-                            f"Built a separate four-dimensional world for each of {len(built)} "
-                            f"editions, from nothing but that model's own tags, its own "
-                            f"encyclopedia entries and its own opinion about which story a "
-                            f"reader should go to next. Nothing is shared between them except "
-                            f"the frozen sources, so switching edition on the website "
-                            f"rearranges the sky. The fourth dimension is the distance from "
-                            f"raw news to settled knowledge, and a story creeps inward as it "
-                            f"ages."),
+                            f"Built one four-dimensional world for each of {len(built)} seats "
+                            f"on the masthead. A seat is a continuing beat: when a model is "
+                            f"replaced by a newer one, the new model continues the SAME world "
+                            f"(the old stories keep their old byline, the new stories are "
+                            f"added on top), instead of starting a fresh empty one. Each seat "
+                            f"still has its own tags and links, so switching seat rearranges "
+                            f"the sky. The fourth dimension is the distance from raw news to "
+                            f"settled knowledge."),
                         outputs=built)
         except Exception as problem:  # noqa: BLE001
             print(f"(could not write to the ledger: {type(problem).__name__})")
     return 0
 
 
+def remove_stale_galaxies() -> None:
+    """
+    Drop galaxy files that are no longer a seat (the old per-model files from
+    before Decision 27). They are derived artifacts, regenerable from the
+    database, so removing them is safe and keeps the site's switcher clean.
+    """
+    keep = {f"{seat.id}.json" for seat in seats()} | {"index.json"}
+    for path in GALAXIES.glob("*.json"):
+        if path.name not in keep:
+            path.unlink()
+
+
 def write_index() -> Path:
     """
-    The list of editions that exist, so the switcher on the website builds
-    itself. Adding a model tomorrow makes it appear with no page edited
-    (DECISIONS.md decision 18).
+    The list of seats that exist, so the switcher on the website builds itself.
+    The current writer of each seat is shown; the seat id is what the URL uses,
+    so a handoff never breaks a link.
     """
     from lib.llm import settings as grid_settings
 
-    default = grid_settings().default_model
+    default_model = grid_settings().default_model
+    default_seat = seat_of_model(default_model).id if default_model else ""
     editions = []
-    for model in roster():
-        path = GALAXIES / f"{model.slug}.json"
+    for seat in seats():
+        path = GALAXIES / f"{seat.id}.json"
         if not path.exists():
             continue
         galaxy = json.loads(path.read_text(encoding="utf-8"))
         editions.append({
-            "model_id": model.id,
-            "model_slug": model.slug,
-            "short_name": model.short_name,
-            "company": model.company,
+            "model_id": seat.current.id,
+            "model_slug": seat.id,
+            "seat": seat.id,
+            "current_writer": seat.current.slug,
+            "short_name": seat.current.short_name,
+            "company": seat.current.company,
             "counts": galaxy["counts"],
-            "is_default": model.id == default,
+            "is_default": seat.id == default_seat,
             "built_at_utc": galaxy["built_at_utc"],
         })
     index = {
@@ -522,6 +546,12 @@ def copy_to_site() -> int:
     for path in GALAXIES.glob("*.json"):
         shutil.copy2(path, destination / path.name)
         copied += 1
+    keep = {f"{seat.id}.json" for seat in seats()} | {"index.json"}
+    for path in destination.glob("*.json"):
+        if path.name not in keep:
+            path.unlink()
+
+    seat_by_model = {m.slug: seat.id for seat in seats() for m in seat.models}
 
     thumbs_destination = REPO_ROOT / "site" / "data" / "thumbs"
     with connect() as db:
@@ -531,13 +561,16 @@ def copy_to_site() -> int:
                 "RETURN DISTINCT e.story_slug AS story, e.model_slug AS model"
             ).data()
     for row in rows:
+        seat = seat_by_model.get(row["model"])
+        if not seat:
+            continue
         source = (REPO_ROOT / "content" / "stories" / row["story"]
                   / "editions" / row["model"] / "images" / "thumbnail.png")
         if not source.exists():
             continue
-        model_dir = thumbs_destination / row["model"]
-        model_dir.mkdir(parents=True, exist_ok=True)
-        shutil.copy2(source, model_dir / f"{row['story']}.png")
+        seat_dir = thumbs_destination / seat
+        seat_dir.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(source, seat_dir / f"{row['story']}.png")
         copied += 1
 
     # The encyclopedia's own little pictures (2026-09-03, every node carries
@@ -553,12 +586,13 @@ def copy_to_site() -> int:
                 "RETURN c.edition_id AS edition, c.slug AS slug, "
                 "       c.image_prompt AS prompt ORDER BY edition, slug"
             ).data()
-    seen: set[str] = set()
+    seen: set[tuple[str, str]] = set()
     for row in rows:
         edition = str(row["edition"])
         model = edition.split("--", 1)[1] if "--" in edition else ""
+        seat = seat_by_model.get(model)
         slug = row["slug"]
-        if not model or (model, slug) in seen:
+        if not seat or (seat, slug) in seen:
             continue
         story = edition[len("edn-"):].split("--", 1)[0]
         source = (REPO_ROOT / "content" / "stories" / story
@@ -566,10 +600,10 @@ def copy_to_site() -> int:
                   / f"{slug}.thumbnail.png")
         if not source.exists():
             continue
-        seen.add((model, slug))
-        model_dir = idea_thumbs_destination / model
-        model_dir.mkdir(parents=True, exist_ok=True)
-        shutil.copy2(source, model_dir / f"{slug}.png")
+        seen.add((seat, slug))
+        seat_dir = idea_thumbs_destination / seat
+        seat_dir.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(source, seat_dir / f"{slug}.png")
         copied += 1
     return copied
 

@@ -54,10 +54,10 @@ from lib.db import (  # noqa: E402
     connect,
     log_job,
     read_concept_image_job,
-    read_editions_for_model,
+    read_editions_for_models,
     read_image_job,
 )
-from lib.llm import roster  # noqa: E402
+from lib.llm import Seat, seats  # noqa: E402
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 SITE = REPO_ROOT / "site"
@@ -157,18 +157,27 @@ def edition_note(short_name: str, company: str,
     )
 
 
-def story_page(db, model, edition: dict, other_editions: list[tuple]) -> str:
-    """One edition's page for one story: the article, whole and unedited."""
-    produced = edition["produced"]
-    story_slug, model_slug = edition["story"], model.slug
-    story_title = edition.get("story_title", story_slug)
-    galaxy_link = f"../../tesseract.html?edition={esc(model_slug)}"
+def story_page(db, seat: Seat, edition: dict, other_editions: list[tuple]) -> str:
+    """One seat's page for one story: the article, whole and unedited.
 
-    image_job = read_image_job(db, story_slug, model_slug)
+    The page belongs to the SEAT (its web address), but the words belong to the
+    writer of the seat who wrote this particular story. The byline names that
+    writer, so a seat handoff never claims the new model wrote an old story.
+    """
+    produced = edition["produced"]
+    story_slug = edition["story"]
+    writer_slug = edition["model_slug"]
+    writer_short = edition.get("short_name") or seat.current.short_name
+    writer_company = edition.get("company") or seat.current.company
+    story_title = edition.get("story_title", story_slug)
+    seat_slug = seat.id
+    galaxy_link = f"../../tesseract.html?edition={esc(seat_slug)}"
+
+    image_job = read_image_job(db, story_slug, writer_slug)
     picture = ""
     if image_job:
         picture = (
-            f'<figure><img src="images/{esc(model_slug)}.png" '
+            f'<figure><img src="images/{esc(seat_slug)}.png" '
             f'alt="Illustration for {esc(story_title)}">'
             "<figcaption>Illustrated locally by "
             f"{esc(image_job.get('image_model', 'an open image model'))}"
@@ -186,7 +195,7 @@ def story_page(db, model, edition: dict, other_editions: list[tuple]) -> str:
     points_html = f"<h2>The key points</h2><ul class=\"points\">{points}</ul>" if points else ""
 
     ideas = "".join(
-        f'<a class="tag" href="../../ideas/{esc(c["slug"])}/{esc(model_slug)}.html">'
+        f'<a class="tag" href="../../ideas/{esc(c["slug"])}/{esc(seat_slug)}.html">'
         f"{esc(c['term'])}</a>"
         for c in produced.get("concepts") or []
     )
@@ -196,7 +205,7 @@ def story_page(db, model, edition: dict, other_editions: list[tuple]) -> str:
     tags_html = f"<h2>Tags this edition chose</h2><p>{tags}</p>" if tags else ""
 
     related = "".join(
-        f'<a href="../{esc(other)}/{esc(model_slug)}.html">'
+        f'<a href="../{esc(other)}/{esc(seat_slug)}.html">'
         f'<span class="where">{esc(other)}</span></a>'
         for other in produced.get("related") or []
         if other != story_slug
@@ -218,11 +227,11 @@ def story_page(db, model, edition: dict, other_editions: list[tuple]) -> str:
                          for p in str(produced.get("article") or "").split("\n") if p.strip())
 
     return (
-        head(f"{produced.get('headline', story_title)} - {model.short_name}'s edition",
+        head(f"{produced.get('headline', story_title)} - {writer_short}'s edition",
              produced.get("tldr") or story_title,
-             f"stories/{story_slug}/images/{model_slug}.png")
-        + crumbs(galaxy_link, model.short_name)
-        + edition_note(model.short_name, model.company, other_editions)
+             f"stories/{story_slug}/images/{seat_slug}.png")
+        + crumbs(galaxy_link, seat.current.short_name)
+        + edition_note(writer_short, writer_company, other_editions)
         + f"<h1>{esc(produced.get('headline', story_title))}</h1>\n"
         + f'<p class="tldr">{esc(produced.get("tldr", ""))}</p>\n'
         + picture
@@ -232,8 +241,8 @@ def story_page(db, model, edition: dict, other_editions: list[tuple]) -> str:
     )
 
 
-def idea_page(model, slug: str, term: str,
-               takes: list[tuple[str, str, dict | None]]) -> str:
+def idea_page(seat: Seat, slug: str, term: str,
+              takes: list[tuple[str, str, dict | None]]) -> str:
     """
     One edition's page for one encyclopedia idea: every explanation this
     model wrote of it, across the stories that leaned on it, each linking
@@ -241,13 +250,13 @@ def idea_page(model, slug: str, term: str,
     made for it, when the picture exists (part-00.md 0.6 rung 4: every node
     carries an illustration; Nir, 2026-09-03: "ok do it").
     """
-    galaxy_link = f"../../tesseract.html?edition={esc(model.slug)}"
+    galaxy_link = f"../../tesseract.html?edition={esc(seat.id)}"
     sections = ""
     for story_slug, explanation, image_job in takes:
         picture = ""
         if image_job:
             picture = (
-                f'<figure><img src="images/{esc(story_slug)}--{esc(model.slug)}.png" '
+                f'<figure><img src="images/{esc(story_slug)}--{esc(seat.id)}.png" '
                 f'alt="Illustration for {esc(term)}">'
                 "<figcaption>Illustrated locally by "
                 f"{esc(image_job.get('image_model', 'an open image model'))}"
@@ -256,14 +265,21 @@ def idea_page(model, slug: str, term: str,
             )
         sections += (
             f"<h2>As explained in "
-            f'<a href="../{esc(story_slug)}/{esc(model.slug)}.html">{esc(story_slug)}</a></h2>\n'
+            f'<a href="../{esc(story_slug)}/{esc(seat.id)}.html">{esc(story_slug)}</a></h2>\n'
             + picture
             + f"<p>{esc(explanation)}</p>\n"
         )
+    seat_note = (
+        '<p class="edition-note">This is the encyclopedia of the '
+        f"<strong>{esc(seat.current.short_name)}</strong> seat "
+        f"({esc(seat.current.company)}): every idea this edition leaned on, "
+        "gathered in one place.</p>"
+    )
     return (
-        head(f"{term} - {model.short_name}'s edition", f"What {model.short_name} wrote about {term}.")
-        + crumbs(galaxy_link, model.short_name)
-        + edition_note(model.short_name, model.company, [])
+        head(f"{term} - {seat.current.short_name}'s edition",
+             f"What the {seat.current.short_name} edition wrote about {term}.")
+        + crumbs(galaxy_link, seat.current.short_name)
+        + seat_note
         + f"<h1>{esc(term)}</h1>\n"
         + '<p class="tldr">An encyclopedia idea, explained by this edition wherever '
         "the stories leaned on it.</p>\n"
@@ -282,65 +298,62 @@ def main() -> int:
         # to know what every OTHER model wrote about the same story, and
         # re-querying inside the loop would be both wasteful and messy.
         all_editions: dict[str, list[dict]] = {
-            m.slug: read_editions_for_model(db, m.slug) for m in roster()
+            seat.id: read_editions_for_models(db, list(seat.model_slugs))
+            for seat in seats()
         }
 
-        for model in roster():
-            editions = all_editions[model.slug]
+        for seat in seats():
+            editions = all_editions[seat.id]
             if not editions:
                 continue
 
-            # Per model: every story's list of OTHER models' editions of that
+            # Per seat: every story's list of OTHER seats' editions of that
             # same story, for the honest cross-links.
             others_by_story: dict[str, list[tuple]] = {}
-            for other_model in roster():
-                if other_model.slug == model.slug:
+            for other_seat in seats():
+                if other_seat.id == seat.id:
                     continue
-                for other in all_editions[other_model.slug]:
+                for other in all_editions[other_seat.id]:
                     others_by_story.setdefault(other["story"], []).append(
-                        (other_model.short_name, other["story"], other_model.slug))
+                        (other_seat.current.short_name, other["story"], other_seat.id))
 
             # The idea pages want, per slug, every story that wrote it.
-            ideas_by_slug: dict[str, list[tuple[str, str]]] = {}
+            ideas_by_slug: dict[str, list[tuple[str, str, dict | None]]] = {}
             idea_terms: dict[str, str] = {}
 
             for edition in editions:
                 story_slug = edition["story"]
-                page = story_page(db, model, edition, others_by_story.get(story_slug, []))
+                writer_slug = edition["model_slug"]
+                page = story_page(db, seat, edition, others_by_story.get(story_slug, []))
                 folder = SITE / "stories" / story_slug
                 folder.mkdir(parents=True, exist_ok=True)
-                (folder / f"{model.slug}.html").write_text(page, encoding="utf-8")
+                (folder / f"{seat.id}.html").write_text(page, encoding="utf-8")
                 stories_written += 1
 
-                # Ship the full picture beside the page (artifacts, exported).
-                image_job = read_image_job(db, story_slug, model.slug)
+                # Ship the full picture beside the page (artifacts, exported),
+                # taken from the writer's own edition folder.
+                image_job = read_image_job(db, story_slug, writer_slug)
                 if image_job:
                     source = (REPO_ROOT / "content" / "stories" / story_slug
-                              / "editions" / model.slug / "images" / "article.png")
+                              / "editions" / writer_slug / "images" / "article.png")
                     if source.exists():
                         images_dir = folder / "images"
                         images_dir.mkdir(exist_ok=True)
-                        shutil.copy2(source, images_dir / f"{model.slug}.png")
+                        shutil.copy2(source, images_dir / f"{seat.id}.png")
 
                 for concept in edition["produced"].get("concepts") or []:
                     slug = str(concept.get("slug") or "").strip().lower()
                     if not slug:
                         continue
-                    # The picture this edition made for THIS entry, if the
-                    # image stage has rendered it (its prompt and job live in
-                    # the database; the file is an artifact beside the edition).
-                    concept_job = read_concept_image_job(db, story_slug, model.slug, slug)
+                    concept_job = read_concept_image_job(db, story_slug, writer_slug, slug)
                     if concept_job:
                         source = (REPO_ROOT / "content" / "stories" / story_slug
-                                  / "editions" / model.slug / "images" / "concepts"
+                                  / "editions" / writer_slug / "images" / "concepts"
                                   / f"{slug}.png")
                         if source.exists():
                             target_dir = SITE / "ideas" / slug / "images"
                             target_dir.mkdir(parents=True, exist_ok=True)
-                            # Named by story AND model: eight editions' takes
-                            # on the same idea must never overwrite each other,
-                            # or one model's page could show another's picture.
-                            shutil.copy2(source, target_dir / f"{story_slug}--{model.slug}.png")
+                            shutil.copy2(source, target_dir / f"{story_slug}--{seat.id}.png")
                     ideas_by_slug.setdefault(slug, []).append(
                         (story_slug, concept.get("explanation", ""), concept_job))
                     idea_terms[slug] = concept.get("term", slug)
@@ -348,21 +361,21 @@ def main() -> int:
             for slug, takes in ideas_by_slug.items():
                 folder = SITE / "ideas" / slug
                 folder.mkdir(parents=True, exist_ok=True)
-                page = idea_page(model, slug, idea_terms[slug], takes)
-                (folder / f"{model.slug}.html").write_text(page, encoding="utf-8")
+                page = idea_page(seat, slug, idea_terms[slug], takes)
+                (folder / f"{seat.id}.html").write_text(page, encoding="utf-8")
                 ideas_written += 1
 
         # SELF-CHECK (the Part 12 spirit: a build that ships broken links is
-        # not a build): every page the galaxies promise must now exist.
+        # not a build): every page a seat galaxy promises must now exist.
         missing = []
-        for path in sorted(GALAXIES.glob("*.json")):
-            if path.name == "index.json":
+        for seat in seats():
+            path = GALAXIES / f"{seat.id}.json"
+            if not path.exists():
                 continue
-            model_slug = path.name.removesuffix(".json")
             galaxy = json.loads(path.read_text(encoding="utf-8"))
             for node in galaxy.get("nodes") or []:
-                page = (f"stories/{node['slug']}/{model_slug}.html" if node["kind"] == "story"
-                        else f"ideas/{node['slug']}/{model_slug}.html")
+                page = (f"stories/{node['slug']}/{seat.id}.html" if node["kind"] == "story"
+                        else f"ideas/{node['slug']}/{seat.id}.html")
                 if not (SITE / page).exists():
                     missing.append(page)
 

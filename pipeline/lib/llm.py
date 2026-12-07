@@ -264,6 +264,10 @@ class Model:
     short_name: str
     why: str
     price_note: str = ""
+    # The persistent masthead seat this model sits in (Decision 27 / Bible
+    # 10.10), and whether it is the writer holding that seat today.
+    seat: str = ""
+    current: bool = False
 
     @property
     def slug(self) -> str:
@@ -301,6 +305,8 @@ def roster() -> list[Model]:
             short_name=entry["short_name"],
             why=entry.get("why", ""),
             price_note=entry.get("price_note", ""),
+            seat=entry.get("seat", ""),
+            current=bool(entry.get("current", False)),
         )
         for entry in _config().get("model", [])
     ]
@@ -334,6 +340,69 @@ def model_by_slug(slug: str) -> Model:
         if model.slug == slug:
             return model
     raise ModelNotOnRoster(f"No model on the roster has the folder name {slug!r}.")
+
+
+@dataclass(frozen=True)
+class Seat:
+    """
+    A persistent place on the masthead (Decision 27, Bible Part 10 10.10).
+
+    A seat owns ONE galaxy that lives across model generations: when a model is
+    replaced, the new model continues the seat and the old editions keep their
+    honest bylines. `models` holds every model that ever sat in the seat (the
+    current writer plus the past holders), so the galaxy, the vocabulary and the
+    pictures can all be gathered across the handoff.
+    """
+    id: str
+    current: Model
+    models: tuple[Model, ...]
+
+    @property
+    def company(self) -> str:
+        return self.current.company
+
+    @property
+    def short_name(self) -> str:
+        return self.current.short_name
+
+    @property
+    def model_slugs(self) -> tuple[str, ...]:
+        return tuple(m.slug for m in self.models)
+
+
+def seats() -> list[Seat]:
+    """
+    Every seat, in the order it first appears in the roster. Each seat's
+    `current` writer is the model marked current = true for that seat.
+    """
+    order: list[str] = []
+    groups: dict[str, list[Model]] = {}
+    for model in roster():
+        if not model.seat:
+            continue
+        if model.seat not in groups:
+            groups[model.seat] = []
+            order.append(model.seat)
+        groups[model.seat].append(model)
+    out: list[Seat] = []
+    for seat_id in order:
+        members = groups[seat_id]
+        current = next((m for m in members if m.current), members[0])
+        out.append(Seat(id=seat_id, current=current, models=tuple(members)))
+    return out
+
+
+def current_roster() -> list[Model]:
+    """The eight writers holding their seats today (for rendering new work)."""
+    return [seat.current for seat in seats()]
+
+
+def seat_of_model(model_id: str) -> Seat:
+    model = model_by_id(model_id)
+    for seat in seats():
+        if seat.id == model.seat:
+            return seat
+    raise ModelNotOnRoster(f"The model {model_id!r} has no seat in the roster.")
 
 
 # ------------------------------------------------------------------------------

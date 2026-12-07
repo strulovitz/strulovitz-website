@@ -61,8 +61,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from lib.db import connect, log_job, read_editions_for_model  # noqa: E402
-from lib.llm import roster, settings  # noqa: E402
+from lib.db import connect, log_job, read_editions_for_models  # noqa: E402
+from lib.llm import seat_of_model, seats, settings  # noqa: E402
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 STORIES = REPO_ROOT / "content" / "stories"
@@ -117,12 +117,12 @@ def gather() -> list[dict]:
     """
     rows = []
     with connect() as db:
-        for model in roster():
-            renderings = read_editions_for_model(db, model.slug)
+        for seat in seats():
+            renderings = read_editions_for_models(db, list(seat.model_slugs))
             if not renderings:
                 continue
 
-            galaxy_path = GALAXIES / f"{model.slug}.json"
+            galaxy_path = GALAXIES / f"{seat.id}.json"
             galaxy = json.loads(galaxy_path.read_text(encoding="utf-8")) if galaxy_path.exists() else {}
             counts = galaxy.get("counts", {})
             nodes = max(1, counts.get("stories", 0) + counts.get("concepts", 0))
@@ -130,7 +130,9 @@ def gather() -> list[dict]:
             total_cost = sum(r["cost_usd"] for r in renderings)
             words = [len((r["produced"].get("article") or "").split()) for r in renderings]
             rows.append({
-                "model": model,
+                "model": seat.current,
+                "seat": seat,
+                "slug": seat.id,
                 "editions": len(renderings),
                 "cost_total": total_cost,
                 "cost_each": total_cost / len(renderings),
@@ -153,8 +155,8 @@ def build_html(rows: list[dict]) -> str:
             stories = session.run("MATCH (:Story) RETURN count(*) AS n").single()["n"]
     editions = len(rows)
     total = sum(row["cost_total"] for row in rows)
-    default_slug = next((m.slug for m in roster() if m.id == settings().default_model),
-                        rows[0]["model"].slug)
+    default_slug = (seat_of_model(settings().default_model).id
+                    if settings().default_model else rows[0]["slug"])
 
     cheapest = min(rows, key=lambda r: r["cost_each"])
     densest = max(rows, key=lambda r: r["links_per_node"])
@@ -169,7 +171,7 @@ def build_html(rows: list[dict]) -> str:
     # The paragraph above the table.
     out.append(
         f'  <p>{stories} stories so far, each one written {editions} separate times over, '
-        f'by {editions} different AI models. Every model read exactly the same frozen '
+        f'once for each of the {editions} seats on the masthead. Every writer read exactly the same frozen '
         f'sources and did the entire job alone: the article, the one-line summary, the '
         f'encyclopedia entries behind it, the tags, the links to other stories, and the '
         f'instructions for its own illustration. Nothing any of them wrote has been '
@@ -178,21 +180,21 @@ def build_html(rows: list[dict]) -> str:
         f'a flaw in it.</p>'
     )
     out.append(
-        '  <p>Pick whose edition you want to fly through. Each one is its own '
-        'four-dimensional world, because each model chose its own tags and its own links, '
+        '  <p>Pick whose edition you want to fly through. Each seat on the masthead is its own '
+        'four-dimensional world, because each seat chose its own tags and its own links, '
         'and those choices are what decide where everything sits. Changing edition '
         'rearranges the sky.</p>'
     )
 
     # A button per edition. The default one says so.
     out.append('  <div class="editions">')
-    for row in sorted(rows, key=lambda r: roster().index(r["model"])):
-        model = row["model"]
-        note = "the one this site opens with" if model.slug == default_slug else escape(model.company)
+    seat_order = [s.id for s in seats()]
+    for row in sorted(rows, key=lambda r: seat_order.index(r["slug"])):
+        note = "the one this site opens with" if row["slug"] == default_slug else escape(row["model"].company)
         out.append(
-            f'    <a class="edition-link" data-edition="{escape(model.slug)}" '
-            f'href="tesseract.html?edition={escape(model.slug)}">'
-            f'<b>{escape(model.short_name)}</b><span>{note}</span></a>'
+            f'    <a class="edition-link" data-edition="{escape(row["slug"])}" '
+            f'href="tesseract.html?edition={escape(row["slug"])}">'
+            f'<b>{escape(row["model"].short_name)}</b><span>{note}</span></a>'
         )
     out.append('  </div>')
 
@@ -214,7 +216,7 @@ def build_html(rows: list[dict]) -> str:
         dense = ' class="most"' if row is densest else ''
         out.append(
             f'      <tr>'
-            f'<td><a href="tesseract.html?edition={escape(model.slug)}">'
+            f'<td><a href="tesseract.html?edition={escape(row["slug"])}">'
             f'{escape(model.short_name)}</a></td>'
             f'<td{cheap}>${row["cost_each"]:.4f}</td>'
             f'<td>{row["words_each"]}</td>'

@@ -1,0 +1,63 @@
+{
+ "slug": "2026-12-04-the-ai-warnings",
+ "title": "The AI warnings",
+ "created_at_utc": "2026-12-07T21:44:42+00:00",
+ "language": "en",
+ "source_count": 4,
+ "total_words": 2509,
+ "sources": [
+  {
+   "kind": "article",
+   "url": "https://www.bbc.com/news/articles/cmx28pdqp3r3o",
+   "title": "Andy Burnham warns AI reaching a 'tipping point' as he calls for new rules",
+   "byline": "Richard Wheeler; Laura Cress",
+   "published": "2026-11-30",
+   "fingerprint": "7cadd247ada5b1d71a0a35a8115e058b4f973f32bedd0df7a0b0d4018fd519d6",
+   "fetched_at_utc": "2026-12-07T21:44:36+00:00",
+   "site": "bbc.com",
+   "words": 938,
+   "note": "",
+   "text_file": "bbc-com-andy-burnham-warns-ai-reaching-a-tipping-point-as-he-calls-for-7cadd247.txt"
+  },
+  {
+   "kind": "pasted",
+   "url": "https://www.msn.com/en-us/news/other/bill-gates-says-buckle-up-ai-could-enable-a-large-scale-bioterrorism-attack/ar-AA2iRRSy",
+   "title": "Bill Gates says buckle up, AI could enable a large-scale bioterrorism attack",
+   "byline": "Lauren Edmonds (Business Insider)",
+   "published": "2026-12-04",
+   "fingerprint": "12131d14ceacfca72ba5d7bb5d4cfd459efd4af12b4bf26c5afab1bbca844bfa",
+   "fetched_at_utc": "2026-12-07T21:38:01+00:00",
+   "site": "msn.com",
+   "words": 439,
+   "note": "Pasted by hand (MSN is JavaScript-rendered and cannot be fetched). Original: Business Insider, Lauren Edmonds. Sponsored-ad blocks removed.",
+   "text_file": "msn-com-bill-gates-says-buckle-up-ai-could-enable-a-large-scale-bioter-12131d14.txt"
+  },
+  {
+   "kind": "article",
+   "url": "https://www.bbc.com/news/articles/c6wy48yv4xw7o",
+   "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+   "byline": "Laura Kuenssberg",
+   "published": "2026-12-05",
+   "fingerprint": "e9d271554d076791d090be671046ea7cbd2fc5a1667fec83810f06cabd1a089f",
+   "fetched_at_utc": "2026-12-07T21:39:28+00:00",
+   "site": "bbc.com",
+   "words": 681,
+   "note": "",
+   "text_file": "bbc-com-keep-ai-under-human-control-or-risk-extinction-anthropic-inves-e9d27155.txt"
+  },
+  {
+   "kind": "article",
+   "url": "https://www.france24.com/en/europe/20261205-mi6-chief-warns-of-ai-s-catastropics-risks-urges-collective-action-over-peril",
+   "title": "MI6 chief warns of AI's 'catastrophic risks', urges collective action",
+   "byline": "",
+   "published": "2026-12-05",
+   "fingerprint": "3a0c5f4c244d9eb5453030f3a9a84ef9ba9fd9aa2649200d022dea4e0a14ae8f",
+   "fetched_at_utc": "2026-12-07T21:42:58+00:00",
+   "site": "france24.com",
+   "words": 451,
+   "note": "",
+   "text_file": "france24-com-mi6-chief-warns-of-ai-s-catastrophic-risks-urges-collecti-3a0c5f4c.txt"
+  }
+ ],
+ "failed_links": []
+}

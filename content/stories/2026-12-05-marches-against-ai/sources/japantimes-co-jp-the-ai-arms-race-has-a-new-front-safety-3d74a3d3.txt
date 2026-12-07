@@ -1,0 +1,41 @@
+The AI arms race has a new front: safety
+
+Protecting against the dangers of artificial intelligence may be one area where rivals China and the U.S. agree
+
+[IMPORTANT — READ THIS FIRST. The small photo caption below is the ONLY media mention found of the "March Against AI Extinction" (London, 21 Nov 2026). It is a real protest event relevant to this story. The caption reads: "Protesters take part in the March Against AI Extinction in London on Nov. 21, calling for tighter regulation of artificial intelligence." (Photo credit: REUTERS)]
+
+Protesters take part in the March Against AI Extinction in London on Nov. 21, calling for tighter regulation of artificial intelligence. | REUTERS
+
+By Catherine Thorbecke
+Bloomberg
+Dec 7, 2026
+
+It wasn’t long ago that we were debating if artificial intelligence could threaten humanity. But it’s hard for topics like safety to compete with the salacious, seemingly made-for-Hollywood drama that’s consumed much of the global AI trade in recent weeks.
+
+Smack in the middle of Jensen Huang’s short-lived ouster from Nvidia, consequential AI safety talks were supposed to take place on the sidelines of the meeting between U.S. Presidents Donald Trump and Chinese leader Xi Jinping at the Asia-Pacific Economic Cooperation summit in Shenzhen. China’s official readout offered one line on how those went: The two countries should “strengthen communication and coordination, prevent the security risks of AI” and ensure that it’s “always under human control.” Trump told reporters that he and Xi agreed that some “joint guardrails” were required, without offering details. I guess we can relax then.
+
+U.S. Treasury Secretary Scott Bessent, meanwhile, added that leaders concurred the technology should “not be allowed to be autonomous for major military actions.” That feels like the lowest imaginable bar for cooperation between the world’s tech superpowers.
+
+None of this is shocking given how high mutual distrust is, and that in some circles in the U.S., Beijing is the AI safety risk. Still, even a skeptic like me had hoped for more. Fortunately, summits aren’t the only place to look for progress. And as the tech race accelerates, safety is becoming harder for China’s AI industry to treat as a sideshow.
+
+In recent weeks, leading Chinese companies have shown that they’re getting more serious about it. It’s a welcome break; one analysis of 857 model releases from 2021 to Sept. 15 of this year found that only 3.6% were accompanied by a published safety report from the developer. That’s now changing.
+
+Tencent Holdings dropped an 81-page system card for its latest Hy4 model that included independent third-party evaluations of frontier risks, becoming the first major Chinese AI company to do so. DeepSeek commissioned a third party to assess whether its V4 Pro system could escape human control. Moonshot reduced the cyber capabilities of its latest Kimi K3.1 Pro. Zhipu, also known as Z.AI, conducted security reviews before releasing the weights of GLM 5.3 in stages. Alibaba Group also unveiled new guardrails for its latest flagship model and notably has kept the more powerful version closed.
+
+Pressure is coming from the existential debates abroad, but also increasingly at home. Chinese officials recently announced plans for legislation covering the full life cycle of AI. Wang Ruomeng of the National Development and Reform Commission added that AI safety is “not a problem one company, industry or country can tackle alone.” Beijing’s AI Safety Governance Framework 3.0, a policy document released in September, explicitly adds loss of control risks — suggesting that policymakers on both sides of the Pacific seem to agree when it comes to some of the biggest dangers.
+
+Even in the private sector, Zhipu co-founder Tang Jie recently said recursive self-improvement (when AI systems can improve themselves, a topic that’s driving much of the recent runaway-risks discourse) will require international cooperation, “so that we can guarantee the safety for not just one country, but for all the world.” Such collaboration might be a longshot, but it shouldn’t be impossible.
+
+Domestic researchers are also digging into those risks. A Shanghai-based AI safety lab with ties to Fudan University tested five leading open-weight models and found the basic building blocks of losing human control are already showing up and, crucially, can be measured. It’s encouraging to see this kind of work become more common, punching holes in America’s favorite “but-China” argument that it can’t slow down because of its geopolitical nemesis.
+
+Will this recent trend be enough? Probably not. But there’s another reason to take China’s safety push seriously. Beijing is notoriously obsessed with control. Even as officials publicly dismiss existential threats as American fearmongering, they have little incentive to let autonomous machines run wild if doing so threatens the party’s grip.
+
+In Silicon Valley, meanwhile, Anthropic and OpenAI are facing another kind of pressure — from employees reportedly concerned that internal, unreleased models are becoming too powerful to launch safely. The U.S. tech sector is perhaps understanding that it can’t please investors if its products are too dangerous to deploy.
+
+Playing into both sides’ self-interest may be more likely to yield progress than any top-down accord. Rogue AI is clearly a cross-border conundrum that should require more published safety research, greater transparency and risk-sharing. This can be the first step toward researchers and AI companies from both countries finding common ground and ways to share information without requiring a treaty.
+
+I hate the jargony phrase “pacing the frontier,” invoked in recent calls for a slowdown. I’m also not a fan of describing every tech development as a race. But if America and China insist on competition, there are worse contests to have than cracking who can tame what they hype up as some sort of machine God first.
+
+If Trump is right that “whoever wins AI, wins” then success must mean building systems that are inherently under control. The fastest race car in the world is useless if you can’t steer it or the brakes don’t work.
+
+Catherine Thorbecke is a Bloomberg Opinion columnist covering Asia tech.

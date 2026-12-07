@@ -55,6 +55,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import sys
 import time
 from dataclasses import dataclass
@@ -67,13 +68,13 @@ from PIL import Image
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from lib.db import connect, log_job, read_concepts_for_model  # noqa: E402
-from lib.llm import Model, model_by_id, roster  # noqa: E402
+from lib.llm import Model, current_roster, model_by_id, roster  # noqa: E402
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 STORIES = REPO_ROOT / "content" / "stories"
 
-COMFY_HOST = "127.0.0.1"
-COMFY_PORT = 8188
+COMFY_HOST = os.environ.get("COMFY_HOST", "127.0.0.1")
+COMFY_PORT = int(os.environ.get("COMFY_PORT", "8188"))
 COMFY_URL = f"http://{COMFY_HOST}:{COMFY_PORT}"
 
 # ONE SEED PER STORY, SHARED BY ALL 8 MODELS' EDITIONS OF THAT STORY.
@@ -444,7 +445,7 @@ def main(argv: list[str]) -> int:
     args = parser.parse_args(argv)
 
     slugs = all_story_slugs() if args.all else ([args.story] if args.story else [])
-    models = roster() if args.all_models else ([model_by_id(args.model)] if args.model else [])
+    models = current_roster() if args.all_models else ([model_by_id(args.model)] if args.model else [])
     if not slugs or not models:
         parser.error("say which stories (--story SLUG or --all) and which models "
                      "(--model ID or --all-models).")

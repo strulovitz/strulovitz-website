@@ -1,0 +1,50 @@
+{
+ "slug": "2026-12-03-ai-companion-robots",
+ "title": "AI companions",
+ "created_at_utc": "2026-12-07T22:04:12+00:00",
+ "language": "en",
+ "source_count": 3,
+ "total_words": 4222,
+ "sources": [
+  {
+   "kind": "article",
+   "url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
+   "title": "China proposes ‘emotions kill switch’ for robot companions",
+   "byline": "Rebecca Bailey",
+   "published": "2026-12-03",
+   "fingerprint": "41031930707cfbabee3e09c1efb8d2c3ef12ee337b0beb1d9e448cf854682cf5",
+   "fetched_at_utc": "2026-12-07T22:03:42+00:00",
+   "site": "theguardian.com",
+   "words": 580,
+   "note": "",
+   "text_file": "theguardian-com-china-proposes-emotions-kill-switch-for-robot-companio-41031930.txt"
+  },
+  {
+   "kind": "article",
+   "url": "https://www.bloomberg.com/features/2026-ai-companionship-robot-girlfriends/",
+   "title": "AI Is Turning Sex Dolls Into Romantic Companions",
+   "byline": "K Oanh Ha",
+   "published": "2026-12-04",
+   "fingerprint": "d60a8bfa19bcb54d5abd70f5b8fa3f067340369c16d47dc1349eca3bc0a906aa",
+   "fetched_at_utc": "2026-12-07T22:03:05+00:00",
+   "site": "bloomberg.com",
+   "words": 3302,
+   "note": "",
+   "text_file": "bloomberg-com-ai-is-turning-sex-dolls-into-romantic-companions-d60a8bfa.txt"
+  },
+  {
+   "kind": "article",
+   "url": "https://digg.com/tech/0fb285hm",
+   "title": "China’s sex-doll makers want AI to do the sweet-talking",
+   "byline": "",
+   "published": "2026-12-04",
+   "fingerprint": "c2fbb2e595486b14e2c3f818d3d0cf21afa909f2a41147f158cccf3ec96b868f",
+   "fetched_at_utc": "2026-12-07T22:04:00+00:00",
+   "site": "digg.com",
+   "words": 340,
+   "note": "",
+   "text_file": "digg-com-china-s-sex-doll-makers-want-ai-to-do-the-sweet-talking-c2fbb2e5.txt"
+  }
+ ],
+ "failed_links": []
+}

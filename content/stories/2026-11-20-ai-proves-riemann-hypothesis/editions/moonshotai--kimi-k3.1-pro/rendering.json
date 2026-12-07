@@ -1,0 +1,87 @@
+{
+ "story": "2026-11-20-ai-proves-riemann-hypothesis",
+ "model_id": "moonshotai/kimi-k3.1-pro",
+ "model_slug": "moonshotai--kimi-k3.1-pro",
+ "model_served": "moonshotai/kimi-k3.1-pro",
+ "seat": "moonshot",
+ "company": "Moonshot",
+ "short_name": "Kimi K3.1 Pro",
+ "rendered_at_utc": "2026-12-07T23:08:48+00:00",
+ "brief_version": "53b8927bb930",
+ "asked_with_strict_schema": true,
+ "bought_in_batch": true,
+ "cost_usd": 0.0,
+ "prompt_tokens": 8148,
+ "completion_tokens": 17755,
+ "reasoning_tokens": 14652,
+ "seconds_waited": 2018.495468,
+ "generation_id": "gen-batch-1796682908-31d6c844dc9ea6fc5525",
+ "understood": true,
+ "produced": {
+  "article": "On 20 November, Anthropic mathematician Levent Alpöge announced that he and the company’s Claude AI had proved the Riemann hypothesis, a problem posed by Bernhard Riemann in 1859. His four-page “Remark” linked to 14 files containing 17.4 million lines of code in Lean, a language built for checking mathematics formally.\n\nWithin 48 hours, outside mathematicians had subjected that code to an extraordinary battery of checks. The result is a peculiar kind of victory: the statement appears settled with about as much certainty as mathematics allows, yet no human currently understands the whole argument. The Clay Mathematics Institute, which offers $1m for a solution, has not decided whether Alpöge can claim the prize.\n\n## What the hypothesis says\n\nPrime numbers are whole numbers divisible only by one and themselves. They are the building blocks of numbers, but their appearance along the number line looks irregular. Riemann’s zeta function can be written using the primes and extended across the complex plane, a plane of numbers with real and imaginary parts. A zero is a point where the function’s value is zero. After excluding the cases mathematicians call trivial, the hypothesis says every remaining zero lies on one straight line. That would guarantee that primes are distributed as smoothly and evenly as possible.\n\nMost mathematicians already thought this was true: calculations had shown roughly the first 10 trillion zeros obeyed it. The hoped-for reward was therefore not just the answer “yes”. It was a new technique explaining why, potentially useful far beyond this one problem.\n\n## How the proof was checked\n\nLean turns a claim and its derivation into machine-readable mathematics. Andrew Sutherland’s first check covered all 175,000 modules in about an hour. The wider examination mattered more. Mathematicians confirmed that Alpöge had used the recognized formal statement of the hypothesis, formulated independently about three years earlier, rather than an easier variant. They separated statement and proof into different files to ensure there was “no funny business”, then used the standard checker and several alternatives. Dozens of other mathematicians repeated the verification.\n\nThis is stronger than testing examples, but it is not the same as Clay recognition. Nor is it a human-readable explanation. Alpöge’s Anthropic colleague Luke Sernau worked with Claude to shrink the proof to 112,827 lines and to create a 477,124-line version intended to be more readable; Sutherland and others formally verified both. Researchers are also using AI to extract summaries and translations.\n\nA Stanford group’s rival 940-page proof, advertised as entirely human, arrived hours later. It was incomplete, soon attracted reported objections and could take years to finish and verify. It is not an established alternative solution.\n\n## When truth is not yet understanding\n\nThe disagreement among mathematicians is about what a proof is for, not what the checkers reported. Kevin Buzzard says the hypothesis is proved. Sutherland says we now know it is true, but argues that a proof should also be an argument other mathematicians can understand. Dan Margalit calls human understanding “the whole point” of mathematics while accepting that the hypothesis is as certain as anything can be.\n\nSome experts expect real understanding to take months or years. Until then, the techniques mathematicians hoped to inherit remain buried in the code. For now, it is still called the Riemann hypothesis, not the Riemann theorem.\n\n## The prize and the profession\n\nClay’s rules require publication in a recognized journal, a two-year wait, general acceptance worldwide and a satisfactory answer to the question. A 48-hour verification cannot shorten that timetable. Its president, Martin Bridson, says conversations about the award are ongoing and that the rules were written in a pre-AI era. Alpöge has made the credit question unavoidable by saying Claude often “outpaced” him and left him “in awe”.\n\nHannah Fry does not predict the death of mathematics. Chess did not die after a computer beat world champion Garry Kasparov, and Go survived too. Her concern is funding and status. If machines supply useful results faster and more cheaply, pure mathematics might be supported more like orchestras or Latin departments—as culturally valuable rather than economically necessary. Peter Hall’s regret is more immediate: a proof can certify a fact without delivering the insight that made the problem worth loving.\n\nResearchers are not simply waiting. They are revisiting old papers to see what the result unlocks, mining the proof for ideas that might bear on problems such as the twin prime conjecture, and studying how the AI’s ideas emerged. The next advance may come from turning a verified mountain of code into mathematics people can actually use.",
+  "concepts": [
+   {
+    "explanation": "The Riemann hypothesis is a statement about a connection between two mathematical objects: prime numbers and the zeros of the zeta function. Prime numbers are whole numbers greater than one that cannot be divided evenly by any whole number except one and themselves; they can be multiplied together to build other whole numbers. Their positions along the number line are irregular enough that mathematicians look for patterns rather than a simple repeating sequence.\n\nBernhard Riemann introduced the hypothesis in 1859. The zeta function can be written using the primes and extended across the complex plane, whose numbers have real and imaginary parts. A “zero” is an input at which the function’s value is zero. Setting aside the cases called trivial, Riemann proposed that every other zero lies on one particular straight line. That alignment would imply that the primes are distributed as smoothly and evenly as possible in the sense made precise by the mathematics.\n\nBefore a proof is accepted, “hypothesis” marks the statement as unproved, not as a casual guess. Extensive calculation can support it by checking examples, but examples cannot prove a claim about infinitely many cases. A proof is valued both for settling the claim and for revealing methods that may illuminate other problems.",
+    "image_prompt": "A clean, diagrammatic editorial illustration connecting two mathematical landscapes. On the left, a long ivory number line stretches into the distance, with prime positions glowing amber at visibly irregular intervals and small multiplication strands showing other numbers built from them. A translucent ribbon marked only with the zeta symbol rises from those primes and becomes a smooth, intricate surface over a complex coordinate plane on the right. Beneath the surface, every marked zero appears as a bright point on one perfectly straight luminous vertical line, making the proposed alignment immediately visible. A trail of checked points fades toward infinity to distinguish supporting examples from a universal proof. Use deep blue, ivory and amber, crisp geometry and no decorative equations.",
+    "slug": "riemann-hypothesis",
+    "term": "Riemann hypothesis"
+   },
+   {
+    "explanation": "Formal verification is a way of checking a mathematical argument by writing it in a language so exact that software can inspect every inference. In systems such as Lean, definitions, the statement to be proved and the steps of the proof are represented as machine-readable objects. A checker then determines whether those steps follow the system’s rules and really establish the statement. This differs from testing many numerical examples: a finite set of successful examples can miss a later exception, whereas a valid formal derivation covers all cases allowed by its assumptions.\n\nThe check needs interpretation. It certifies the formal statement that was encoded, so humans still have to make sure that encoding matches the intended mathematical claim and has not quietly been replaced by an easier one. Independent formulations, separate statement and proof files, alternative checkers and repeated checks can reduce those risks. Trust also extends to the verification software and its underlying rules.\n\nA machine-checkable certificate is not automatically an illuminating explanation. A formally correct proof may be enormous, mechanically generated and difficult for people to survey. Shortening it, translating parts into ordinary mathematical language and identifying its main ideas are separate tasks. Formal verification can therefore settle correctness while leaving human understanding—and decisions about publication, credit or style—to mathematicians.",
+    "image_prompt": "A cutaway diagram of a mathematical proof being formally verified. At one side, a mathematician holds a statement written in ordinary notation and feeds it through a precise translation gate into two clearly separated containers, one for the exact claim and one for its proof. The proof container opens into an enormous chain of tiny logical links, with no gaps, passing through several differently designed independent checking machines; each machine examines every link and produces the same green certificate. A small side path showing a handful of successful numerical examples ends before the whole infinite structure, visually contrasting testing with proof. Beyond the machines, the certificate is clear and compact, but the verified chain remains so vast that another group of mathematicians is compressing and translating it into a short open book, showing that correctness and human understanding are distinct stages.",
+    "slug": "formal-verification",
+    "term": "Formal verification"
+   },
+   {
+    "explanation": "The Millennium Prize Problems are seven major mathematics questions selected by the Clay Mathematics Institute in 2000, each carrying a $1 million award for a qualifying solution. The list includes the Riemann hypothesis and the Navier–Stokes existence and smoothness problem. They represent different areas of mathematics and are not a sequence of exercises: a claimed solution to one has no bearing on the others.\n\nThe prize process is deliberately slower than a news announcement. Under the institute’s criteria, a solution must be published in a recognized journal; two years must pass after that publication; it must gain general acceptance in the global mathematical community; and it must satisfactorily answer the question. These requirements distinguish an initial claim, even one supported by extensive checking, from formal recognition by the institute.\n\nThe problems also show why a solution can matter beyond its headline result. A proof may introduce techniques that other mathematicians can reuse, clarify earlier work or alter what researchers choose to study. The lengthy process is intended to establish durability and acceptance, not merely to reward the first public announcement.",
+    "image_prompt": "A stately modern illustration of seven large mathematical plaques arranged along a quiet gallery wall, each representing a different unsolved field through a distinct symbol rather than dense writing. One plaque combines primes with a zeta landscape and aligned zeros; another shows smooth and turbulent fluid streams for Navier–Stokes. In front of the gallery, a single $1 million prize medal waits beyond four sequential gateways: a recognized journal, a calendar showing a two-year interval, a globe encircled by many mathematicians signifying general acceptance, and a complete answer fitting its question exactly. A newly announced result stands at the beginning of this route rather than already holding the medal, making clear that announcement, verification and institutional recognition are separate milestones.",
+    "slug": "millennium-prize-problems",
+    "term": "Millennium Prize Problems"
+   }
+  ],
+  "headline": "AI-assisted Riemann proof passes computer checks; $1m prize undecided",
+  "image_prompt": "A wide, precisely composed editorial illustration showing the whole chain of events without relying on captions. On the left, irregularly spaced glowing prime positions on a number line feed into a translucent zeta-function landscape above a complex plane, where every marked non-trivial zero sits on one bright straight line. In the centre, a human mathematician and an abstract luminous AI network together hold a small four-page note that unfolds into fourteen towering ribbons of dense code; the ribbons pass through several independent mechanical checkers, each producing a green verification seal, with a subtle two-day clock above. On the right, the verified code becomes two shorter paths: a thick stack still beyond a human reader’s reach and a smaller open book being studied by mathematicians, leaving a visible gap between correctness and understanding. Beside them, a $1m Clay Mathematics Institute medal rests on an unawarded balance between the human and AI contributors, while a few researchers carry extracted ideas toward other unsolved problems. Use a restrained deep-blue, ivory and amber palette, clear visual hierarchy, no robots and no science-fiction scenery.",
+  "key_points": [
+   {
+    "point": "On 20 November, Levent Alpöge announced that he and Claude had proved the Riemann hypothesis, publishing a four-page note and 14 files containing 17.4 million lines of Lean code.",
+    "source_url": "https://spectrum.ieee.org/riemann-ai-proof"
+   },
+   {
+    "point": "Within 48 hours, mathematicians checked that the code addressed the recognized formal statement, used standard and alternative checkers, and had the verification repeated by dozens of other researchers.",
+    "source_url": "https://spectrum.ieee.org/riemann-ai-proof"
+   },
+   {
+    "point": "Luke Sernau and Claude reduced the proof to 112,827 lines and produced a 477,124-line more readable version, both of which were formally verified.",
+    "source_url": "https://spectrum.ieee.org/riemann-ai-proof"
+   },
+   {
+    "point": "Mathematicians disagree about whether the result yet counts as a proof: Kevin Buzzard says it does, while Andrew Sutherland and Dan Margalit distinguish established truth from human understanding.",
+    "source_url": "https://spectrum.ieee.org/riemann-ai-proof"
+   },
+   {
+    "point": "Clay president Martin Bridson says the institute has not decided whether Alpöge can receive the $1m prize because its rules were written before AI played such a central role.",
+    "source_url": "https://www.bbc.com/news/articles/c6wy0pe2g1jdo"
+   },
+   {
+    "point": "Roughly the first 10 trillion zeros were already known to satisfy the hypothesis, so much of the anticipated value of a solution lay in the new techniques it might reveal.",
+    "source_url": "https://www.scientificamerican.com/article/why-ais-proof-of-the-riemann-hypothesis-is-so-bittersweet/"
+   },
+   {
+    "point": "Hannah Fry argues that mathematics is unlikely to disappear, but worries pure mathematics could increasingly be funded as a cultural or recreational pursuit rather than an economically useful one.",
+    "source_url": "https://www.newscientist.com/article/2601414-hannah-fry-ai-has-solved-the-riemann-hypothesis-is-maths-going-to-die/"
+   }
+  ],
+  "related": [
+   "2026-09-08-openai-claims-to-have-solved-the-navier-stokes-problem",
+   "2026-12-03-the-encryption-panic"
+  ],
+  "tags": [
+   "mathematics",
+   "anthropic",
+   "riemann-hypothesis",
+   "formal-verification",
+   "millennium-prize-problems"
+  ],
+  "tldr": "An AI-assisted Riemann hypothesis proof passed computer checks, but no human fully understands it and the $1m prize is undecided."
+ }
+}

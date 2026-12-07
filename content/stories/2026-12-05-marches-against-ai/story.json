@@ -1,0 +1,50 @@
+{
+ "slug": "2026-12-05-marches-against-ai",
+ "title": "Marches against AI",
+ "created_at_utc": "2026-12-07T20:57:40+00:00",
+ "language": "en",
+ "source_count": 3,
+ "total_words": 2739,
+ "sources": [
+  {
+   "kind": "article",
+   "url": "https://www.latintimes.com/protesters-demand-treaty-halt-advanced-ai-development-601363",
+   "title": "Across Four Continents, Protesters Demand Trump and Xi Negotiate a Treaty to Stop the AI Race",
+   "byline": "Miguel Paiva",
+   "published": "2026-11-15",
+   "fingerprint": "e8bd352a481a2593b8822707727bbf197c6b51426ff37fe0fc04cbdbf7309a41",
+   "fetched_at_utc": "2026-12-07T20:46:08+00:00",
+   "site": "latintimes.com",
+   "words": 857,
+   "note": "",
+   "text_file": "latintimes-com-across-four-continents-protesters-demand-trump-and-xi-n-e8bd352a.txt"
+  },
+  {
+   "kind": "pasted",
+   "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
+   "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
+   "byline": "George Francis Lee",
+   "published": "2026-12-05",
+   "fingerprint": "affbda2635fe35c02bc5887befd0c2b83618025a3ccb7bd5734aa60aeb64718b",
+   "fetched_at_utc": "2026-12-07T20:41:43+00:00",
+   "site": "theguardian.com",
+   "words": 888,
+   "note": "Pasted by hand from the Guardian (the site blocks automated fetching); article body saved, navigation/newsletter/related-link boilerplate removed.",
+   "text_file": "theguardian-com-unified-across-the-political-spectrum-protesters-march-affbda26.txt"
+  },
+  {
+   "kind": "pasted",
+   "url": "https://www.japantimes.co.jp/commentary/2026/12/07/world/safety-ai-arms-race/",
+   "title": "The AI arms race has a new front: safety",
+   "byline": "Catherine Thorbecke (Bloomberg)",
+   "published": "2026-12-07",
+   "fingerprint": "3d74a3d3965219609875f398c1c1e7ad937154e54e25a79ac396fe97cc8ec085",
+   "fetched_at_utc": "2026-12-07T20:57:40+00:00",
+   "site": "japantimes.co.jp",
+   "words": 994,
+   "note": "Pasted by hand (Japan Times blocks automated fetching behind Cloudflare). Opinion column. Its key fact for this story is the photo caption naming the March Against AI Extinction in London on 21 Nov 2026 - the only media mention found; that caption is HIGHLIGHTED at the top of the text.",
+   "text_file": "japantimes-co-jp-the-ai-arms-race-has-a-new-front-safety-3d74a3d3.txt"
+  }
+ ],
+ "failed_links": []
+}

@@ -1,0 +1,50 @@
+{
+ "slug": "2026-12-03-the-encryption-panic",
+ "title": "The encryption panic",
+ "created_at_utc": "2026-12-07T21:24:36+00:00",
+ "language": "en",
+ "source_count": 3,
+ "total_words": 3171,
+ "sources": [
+  {
+   "kind": "article",
+   "url": "https://www.bbc.com/news/articles/cm9w9xrkqk5no",
+   "title": "Tech companies issue urgent call for advanced security over AI threat",
+   "byline": "Gabriela Pomeroy",
+   "published": "2026-12-03",
+   "fingerprint": "daef0213e585d86c80f0798c55da69a662508f7dca9ca27aa1d5327916da96ce",
+   "fetched_at_utc": "2026-12-07T21:24:36+00:00",
+   "site": "bbc.com",
+   "words": 744,
+   "note": "",
+   "text_file": "bbc-com-tech-companies-issue-urgent-call-for-advanced-security-over-ai-daef0213.txt"
+  },
+  {
+   "kind": "pasted",
+   "url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
+   "title": "U.S. Agencies and Tech Giants Urge Cybersecurity Upgrades as A.I. Concerns Grow",
+   "byline": "Dustin Volz, Isabella Kwai and Ryan Mac",
+   "published": "2026-12-03",
+   "fingerprint": "cc7ab91ea39802948ea3bf208a59f40d1bdcb79120daadd74179df5a0462a8ec",
+   "fetched_at_utc": "2026-12-07T21:21:40+00:00",
+   "site": "nytimes.com",
+   "words": 1428,
+   "note": "Pasted by hand (NYT paywall); full article text provided by Nir. Ad, newsletter, related-link and tag blocks removed.",
+   "text_file": "nytimes-com-u-s-agencies-and-tech-giants-urge-cybersecurity-upgrades-a-cc7ab91e.txt"
+  },
+  {
+   "kind": "pasted",
+   "url": "https://www.theguardian.com/technology/2026/dec/03/encryption-ai-artificial-intelligence-secrets-cryptography",
+   "title": "What are the concerns about encryption and what secrets are at stake?",
+   "byline": "Robert Booth, Dan Milmo and Aisha Down",
+   "published": "2026-12-03",
+   "fingerprint": "0e37cf600f4206910b29c6aa81a37baaacb00e654f3f8f0f315e658963092871",
+   "fetched_at_utc": "2026-12-07T21:14:44+00:00",
+   "site": "theguardian.com",
+   "words": 999,
+   "note": "Pasted by hand from the Guardian (site blocks automated fetching; only a paywall teaser came through). Article body saved; page navigation and one inline related-link removed.",
+   "text_file": "theguardian-com-what-are-the-concerns-about-encryption-and-what-secret-0e37cf60.txt"
+  }
+ ],
+ "failed_links": []
+}
