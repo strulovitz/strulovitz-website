@@ -351,6 +351,97 @@ genuinely cannot be produced, the owner must be told clearly and briefly what
 to fill in by hand - never left to discover an empty space later.
 
 --------------------------------------------------------------------------------
+ADDITION 2026-12-08 (Nir's explicit permission given in chat): 6.9.7 NEVER CHANGE
+A SHARED ENVIRONMENT TO FIT NEW CODE - RUN THE CODE THAT FITS THE ENVIRONMENT
+--------------------------------------------------------------------------------
+
+This is law added later; nothing above it was deleted. Nir approved it in chat
+on 2026-12-08: "you have my permission to correct the BIBLE, i wrote it."
+
+THE RULE, IN ONE SENTENCE
+On the GPU machine (Part 01's Forge; now named desktop-linux per Decision 7),
+the image painter must run WITHOUT modifying any shared, already-installed
+software: to make old and new pieces fit together, choose the CODE version
+that matches the packages that are already installed - never upgrade those
+packages to fit newer code.
+
+WHY THIS LAW EXISTS (the real incident, 2026-12-07/08)
+1. The shared ComfyUI at /home/nir/ai-art/ComfyUI was fast-forwarded by an
+   unrelated project on 2026-11-09, but its Python environment was left at the
+   versions the older code expected (comfy-aimdo 0.4.10, comfy-kitchen 0.2.22).
+   Since then the shared install crashes with ModuleNotFoundError:
+   No module named 'comfy_aimdo.storage'.
+2. THE WRONG FIX, which was proposed and then correctly refused: upgrade those
+   packages inside /home/nir/ai-art/venv. That venv is SHARED - the TTS
+   studios and other tools on this same Linux Mint depend on it. Changing
+   versions there to satisfy one project can silently break another. This is
+   the "changing versions risks the other projects" problem Nir named.
+3. THE SECOND WRONG TURN: a brand-new private Python environment was built.
+   It had a different `transformers`, whose MistralConverter signature rejects
+   the call made by the older ComfyUI code, so the render died with
+   "MistralConverter.__init__() missing 1 required positional argument:
+   'vocab_file'". A fresh environment is not automatically a safe one.
+4. THE CORRECT METHOD, PROVEN 2026-12-08 with an actual rendered picture (a
+   red apple on a wooden table, produced locally in 3 minutes of sampling
+   after model load): keep the installed environment EXACTLY as it is, and
+   run a private CODE-ONLY copy of ComfyUI at the commit that matches those
+   installed packages. Nothing shared is written; the picture renders.
+
+THE PROVEN RECIPE (copy it; do not improvise)
+1. Code: the July commit 0cb84e7e of the shared repository, exported WITHOUT
+   touching the shared checkout:
+     git -C /home/nir/ai-art/ComfyUI archive 0cb84e7e | tar -x -C <private dir>
+   Verified private location on 2026-12-08: /home/nir/tools/comfy-sept
+2. Custom node: copy the EXISTING ComfyUI-GGUF node (commit 6ea2651, cloned
+   2026-09-02) from the shared install into the private copy. Do not pull a
+   newer one.
+3. Models: point the private copy at the shared model folder READ-ONLY with
+   extra_model_paths.yaml:
+     comfyui:
+         base_path: /home/nir/ai-art/ComfyUI/models
+         diffusion_models: diffusion_models
+         text_encoders: text_encoders
+         vae: vae
+   The three files are flux2-dev-Q4_K_M.gguf, the Mistral-Small-3.2-24B
+   Instruct 2506 Q4_K_M.gguf text encoder, and flux2-vae.safetensors. Never
+   copy them (about 34 GB) and never write into that folder.
+4. Interpreter: run the private code with the EXISTING shared interpreter, so
+   the installed packages are used unchanged and none are installed:
+     /home/nir/ai-art/venv/bin/python main.py --listen 127.0.0.1 --port 8189
+       --reserve-vram 3 --disable-auto-launch
+   Port 8189 (8188 is a possible other server). Output stays in the private
+   copy's own output/ folder.
+5. The magazine talks to it through the existing switch:
+     COMFY_PORT=8189 uv run stages/images.py ...
+6. BEFORE any long run, paint ONE test image and look at it. Only then start
+   the batch. (This is also Nir's standing rule: one image before a run.)
+7. Stop the private server when painting is finished. It is not a service, it
+   does not start at boot, and only one big AI app at a time may use the
+   12 GB card.
+8. While painting, the machine becomes heavy (RAM and GPU are used hard, the
+   disk cache and CPU offload included). Warn the owner before starting - the
+   whole desktop, browser included, may feel slow. That is normal, not a hang.
+
+FORBIDDEN, FOREVER
+- Never modify /home/nir/ai-art/venv or /home/nir/ai-art/ComfyUI (code or
+  packages). They belong to other projects too.
+- Never upgrade or downgrade a package in a shared environment to satisfy a
+  picture job.
+- Never use --lowvram on this hardware (it was a no-op on 0.28.0 and is not
+  this law's method); use --reserve-vram 3.
+- Never build a fresh Python environment for the painter as the FIRST move.
+  Only if no matching code version can be found may an isolated environment
+  (a container or a private venv) be built, and even then it must not write
+  into shared folders.
+
+WHY THIS IS GENERAL AND NOT A ONE-OFF
+The principle is not about ComfyUI. Any tool that shares an environment with
+other projects is made to work by choosing a compatible version of the tool,
+never by moving the shared ground under the other projects' feet. This is the
+same discipline as Part 01's discovery-before-install rule, applied to
+versions instead of to software.
+
+--------------------------------------------------------------------------------
 6.10 THE GOLDEN SET AND THE NIGHTLY CANARY (QUALITY WITHOUT A CODER)
 --------------------------------------------------------------------------------
 

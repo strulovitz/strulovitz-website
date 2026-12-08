@@ -844,3 +844,30 @@ naming exactly the story, the model/seat, and which picture is missing, so Nir
 can supply it himself (OpenRouter or wherever). The same
 queue/three-tries/clear-report rule covers failures of the local painter
 (FLUX). Law location: Bible Part 06, addition 6.9.6.
+
+DECISION 29 - THE IMAGE PAINTER NEVER CHANGES A SHARED ENVIRONMENT
+Date: 2026-12-08
+Decided by: Nir, in chat, after he noticed the contradiction himself: "why
+yesterday you agreed with me that changing versions (of comfy's things) risks
+the other projects, like the TTS, that were installed in the same day... and
+today you say there is no problem, this sounds illogical." He then granted
+permission to write the rule into the Bible: "you have my permission to correct
+the BIBLE, i wrote it."
+
+Ruling: on this Linux Mint machine the local image painter may never upgrade or
+downgrade anything inside the shared ComfyUI install (/home/nir/ai-art/ComfyUI)
+or its shared Python environment (/home/nir/ai-art/venv), because the TTS
+studios and other projects depend on them - changing versions there is what
+breaks other projects. Compatibility is reached the other way round: keep the
+installed packages exactly as they are and run a private CODE-ONLY copy of
+ComfyUI at the commit that matches them (proven 2026-12-08 with commit
+0cb84e7e + the existing ComfyUI-GGUF node, models mounted read-only, the
+existing interpreter, port 8189, --reserve-vram 3, one test image before any
+long run). A fresh environment is not automatically safer either - a new venv
+with a newer transformers was exactly what broke the render on 2026-12-07.
+Only if no matching code version can be found may a truly isolated environment
+be built, and it must still never write into shared folders.
+
+Law location: Bible Part 06, addition 6.9.7. General principle: a shared
+environment is never moved under other projects' feet; the tool is matched to
+it, not the reverse.
