@@ -20,6 +20,8 @@ from pathlib import Path
 
 LOG = Path(sys.argv[1] if len(sys.argv) > 1 else "/tmp/opencode/paint-2026-12-08.log")
 COMFY_LOG = Path("/tmp/opencode/comfy-sept.log")
+TEXT_LOG = Path("/tmp/opencode/text-2026-12-08.log")
+TEXT_TOTAL = 21  # the missing OpenRouter editions for the third edition
 
 
 def gpu() -> str:
@@ -45,6 +47,47 @@ def current_step() -> str:
     except Exception:
         pass
     return "loading models / decoding"
+
+
+def text_block() -> None:
+    if not TEXT_LOG.exists():
+        return
+    lines = TEXT_LOG.read_text(errors="ignore").splitlines()
+    done = [l for l in lines if re.search(r"\d+s\s+\d+ written", l)]
+    failed = [l for l in lines if "FAILED:" in l]
+    costs = [float(m.group(1)) for l in done for m in [re.search(r"\$([0-9.]+)", l)] if m]
+    secs = [float(m.group(1)) for l in done
+            for m in [re.search(r"\s(\d+)s\s+\d+ written", l)] if m]
+    starts = [(i, m.group(1)) for i, l in enumerate(lines)
+              for m in [re.search(r"=== MODEL (\S+) START", l)] if m]
+    ends = [i for i, l in enumerate(lines) if "=== MODEL" in l and " END " in l]
+    last_end = max(ends) if ends else -1
+    current = starts[-1] if starts and starts[-1][0] > last_end else None
+
+    n = len(done)
+    print()
+    print("TEXT EDITIONS (OpenRouter)")
+    print("-" * 44)
+    print(f"Done: {n}/{TEXT_TOTAL}  ({n / TEXT_TOTAL * 100:.0f}%)   Left: {TEXT_TOTAL - n}"
+          f"   cost ${sum(costs):.2f}")
+    if current:
+        model_id = current[1]
+        per_model = {"minimax/minimax-m4": 3, "stepfun/step-5": 6,
+                     "z-ai/glm-5.4": 6, "qwen/qwen4-max": 6}.get(model_id, 6)
+        in_model = sum(1 for l in lines[current[0]:]
+                       if re.search(r"\d+s\s+\d+ written", l))
+        print(f"Now:  {model_id} — {in_model}/{per_model} finished for this model")
+        if secs and n < TEXT_TOTAL:
+            remaining = (TEXT_TOTAL - n) * (sum(secs) / len(secs))
+            finish = datetime.now() + timedelta(seconds=remaining)
+            print(f"Time left: ~{remaining / 60:.0f} min   (finish ~{finish.strftime('%H:%M')})")
+        print("STATE: running")
+    elif n >= TEXT_TOTAL:
+        print("STATE: finished")
+    else:
+        print("STATE: chain not running / log idle")
+    if failed:
+        print(f"Failures so far: {len(failed)}")
 
 
 def main() -> int:
@@ -83,7 +126,7 @@ def main() -> int:
     running = subprocess.run(["pgrep", "-af", "stages/images.py"],
                              capture_output=True, text=True).stdout.strip()
 
-    print("AI PANORAMA — PICTURE PAINTING")
+    print("AI PANORAMA — LIVE STATUS")
     print("-" * 44)
     if total:
         pct = done / total * 100
@@ -111,6 +154,7 @@ def main() -> int:
         print("STATE: running")
     else:
         print("STATE: no painting process is running")
+    text_block()
     print(gpu())
     return 0
 
