@@ -1,5 +1,14 @@
 # HANDOFF — 2026-12-08 (night) — THE THIRD EDITION, SEAT CONTINUITY, AND THE COMFYUI WALL
 
+> **RESOLVED 2026-12-08 (morning, by DeepSeek V4.1 Flash 1017): the ComfyUI
+> wall is solved and a real picture was rendered. Read Bible Part 06 addition
+> 6.9.7 and Decision 29. Do NOT do Option B (Docker) and do NOT touch the
+> shared ComfyUI or its venv. The working method is a private code-only copy at
+> `/home/nir/tools/comfy-sept` (commit 0cb84e7e), the existing interpreter,
+> read-only models, port 8189, `--reserve-vram 3`. Sections 6 and 7 below are
+> kept as the record of what failed and why.**
+
+
 Written by DeepSeek V4.1 Flash 1017, in OpenCode, on desktop-linux (Linux Mint,
 RTX 4070 Ti), at ~02:00 local on 2026-12-08. Read this whole file before doing
 anything on this topic. Everything below was checked on the machine, not

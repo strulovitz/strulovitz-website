@@ -1,5 +1,22 @@
 # AI Panorama Workflow — Local Image Generation (ComfyUI + FLUX.2)
 
+> **LAUNCH METHOD CORRECTED 2026-12-08 — READ THIS FIRST.**
+> The shared install (`/home/nir/ai-art/ComfyUI` + `/home/nir/ai-art/venv`) must
+> never be edited or upgraded again: those packages are shared with the TTS
+> studios and other projects. The proven working way is a private CODE-ONLY copy
+> of ComfyUI at commit `0cb84e7e` (matching the installed packages), using the
+> existing interpreter and read-only models, on port 8189.
+> Law: `bible/part-06.md` addition 6.9.7; `DECISIONS.md` Decision 29.
+> The old `8188` commands below are kept only as history — do not run them.
+> Working start command:
+> ```
+> cd /home/nir/tools/comfy-sept && setsid nohup /home/nir/ai-art/venv/bin/python main.py \
+>   --listen 127.0.0.1 --port 8189 --reserve-vram 3 --disable-auto-launch \
+>   > /tmp/opencode/comfy-sept.log 2>&1 < /dev/null &
+> ```
+> and the pipeline uses it with `COMFY_PORT=8189 uv run stages/images.py ...`.
+
+
 Written 2026-09-02 by Claude Sonnet 5 in OpenCode, on desktop-linux (Linux Mint 22, RTX 4070 Ti 12GB, 64GB RAM). This document exists so that if OpenCode restarts, crashes, or a different agent picks this up, they can continue from exactly this point without losing anything. Read this whole file before doing anything else on this topic.
 
 ## WHAT THIS IS FOR
@@ -39,7 +56,13 @@ Files in place, verified sizes:
 
 Disk: `/home/nir` has 1.1TB free (of 1.7TB) after all downloads.
 
-ComfyUI process: was running on `127.0.0.1:8188` at the end of this session (started via `python /home/nir/ai-art/ComfyUI/main.py --listen 127.0.0.1 --port 8188`, backgrounded with `setsid nohup ... < /dev/null &` so it survives the tool's shell closing). It will NOT survive an actual reboot or OpenCode restart killing the process tree — check with `ps aux | grep main.py` and restart if needed using the exact command above (venv must be activated first: `source /home/nir/ai-art/venv/bin/activate`).
+ComfyUI process: DO NOT start it from the shared install any more (see the
+2026-12-08 banner at the top). The shared code was fast-forwarded later and no
+longer matches its packages. Start the private copy at
+`/home/nir/tools/comfy-sept` on port 8189 with the shared interpreter, exactly
+as shown in the banner, and check it answers with
+`curl -s http://127.0.0.1:8189/system_stats`. It does not start at boot and
+must be stopped when painting is done.
 
 Working test workflow (JSON API format) was saved at `/tmp/opencode/flux2_workflow_q4_v2.json` — **this is in /tmp, which does NOT survive a reboot.** If it's gone, rebuild it: UnetLoaderGGUF (flux2-dev-Q4_K_M.gguf) → CLIPLoaderGGUF (Mistral Q4_K_M, type=flux2) → CLIPTextEncode (your prompt) → FluxGuidance (guidance=4.0) for positive, ConditioningZeroOut (same CLIPTextEncode output) for negative → EmptyLatentImage (1024x1024) → KSampler (cfg=1.0, steps=28, sampler=euler, scheduler=simple) → VAEDecode (flux2-vae.safetensors) → SaveImage. Worth saving this workflow JSON into the repo under a `comfy/` folder (Part 06, 6.9.3 mentions `comfy/style.md` as the expected location for image-generation config) so it survives properly — not done yet, worth doing next session.
 
@@ -284,8 +307,11 @@ up.
 across 27 real images with zero failures:** start ComfyUI with
 `--reserve-vram 3` instead of `--lowvram`:
 ```
-python /home/nir/ai-art/ComfyUI/main.py --listen 127.0.0.1 --port 8188 --reserve-vram 3
+# OLD (do not use any more — start the private copy on 8189, see the top banner)
+# python /home/nir/ai-art/ComfyUI/main.py --listen 127.0.0.1 --port 8188 --reserve-vram 3
 ```
+The flag itself is still correct and required; only the code location and port
+changed on 2026-12-08 (Bible 6.9.7).
 `--reserve-vram 3` tells ComfyUI's DynamicVRAM loader to keep 3 GB free at
 all times instead of its default ~1.2 GB, so there is always real headroom
 for the text encoder's on-the-fly GGUF dequantization. Confirmed by directly
