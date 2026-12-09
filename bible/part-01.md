@@ -338,6 +338,77 @@ The contract that makes local publishing safe and atomic:
    may be pruned during quarterly cleanup (Part 12).
 
 --------------------------------------------------------------------------------
+ADDITION 2026-12-10 (Nir's explicit request): 1.9A TWO COMPUTERS, ONE SHELF —
+THE EXACT SWITCH BETWEEN DESKTOP-LINUX AND LAPTOP-LINUX
+--------------------------------------------------------------------------------
+
+This is law added later; nothing above it was deleted. Nir: "there are 2
+computers, desktop pc and laptop pc... laptop pc should also be the server of
+the websites, like half of the time i serve from there, so it needs to work
+exactly the same... document it in the BIBLE how to do it exactly."
+
+THE PRINCIPLE
+The two home Linux PCs are EQUAL shelves. Either can serve every website at
+full quality. Only ONE of them may be serving at any moment, because the two
+build their own `exports/` folders independently and two live tunnels would
+send different visitors to different versions of the site. The switch is a
+planned hand-over, not a race.
+
+WHAT EVERY HOSTING COMPUTER MUST HAVE (once, not per switch)
+1. The repository families cloned under $HOME: strulovitz-website, Anime,
+   peaktogether-website, second-opinion, demoscene-museum, crystal-balls.
+   (`hosting/bin/sites-on` pulls or clones them by their GitHub names.)
+2. Caddy and cloudflared installed, and the user services linked:
+   `site-caddy.service`, `site-tunnel.service`, `site-nosleep.service`.
+3. Its OWN Cloudflare Tunnel token, stored OUTSIDE every repository at
+   `~/.config/site-hosting/tunnel-token`, mode 600. Never in git, never
+   pasted into a document.
+4. The launchers installed once with `hosting/bin/install-launchers`.
+5. Nothing else. `exports/` is BUILD OUTPUT and is deliberately not in git;
+   each machine builds its own on first start (or when `site/` changes).
+
+THE SWITCH, IN THIS EXACT ORDER (irreversible step first)
+1. On the computer that is serving RIGHT NOW, run:
+       ~/strulovitz-website/hosting/bin/sites-off
+   Then run:
+       ~/strulovitz-website/hosting/bin/sites-status
+   It must say the three services are stopped. Do not continue until it does.
+   (Two tunnels at once is the one forbidden state.)
+2. On the OTHER computer, make sure it has internet and its own tunnel token
+   (checklist above), then run:
+       ~/strulovitz-website/hosting/bin/sites-on
+   It pulls all six repositories, rebuilds the Strulovitz export if `site/`
+   or `ops/build-export.py` changed, points `exports/current` at the live
+   version, starts Caddy + the tunnel + keep-awake, then runs sites-check.
+3. On that same computer, run:
+       ~/strulovitz-website/hosting/bin/sites-status
+       ~/strulovitz-website/hosting/bin/sites-check
+   sites-check must print no broken links and no unpushed files.
+4. Verify over the REAL internet, not only localhost:
+       curl -s https://www.strulovitz.org/hosted-by
+   It must name the computer that is now serving (its hostname). If it still
+   names the old computer, Cloudflare is still routing to the old tunnel:
+   go back to step 1 and make sure the old computer really stopped.
+   Then open the site in a browser with a cache-busting reload.
+5. Only then tell Nir the sites are on the new computer.
+
+PUBLISHING A NEW VERSION WHILE HOSTING
+Do the build on the computer that is serving (or build there after the switch):
+`python3 ops/build-export.py`, confirm the validator gate (Part 12, 12.3),
+then `hosting/bin/sites-on` (or point `exports/current` at the new folder).
+The other computer needs NO copy of `exports/`: when its turn comes, step 2
+rebuilds everything it serves from the repositories it pulled.
+
+IF THE SWITCH FAILS
+The previous computer is the safe place. Run `sites-off` on the failed one,
+then `sites-on` on the previous one, and verify `hosted-by` names it again.
+The websites have to be on one of the two computers before any diagnosis.
+
+ROLLBACK OF A BAD RELEASE (either computer)
+Point `exports/current` back at the previous version folder (kept locally, and
+recorded in `ops/pointers/`). One step, no upload.
+
+--------------------------------------------------------------------------------
 1.10 WHAT AGENTS MAY INSTALL, AND HOW
 --------------------------------------------------------------------------------
 

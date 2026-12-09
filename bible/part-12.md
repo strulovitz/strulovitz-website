@@ -156,6 +156,8 @@ mandatory set:
     identically)
 6.  run-an-edition-cycle (Part 10, 10.8)
 7.  quarterly-dependency-review (Part 07, 7.7.2)
+8.  switch-hosting-between-computers (Part 01, 1.9A: sites-off, then sites-on,
+    then sites-status + sites-check + the public /hosted-by check)
 8.  quarterly-layout-epoch (Part 03, 3.2)
 9.  incident playbooks (Part 07, 7.9 — cross-linked, same format)
 10. machine-reinstall (Atlas or Forge from bare Linux to working

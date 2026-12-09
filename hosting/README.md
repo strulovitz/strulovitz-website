@@ -47,6 +47,10 @@ scripts there, and use that computer's own private tunnel token. Do not run
 both tunnels for the same websites simultaneously. Use `sites-on` then
 `sites-status` on the new computer. No DreamHost deploy script is used.
 
+The EXACT ordered switch procedure (sites-off on the old machine, verify it is
+stopped, sites-on on the other, sites-status, sites-check, then the public
+`/hosted-by` check) is law in Bible Part 01, 1.9A.
+
 ## Second Opinion at /2nd-opinion/
 
 `https://www.strulovitz.org/2nd-opinion/` is served straight from the separate
