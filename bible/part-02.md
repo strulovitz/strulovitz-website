@@ -65,7 +65,7 @@ entities are internal machinery and are never rendered as graph nodes.
    `t_event`. Confusing the two clocks is a bug.
 
 3. SCHEMA VERSIONS. Every export file and every Neo4j record type carries
-   `schema_version` (integer). The pre-upload validator (Part 12) rejects
+   `schema_version` (integer). The pre-publish validator (Part 12) rejects
    any file whose schema_version does not match the current `schemas/`
    definitions. Schema changes are ledger events with migration notes.
 
@@ -503,6 +503,6 @@ Three plain-language notes for you, Nir:
 
     The most important sentence in this Part is "claims are the atoms." It means: if anyone (a reader, a lawyer, a rival, a future you) ever asks "where did THIS number come from?", the site can answer with the exact paragraph or the exact second of video, forever. That is the trust engine of the whole magazine — and it's also the legal armor from the Cohere ruling, built into the data itself.
     Your tags idea got a promotion. Tags aren't labels anymore — each tag IS an encyclopedia page (with its ELI5, exactly as you designed in your first message). Same thing, one less moving part, and your original vision of "concept nodes with ELI5 that articles link to like Wikipedia" is now literally the structure of the database.
-    The "sorted by importance" trick in the export (2.10) quietly replaced a whole pile of files I once planned: the website just reads MORE of one file to show more detail. Simpler for FileZilla, simpler for weak agents, faster for readers.
+    The "sorted by importance" trick in the export (2.10) quietly replaced a whole pile of files I once planned: the website just reads MORE of one file to show more detail. Simpler to publish locally, simpler for weak agents, faster for readers.
 
 Say the word and I deliver Part 03 — Layout and Geometry next: how nodes get their positions, the epochs and the no-jumping rule, the meaning of w, and the exact 4D projection math the renderer will use. Give Madie my regards!!! :-)

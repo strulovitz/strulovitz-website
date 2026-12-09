@@ -18,7 +18,7 @@ LAW 12 (Archive Safety) in daily practice.
 --------------------------------------------------------------------------------
 
 This Part defines how the project is OPERATED: the job ledger (the
-flight recorder), the backup and restore discipline, the pre-upload
+flight recorder), the backup and restore discipline, the pre-publish
 validator, the runbooks, the cost reporting, the maintenance calendar,
 and vacation mode. Everything here is designed for one operator (Nir,
 non-coding) plus interchangeable AI agents with no memory of each
@@ -62,17 +62,17 @@ WHAT IS BACKED UP, WHERE, HOW OFTEN:
    automated weekly dump on Atlas, compressed, dated, hash-recorded in
    the ledger. THREE COPIES: (a) on Atlas; (b) synced to Forge over
    Tailscale (second machine, same apartment — covers disk death);
-   (c) uploaded by Nir's monthly FileZilla ritual to a PRIVATE,
-   non-web-accessible folder on Dreamhost (second country — covers
-   fire, theft, ransomware; the truck's garage abroad, using zero new
-   tools). The Telegram reminder includes the file name and size to
-   drag.
+   (c) a monthly encrypted copy on external media (USB or small
+   drive) that Nir can keep off-site, for example at the apartment in
+   Romania (second country — covers fire, theft, ransomware). The
+   Telegram reminder names the file and its size. DreamHost is gone
+   (2026-09-29), so no cloud folder is used for this.
 2. THE REPOSITORY (code + Bible + configs + schemas): Git on Atlas,
    mirrored on Forge, pushed to GitHub (backup role only, LAW 4).
    Three copies by nature.
 3. FROZEN SOURCES (the evidence bundles, Part 06, 6.2.4): weekly
-   rsync Atlas -> Forge; quarterly archive bundle uploaded to the
-   private Dreamhost folder. These make claims re-verifiable forever.
+   rsync Atlas -> Forge; quarterly archive bundle written to the same
+   off-site external media. These make claims re-verifiable forever.
 4. IMAGES + EXPORTS: regenerable from database + seeds, therefore
    SECOND-CLASS backups: latest export lives on the shelf (it IS the
    live site), image assets sync Atlas <-> Forge. We back up truth,
@@ -96,13 +96,15 @@ THE RESTORE TEST (what makes backups real):
    boring.
 
 --------------------------------------------------------------------------------
-12.3 THE PRE-UPLOAD VALIDATOR (THE LAST GATE BEFORE THE SHELF)
+12.3 THE PRE-PUBLISH VALIDATOR (THE LAST GATE BEFORE THE FLIP)
 --------------------------------------------------------------------------------
 
 One command (`ops/validate.py <export-folder>`), run automatically at
-the end of every EXPORT and REQUIRED to pass before Telegram tells Nir
-an export is ready to drag (Part 01, 1.8.9). Checks, consolidated from
-all Parts:
+the end of every EXPORT and REQUIRED to pass before `exports/current` is
+pointed at the new folder (Part 01, 1.8.9). DreamHost and the FileZilla
+upload no longer exist (Part 00, LAW 4, correction 2026-12-10); the
+validator now gates the local flip, not an upload. Checks, consolidated
+from all Parts:
 
 1. STRUCTURE: every file in manifest.json with matching sha256; no
    file outside the manifest; pointer.json target exists; previous-
@@ -133,7 +135,7 @@ all Parts:
    arrays render on every page whose story has one.
 8. VERDICT: a plain-language PASS/FAIL report to Telegram; FAIL
    blocks the build (the export folder is marked unshippable in the
-   ledger and is never offered to Nir for upload).
+   ledger and `exports/current` is never pointed at it).
 
 --------------------------------------------------------------------------------
 12.4 RUNBOOKS (THE PROJECT'S MEMORY OF HOW)
@@ -145,8 +147,8 @@ same skeleton: WHEN TO USE, BEFORE YOU START, STEPS (numbered, one
 action each), HOW YOU KNOW IT WORKED, IF IT FAILS, ROLLBACK. The
 mandatory set:
 
-1.  weekly-build-and-deploy (the FileZilla ritual, with screenshots)
-2.  rollback-the-site (re-upload previous pointer.json — one page)
+1.  weekly-build-and-publish (build, validate, flip `exports/current`)
+2.  rollback-the-site (point `exports/current` back one version — one page)
 3.  restore-from-backups (the drill script, 12.2.6-7)
 4.  rotate-a-secret (per secret, Part 07, 7.4.5)
 5.  add-a-source-to-watchlist / approve-new-topic / approve-new-entity
@@ -168,8 +170,8 @@ of the job, by law.
 --------------------------------------------------------------------------------
 
 1. EVERY spend source is ledger-visible: OpenRouter per call (via
-   llm.py, Part 06, 6.11), per stage, per story, per edition;
-   Dreamhost + domain (fixed, entered once yearly); electricity is
+   llm.py, Part 06, 6.11), per stage, per story, per edition; the
+   domain name (fixed, entered once yearly); electricity is
    acknowledged as real but untracked (sanity over accounting).
 2. THE MONTHLY COST REPORT to Telegram, in plain words: total spend;
    cost per published node; cost per edition; the three most
@@ -193,13 +195,13 @@ message; silence on any scheduled item is itself an alert (the dead-
 canary principle, Part 06, 6.10.2):
 
 1. NIGHTLY: pipeline canary (GREEN/RED).
-2. WEEKLY: build + export + validate + deploy ritual; OpenRouter
+2. WEEKLY: build + export + validate + publish (flip `exports/current`); OpenRouter
    snapshot (Part 09, 9.4 — with its own failure alarm); Neo4j dump +
    Forge sync; quality sample (2 stories, Part 06, 6.10.3); weekly
    digest + diff video publish.
 3. MONTHLY: cost report; owner metrics (median panorama age, quota
-   fills, Part 08, 8.3); backup upload reminder (the private-folder
-   drag); hindsight grading batch (Part 08, 8.7); kitchen port-scan
+   fills, Part 08, 8.3); backup copy reminder (the off-site external
+   media); hindsight grading batch (Part 08, 8.7); kitchen port-scan
    audit (Part 07, 7.6.1).
 4. ISSUE-MONTHLY (the 25th-28th): freeze, edition runs, scoreboard,
    issue assembly, publish (Part 11, 11.4.4).
@@ -220,7 +222,7 @@ canary principle, Part 06, 6.10.2):
 
 The entire steady-state human workload, itemized against LAW 11:
 
-1. ~10 min: the deploy ritual (FileZilla drag + pointer flip +
+1. ~10 min: the publish ritual (build, validator, one-command flip,
    build-health glance on the phone).
 2. ~10 min: approval batch (new topics/entities/canon diffs — one-tap
    each, batched by the pipeline into ONE session).

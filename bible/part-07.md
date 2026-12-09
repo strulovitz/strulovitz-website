@@ -135,7 +135,7 @@ The core principle: SOURCE TEXT IS DATA, NEVER DIALOGUE. Concretely:
    eval), no third-party origins at all (we have none — no analytics,
    no CDNs, no fonts from Google; everything is in the export folder
    per LAW 4). The dumbest possible CSP is also the strongest.
-3. THE VALIDATOR ENFORCES IT: the pre-upload validator (Part 12)
+3. THE VALIDATOR ENFORCES IT: the pre-publish validator (Part 12)
    scans every export file: no `<script` outside our named bundle
    files, no event-handler attributes, no non-allowlisted URLs, no
    non-ASCII control characters in Bible/docs files, all JSON parses,
@@ -154,8 +154,9 @@ The core principle: SOURCE TEXT IS DATA, NEVER DIALOGUE. Concretely:
 
 1. INVENTORY (kept current in `ops/secrets-inventory.md` — names and
    locations only, NEVER values): OpenRouter API key(s), Telegram bot
-   token, FTP credentials, Tailscale node keys, GitHub deploy key,
-   Neo4j password.
+   token, the Cloudflare Tunnel token (kept outside the repositories at
+   ~/.config/site-hosting/tunnel-token, mode 600), Tailscale node keys,
+   GitHub deploy key, Neo4j password.
 2. STORAGE: `.env` files on the kitchen machines, mode 600, owned by
    the pipeline user; NEVER committed (enforced by gitignore + a
    pre-commit scanner that greps staged diffs for key patterns and
@@ -169,9 +170,10 @@ The core principle: SOURCE TEXT IS DATA, NEVER DIALOGUE. Concretely:
 4. BLAST RADIUS: separate OpenRouter keys for pipeline vs interactive
    agent use, each with its own provider-side spend limit, so a leak
    of one is capped and rotatable without stopping the other.
-   FTP credentials live ONLY in Nir's FileZilla (the agents never
-   deploy — the human ritual of Part 01, 1.9 is also a security
-   boundary: no agent can touch the live site, ever).
+   There are no FTP credentials any more: DreamHost was left on
+   2026-09-29 and publishing is a local symlink flip on the serving PC
+   (Part 01, 1.9). The Cloudflare Tunnel token is the only public-path
+   secret and it lives outside every repository.
 5. ROTATION: quarterly rotation reminder via Telegram (Part 12's
    calendar); immediate rotation on any suspicion; the runbook for
    each rotation is written for Nir-with-an-agent, step by step.
@@ -270,10 +272,10 @@ NEVER:
 1. SUSPECTED KEY LEAK: first move = rotate at provider (kills the old
    key globally), then audit ledger spend, then find the leak path.
    NEVER "wait and watch".
-2. SITE DEFACEMENT OR BROKEN RELEASE: first move = re-upload previous
-   pointer.json (Part 01 rollback — one file, one minute, from any
-   computer with FileZilla), then investigate offline. The live site
-   is repaired BEFORE diagnosis.
+2. SITE DEFACEMENT OR BROKEN RELEASE: first move = point `exports/current`
+   back at the previous version folder (Part 01 rollback — one step, one
+   minute, on the serving PC; `ops/pointers/` records the history), then
+   investigate offline. The live site is repaired BEFORE diagnosis.
 3. INJECTION FOUND IN OUTPUT: pull the affected story (a pointer-file
    release without it), add the payload to the injection canaries
    (7.1.4), publish a correction (Part 02 Correction record — we
@@ -308,7 +310,7 @@ AUTHOR'S COMMENTARY - NOTES ON PART 07 (not law)
 Three plain-language notes for you, Nir:
 
     The scariest attack has a boring defense. The "poisoned subtitle" attack (someone hides commands for YOUR agents inside a YouTube transcript) is defeated mainly by an architecture choice you've already approved: the models that read the internet can't use tools, and the models that use tools never read the internet — they only ever see the cleaned claim list. The wall isn't a clever prompt; it's that the two jobs never happen in the same room.
-    Your FileZilla ritual turned out to be a security feature. Because only YOUR hands ever touch the live site, no agent — hacked, confused, or malicious — can ever deface it. And if a release is ever bad, your entire emergency response is re-uploading one tiny file. The least technical part of the project is also its strongest lock.
-    The playbooks are written for 3 AM. Each incident page starts with FIRST MOVE — the one action to take before understanding anything. Rotate the key. Re-upload the pointer. You never need to diagnose under stress; diagnosis comes after the bleeding stops.
+    Local publishing turned out to be a security feature. The live site is just a symlink to a finished folder, so no visitor can see a half-built release, and an emergency rollback is pointing it at yesterday's folder — one step, no upload, no credentials.
+    The playbooks are written for 3 AM. Each incident page starts with FIRST MOVE — the one action to take before understanding anything. Rotate the key. Point `exports/current` back. You never need to diagnose under stress; diagnosis comes after the bleeding stops.
 
 Say the word and I deliver Part 08 — Advantage 0 Mechanics next: the importance and prominence system, panorama quotas, how news decays into encyclopedia, the changelog, and the hindsight index. Give Madie my regards!!! :-)

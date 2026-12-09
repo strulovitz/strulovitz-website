@@ -871,3 +871,26 @@ be built, and it must still never write into shared folders.
 Law location: Bible Part 06, addition 6.9.7. General principle: a shared
 environment is never moved under other projects' feet; the tool is matched to
 it, not the reverse.
+
+DECISION 30 - THERE IS NO DREAMHOST: THE SHELF IS OUR OWN PC
+Date: 2026-12-10
+Decided by: Nir, correcting the agent in chat: "didn't you write to yourself
+that we do not have Dreamhost at all anymore?!? look in the whole fucking
+strulovitz website repository and understand the situation and update your
+fucking BIBLE correct it!!!"
+
+Ruling: the DreamHost VPS was left entirely on 2026-09-29 and must never be
+mentioned as the live host again. The public site is served by one of Nir's
+own Linux PCs from the repository's `exports/` folder through Caddy
+(127.0.0.1:8081) and the Cloudflare Tunnel. Publication is local: a complete
+versioned folder is built under `exports/`, then `exports/current` is pointed
+at it (the `hosting/bin/sites-on` script does exactly this; Caddy serves
+`exports/current`). Rollback is pointing `exports/current` back at an older
+version folder. There is no FTP, no SFTP, no FileZilla and no upload step,
+and no password is needed to publish. GitHub remains backup and
+documentation only.
+
+Law locations updated: Bible Part 00 LAW 4 (with a dated correction note),
+Part 01 (1.1, 1.9, backups), Part 02 (validator wording), Part 04, Part 07
+(secrets and incident rollback), Part 12 (12.3 validator, 12.4 runbooks,
+12.5 costs, 12.6 calendar), Part 13 (milestone rule).

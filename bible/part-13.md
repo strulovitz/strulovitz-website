@@ -25,8 +25,9 @@ agents work through them. Principles that shaped the order:
    difficulty at the beginning, or the whole thing remains a dream.
 2. HISTORY STARTS ON DAY ONE. The weekly snapshot cron (Part 09, 9.4)
    cannot be backfilled. It ships in Milestone 0, before everything.
-3. EVERY MILESTONE ENDS DEPLOYED. Each milestone's DONE includes the
-   FileZilla ritual putting something real on strulovitz.org. No
+3. EVERY MILESTONE ENDS PUBLISHED. Each milestone's DONE includes one
+   local build-and-flip putting something real on strulovitz.org (the
+   home PC serves it through Caddy and the Cloudflare Tunnel). No
    six-month dark tunnels; the site grows in public from week one.
 4. OPS GROWS WITH THE SYSTEM, NOT AFTER IT. Ledger, validator, canary,
    and backups appear in early milestones in minimal form and harden

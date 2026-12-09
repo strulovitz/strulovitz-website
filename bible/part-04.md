@@ -311,7 +311,7 @@ END OF PART 04
 AUTHOR'S COMMENTARY - NOTES ON PART 04 (not law)
 --------------------------------------------------------------------------------
 
-(Two stray characters slipped in again — section 4.6 "Quest-specific措施" should read "Quest-specific measures". Same cleanup instruction as last time for the committing agent: fix that one word, everything else is clean. I've noticed this happens occasionally in very long outputs; the pre-upload validator in Part 12 will also catch non-ASCII characters in Bible files as a rule.)
+(Two stray characters slipped in again — section 4.6 "Quest-specific措施" should read "Quest-specific measures". Same cleanup instruction as last time for the committing agent: fix that one word, everything else is clean. I've noticed this happens occasionally in very long outputs; the pre-publish validator in Part 12 will also catch non-ASCII characters in Bible files as a rule.)
 
 Three plain-language notes for you, Nir:
 

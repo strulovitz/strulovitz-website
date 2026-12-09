@@ -210,25 +210,40 @@ lists and plain headers are the only structure allowed. This law exists
 because downstream AI agents do not complain about information lost in
 paste -- they silently improvise, which poisons the project.
 
-LAW 4 -- THE DUMB SERVER LAW.
-The public server (Dreamhost VPS) receives STATIC FILES ONLY, uploaded by
-Nir via FileZilla over FTP. No SSH. No server-side code, no PHP, no
-databases on the server, no serverless platforms, no GitHub Pages, no
-Cloudflare hosting. The live site is pure HTML + JavaScript + JSON +
-binary data files + images, and all computation happens either at home
-(the kitchen) or in the visitor's browser. Interactive write-paths (votes,
-feedback) route through the existing Telegram bot, never through the
-server. GitHub is backup and documentation ONLY; nothing runs from it and
-the site must survive GitHub being unreachable.
+LAW 4 -- THE DUMB SHELF LAW.
+The public site is served by ONE of Nir's home Linux PCs (desktop-linux or
+laptop-linux, whichever is hosting that day), from the repository's
+`exports/` folder, through Caddy on `127.0.0.1:8081` and a Cloudflare
+Tunnel. DreamHost was left entirely on 2026-09-29: there is no rented
+server, no FTP, no FileZilla and no upload step any more. The shelf still
+receives STATIC FILES ONLY: HTML, JavaScript, CSS, JSON, binary data files,
+images, fonts. No SSH. No server-side code, no PHP, no database, no
+serverless platform, no GitHub Pages, no Cloudflare hosting of the files
+(the Tunnel only carries traffic). The live site is pure files and all
+computation happens either at home (the kitchen) or in the visitor's
+browser. Interactive write-paths (votes, feedback) route through the
+existing Telegram bot, never through the server. GitHub is backup and
+documentation ONLY; nothing runs from it and the site must survive GitHub
+being unreachable.
+
+CORRECTION 2026-12-10 (Nir: "we do not have Dreamhost at all anymore").
+The old wording of this law said the site was uploaded by Nir to a
+Dreamhost VPS via FileZilla. That server no longer exists for this
+project. Publication is now local and atomic: the build writes a complete
+versioned folder under `exports/`, and `exports/current` is pointed at it
+(the `hosting/bin/sites-on` script does this, and Caddy serves
+`exports/current`). Rollback is pointing `exports/current` back at an
+older version folder.
 
 LAW 5 -- THE KITCHEN LAW.
 All heavy machinery lives on Nir's two home Linux PCs: Neo4j as the single
 permanent source of truth for all knowledge (articles, claims, entities,
 tags, editions, benchmarks, snapshots), the Python pipeline, the layout
 computation, and ComfyUI image generation. The pipeline's final output is
-always one folder, mirroring the website structure file-for-file, that Nir
-drags to the server in FileZilla. Deployments are atomic via versioned
-folders plus a tiny pointer file uploaded last (details in Part 12).
+always one folder, mirroring the website structure file-for-file, which the
+serving home PC publishes from `exports/`. Deployments are atomic via
+versioned folders plus `exports/current`, flipped last (details in Part 12).
+No upload and no FTP exist any more.
 
 LAW 6 -- THE LOCAL MODELS LAW.
 No local text-generation models, ever. All text LLM work goes through the
@@ -282,7 +297,8 @@ plain language, via Telegram or chat.
 LAW 11 -- THE 45-MINUTE LAW.
 The entire operation must run on a MAXIMUM of 45 minutes per week of Nir's
 attention, indefinitely, including content review, approvals, and the
-FileZilla upload ritual. Every design must be checked against this budget.
+local build-and-publish step (one command, `sites-on`). Every design must
+be checked against this budget.
 If a review queue exceeds 20 items, agents tighten automatic quality
 thresholds rather than asking Nir to work harder. A "vacation mode" must
 always exist: the site stays healthy and honest (showing last-verified
@@ -402,7 +418,8 @@ much attention as they choose:
 10. ISSUE -- a monthly editorial cycle, with a cover, a guided walk, a
     downloadable archive (Part 11).
 11. THE KITCHEN -- Nir's home PCs, where everything is computed.
-    THE SHELF -- the Dreamhost server, which only holds files.
+    THE SHELF -- the home Linux PC that is currently serving
+    `exports/` through Caddy and the Cloudflare Tunnel. It only holds files.
 
 --------------------------------------------------------------------------------
 0.11 MAP OF THE BIBLE

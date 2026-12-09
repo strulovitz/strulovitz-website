@@ -2,7 +2,7 @@
 AUTHOR'S COMMENTARY - INTRODUCTION TO PART 01 (not law)
 --------------------------------------------------------------------------------
 
-THANK YOU Nir!!! :-) Here is Part 01 — Architecture and Machines. This is the Part that tells every agent WHERE everything lives and WHO does what, so nobody ever installs a database on the wrong machine or tries to make your Dreamhost server "smart." Everything inside one copy-paste-safe fence, as the law demands.
+THANK YOU Nir!!! :-) Here is Part 01 — Architecture and Machines. This is the Part that tells every agent WHERE everything lives and WHO does what, so nobody ever installs a database on the wrong machine or tries to make your home shelf "smart." Everything inside one copy-paste-safe fence, as the law demands.
 
 ================================================================================
 AI PANORAMA — THE BIBLE — PART 01 OF 13
@@ -22,9 +22,10 @@ headset, how deployment works, and what an agent may and may not install.
 Any agent about to run, install, or build ANYTHING reads this Part first.
 
 The architecture in one sentence: everything smart happens at home (THE
-KITCHEN), everything public is dumb files on a rented shelf (THE SHELF),
-and the two are connected by exactly one human ritual: Nir dragging a
-folder in FileZilla.
+KITCHEN), everything public is dumb static files on a home shelf (THE
+SHELF), and publishing is one local command that points the shelf at the
+newest build. There is no rented server and no upload ritual any more;
+DreamHost was left on 2026-09-29 (Part 00, LAW 4, correction 2026-12-10).
 
 --------------------------------------------------------------------------------
 1.1 THE TWO WORLDS: KITCHEN AND SHELF
@@ -36,18 +37,21 @@ computation, image generation (ComfyUI), speech-to-text (Whisper), all AI
 agents (OpenCode, OpenClaw), and all secrets. The kitchen may be messy,
 powerful, and complicated, because only agents and Nir ever touch it.
 
-THE SHELF is the Dreamhost VPS serving https://www.strulovitz.org/ . It
-contains ONLY static files: HTML, JavaScript, CSS, JSON, binary data files,
-images, fonts. It has no database, no server-side code, no SSH access in
-our workflow, nothing to update, nothing to hack in the usual ways, and
-nothing that can crash at 3 AM. Per LAW 4 (Part 00), no agent ever proposes
-making the shelf smarter. The shelf's job is to hand files to browsers.
+THE SHELF is whichever home Linux PC is hosting that day (desktop-linux or
+laptop-linux), serving https://www.strulovitz.org/ from the repository's
+`exports/current` folder through Caddy and a Cloudflare Tunnel. It contains
+ONLY static files: HTML, JavaScript, CSS, JSON, binary data files, images,
+fonts. It has no database, no server-side code, no SSH access in our
+workflow, nothing to update, nothing to hack in the usual ways, and nothing
+that can crash at 3 AM. Per LAW 4 (Part 00), no agent ever proposes making
+the shelf smarter. The shelf's job is to hand files to browsers.
 
-THE BRIDGE between kitchen and shelf is FileZilla over FTP, operated by
-Nir's hands. The pipeline's final output is always one folder that mirrors
-the website structure file-for-file (see 1.9). Nir drags it. That is the
-entire deployment technology, by design: it cannot break, and Nir fully
-understands and controls it.
+THE BRIDGE between kitchen and shelf is local, because they are the same
+machine: the pipeline's final output is one complete versioned folder that
+mirrors the website structure file-for-file under `exports/`, and the
+`exports/current` link is pointed at it (see 1.9). No file crosses the
+network to publish, and no credentials exist to leak. The Cloudflare Tunnel
+only carries visitors' requests to Caddy.
 
 Why this split is strong and not a compromise: the site's heavy work
 (3D/4D rendering, graph queries, search, filtering) happens in the
@@ -156,9 +160,9 @@ power bigger things later without migration. Neo4j's Graph Data Science
 
 Neo4j is INTERNAL ONLY. Per LAW 4 the public site never talks to it. Per
 LAW 12 it is dumped weekly and the dump goes off-site (ritual in Part 12;
-the dump travels to a PRIVATE, non-web-accessible folder on Dreamhost via
-the same FileZilla ritual Nir already performs, plus a second copy kept on
-Forge — two machines, two locations, zero new tools).
+the dump stays in a PRIVATE, non-web-accessible folder on the serving
+machine, plus a second copy on the other Linux PC — two machines, two
+locations, zero new tools).
 
 Access discipline: pipeline code talks to Neo4j through ONE shared Python
 module (`pipeline/lib/db.py`) so that schema changes happen in one place.
@@ -299,10 +303,11 @@ From a YouTube URL to a reader's hand in VR, numbered:
 8. EXPORT builds one new versioned folder: binaries, JSON, HTML pages,
    images, feeds, the panorama file, the manifest with content hashes,
    and validates EVERYTHING against `schemas/` before declaring success.
-9. Telegram tells Nir: "Build v2026-08-20-a ready. 14 new nodes, 3
-   updated, all checks green. Drag exports/v2026-08-20-a to the server,
-   then drag pointer.json." 
-10. Nir performs the FileZilla ritual (1.9). The site flips atomically.
+9. The build writes `exports/v2026-08-20-a/` and reports: "Build
+   v2026-08-20-a ready. 14 new nodes, 3 updated, all checks green."
+10. Publishing is one local command (`hosting/bin/sites-on`, or pointing
+    `exports/current` at the new folder). The site flips atomically; the
+    visitors' browser loads the new version on the next request.
 11. A visitor's browser downloads the pointer, then the manifest, then
     the panorama file (instant first view), then lazily the typed-array
     graph and whatever nodes they approach. In VR, the same site enters
@@ -312,30 +317,25 @@ From a YouTube URL to a reader's hand in VR, numbered:
 1.9 THE EXPORT FOLDER AND THE DEPLOYMENT RITUAL
 --------------------------------------------------------------------------------
 
-The contract that makes FTP deployment safe and atomic:
+The contract that makes local publishing safe and atomic:
 
 1. Every build produces a COMPLETE, self-contained versioned folder:
    `exports/vYYYY-MM-DD-x/` (x = a, b, c for same-day builds). Nothing
-   inside a previous version's folder is ever modified. Large unchanged
-   assets (images) may be shared via a stable `assets/` tree addressed by
-   content hash, so FileZilla only uploads what actually changed.
-2. The web root on the shelf contains: the version folders, the shared
-   `assets/` tree, and ONE tiny file: `pointer.json`, which names the
-   live version, its manifest hash, and the build date.
-3. The site's loader (index.html) reads `pointer.json` first and loads
-   everything else from the named version folder.
-4. THE RITUAL: Nir uploads the new version folder FIRST (however long it
-   takes; the live site is untouched), then uploads the new tiny
-   `pointer.json` LAST. The flip is the last one-second upload — atomic
-   in practice.
-5. ROLLBACK is the same ritual in miniature: re-upload the PREVIOUS
-   pointer.json (kept in `ops/pointers/` history). One file, one second,
-   site restored. A non-coder can always do this alone.
-6. The previous two version folders are kept on the shelf at all times;
-   older ones may be pruned during quarterly cleanup (Part 12).
-7. A `build-health.html` page ships in every version (build date, node
-   counts, schema versions, last-verified dates) so anyone — including
-   Nir from a phone — can confirm what is live.
+   inside a previous version's folder is ever modified.
+2. The website root on the shelf is the repository's `exports/` folder.
+   It contains the version folders and ONE symbolic link, `exports/current`,
+   which names the folder being served. `exports/pointer.json` records the
+   same choice in plain JSON for tools and humans.
+3. Caddy serves `exports/current`, so a request never sees a half-built
+   version.
+4. THE FLIP: the build finishes the new version folder FIRST, then
+   `exports/current` is repointed in one atomic step (`hosting/bin/sites-on`
+   does it). That instant is the publication.
+5. ROLLBACK is the same step in miniature: point `exports/current` back at
+   the previous version folder (kept under `exports/`, or listed in
+   `ops/pointers/`). One step, one second, site restored.
+6. The previous version folders are kept on the serving machine; older ones
+   may be pruned during quarterly cleanup (Part 12).
 
 --------------------------------------------------------------------------------
 1.10 WHAT AGENTS MAY INSTALL, AND HOW
@@ -363,12 +363,12 @@ Any of the following proposals is auto-rejected; do not spend Nir's money
 investigating them: server-side rendering; PHP/CGI on the shelf; moving
 hosting to GitHub Pages / Cloudflare / Vercel / any platform; a second
 database anywhere; running Neo4j on Forge; local text LLMs; frameworks
-(React etc.); exposing kitchen services to the public internet; automated
-FTP deployment that bypasses Nir's hands (Nir's manual ritual is a FEATURE:
-the human owns the flip); WebSockets or any live server connection from
+(React etc.); exposing kitchen services to the public internet; publishing that skips the
+validator gate (the one-command local flip is a FEATURE: it is atomic,
+reversible and owned by Nir); WebSockets or any live server connection from
 the public site; analytics services that track readers (a simple
-self-hosted-free approach — counting via server logs Dreamhost already
-provides — is enough; reader privacy is part of trust, LAW 9 spirit).
+self-hosted-free approach — counting via Caddy's own access logs on the
+serving PC — is enough; reader privacy is part of trust, LAW 9 spirit).
 
 --------------------------------------------------------------------------------
 1.12 POINTERS
@@ -392,7 +392,7 @@ AUTHOR'S COMMENTARY - NOTES ON PART 01 (not law)
 Three small notes for you, Nir (no action needed):
 
     I gave your machines names — Atlas (desktop: carries the database, the truth) and Forge (laptop: makes images in GPU fire). This isn't poetry for its own sake; when an agent tells you on Telegram "Forge is overheating," you instantly know which physical machine to look at, with zero technical vocabulary.
-    I made your manual FileZilla drag an official FEATURE, not a limitation — the "pointer file last" trick means your upload can never half-break the live site, and rollback is you re-uploading one tiny file. You are the atomic deploy mechanism, and honestly, it's a better one than many startups have.
+    Publishing is now a local flip, and that is an official FEATURE. The new version folder is finished first, then `exports/current` is repointed in one atomic step, so a visitor can never see a half-built site; rollback is pointing it back at the previous folder. No upload, no FTP, no rented server.
     Taboo list 1.11 exists so future cheap models can't waste your money "helpfully" investigating Vercel or React. Auto-rejected, zero tokens spent.
 
 Say the word and I deliver Part 02 — Data Model next: claims, typed edges, entities, tags-as-canon, the two clocks, lifecycle states, and the exact export schemas. Give Madie my regards!!! :-)
