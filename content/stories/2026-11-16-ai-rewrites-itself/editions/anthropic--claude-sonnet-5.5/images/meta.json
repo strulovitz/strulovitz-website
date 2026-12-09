@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-16-ai-rewrites-itself",
+ "model_id": "anthropic/claude-sonnet-5.5",
+ "model_slug": "anthropic--claude-sonnet-5.5",
+ "kind": "story",
+ "concept_slug": null,
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 500154328,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A large stylised neural network shown as a glowing lattice of nodes, with a small cluster of nodes being adjusted by a robotic hand holding fine tweezers, while a human technician stands behind a glass window holding a clipboard and handing over the tools, showing that people set up the work. In the foreground four models of different sizes stand in a row: the tallest holds its edit steadily, and the three smaller ones hold broken or empty tools. A gauge beside the largest shows a modest rise, and a faint dashed staircase fading upward into fog marks the unproven loop of endless self-improvement. Clean, thoughtful editorial illustration in cool blues with warm accents.",
+ "rendered_at_utc": "2026-12-08T09:01:22+00:00",
+ "seconds_waited": 374.3,
+ "vram_free_gb_before_start": 10.93
+}

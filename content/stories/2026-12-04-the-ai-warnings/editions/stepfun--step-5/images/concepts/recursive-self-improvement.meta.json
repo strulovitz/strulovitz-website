@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-04-the-ai-warnings",
+ "model_id": "stepfun/step-5",
+ "model_slug": "stepfun--step-5",
+ "kind": "concept",
+ "concept_slug": "recursive-self-improvement",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 215298249,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A conceptual diagram on a dark blue background: an AI system modifies a second-generation system, whose output modifies a third, with faster successive loops shown as tightening spirals rather than an explosion; a human figure stands outside the spiral beside an emergency stop lever and a checkpoint gate, keeping control visible as the unresolved issue. No text, no logos.",
+ "rendered_at_utc": "2026-12-09T17:46:36+00:00",
+ "seconds_waited": 394.9,
+ "vram_free_gb_before_start": 10.93
+}

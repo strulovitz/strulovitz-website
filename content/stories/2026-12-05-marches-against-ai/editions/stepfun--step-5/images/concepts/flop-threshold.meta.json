@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-05-marches-against-ai",
+ "model_id": "stepfun/step-5",
+ "model_slug": "stepfun--step-5",
+ "kind": "concept",
+ "concept_slug": "flop-threshold",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2321403200,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A single editorial illustration explaining a FLOP threshold. On the left, a simple stream of tiny arithmetic tiles flows into a transparent training facility holding racks of processors; on the right, a luminous horizontal line cuts across the flow, with a visible valve reducing the number of tiles that pass. A small operator console shows only simple dots being counted—no readable numbers or jargon. No real brand marks. Crisp technical drawing style, cool blue with amber at the limit line.",
+ "rendered_at_utc": "2026-12-09T19:46:40+00:00",
+ "seconds_waited": 595.1,
+ "vram_free_gb_before_start": 10.57
+}

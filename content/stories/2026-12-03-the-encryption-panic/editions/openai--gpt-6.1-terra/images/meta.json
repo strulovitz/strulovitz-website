@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-the-encryption-panic",
+ "model_id": "openai/gpt-6.1-terra",
+ "model_slug": "openai--gpt-6.1-terra",
+ "kind": "story",
+ "concept_slug": null,
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3051659884,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "Create an editorial illustration of a protected stream of digital messages, medical records and financial transactions running between ordinary devices and a large institutional network. Beside it, show an AI-assisted mathematical search revealing a question mark in an older lock, while technicians replace it with a shield marked for quantum-resistant protection. Include a quiet archive where an interceptor stores copies of scrambled messages for possible future decoding. Convey urgency and uncertainty rather than an already successful mass breach; use clear visual storytelling, restrained colours and no company logos.",
+ "rendered_at_utc": "2026-12-08T15:56:22+00:00",
+ "seconds_waited": 311.0,
+ "vram_free_gb_before_start": 10.57
+}

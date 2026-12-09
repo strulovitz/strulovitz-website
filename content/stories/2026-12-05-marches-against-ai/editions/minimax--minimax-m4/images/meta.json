@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-05-marches-against-ai",
+ "model_id": "minimax/minimax-m4",
+ "model_slug": "minimax--minimax-m4",
+ "kind": "story",
+ "concept_slug": null,
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2321403200,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "One wide editorial panorama combines the story’s international and local levels. Across the upper background, a world map carries protest pins across the Americas, Europe, Africa and Oceania, with thin lines converging on a negotiating table where Donald Trump and Xi Jinping face each other over a treaty draft and a diagram of tracked AI chips. In the foreground, a diverse London crowd marches from a BBC building along a shopping street toward Downing Street, carrying two giant puppets of Elon Musk and Mark Zuckerberg and placards reading “Stop AI before it stops us” and “It’s not too late to regulate.” A separate cluster in the middle distance carries a “March Against AI Extinction” banner. Behind the crowd stands a windowless datacentre with server racks, power lines and cables reaching toward the map. The mood is peaceful and urgent, with no company logos.",
+ "rendered_at_utc": "2026-12-08T21:14:29+00:00",
+ "seconds_waited": 268.4,
+ "vram_free_gb_before_start": 10.93
+}

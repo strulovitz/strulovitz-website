@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-16-ai-rewrites-itself",
+ "model_id": "minimax/minimax-m4",
+ "model_slug": "minimax--minimax-m4",
+ "kind": "concept",
+ "concept_slug": "forward-pass",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 500154328,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A token travels from left to right on a conveyor through a sequence of translucent neural-network layers, each filled with fixed numbered dials. Small snapshots of the intermediate numbers appear above the layers as the token passes, and a final answer emerges at the far right. Lock symbols on the dials show that the weights are being used but not changed, while a counter above the conveyor shows a limited number of permitted runs. Include no backward arrow. Clean infographic style with a clear one-way flow.",
+ "rendered_at_utc": "2026-12-09T09:21:48+00:00",
+ "seconds_waited": 469.0,
+ "vram_free_gb_before_start": 10.93
+}

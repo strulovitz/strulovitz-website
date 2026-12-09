@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-04-the-ai-warnings",
+ "model_id": "openai/gpt-6.1-terra",
+ "model_slug": "openai--gpt-6.1-terra",
+ "kind": "story",
+ "concept_slug": null,
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 215298249,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "Create a sober editorial illustration centred on a human control desk facing a network of AI systems. On one side, a person uses an AI tool to probe a computer network while another defender patches a highlighted weakness; on the other, a secured biological laboratory and an early-warning screen suggest risks that require monitoring. Above the desk, show representatives from several countries negotiating shared safeguards, and depict a separate pause switch beside a model-training pipeline. Make the difference between present human-directed misuse and an uncertain future loss of control visible without portraying catastrophe as an established fact.",
+ "rendered_at_utc": "2026-12-08T18:42:28+00:00",
+ "seconds_waited": 252.4,
+ "vram_free_gb_before_start": 9.72
+}

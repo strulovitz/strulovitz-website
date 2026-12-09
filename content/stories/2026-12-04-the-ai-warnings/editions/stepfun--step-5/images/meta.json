@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-04-the-ai-warnings",
+ "model_id": "stepfun/step-5",
+ "model_slug": "stepfun--step-5",
+ "kind": "story",
+ "concept_slug": null,
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 215298249,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A single editorial illustration of an AI control conference dissolving into the hazards it debates: at a long table, a human hand descends toward an emergency stop switch while a screen behind the delegates flickers with a network of connected computers, a biological helix and small warning symbols; other delegates reach for opposing levers marked pause, defend and agree. A distant clock above the table makes the pace visible, and the scene should feel like competing real responses to a developing risk, not a robot apocalypse. No text, no readable logos, no gore.",
+ "rendered_at_utc": "2026-12-09T16:58:53+00:00",
+ "seconds_waited": 478.0,
+ "vram_free_gb_before_start": 10.57
+}

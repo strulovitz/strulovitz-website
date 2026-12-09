@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-20-ai-proves-riemann-hypothesis",
+ "model_id": "anthropic/claude-sonnet-5.5",
+ "model_slug": "anthropic--claude-sonnet-5.5",
+ "kind": "story",
+ "concept_slug": null,
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3257316728,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A grand chalkboard-like wall covered in a vast, endless cascade of glowing code that spills down into a pool, in front of it a human mathematician standing small and looking up with a mix of awe and unease, beside a softly glowing abstract AI presence handing over a golden $1m medal that hovers uncertainly between them; in the background a number line of prime numbers and a straight bright line of zeta zeros, and a closed ledger labelled with a clock to suggest the prize rules waiting, painted in warm, cinematic tones.",
+ "rendered_at_utc": "2026-12-08T11:36:45+00:00",
+ "seconds_waited": 274.6,
+ "vram_free_gb_before_start": 10.14
+}

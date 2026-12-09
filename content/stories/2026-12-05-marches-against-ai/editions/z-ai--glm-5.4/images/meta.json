@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-05-marches-against-ai",
+ "model_id": "z-ai/glm-5.4",
+ "model_slug": "z-ai--glm-5.4",
+ "kind": "story",
+ "concept_slug": null,
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2321403200,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A single wide editorial illustration of the late-2026 wave of marches against AI. In the foreground, a London street march heads from a glass corporate tower towards a grand government building with a famous black door: the marchers carry two enormous caricature puppets of tech billionaires and banners reading 'Stop AI before it stops us'. Behind them, smaller simultaneous demonstrations are sketched along a curved globe — outside a startup headquarters in San Francisco, from the Capitol to the White House, and through Paris, Montreal and Berlin. At the left edge, a datacentre warehouse with server racks, power lines and cooling stacks anchors the technology in physical land; at the right, a treaty document bearing two national flags and the outline of a computer chip shows what the marchers want signed. One glance tells the story: ordinary people moving their protest from the companies that build AI to the governments that could regulate it.",
+ "rendered_at_utc": "2026-12-09T19:15:28+00:00",
+ "seconds_waited": 402.4,
+ "vram_free_gb_before_start": 10.93
+}

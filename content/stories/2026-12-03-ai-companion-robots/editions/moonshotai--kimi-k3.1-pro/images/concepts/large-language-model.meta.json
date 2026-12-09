@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-ai-companion-robots",
+ "model_id": "moonshotai/kimi-k3.1-pro",
+ "model_slug": "moonshotai--kimi-k3.1-pro",
+ "kind": "concept",
+ "concept_slug": "large-language-model",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2510586358,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "An educational diagram-like illustration of a conversation entering a large language model as a row of small text tiles. Inside a transparent central engine, learned patterns connect to several possible next tiles with visibly different probability weights; one is selected and added to an emerging reply. A side panel supplies a character card and saved conversation history, while a separate phone speaker provides a voice. In the background, a doll’s facial motor is connected only through an additional interface, visually separating language generation, persona, memory and physical movement. No human brain or glowing heart sits inside the model, reinforcing that fluent output is not evidence of feelings.",
+ "rendered_at_utc": "2026-12-08T15:50:10+00:00",
+ "seconds_waited": 446.6,
+ "vram_free_gb_before_start": 10.93
+}

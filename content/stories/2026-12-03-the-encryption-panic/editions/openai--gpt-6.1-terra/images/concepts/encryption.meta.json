@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-the-encryption-panic",
+ "model_id": "openai/gpt-6.1-terra",
+ "model_slug": "openai--gpt-6.1-terra",
+ "kind": "concept",
+ "concept_slug": "encryption",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3051659884,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "Create a clear editorial diagram showing a readable private message entering a locked transformation box and emerging as scrambled symbols, travelling past an unsuccessful interceptor, then entering a second box opened by the recipient's key and becoming readable again. Use simple visual labels, restrained colours and no brand logos; make the distinction between the message, scrambled data and key immediately visible.",
+ "rendered_at_utc": "2026-12-08T16:37:01+00:00",
+ "seconds_waited": 550.6,
+ "vram_free_gb_before_start": 10.93
+}

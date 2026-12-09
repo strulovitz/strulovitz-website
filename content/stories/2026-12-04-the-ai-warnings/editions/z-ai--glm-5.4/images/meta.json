@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-04-the-ai-warnings",
+ "model_id": "z-ai/glm-5.4",
+ "model_slug": "z-ai--glm-5.4",
+ "kind": "story",
+ "concept_slug": null,
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 215298249,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A wide editorial illustration of a giant seesaw balanced on a fulcrum shaped like a clock face. On one side a sleek machine assembles copies of itself and accelerates upward, trailing streams of code; on the other side four figures — a prime minister at a dispatch box, a spy chief in silhouette, an investor and a man mailing a letter toward a domed parliament — pile sandbags labelled “guardrails” onto their end of the beam. A small figure at the margin waves a “hoax” placard. The beam tilts at a precarious angle, telling the story at a glance: a wave of official warnings racing to counterbalance a technology that is gaining speed.",
+ "rendered_at_utc": "2026-12-09T17:04:04+00:00",
+ "seconds_waited": 248.6,
+ "vram_free_gb_before_start": 10.93
+}

@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-04-the-ai-warnings",
+ "model_id": "qwen/qwen4-max",
+ "model_slug": "qwen--qwen4-max",
+ "kind": "concept",
+ "concept_slug": "human-in-the-loop",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 215298249,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A clean editorial illustration in slate blue, cream and one alarm-orange accent, showing a horizontal pipeline of automated machine decisions flowing left to right as identical grey blocks. In the middle the pipeline narrows into a single mandatory gate: a human figure sits at a small desk with a stamp and two buttons, one green and one red, and every block must pass through their hands. Above the gate, a clock shows a short, shrinking time window. To the right, a faint dotted bypass pipe curves around the gate and rejoins the pipeline, drawn in warning orange and labelled with a small cross, showing what it looks like when the human is bypassed. Below the desk, a magnified inset shows the same human staring at a blur of unreadable scrolling data, illustrating approval without understanding. Flat vector shapes, minimal text, no logos.",
+ "rendered_at_utc": "2026-12-09T18:48:46+00:00",
+ "seconds_waited": 443.1,
+ "vram_free_gb_before_start": 10.84
+}

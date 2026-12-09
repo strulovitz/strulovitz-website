@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-04-the-ai-warnings",
+ "model_id": "z-ai/glm-5.4",
+ "model_slug": "z-ai--glm-5.4",
+ "kind": "concept",
+ "concept_slug": "ai-alignment",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 215298249,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A wide editorial illustration of a vast machine with many glowing arms reaching toward different possible futures, all tethered by one taut cable to a small human hand on a simple steering wheel. Most arms follow a bright, clearly marked route; a few stray toward a shadowed, cracked path where the cable frays, showing the constant work of keeping a powerful system pointed where its makers intend. Limited palette, clean lines, the human deliberately small but unmistakably in charge.",
+ "rendered_at_utc": "2026-12-09T18:02:04+00:00",
+ "seconds_waited": 483.2,
+ "vram_free_gb_before_start": 10.93
+}

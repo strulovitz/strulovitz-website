@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-ai-companion-robots",
+ "model_id": "anthropic/claude-sonnet-5.5",
+ "model_slug": "anthropic--claude-sonnet-5.5",
+ "kind": "concept",
+ "concept_slug": "ai-companion",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2510586358,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A warm, softly lit living room where a person sits on a sofa beside a smartphone propped on a cushion; from the phone glows a friendly, translucent human silhouette made of flowing text, reaching out a hand toward the person. Painterly, gentle colours, with a faint ambiguity between comfort and illusion.",
+ "rendered_at_utc": "2026-12-08T14:43:28+00:00",
+ "seconds_waited": 389.6,
+ "vram_free_gb_before_start": 10.93
+}

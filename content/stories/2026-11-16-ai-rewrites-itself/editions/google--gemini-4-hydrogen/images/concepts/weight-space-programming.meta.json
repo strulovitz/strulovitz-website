@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-16-ai-rewrites-itself",
+ "model_id": "google/gemini-4-hydrogen",
+ "model_slug": "google--gemini-4-hydrogen",
+ "kind": "concept",
+ "concept_slug": "weight-space-programming",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 500154328,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A conceptual editorial illustration showing a massive grid of numerical weight matrices transforming half-way across the frame from inscrutable static dots into an illuminated architectural blueprint with labeled geometric channels, lines of clean code, and surgical calipers adjusting one highlighted column. Unlike a chaotic training storm off to the side, a focused beam inspects the blueprint directly like a programmer reading source code. Clean editorial vector-and-ink illustration style in navy, copper, and pale cream.",
+ "rendered_at_utc": "2026-12-08T10:57:31+00:00",
+ "seconds_waited": 242.2,
+ "vram_free_gb_before_start": 10.93
+}

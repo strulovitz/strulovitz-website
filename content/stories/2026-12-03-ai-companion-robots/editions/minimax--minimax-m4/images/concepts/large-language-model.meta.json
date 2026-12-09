@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-ai-companion-robots",
+ "model_id": "minimax/minimax-m4",
+ "model_slug": "minimax--minimax-m4",
+ "kind": "concept",
+ "concept_slug": "large-language-model",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2510586358,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "An educational cutaway illustration of a large language model: a broad stream of books, articles and conversations flows into a layered network of connected nodes, which condenses into patterns rather than storing whole pages. On the right, a prompt enters the network and a stack of candidate next words appears with different-sized probability bars; one continuation is selected and joins a growing sentence in a speech bubble. A small warning symbol beside the polished sentence shows that fluent output may be wrong. The composition should make clear that the system predicts likely language from learned patterns, not that it reads a fixed script or feels meaning.",
+ "rendered_at_utc": "2026-12-09T14:07:11+00:00",
+ "seconds_waited": 482.9,
+ "vram_free_gb_before_start": 10.93
+}

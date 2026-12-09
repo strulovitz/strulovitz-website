@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-the-encryption-panic",
+ "model_id": "qwen/qwen4-max",
+ "model_slug": "qwen--qwen4-max",
+ "kind": "concept",
+ "concept_slug": "harvest-now-decrypt-later",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3051659884,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A single flat-vector editorial illustration in ink blue on warm off-white with one orange accent, showing a vast, patient archive. In the foreground a cable is quietly siphoned by a faceless silhouette who feeds sealed grey envelopes into endless warehouse shelving that recedes into the distance; each shelf row is marked with a small clock face rather than a label, suggesting years passing. The envelopes are locked with tiny padlocks and remain unreadable, drawn with faint scrambled squiggles inside. Far to the right, at the end of the shelves, one envelope has burst open in a bright orange beam of light emitted by a distant machine, its contents spilling out as readable-looking symbols. A subtle split at the bottom contrasts two objects: a disposable ticket fading to nothing, and a thick file folder still glowing, to convey that some secrets outlive the wait. No readable text.",
+ "rendered_at_utc": "2026-12-09T16:23:05+00:00",
+ "seconds_waited": 349.2,
+ "vram_free_gb_before_start": 10.93
+}

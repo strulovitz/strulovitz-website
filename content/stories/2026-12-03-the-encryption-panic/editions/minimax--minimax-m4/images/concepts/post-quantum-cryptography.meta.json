@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-the-encryption-panic",
+ "model_id": "minimax/minimax-m4",
+ "model_slug": "minimax--minimax-m4",
+ "kind": "concept",
+ "concept_slug": "post-quantum-cryptography",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3051659884,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "An editorial illustration of an old mathematical lock on a bridge being replaced by a larger modular lock that works on an ordinary laptop, while a quantum computer glows in the distance; include a checklist of inventory, testing, software updates and key protection, and show traffic continuing across the bridge during the swap. Use a clear, non-alarmist style, no logos or readable text.",
+ "rendered_at_utc": "2026-12-08T18:03:17+00:00",
+ "seconds_waited": 312.6,
+ "vram_free_gb_before_start": 9.72
+}

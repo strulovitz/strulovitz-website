@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-05-marches-against-ai",
+ "model_id": "anthropic/claude-sonnet-5.5",
+ "model_slug": "anthropic--claude-sonnet-5.5",
+ "kind": "concept",
+ "concept_slug": "compute-threshold-flop-limit",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2321403200,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A giant stone gate or turnstile labelled with a glowing counter, with a long queue of server racks and chips approaching it and an inspector with a clipboard checking a ledger of chips; clear, diagrammatic, editorial illustration.",
+ "rendered_at_utc": "2026-12-08T22:12:35+00:00",
+ "seconds_waited": 390.7,
+ "vram_free_gb_before_start": 10.57
+}

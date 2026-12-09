@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-the-encryption-panic",
+ "model_id": "z-ai/glm-5.4",
+ "model_slug": "z-ai--glm-5.4",
+ "kind": "concept",
+ "concept_slug": "harvest-now-decrypt-later",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3051659884,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A vast dim warehouse stacked floor to ceiling with sealed crates, each shut with a small padlock; a hooded figure wheels in one more crate on a trolley, while on the far wall a calendar's pages flip forward into blank years and the faint outline of a half-built futuristic machine waits in the shadows.",
+ "rendered_at_utc": "2026-12-09T15:56:03+00:00",
+ "seconds_waited": 428.0,
+ "vram_free_gb_before_start": 10.93
+}

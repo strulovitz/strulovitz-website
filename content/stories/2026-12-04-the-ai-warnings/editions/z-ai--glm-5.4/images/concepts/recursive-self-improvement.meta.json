@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-04-the-ai-warnings",
+ "model_id": "z-ai/glm-5.4",
+ "model_slug": "z-ai--glm-5.4",
+ "kind": "concept",
+ "concept_slug": "recursive-self-improvement",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 215298249,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "An ascending spiral workshop scene: a robotic arm at a drafting table draws the blueprint of a larger machine, which draws the blueprint of a larger one still, each generation building its successor up and out of the frame, while a tiny human on a ladder at the bottom tries to measure the topmost machine with a ruler — progress compounding faster than the person can keep track. Editorial illustration, warm workshop light, a strong sense of accelerating scale.",
+ "rendered_at_utc": "2026-12-09T18:27:49+00:00",
+ "seconds_waited": 331.4,
+ "vram_free_gb_before_start": 9.72
+}

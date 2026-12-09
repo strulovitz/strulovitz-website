@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-ai-companion-robots",
+ "model_id": "anthropic/claude-sonnet-5.5",
+ "model_slug": "anthropic--claude-sonnet-5.5",
+ "kind": "concept",
+ "concept_slug": "emotional-dependence-on-ai",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2510586358,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A person holding a glowing thread that ties them to a softly lit screen, while other threads leading to silhouettes of friends and family in the background grow thin and faint. Muted twilight palette, symbolic and calm, showing balance tipping between artificial and human connection.",
+ "rendered_at_utc": "2026-12-08T14:50:27+00:00",
+ "seconds_waited": 416.3,
+ "vram_free_gb_before_start": 10.93
+}

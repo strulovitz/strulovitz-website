@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-20-ai-proves-riemann-hypothesis",
+ "model_id": "z-ai/glm-5.4",
+ "model_slug": "z-ai--glm-5.4",
+ "kind": "concept",
+ "concept_slug": "riemann-hypothesis",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3257316728,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "An illustration in two horizontal bands. The upper band shows a dark graph of the complex plane with a single glowing vertical line and hundreds of bright dots — the zeros of the zeta function — landing precisely on it, none drifting away. The lower band shows the number line with small square tiles labelled 2, 3, 5, 7, 11, 13 scattered at irregular but not chaotic intervals, each tile connected by a faint thread up to one of the glowing dots, making visible the idea that the zeros' neat alignment is what keeps the primes evenly spread.",
+ "rendered_at_utc": "2026-12-09T12:46:19+00:00",
+ "seconds_waited": 424.6,
+ "vram_free_gb_before_start": 10.93
+}

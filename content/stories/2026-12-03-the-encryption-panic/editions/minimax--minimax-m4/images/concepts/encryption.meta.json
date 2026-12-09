@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-the-encryption-panic",
+ "model_id": "minimax/minimax-m4",
+ "model_slug": "minimax--minimax-m4",
+ "kind": "concept",
+ "concept_slug": "encryption",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3051659884,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "An editorial illustration of a readable letter and a digital file passing through a transparent machine that turns them into unreadable blocks of symbols, while a separate key unlocks the blocks back into the original; show a phone, a bank transfer and a medical record around the machine, with the key kept apart from the data. Use a calm, clear visual style, no logos or readable text.",
+ "rendered_at_utc": "2026-12-08T17:49:55+00:00",
+ "seconds_waited": 354.4,
+ "vram_free_gb_before_start": 10.57
+}

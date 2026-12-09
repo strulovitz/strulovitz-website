@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-20-ai-proves-riemann-hypothesis",
+ "model_id": "anthropic/claude-sonnet-5.5",
+ "model_slug": "anthropic--claude-sonnet-5.5",
+ "kind": "concept",
+ "concept_slug": "riemann-hypothesis",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3257316728,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A luminous number line stretching across a dark background with prime numbers glowing like scattered stars, above it a flat complex plane with a single straight bright vertical line and small glowing points of zeros perfectly aligned along it, in a clean mathematical-poster style.",
+ "rendered_at_utc": "2026-12-08T12:35:10+00:00",
+ "seconds_waited": 345.6,
+ "vram_free_gb_before_start": 10.57
+}

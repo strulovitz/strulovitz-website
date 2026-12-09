@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-20-ai-proves-riemann-hypothesis",
+ "model_id": "google/gemini-4-hydrogen",
+ "model_slug": "google--gemini-4-hydrogen",
+ "kind": "concept",
+ "concept_slug": "millennium-prize-problems",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3257316728,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "Seven tall carved stone obelisks standing in a quiet classical mathematical courtyard, six etched with intricate unsolved geometric diagrams and locked behind heavy brass mechanisms while one obelisk glows open, with a golden medallion resting on a pedestal behind a sand-filled hourglass symbolizing the two-year wait and peer review required to claim the prize.",
+ "rendered_at_utc": "2026-12-08T12:49:08+00:00",
+ "seconds_waited": 462.2,
+ "vram_free_gb_before_start": 10.93
+}

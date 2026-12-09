@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-20-ai-proves-riemann-hypothesis",
+ "model_id": "moonshotai/kimi-k3.1-pro",
+ "model_slug": "moonshotai--kimi-k3.1-pro",
+ "kind": "concept",
+ "concept_slug": "formal-verification",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3257316728,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A cutaway diagram of a mathematical proof being formally verified. At one side, a mathematician holds a statement written in ordinary notation and feeds it through a precise translation gate into two clearly separated containers, one for the exact claim and one for its proof. The proof container opens into an enormous chain of tiny logical links, with no gaps, passing through several differently designed independent checking machines; each machine examines every link and produces the same green certificate. A small side path showing a handful of successful numerical examples ends before the whole infinite structure, visually contrasting testing with proof. Beyond the machines, the certificate is clear and compact, but the verified chain remains so vast that another group of mathematicians is compressing and translating it into a short open book, showing that correctness and human understanding are distinct stages.",
+ "rendered_at_utc": "2026-12-08T13:34:00+00:00",
+ "seconds_waited": 240.1,
+ "vram_free_gb_before_start": 9.72
+}

@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-ai-companion-robots",
+ "model_id": "z-ai/glm-5.4",
+ "model_slug": "z-ai--glm-5.4",
+ "kind": "concept",
+ "concept_slug": "humanoid-robot",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2510586358,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A sleek humanoid robot standing beside a human of the same height in an ordinary kitchen, mirroring the person’s proportions — head, torso, two arms, two legs — while reaching for a mug on a shelf sized for people. A cutaway in the robot’s torso reveals gears, wires and a small computer, showing that the familiar shape conceals machinery. Clean editorial illustration with realistic proportions.",
+ "rendered_at_utc": "2026-12-09T14:26:57+00:00",
+ "seconds_waited": 352.7,
+ "vram_free_gb_before_start": 10.93
+}

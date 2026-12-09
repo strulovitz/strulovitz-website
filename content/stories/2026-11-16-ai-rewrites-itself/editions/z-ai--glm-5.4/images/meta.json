@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-16-ai-rewrites-itself",
+ "model_id": "z-ai/glm-5.4",
+ "model_slug": "z-ai--glm-5.4",
+ "kind": "story",
+ "concept_slug": null,
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 500154328,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A conceptual editorial illustration of a machine with its own head opened like a cutaway, revealing an enormous wall of thousands of tiny numbered dials. Inside, the machine's own hands hold a magnifying lens over one small glowing cluster and use tweezers to adjust just a few dials — a small tag reads 0.016% — while the vast remaining wall of dials stays dim and untouched, with faint code-like characters floating off the inspected patch to show weights being read like a program. In one corner, two small robot figures lie broken with their dials scrambled to nonsense, while a larger robot beside them holds a checklist marked with a green check, representing that only the biggest model tested its edits and repaired itself. Warm, clean, non-photorealistic magazine style.",
+ "rendered_at_utc": "2026-12-09T09:08:01+00:00",
+ "seconds_waited": 623.3,
+ "vram_free_gb_before_start": 10.93
+}

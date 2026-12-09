@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-16-ai-rewrites-itself",
+ "model_id": "minimax/minimax-m4",
+ "model_slug": "minimax--minimax-m4",
+ "kind": "story",
+ "concept_slug": null,
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 500154328,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "Clean editorial cutaway of a 27B neural network as a transparent cabinet of numbered dials. Inside, the model uses a magnifying glass and Python console to adjust one highlighted cluster in its own weight grid. Around it, a researcher-built frame supplies graded practice problems, a test gate that accepts or rejects candidate edits, and a locked held-out exam. A scoreboard moves from 57.2% to 63.8%, while a text-generation meter drops from 33.6% to 26.1%. Three smaller cabinets at left show idle or broken dials; at right, a cracked duplicate is repaired by clipping a few extreme values. A small inset shows a larger model inspecting a smaller one. The composition should make the boundary visible: the model chooses the edit, but people designed the tools, tests, limits and goals.",
+ "rendered_at_utc": "2026-12-09T08:48:59+00:00",
+ "seconds_waited": 448.3,
+ "vram_free_gb_before_start": 10.86
+}

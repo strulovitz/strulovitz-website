@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-16-ai-rewrites-itself",
+ "model_id": "minimax/minimax-m4",
+ "model_slug": "minimax--minimax-m4",
+ "kind": "concept",
+ "concept_slug": "gradient-descent",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 500154328,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "An editorial landscape showing gradient descent as a hiker taking many tiny downhill steps across a foggy mountain shaped like an error surface, with a meter labelled loss falling as the path descends. The landscape contains countless small flags representing individual weight updates, all gradually converging toward a valley. In a contrasting inset, a hand turns one numbered dial directly, illustrating that a deliberate edit can change a weight without walking the whole landscape. Clear geometric style, restrained colours, strong visual distinction between gradual optimization and targeted editing.",
+ "rendered_at_utc": "2026-12-09T09:28:44+00:00",
+ "seconds_waited": 412.7,
+ "vram_free_gb_before_start": 10.93
+}

@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-the-encryption-panic",
+ "model_id": "minimax/minimax-m4",
+ "model_slug": "minimax--minimax-m4",
+ "kind": "concept",
+ "concept_slug": "harvest-now-decrypt-later",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3051659884,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "An editorial illustration of an archive of locked digital boxes being copied into a long-term vault, a clock advancing toward a future quantum machine, and a future key opening the vault; show a separate stream of newly protected data entering a stronger lock. Use a calm, clear style, no logos or readable text.",
+ "rendered_at_utc": "2026-12-08T17:57:03+00:00",
+ "seconds_waited": 426.2,
+ "vram_free_gb_before_start": 10.57
+}

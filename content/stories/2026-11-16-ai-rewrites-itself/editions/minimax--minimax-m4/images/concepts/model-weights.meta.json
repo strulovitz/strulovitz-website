@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-16-ai-rewrites-itself",
+ "model_id": "minimax/minimax-m4",
+ "model_slug": "minimax--minimax-m4",
+ "kind": "concept",
+ "concept_slug": "model-weights",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 500154328,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "Flat editorial cutaway of a neural network shown as a transparent cabinet filled with connected dials and grids of numbers. A stream of input tiles enters from the left, passes through several layers of dials that amplify, suppress or redirect signals, and emerges as an answer on the right. A few dials are highlighted, but their lines spread into several later paths, showing that one value can affect many behaviours and one skill can depend on many values. Include a structural frame around the layers and a temporary context tray above them, visually distinguishing fixed weights from architecture and short-term input. Clean, precise, warm colours, no humanoid robot.",
+ "rendered_at_utc": "2026-12-09T09:39:09+00:00",
+ "seconds_waited": 616.7,
+ "vram_free_gb_before_start": 10.57
+}

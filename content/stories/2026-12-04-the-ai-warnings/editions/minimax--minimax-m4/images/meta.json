@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-04-the-ai-warnings",
+ "model_id": "minimax/minimax-m4",
+ "model_slug": "minimax--minimax-m4",
+ "kind": "story",
+ "concept_slug": null,
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 215298249,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "Create a wide editorial split-scene connected by one human control desk. On the left, show the present danger: a human attacker uses an AI agent to probe a network while a defender uses another AI system to find and patch the same kind of flaw; beside them, a guarded laboratory door and biohazard symbol suggest biological misuse, and a shield-and-warning motif indicates cyber defence. On the right, show the more speculative fear as a dotted feedback loop: an AI model writes code, improves a training machine, produces a stronger model and circles back, while a human operator strains to keep hold of an oversight lever; keep this side partly unfinished and add question marks to indicate uncertainty. At the centre, place a table of international representatives choosing among a shield, a monitoring lens, an access key and a large pause button, representing global safeguards and the dispute over remedies. Use a clear, non-sensational editorial style and a restrained palette.",
+ "rendered_at_utc": "2026-12-09T16:50:34+00:00",
+ "seconds_waited": 389.1,
+ "vram_free_gb_before_start": 10.93
+}

@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-04-the-ai-warnings",
+ "model_id": "google/gemini-4-hydrogen",
+ "model_slug": "google--gemini-4-hydrogen",
+ "kind": "story",
+ "concept_slug": null,
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 215298249,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "An editorial illustration set around a long, tense international conference table beneath a glowing glass dome where politicians in suits, an intelligence chief beside screens showing cyberattack networks, biohazard icons, and distorted fake broadcasts, and tech founders next to tall server racks all point in conflicting directions at a radiant, self-replicating AI core at the center. Red guardrail cables meant to tether the core are frayed on one side and fiercely gripped by human hands on the other, while a skeptical statesman sits with arms crossed at the edge of the table, capturing both the urgent security threats and the political clash over how to govern the technology.",
+ "rendered_at_utc": "2026-12-08T18:56:11+00:00",
+ "seconds_waited": 422.6,
+ "vram_free_gb_before_start": 10.93
+}

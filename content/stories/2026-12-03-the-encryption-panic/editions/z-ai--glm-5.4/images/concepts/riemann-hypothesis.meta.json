@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-the-encryption-panic",
+ "model_id": "z-ai/glm-5.4",
+ "model_slug": "z-ai--glm-5.4",
+ "kind": "concept",
+ "concept_slug": "riemann-hypothesis",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3051659884,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A long chart with integers along the bottom and the prime numbers scattered above them as glowing dots; a smooth, elegant curve threads through the scatter, revealing an underlying rhythm; in the foreground a fountain pen hovers over a page of dense equations, with a faint circuit-board motif woven into the pen's shadow.",
+ "rendered_at_utc": "2026-12-09T16:17:14+00:00",
+ "seconds_waited": 505.4,
+ "vram_free_gb_before_start": 10.57
+}

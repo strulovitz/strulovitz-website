@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-04-the-ai-warnings",
+ "model_id": "anthropic/claude-sonnet-5.5",
+ "model_slug": "anthropic--claude-sonnet-5.5",
+ "kind": "concept",
+ "concept_slug": "ai-training-moratorium",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 215298249,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A giant factory-like machine labelled by glowing circuitry sits with its conveyor belt halted by a large hand-held pause symbol, while finished smaller machines continue working in the background; bold, simple, symbolic illustration.",
+ "rendered_at_utc": "2026-12-08T19:49:26+00:00",
+ "seconds_waited": 382.3,
+ "vram_free_gb_before_start": 10.57
+}

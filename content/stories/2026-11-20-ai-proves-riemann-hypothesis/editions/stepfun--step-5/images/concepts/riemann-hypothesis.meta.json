@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-20-ai-proves-riemann-hypothesis",
+ "model_id": "stepfun/step-5",
+ "model_slug": "stepfun--step-5",
+ "kind": "concept",
+ "concept_slug": "riemann-hypothesis",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3257316728,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A single editorial illustration for an encyclopedia entry: a horizontal number line with prime numbers marked as solid circles and an irregular wave suggesting their spacing, above it a smooth mathematical curve crossing a single highlighted vertical line at several points. Tiny glowing points on that line represent the hypothesis’s zeros, with all other faint dots held on either side. Dark indigo background, restrained gold and cyan accents, clean geometric forms, no words or equations, emphasizing one universal pattern governing a seemingly irregular sequence.",
+ "rendered_at_utc": "2026-12-09T12:27:38+00:00",
+ "seconds_waited": 520.8,
+ "vram_free_gb_before_start": 10.57
+}

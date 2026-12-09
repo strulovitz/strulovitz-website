@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-16-ai-rewrites-itself",
+ "model_id": "google/gemini-4-hydrogen",
+ "model_slug": "google--gemini-4-hydrogen",
+ "kind": "story",
+ "concept_slug": null,
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 500154328,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "An editorial illustration showing a large glowing neural network rendered as an intricate mechanical switchboard made of thousands of tiny brass and glass numerical dials arranged in layered grids. At the center, a precise pair of luminous robotic tweezers reaches into one small glowing cluster of jammed dials in the middle layers to turn them slightly, unblocking a tangled stream of light so it flows smoothly toward the exit, while nearby, smaller shadowy versions of the switchboard sit cracked or scrambled after careless adjustments. To the side, a stern scientific frame and check-gauge surround the workspace, conveying both surgical precision and strict containment rather than limitless freedom. Clean modernist editorial print style, rich slate blue, warm amber, and ivory palette, crisp architectural lighting.",
+ "rendered_at_utc": "2026-12-08T09:08:40+00:00",
+ "seconds_waited": 435.5,
+ "vram_free_gb_before_start": 10.86
+}

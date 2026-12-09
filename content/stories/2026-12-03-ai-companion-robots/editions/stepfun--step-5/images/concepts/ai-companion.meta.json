@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-ai-companion-robots",
+ "model_id": "stepfun/step-5",
+ "model_slug": "stepfun--step-5",
+ "kind": "concept",
+ "concept_slug": "ai-companion",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2510586358,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A person sits beside a softly lit humanoid robot with one hand resting gently on its arm, a small illuminated switch and lock icon visible at the edge to represent consent and dependence; the scene is warm but restrained, making clear that an emotional relationship and a machine are involved.",
+ "rendered_at_utc": "2026-12-09T21:33:37+00:00",
+ "seconds_waited": 368.5,
+ "vram_free_gb_before_start": 10.93
+}

@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-the-encryption-panic",
+ "model_id": "moonshotai/kimi-k3.1-pro",
+ "model_slug": "moonshotai--kimi-k3.1-pro",
+ "kind": "concept",
+ "concept_slug": "encryption",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3051659884,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A single clear cutaway illustration of a message’s journey through encryption. On the left, a sender places recognisable documents—a bank transfer, a medical note and a private letter—into a transparent mathematical machine operated by a key. In the middle, the documents have become dense, unreadable ribbons of symbols travelling across a public network, while an eavesdropper collecting copies sees only meaningless patterns. On the right, the intended recipient uses the matching key to restore the original documents. A small paired-lock mechanism beside the machine shows a public padlock and a separate private key, while an intact shield around the recipient’s keys emphasises that key protection matters too. Clean lines, restrained colours and no explanatory captions.",
+ "rendered_at_utc": "2026-12-08T18:23:43+00:00",
+ "seconds_waited": 368.0,
+ "vram_free_gb_before_start": 9.72
+}

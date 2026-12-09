@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-20-ai-proves-riemann-hypothesis",
+ "model_id": "moonshotai/kimi-k3.1-pro",
+ "model_slug": "moonshotai--kimi-k3.1-pro",
+ "kind": "story",
+ "concept_slug": null,
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3257316728,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A wide, precisely composed editorial illustration showing the whole chain of events without relying on captions. On the left, irregularly spaced glowing prime positions on a number line feed into a translucent zeta-function landscape above a complex plane, where every marked non-trivial zero sits on one bright straight line. In the centre, a human mathematician and an abstract luminous AI network together hold a small four-page note that unfolds into fourteen towering ribbons of dense code; the ribbons pass through several independent mechanical checkers, each producing a green verification seal, with a subtle two-day clock above. On the right, the verified code becomes two shorter paths: a thick stack still beyond a human reader’s reach and a smaller open book being studied by mathematicians, leaving a visible gap between correctness and understanding. Beside them, a $1m Clay Mathematics Institute medal rests on an unawarded balance between the human and AI contributors, while a few researchers carry extracted ideas toward other unsolved problems. Use a restrained deep-blue, ivory and amber palette, clear visual hierarchy, no robots and no science-fiction scenery.",
+ "rendered_at_utc": "2026-12-08T11:57:01+00:00",
+ "seconds_waited": 317.3,
+ "vram_free_gb_before_start": 9.72
+}

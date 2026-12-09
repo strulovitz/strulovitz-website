@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-05-marches-against-ai",
+ "model_id": "google/gemini-4-hydrogen",
+ "model_slug": "google--gemini-4-hydrogen",
+ "kind": "concept",
+ "concept_slug": "compute-governance",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2321403200,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A clean schematic-style editorial illustration depicting a supply pipeline of glowing silicon microchips flowing into a monumental data centre building surrounded by power pylons, with an international inspector holding a calibrated gauge and ledger blocking a red threshold line marked FLOP LIMIT; crisp architectural lines, teal and terracotta palette, showing physical hardware acting as the measurable bottleneck for AI oversight.",
+ "rendered_at_utc": "2026-12-08T22:34:21+00:00",
+ "seconds_waited": 483.2,
+ "vram_free_gb_before_start": 10.93
+}

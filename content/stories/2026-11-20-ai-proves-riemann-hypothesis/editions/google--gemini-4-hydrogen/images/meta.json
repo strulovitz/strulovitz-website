@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-20-ai-proves-riemann-hypothesis",
+ "model_id": "google/gemini-4-hydrogen",
+ "model_slug": "google--gemini-4-hydrogen",
+ "kind": "story",
+ "concept_slug": null,
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3257316728,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "An editorial illustration set in a grand, dimly lit mathematical library where a towering blackboard stretches upward into darkness; scattered glowing prime numbers along a baseline align with a razor-sharp vertical beam of light cutting through a starry coordinate grid, connected by a massive, dense river of interlocking geometric code blocks pouring out of an abstract luminous crystalline machine. At the foot of the blackboard, bewildered mathematicians peer through magnifying lenses into the glowing stream of verified code to understand how it works, while a $1 million prize medallion sits untouched inside a glass case beside an hourglass and an open pre-digital rulebook.",
+ "rendered_at_utc": "2026-12-08T11:42:56+00:00",
+ "seconds_waited": 370.3,
+ "vram_free_gb_before_start": 10.57
+}

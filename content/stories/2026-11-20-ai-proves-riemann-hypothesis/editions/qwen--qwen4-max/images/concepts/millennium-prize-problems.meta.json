@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-20-ai-proves-riemann-hypothesis",
+ "model_id": "qwen/qwen4-max",
+ "model_slug": "qwen--qwen4-max",
+ "kind": "concept",
+ "concept_slug": "millennium-prize-problems",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3257316728,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A single wide illustration in muted stone grey, deep blue and gold, with no readable text: seven tall sealed vault doors stand in a row along a wall, each engraved with a different simple mathematical emblem — a spiral of dots for primes, a swirling fluid eddy, a knotted loop, a lattice, a wave, a branching graph, a folded surface. One door stands slightly ajar with warm light spilling out; the other six are shut and imposing. In front of the doors, a long stone pathway leads to a glass case holding a single gold medal, and the pathway is blocked by a narrow turnstile shaped like an hourglass whose sand has only just begun to fall, with a queue of small patient figures waiting before it. Beside the open door, a figure holds up an enormous unreadable scroll of machine symbols, and the waiting guardians hesitate, hands raised, unsure whether to admit it. The picture should convey: seven landmark problems, one prize, and a deliberately slow gate between a claim and an award.",
+ "rendered_at_utc": "2026-12-09T12:53:38+00:00",
+ "seconds_waited": 389.0,
+ "vram_free_gb_before_start": 10.93
+}

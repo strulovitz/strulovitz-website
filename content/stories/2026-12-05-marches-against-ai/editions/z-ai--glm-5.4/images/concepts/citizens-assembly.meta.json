@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-05-marches-against-ai",
+ "model_id": "z-ai/glm-5.4",
+ "model_slug": "z-ai--glm-5.4",
+ "kind": "concept",
+ "concept_slug": "citizens-assembly",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2321403200,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "An illustration of a hall in which a hundred diverse citizens — different ages, jobs and clothing — sit in a horseshoe of tables facing a small panel of experts; at the door, a lottery drum and numbered tickets show the members were chosen by chance, and at the front a finished document labelled 'recommendations' is handed towards a parliament building, while a faded opinion-poll bar chart hangs crossed out on the side wall to show what the method is meant to replace.",
+ "rendered_at_utc": "2026-12-09T20:06:29+00:00",
+ "seconds_waited": 438.6,
+ "vram_free_gb_before_start": 10.93
+}

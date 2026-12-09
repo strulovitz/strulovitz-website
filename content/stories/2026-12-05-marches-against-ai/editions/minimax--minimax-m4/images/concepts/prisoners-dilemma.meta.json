@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-05-marches-against-ai",
+ "model_id": "minimax/minimax-m4",
+ "model_slug": "minimax--minimax-m4",
+ "kind": "concept",
+ "concept_slug": "prisoners-dilemma",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2321403200,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "An editorial scene shows two runners on parallel tracks heading toward the same cliff. Each runner holds a brake lever: one slows down and looks back, while the other accelerates because it fears losing. A shared control box with a padlock links both tracks, representing an enforceable agreement that could let both stop safely. The composition should make the individual temptation to accelerate and the shared danger immediately visible, without logos or text.",
+ "rendered_at_utc": "2026-12-08T22:59:16+00:00",
+ "seconds_waited": 335.2,
+ "vram_free_gb_before_start": 9.72
+}

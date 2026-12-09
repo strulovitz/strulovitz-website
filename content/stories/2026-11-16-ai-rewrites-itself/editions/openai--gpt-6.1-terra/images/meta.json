@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-16-ai-rewrites-itself",
+ "model_id": "openai/gpt-6.1-terra",
+ "model_slug": "openai--gpt-6.1-terra",
+ "kind": "story",
+ "concept_slug": null,
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 500154328,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "Create a thoughtful editorial illustration of an AI model at a workbench examining a duplicate of its own layered network, represented by grids of numerical weights. A small highlighted edit passes through a human-built testing gate toward a set of math questions, where some previously unfinished answers now reach a conclusion. Nearby, show a damaged copy partly repaired and a smaller model whose attempted edit fails. Include a faint, dashed loop suggesting possible further self-improvement, but do not depict it as inevitable. The overall image should convey both the new ability to alter model machinery and the limits of control and verification; avoid sentient robots, explosive imagery and triumphant sci-fi symbolism.",
+ "rendered_at_utc": "2026-12-08T08:55:03+00:00",
+ "seconds_waited": 665.7,
+ "vram_free_gb_before_start": 10.93
+}

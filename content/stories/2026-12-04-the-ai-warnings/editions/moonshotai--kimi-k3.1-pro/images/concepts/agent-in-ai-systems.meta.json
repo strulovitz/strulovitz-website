@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-04-the-ai-warnings",
+ "model_id": "moonshotai/kimi-k3.1-pro",
+ "model_slug": "moonshotai--kimi-k3.1-pro",
+ "kind": "concept",
+ "concept_slug": "agent-in-ai-systems",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 215298249,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A clean circular diagram built into one real-world scene: a person gives an AI system a goal, and the system moves through four visible stages—observe, plan, act and check the result—before beginning the loop again. Around the action stage are a browser, files, a code terminal and a network-testing tool, each behind a separate permission gate. One consequential action pauses at a human approval checkpoint, while every step flows into a visible activity log and a revocation switch. A mistaken result feeds back into the loop, showing why monitoring matters. The AI is represented as abstract software, not a conscious character or robot.",
+ "rendered_at_utc": "2026-12-08T20:29:32+00:00",
+ "seconds_waited": 371.6,
+ "vram_free_gb_before_start": 10.93
+}

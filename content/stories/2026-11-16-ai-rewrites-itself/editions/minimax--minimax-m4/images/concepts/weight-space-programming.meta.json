@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-16-ai-rewrites-itself",
+ "model_id": "minimax/minimax-m4",
+ "model_slug": "minimax--minimax-m4",
+ "kind": "concept",
+ "concept_slug": "weight-space-programming",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 500154328,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "Editorial illustration of a general-purpose language model acting as a programmer beside a huge wall of neural-network weights. It uses a magnifying glass and code console to read a small region, traces a faulty route, changes a few values with a precise tool, and sends the edited network through a test bench that compares old and new behaviour. A reject bin and approval gate show verification, while the scale of the wall and a limited viewing frame show that only summaries fit. The image should communicate deliberate reading, targeted writing and testing, not magical instant control. Clean technical style, no glowing humanoid.",
+ "rendered_at_utc": "2026-12-09T10:07:54+00:00",
+ "seconds_waited": 386.6,
+ "vram_free_gb_before_start": 10.14
+}

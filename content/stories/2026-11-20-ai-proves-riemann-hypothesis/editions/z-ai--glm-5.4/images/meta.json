@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-20-ai-proves-riemann-hypothesis",
+ "model_id": "z-ai/glm-5.4",
+ "model_slug": "z-ai--glm-5.4",
+ "kind": "story",
+ "concept_slug": null,
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3257316728,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "An editorial illustration in two halves. On the left, a human mathematician and a friendly abstract AI shape sit side by side at a desk, co-writing a vast ribbon of code that streams out of the window and coils into a mountain; at the mountain's peak the ribbon resolves into a bright vertical line dotted with glowing points — the zeros of the zeta function — with small prime-number tiles spread evenly beneath it. A robotic arm presses a large 'verified' seal onto the mountainside, while at the bottom right a committee of judges gathers around a sealed glass case holding a $1 million coin, visibly uncertain, one raising a hand — capturing a proof that machines have confirmed, that humans do not yet understand, and a prize nobody has decided how to award.",
+ "rendered_at_utc": "2026-12-09T11:57:17+00:00",
+ "seconds_waited": 394.5,
+ "vram_free_gb_before_start": 10.93
+}

@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-04-the-ai-warnings",
+ "model_id": "qwen/qwen4-max",
+ "model_slug": "qwen--qwen4-max",
+ "kind": "concept",
+ "concept_slug": "cognitive-warfare",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 215298249,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A single wide illustration of a crowd of stylised human heads seen from behind, each holding a small glowing screen, in muted slate blue and cream with one alarm-orange accent. From a single machine at the top centre — a server shaped like a broadcasting horn — hundreds of thin orange threads fan out to the screens, but each screen displays a slightly different version of the same two-figure meeting: on one screen the figures shake hands, on another they argue, on another one is absent entirely. Above the machine floats a fabricated audio waveform with a small scissors icon cutting and resplicing it. In the crowd, one head turns away from its screen toward a shared, plain white board where the actual event is drawn simply, and a magnifying glass hovers over it. The visual point is one source, thousands of divergent personal realities. Flat vector editorial style, no readable text.",
+ "rendered_at_utc": "2026-12-09T18:41:21+00:00",
+ "seconds_waited": 395.4,
+ "vram_free_gb_before_start": 10.93
+}

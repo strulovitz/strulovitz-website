@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-the-encryption-panic",
+ "model_id": "moonshotai/kimi-k3.1-pro",
+ "model_slug": "moonshotai--kimi-k3.1-pro",
+ "kind": "story",
+ "concept_slug": null,
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3051659884,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A wide, meticulously composed editorial illustration of digital privacy under review rather than catastrophe. In the centre, a transparent vault containing private messages, medical records, bank transfers and government files forms part of a modern city’s infrastructure. Above it, a calm abstract AI system made of luminous mathematical symbols projects a beam that reveals a few hairline cracks in old locks, but no doors are open and no information is spilling out. Government and technology engineers methodically fit intricate lattice-pattern replacement locks while an official holds a steady amber caution signal beside an orderly migration schedule stretching several years. To one side, an adversary quietly warehouses copied, still-locked data reels for a future attempt, with a distant quantum computer on the horizon; to the other, a small sharply falling Bitcoin chart conveys market alarm. Cool blues, warm amber warnings, no explosions, no readable captions and a clear visual hierarchy.",
+ "rendered_at_utc": "2026-12-08T16:27:49+00:00",
+ "seconds_waited": 679.7,
+ "vram_free_gb_before_start": 10.93
+}

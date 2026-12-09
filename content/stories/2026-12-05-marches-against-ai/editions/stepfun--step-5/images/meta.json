@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-05-marches-against-ai",
+ "model_id": "stepfun/step-5",
+ "model_slug": "stepfun--step-5",
+ "kind": "story",
+ "concept_slug": null,
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2321403200,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A single panoramic editorial illustration of the global marches against AI. In the foreground, a diverse London crowd marches past BBC Broadcasting House toward Downing Street, carrying two tall puppets resembling Elon Musk and Mark Zuckerberg and signs with simple abstract warning symbols but no readable text. Behind them, a second layered scene shows protesters outside OpenAI's headquarters in San Francisco and a distant diplomatic meeting table with chairs for United States and Chinese leaders. Subtle datacentre blocks and power lines sit at the edge of the city, tying local infrastructure to the international debate. Realistic, detailed, sober magazine style; cool overcast light with small warm highlights on the crowds. No logos, no flags with legible markings, no futuristic robots.",
+ "rendered_at_utc": "2026-12-09T19:08:45+00:00",
+ "seconds_waited": 388.9,
+ "vram_free_gb_before_start": 10.93
+}

@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-16-ai-rewrites-itself",
+ "model_id": "google/gemini-4-hydrogen",
+ "model_slug": "google--gemini-4-hydrogen",
+ "kind": "concept",
+ "concept_slug": "open-weight-model",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 500154328,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A conceptual editorial illustration contrasting a sealed black monolith vault on the left with an open, hinged glass-and-steel cabinet on the right whose neatly labeled trays of glowing weight matrices are lifted out onto a public workbench under magnifying lenses and diagnostic probes. Diverse hands and tools examine and adjust individual trays in plain daylight, symbolizing inspectable, downloadable parameters available to outside researchers. Clean editorial print style in cobalt, warm ochre, and off-white.",
+ "rendered_at_utc": "2026-12-08T10:44:44+00:00",
+ "seconds_waited": 277.5,
+ "vram_free_gb_before_start": 10.93
+}

@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-the-encryption-panic",
+ "model_id": "google/gemini-4-hydrogen",
+ "model_slug": "google--gemini-4-hydrogen",
+ "kind": "concept",
+ "concept_slug": "harvest-now-decrypt-later",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3051659884,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "An atmospheric editorial illustration of a river of brightly glowing, tightly sealed steel envelopes flowing beneath a dark city; along the bank, quiet mechanical cranes siphon copies of those locked envelopes into a cavernous underground vault stacked to the ceiling beside a giant ticking hourglass, waiting for future light to pry them open.",
+ "rendered_at_utc": "2026-12-08T17:25:53+00:00",
+ "seconds_waited": 490.2,
+ "vram_free_gb_before_start": 10.93
+}

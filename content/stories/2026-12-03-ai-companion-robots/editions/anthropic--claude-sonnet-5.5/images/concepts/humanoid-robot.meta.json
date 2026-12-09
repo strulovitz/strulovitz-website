@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-ai-companion-robots",
+ "model_id": "anthropic/claude-sonnet-5.5",
+ "model_slug": "anthropic--claude-sonnet-5.5",
+ "kind": "concept",
+ "concept_slug": "humanoid-robot",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2510586358,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A friendly, clearly mechanical humanoid robot standing in a bright kitchen, one hand holding a knife over vegetables and the other raised in greeting, with faint labels pointing to its sensors, joints and AI 'brain'. Clean, approachable illustration with soft pastel colours.",
+ "rendered_at_utc": "2026-12-08T14:58:14+00:00",
+ "seconds_waited": 465.3,
+ "vram_free_gb_before_start": 10.93
+}

@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-ai-companion-robots",
+ "model_id": "qwen/qwen4-max",
+ "model_slug": "qwen--qwen4-max",
+ "kind": "story",
+ "concept_slug": null,
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2510586358,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A warm, quietly unsettling editorial illustration of a small living room at dusk, fully clothed figures and nothing sexually explicit. On the sofa, a woman in her forties leans asleep against a life-size male silicone doll in a shirt; the doll is beautiful, still and inert, its lips closed and its eyes half open, its weight visibly pressing into the cushion. The speech bubble containing a small heart rises unmistakably from the glowing phone in her hand, not from the doll's mouth, and a thin dotted line runs from that phone out through the window to a distant Pearl River Delta factory skyline of lit workshop windows, cranes and hanging doll torsos on hooks. Mounted on the living-room wall like an ordinary light switch, but oversized and official-looking, is a red toggle labelled EMOTIONAL MODE, set to ON, with a small government stamp beside it and a faint hand hovering, undecided. On the floor, a shipping box and a price tag. Muted teal and amber palette, soft lamp light, restrained and sympathetic rather than mocking, clean editorial-illustration style, only the two words on the switch as text.",
+ "rendered_at_utc": "2026-12-09T13:38:21+00:00",
+ "seconds_waited": 506.5,
+ "vram_free_gb_before_start": 10.93
+}

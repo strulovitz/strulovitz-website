@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-ai-companion-robots",
+ "model_id": "anthropic/claude-sonnet-5.5",
+ "model_slug": "anthropic--claude-sonnet-5.5",
+ "kind": "story",
+ "concept_slug": null,
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2510586358,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A softly lit bedroom in split view. On the left, a silicone companion doll with delicate moving lips sits beside a person, a phone glowing with chat bubbles between them. On the right, a factory floor in Shenzhen with rows of unfinished torsos hanging on racks and workers airbrushing faces. Overhead, a large red 'emotional mode off' switch hovers above the scene, held by a stylised official hand, and in the far background small protest signs and a map of China fade into the haze. Warm, painterly, slightly uncanny mood that holds comfort, commerce and unease together.",
+ "rendered_at_utc": "2026-12-08T14:01:11+00:00",
+ "seconds_waited": 387.1,
+ "vram_free_gb_before_start": 10.93
+}

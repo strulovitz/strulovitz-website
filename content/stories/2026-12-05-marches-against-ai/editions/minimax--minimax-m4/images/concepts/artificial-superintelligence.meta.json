@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-05-marches-against-ai",
+ "model_id": "minimax/minimax-m4",
+ "model_slug": "minimax--minimax-m4",
+ "kind": "concept",
+ "concept_slug": "artificial-superintelligence",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2321403200,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A wide editorial illustration shows a single towering machine figure drawn only in dotted blueprint lines, with unfinished edges and a question mark above it to signal a hypothetical system. Around it, a ring of workstations depicts distinct human activities—scientific research, software coding, strategic planning, writing, persuasion and engineering—each staffed by a human expert. The machine has many arms reaching toward every station at once, while no human can reach more than one, conveying broad superhuman capability rather than narrow expertise. No logos, no futuristic city, and no claim that the machine already exists.",
+ "rendered_at_utc": "2026-12-08T22:45:39+00:00",
+ "seconds_waited": 381.0,
+ "vram_free_gb_before_start": 10.57
+}

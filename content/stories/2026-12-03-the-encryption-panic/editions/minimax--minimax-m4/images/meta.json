@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-the-encryption-panic",
+ "model_id": "minimax/minimax-m4",
+ "model_slug": "minimax--minimax-m4",
+ "kind": "story",
+ "concept_slug": null,
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3051659884,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "An editorial illustration of a digital lock at the centre of a network: an AI system inspects mathematical patterns behind the lock, a quantum computer sits on the horizon beside a clock, and an archive of encrypted messages waits in storage. Show an organisation replacing an old lock with a sturdier post-quantum one while ordinary phones and bank systems continue working; include small figures representing technology companies and public agencies, and a calm warning sign rather than a shattered lock. Use clear, warm colours, no logos and no readable text.",
+ "rendered_at_utc": "2026-12-08T16:16:28+00:00",
+ "seconds_waited": 283.0,
+ "vram_free_gb_before_start": 9.72
+}

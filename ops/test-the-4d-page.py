@@ -1003,9 +1003,9 @@ async def main():
             # among it.
             check("the menu lists every project, Night Watch included",
                   entry["menu"] == ['Home', 'Crystal Balls', 'AI Panorama',
-                                   'Night Watch planned', 'Laser Chess planned', 'Second Opinion coming soon',
-                                   'Hive', 'Ghost', 'Learnime', 'Peak Together',
-                                   'Vibe Invention', 'About'],
+                                   'AI Models in 4-D', 'Night Watch planned', 'Laser Chess planned',
+                                   'Second Opinion coming soon', 'Hive', 'Ghost', 'Learnime',
+                                   'Peak Together', 'Vibe Invention', 'Demoscene Museum', 'About'],
                   entry["menu"])
 
             await page.send("Page.navigate", {"url": f"http://127.0.0.1:{PORT}/night-watch.html"})

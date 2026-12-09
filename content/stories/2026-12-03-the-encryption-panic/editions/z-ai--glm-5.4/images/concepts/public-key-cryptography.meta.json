@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-the-encryption-panic",
+ "model_id": "z-ai/glm-5.4",
+ "model_slug": "z-ai--glm-5.4",
+ "kind": "concept",
+ "concept_slug": "public-key-cryptography",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3051659884,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A glass-walled public post box on a busy street: a crowd of different people drop sealed envelopes through an open slot engraved with a public key symbol, while only the owner, holding a single private key, can open the locked door at the bottom to read the messages inside.",
+ "rendered_at_utc": "2026-12-09T16:08:32+00:00",
+ "seconds_waited": 391.0,
+ "vram_free_gb_before_start": 10.57
+}

@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-ai-companion-robots",
+ "model_id": "openai/gpt-6.1-terra",
+ "model_slug": "openai--gpt-6.1-terra",
+ "kind": "concept",
+ "concept_slug": "ai-companion",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2510586358,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "Illustrate a person sitting comfortably on a sofa with a phone whose screen shows a friendly, clearly artificial conversational character. Show speech bubbles passing between person and screen, with a small notebook-like panel of remembered preferences beside the character. Contrast the person’s warm expression with the visible circuitry behind the character, conveying a real human response to generated conversation without suggesting the software has feelings.",
+ "rendered_at_utc": "2026-12-08T14:24:49+00:00",
+ "seconds_waited": 604.8,
+ "vram_free_gb_before_start": 10.57
+}

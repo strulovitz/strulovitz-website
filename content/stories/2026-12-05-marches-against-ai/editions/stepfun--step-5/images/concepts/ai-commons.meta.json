@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-05-marches-against-ai",
+ "model_id": "stepfun/step-5",
+ "model_slug": "stepfun--step-5",
+ "kind": "concept",
+ "concept_slug": "ai-commons",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2321403200,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A single editorial illustration of the AI commons concept: a shared public square at dusk with an open circular library at its centre. Around it sit people of varied ages and occupations, alongside small abstract AI infrastructure—processor modules, a data tower and a model cube—connected to the open centre. A growing crowd at the edge suggests more people arriving to participate. No readable text, no logos, no futuristic robots. Warm civic realism with subtle blue technology accents, emphasizing shared stewardship rather than ownership.",
+ "rendered_at_utc": "2026-12-09T19:29:53+00:00",
+ "seconds_waited": 350.6,
+ "vram_free_gb_before_start": 10.93
+}

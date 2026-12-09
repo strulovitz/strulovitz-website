@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-the-encryption-panic",
+ "model_id": "qwen/qwen4-max",
+ "model_slug": "qwen--qwen4-max",
+ "kind": "story",
+ "concept_slug": null,
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3051659884,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A wide flat-vector editorial illustration with subtle paper grain, palette of deep ink blue, warm off-white and a single alarm-orange accent. At the centre stands a large padlock whose body is built from faint mathematical symbols and a grid of points, with one hairline orange crack running through it — no wider than a thread. To the left, eight identical anonymous glass corporate towers and one windowless government building stand shoulder to shoulder, all emitting a single shared speech bubble that is a solid black redacted bar, the withheld discovery. To the right, a steep price line collapses on a small trading screen, while directly beneath it ordinary people go calmly about their day with phones and a laptop, untouched by the panic. In the middle distance a long warehouse of shelved, sealed grey envelopes stamped with faint clock faces recedes into the horizon, watched by a patient waiting silhouette: data harvested now, opened later. Far on the skyline hangs a faint chandelier-shaped quantum computer, ghostly and unfinished. A thin timeline runs along the bottom edge with three small markers labelled 2029, 2030 and 2031, some padlock icons already swapped for grid-patterned ones. No logos, no readable text apart from those three year numbers.",
+ "rendered_at_utc": "2026-12-09T15:32:53+00:00",
+ "seconds_waited": 371.5,
+ "vram_free_gb_before_start": 10.93
+}

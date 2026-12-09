@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-20-ai-proves-riemann-hypothesis",
+ "model_id": "openai/gpt-6.1-terra",
+ "model_slug": "openai--gpt-6.1-terra",
+ "kind": "concept",
+ "concept_slug": "formal-verification",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3257316728,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "Show a long chain of mathematical statements entering a transparent checking machine, with each link inspected against a small visible rulebook and an intact chain emerging on the other side. A human mathematician stands nearby with a separate map of the chain's overall route, some portions still unclear. Include a labelled input statement to convey that the checker verifies what was specified, not an unstated intention.",
+ "rendered_at_utc": "2026-12-08T12:01:50+00:00",
+ "seconds_waited": 227.1,
+ "vram_free_gb_before_start": 9.72
+}

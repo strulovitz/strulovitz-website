@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-05-marches-against-ai",
+ "model_id": "moonshotai/kimi-k3.1-pro",
+ "model_slug": "moonshotai--kimi-k3.1-pro",
+ "kind": "story",
+ "concept_slug": null,
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2321403200,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A wide, detailed editorial illustration connecting street protest to international AI governance. In the foreground, a diverse London crowd moves from a broadcasting building along a shopping street towards a prime-ministerial residence, with two oversized puppets of technology executives, a farmer standing beside sketches of green fields and an immense windowless data centre, and banners using symbolic designs rather than legible slogans. A small circle of citizens deliberating around a table represents people-led rulemaking. Behind the crowd, smaller linked marches appear in San Francisco, New York, Paris and Berlin, converging on a round table where US and Chinese delegates sit over an unsigned, largely blank agreement. Beside it are the protesters’ concrete symbols—a computing-limit gate and registered chips—while the delegates offer only a loose, incomplete guardrail around a globe. The mood is determined and civic rather than riotous or apocalyptic, showing the coalition’s mix of local infrastructure concerns, public control and superpower diplomacy.",
+ "rendered_at_utc": "2026-12-08T21:21:27+00:00",
+ "seconds_waited": 362.7,
+ "vram_free_gb_before_start": 10.57
+}

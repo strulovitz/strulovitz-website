@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-16-ai-rewrites-itself",
+ "model_id": "z-ai/glm-5.4",
+ "model_slug": "z-ai--glm-5.4",
+ "kind": "concept",
+ "concept_slug": "gradient-descent",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 500154328,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A foggy landscape of hills and valleys seen from above, with a small glowing ball descending toward the deepest valley along a dotted path built from hundreds of tiny arrows, each arrow one minuscule automatic step. The ball's trail shows slow progress by small nudges rather than one leap, and faint mathematical symbols drift in the sky. Muted greens and blues, clean editorial style, conveying training as blind incremental adjustment of every dial at once.",
+ "rendered_at_utc": "2026-12-09T10:36:29+00:00",
+ "seconds_waited": 390.5,
+ "vram_free_gb_before_start": 10.93
+}

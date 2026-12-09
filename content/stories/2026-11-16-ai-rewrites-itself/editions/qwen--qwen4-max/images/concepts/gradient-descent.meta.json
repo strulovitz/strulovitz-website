@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-16-ai-rewrites-itself",
+ "model_id": "qwen/qwen4-max",
+ "model_slug": "qwen--qwen4-max",
+ "kind": "concept",
+ "concept_slug": "gradient-descent",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 500154328,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A foggy mountainous landscape rendered as a smooth mathematical surface, its slopes tinted by height, with a tiny figure descending in a long zigzag trail of small footprints, each step short and cautious, always pointing downhill; beside the trail, faint arrows sprout from the surface showing the local downhill direction at every point; in a separate inset panel at the upper right, the same landscape is shown from above with a single long precise arrow jumping directly from a high plateau into a specific valley, contrasting thousands of blind small steps with one deliberate targeted move; cool grey-green fog, clean diagrammatic style, gentle contour lines, no text.",
+ "rendered_at_utc": "2026-12-09T11:14:50+00:00",
+ "seconds_waited": 493.6,
+ "vram_free_gb_before_start": 10.93
+}

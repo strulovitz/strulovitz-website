@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-20-ai-proves-riemann-hypothesis",
+ "model_id": "openai/gpt-6.1-terra",
+ "model_slug": "openai--gpt-6.1-terra",
+ "kind": "concept",
+ "concept_slug": "riemann-hypothesis",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3257316728,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "Create a clear editorial diagram on a warm paper background: along the bottom, a number line with prime numbers picked out as irregularly spaced bright marks; above it, a mathematical plane with scattered points and a prominent straight vertical line on which the relevant zero points sit. Connect the prime marks to the line with fine threads through a central symbol for the zeta function. Make the picture convey that a hidden pattern in the function constrains the distribution of primes, without suggesting that primes themselves are evenly spaced.",
+ "rendered_at_utc": "2026-12-08T12:15:09+00:00",
+ "seconds_waited": 374.5,
+ "vram_free_gb_before_start": 10.57
+}

@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-16-ai-rewrites-itself",
+ "model_id": "qwen/qwen4-max",
+ "model_slug": "qwen--qwen4-max",
+ "kind": "concept",
+ "concept_slug": "benchmark",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 500154328,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A running track seen from above with several parallel lanes, each lane marked by identical hurdles and a shared finish line, so every runner faces the same course; a steward at the side holds a sealed envelope of extra hurdles kept apart from the practice hurdles visible on a nearby training field, marking the difference between practice and held-out tests; a measuring tape and a small chart showing overlapping error bars rather than a single crisp figure sit at the finish line; one lane's runner is subtly shown retracing a course they have already run, hinting at contamination; bright daylight, clean sports-diagram geometry with editorial warmth, no text or numerals.",
+ "rendered_at_utc": "2026-12-09T11:06:35+00:00",
+ "seconds_waited": 445.0,
+ "vram_free_gb_before_start": 10.57
+}

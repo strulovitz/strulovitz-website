@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-04-the-ai-warnings",
+ "model_id": "minimax/minimax-m4",
+ "model_slug": "minimax--minimax-m4",
+ "kind": "concept",
+ "concept_slug": "safety-guardrails",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 215298249,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "Create a layered cutaway of an AI system inside several different safety barriers. The innermost technical layer shows an isolated test chamber, permission locks, a monitor and an emergency stop; the outer institutional layer shows an auditor with a clipboard, an access-control door, an incident alarm and a rulebook. One barrier has a small gap and another is being adjusted by a human, showing that guardrails reduce risk but are not guarantees. Arrange the layers so a reader can trace a possible failure from the system, through monitoring, to human response. Use clean editorial shapes, muted colours and no threatening robot imagery.",
+ "rendered_at_utc": "2026-12-09T17:39:56+00:00",
+ "seconds_waited": 385.0,
+ "vram_free_gb_before_start": 10.93
+}

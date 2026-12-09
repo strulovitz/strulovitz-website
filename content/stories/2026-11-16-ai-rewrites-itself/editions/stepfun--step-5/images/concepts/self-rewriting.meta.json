@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-16-ai-rewrites-itself",
+ "model_id": "stepfun/step-5",
+ "model_slug": "stepfun--step-5",
+ "kind": "concept",
+ "concept_slug": "self-rewriting",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 500154328,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A central AI machine made of stacked transparent shelves containing rows of adjustable dials. One shelf sends a narrow beam toward a small control console where the machine has generated a replacement value. An arrow shows that value moving back into the machine, with a single dial turning. Outside the machine, human hands provide practice cards and set the boundaries of the console with a simple frame. A second, faded shelf suggests a damaged version being restored. The scene shows a bounded feedback loop of test, edit and reuse, not an explosion of autonomous machines.",
+ "rendered_at_utc": "2026-12-09T10:23:05+00:00",
+ "seconds_waited": 328.0,
+ "vram_free_gb_before_start": 9.72
+}

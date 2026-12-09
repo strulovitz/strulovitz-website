@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-ai-companion-robots",
+ "model_id": "google/gemini-4-hydrogen",
+ "model_slug": "google--gemini-4-hydrogen",
+ "kind": "concept",
+ "concept_slug": "large-language-model",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2510586358,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "An editorial illustration of an open book and countless floating paper slips flowing into a glowing prism, emerging on the other side as neat, glowing speech bubbles forming a friendly conversation with a silhouetted person, with tiny mathematical dots visible inside the speech bubbles to show that the words are calculated patterns rather than human thoughts.",
+ "rendered_at_utc": "2026-12-08T15:29:40+00:00",
+ "seconds_waited": 262.2,
+ "vram_free_gb_before_start": 10.93
+}

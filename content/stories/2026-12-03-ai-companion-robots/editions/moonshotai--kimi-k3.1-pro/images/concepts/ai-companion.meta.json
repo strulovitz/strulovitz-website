@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-ai-companion-robots",
+ "model_id": "moonshotai/kimi-k3.1-pro",
+ "model_slug": "moonshotai--kimi-k3.1-pro",
+ "kind": "concept",
+ "concept_slug": "ai-companion",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2510586358,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A single illustration showing a person at the centre connected to four forms of the same companion service: a phone text conversation, a voice speaker, an animated avatar and a non-explicit human-shaped doll. Above them, a shared profile card contains a name, a persona icon and a memory notebook, showing continuity across interfaces. Around the person are two contrasting visual cues: a warm pool of light representing genuine comfort, and an engagement dial being adjusted by a commercial operator. At the person’s fingertips are three prominent controls labelled consent, exit and delete data, while a small robot-reminder symbol clarifies that the affectionate messages are generated rather than proof of machine feelings.",
+ "rendered_at_utc": "2026-12-08T15:36:19+00:00",
+ "seconds_waited": 337.7,
+ "vram_free_gb_before_start": 9.72
+}

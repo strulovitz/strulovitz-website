@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-the-encryption-panic",
+ "model_id": "google/gemini-4-hydrogen",
+ "model_slug": "google--gemini-4-hydrogen",
+ "kind": "story",
+ "concept_slug": null,
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3051659884,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "An editorial magazine illustration split between urgency and calm: at the center, a towering glowing AI neural prism casts sharp mathematical equations onto an aging brass padlock guarding bank transfers, messaging bubbles, and Bitcoin coins, revealing hairline fractures; on one side, panicked traders watch falling red market charts and shadowy figures siphon locked envelopes into a storage vault for later, while on the other side, calm engineers calmly swap out the old locks for sturdy crystalline lattice shields along a busy fiber-optic bridge.",
+ "rendered_at_utc": "2026-12-08T16:10:40+00:00",
+ "seconds_waited": 357.9,
+ "vram_free_gb_before_start": 10.86
+}

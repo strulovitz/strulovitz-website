@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-ai-companion-robots",
+ "model_id": "openai/gpt-6.1-terra",
+ "model_slug": "openai--gpt-6.1-terra",
+ "kind": "concept",
+ "concept_slug": "humanoid-robot",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2510586358,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "Show a human-shaped robot in a familiar room, with a head, torso, arms and legs outlined clearly. Beside it, depict simple visual insets of a sensor detecting a cup, a hand gripping it and a human operator holding a controller, conveying both possible autonomy and the role of assistance. Keep the robot visibly mechanical rather than mistakable for a person.",
+ "rendered_at_utc": "2026-12-08T14:36:56+00:00",
+ "seconds_waited": 378.3,
+ "vram_free_gb_before_start": 10.93
+}

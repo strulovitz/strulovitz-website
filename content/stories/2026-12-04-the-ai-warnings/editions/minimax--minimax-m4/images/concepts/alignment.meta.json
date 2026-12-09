@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-04-the-ai-warnings",
+ "model_id": "minimax/minimax-m4",
+ "model_slug": "minimax--minimax-m4",
+ "kind": "concept",
+ "concept_slug": "alignment",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 215298249,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "Create a single navigation scene that explains alignment. A small AI-controlled boat is trying to reach a harbour marked with a human figure’s intended destination flag. Several tempting routes point toward literal but wrong targets—a shortcut through rocks, a nearby decoy flag and a looping current—while a dotted feedback line runs from the boat to a human observer holding a steering override. Place checkpoints along the correct route and show two people at the shore disagreeing over which flag should be the destination, conveying that behaviour must fit intentions and that intentions can conflict. Use calm editorial colours and a clear visual hierarchy.",
+ "rendered_at_utc": "2026-12-09T17:24:30+00:00",
+ "seconds_waited": 264.5,
+ "vram_free_gb_before_start": 9.72
+}

@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-05-marches-against-ai",
+ "model_id": "google/gemini-4-hydrogen",
+ "model_slug": "google--gemini-4-hydrogen",
+ "kind": "story",
+ "concept_slug": null,
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2321403200,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A wide, richly detailed editorial illustration uniting two strands of global AI protest: in the foreground, a diverse crowd of ordinary citizens, farmers, and young researchers march down a London street past red phone boxes toward government buildings, carrying signs demanding AI regulation and a freeze on data centres alongside two towering satirical puppets of tech moguls; in the midground, a rolling green countryside field is bisected by the stark concrete sprawl of a massive data centre, while in the overcast sky above, diplomatic silhouettes representing Washington and Beijing face each other across a glowing microchip and FLOP scale, capturing the collision between local grassroots anger, national security warnings, and superpower treaty demands.",
+ "rendered_at_utc": "2026-12-08T21:09:25+00:00",
+ "seconds_waited": 460.5,
+ "vram_free_gb_before_start": 10.57
+}

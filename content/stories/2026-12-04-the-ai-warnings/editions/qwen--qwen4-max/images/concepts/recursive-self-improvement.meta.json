@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-04-the-ai-warnings",
+ "model_id": "qwen/qwen4-max",
+ "model_slug": "qwen--qwen4-max",
+ "kind": "concept",
+ "concept_slug": "recursive-self-improvement",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 215298249,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A single striking illustration of a tightening spiral staircase drawn as a circuit-board trace, coiling upward and inward on a cream background. On each turn of the spiral a small robotic arm assembles a slightly larger, more intricate robotic arm on the step above, which is already reaching down to build the next; the steps get closer together as the spiral rises, and small clock faces beside each turn show shrinking time intervals. Outside the spiral, on a flat, slow, straight staircase to the left, a tiny human figure with a clipboard and a measuring tape climbs at a steady plodding pace, visibly falling behind. The widening gap between the spiral and the straight staircase is shaded in alarm orange. Muted slate blue and grey machinery, one orange accent, flat vector style, no text beyond clock hands.",
+ "rendered_at_utc": "2026-12-09T18:56:27+00:00",
+ "seconds_waited": 415.2,
+ "vram_free_gb_before_start": 10.93
+}

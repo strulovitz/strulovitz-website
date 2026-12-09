@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-ai-companion-robots",
+ "model_id": "openai/gpt-6.1-terra",
+ "model_slug": "openai--gpt-6.1-terra",
+ "kind": "story",
+ "concept_slug": null,
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2510586358,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "Create a thoughtful editorial illustration of a person on a sofa embracing a clearly artificial, human-shaped companion while a nearby phone supplies its conversational voice, shown by a speech bubble traveling from screen to doll. In the background, place a workshop silhouette with doll faces and electronic parts on one side and a simple proposed emotional-mode off switch with a consent check on the other. Include a second, faint human silhouette beyond an open doorway to suggest the question of human connection. Treat the scene with dignity and restraint, without explicit imagery or implying that the doll has genuine feelings.",
+ "rendered_at_utc": "2026-12-08T13:54:38+00:00",
+ "seconds_waited": 270.6,
+ "vram_free_gb_before_start": 9.72
+}

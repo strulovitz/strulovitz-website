@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-16-ai-rewrites-itself",
+ "model_id": "openai/gpt-6.1-terra",
+ "model_slug": "openai--gpt-6.1-terra",
+ "kind": "concept",
+ "concept_slug": "benchmark",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 500154328,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "Depict two versions of the same AI model taking the same clearly marked set of test cards, with scoreboards showing their results. Keep a separate stack of practice cards behind a divider, and include a few untested cards beyond the frame to convey that a benchmark is a limited sample rather than the whole world.",
+ "rendered_at_utc": "2026-12-08T09:23:09+00:00",
+ "seconds_waited": 430.4,
+ "vram_free_gb_before_start": 10.93
+}

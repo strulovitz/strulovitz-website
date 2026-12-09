@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-the-encryption-panic",
+ "model_id": "anthropic/claude-sonnet-5.5",
+ "model_slug": "anthropic--claude-sonnet-5.5",
+ "kind": "concept",
+ "concept_slug": "rsa-and-elliptic-curve-cryptography",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3051659884,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "Two side-by-side illustrations merged into one: on the left, two huge glowing prime numbers merging into a giant tangled block; on the right, a smooth elliptic curve with a point hopping along it. A padlock sits between them. Clean, diagrammatic editorial style, warm paper background.",
+ "rendered_at_utc": "2026-12-08T17:17:37+00:00",
+ "seconds_waited": 421.4,
+ "vram_free_gb_before_start": 10.93
+}

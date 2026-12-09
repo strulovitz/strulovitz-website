@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-ai-companion-robots",
+ "model_id": "z-ai/glm-5.4",
+ "model_slug": "z-ai--glm-5.4",
+ "kind": "concept",
+ "concept_slug": "large-language-model",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2510586358,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A vast, endless library whose shelves dissolve into streams of text that flow like ribbons into a large funnel-shaped machine; from the machine’s spout emerges a single narrow ribbon forming a readable sentence, with the next word on the ribbon glowing as it is chosen. The image should convey text going in, prediction coming out. Intricate but clear editorial illustration, ink-and-color style.",
+ "rendered_at_utc": "2026-12-09T14:42:54+00:00",
+ "seconds_waited": 538.7,
+ "vram_free_gb_before_start": 10.93
+}

@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-04-the-ai-warnings",
+ "model_id": "google/gemini-4-hydrogen",
+ "model_slug": "google--gemini-4-hydrogen",
+ "kind": "concept",
+ "concept_slug": "ai-alignment",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 215298249,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A clean editorial illustration showing a human architect holding a luminous compass while guiding a complex, multi-armed mechanical loom weaving glowing geometric threads onto a straight track; some stray threads try to veer toward sharp cliff edges, while gentle golden guide-rings bring them back into parallel symmetry with the blueprint on the architect's table.",
+ "rendered_at_utc": "2026-12-08T20:02:13+00:00",
+ "seconds_waited": 232.2,
+ "vram_free_gb_before_start": 9.72
+}

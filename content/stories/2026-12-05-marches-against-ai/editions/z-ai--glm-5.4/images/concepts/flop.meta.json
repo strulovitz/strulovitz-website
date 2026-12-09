@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-05-marches-against-ai",
+ "model_id": "z-ai/glm-5.4",
+ "model_slug": "z-ai--glm-5.4",
+ "kind": "concept",
+ "concept_slug": "flop",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2321403200,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "An illustration of computation made countable: a giant funnel pours streams of tiny glowing plus, minus and multiplication signs into a computer chip whose output feeds a simple AI brain; a meter beside the funnel reads 'training compute', a bold dashed line marked 'threshold' crosses the stream, and an inspector with a clipboard and magnifying glass watches the chip — showing how raw arithmetic totals can be measured, capped and verified.",
+ "rendered_at_utc": "2026-12-09T20:20:41+00:00",
+ "seconds_waited": 422.3,
+ "vram_free_gb_before_start": 10.93
+}

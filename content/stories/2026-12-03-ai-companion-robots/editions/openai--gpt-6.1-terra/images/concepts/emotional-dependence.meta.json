@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-ai-companion-robots",
+ "model_id": "openai/gpt-6.1-terra",
+ "model_slug": "openai--gpt-6.1-terra",
+ "kind": "concept",
+ "concept_slug": "emotional-dependence",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2510586358,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "Depict a person at the center of a room, holding a glowing phone with a friendly chat on its screen. Around them, show a balanced set of ordinary connections—a friend at a doorway, a meal, a book and a window—with some fading as the phone’s pull grows stronger. Include a clearly accessible pause button on the screen; convey the possibility of an imbalance without portraying every use of a companion as harmful.",
+ "rendered_at_utc": "2026-12-08T14:30:36+00:00",
+ "seconds_waited": 344.5,
+ "vram_free_gb_before_start": 10.93
+}

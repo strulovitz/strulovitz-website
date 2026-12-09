@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-16-ai-rewrites-itself",
+ "model_id": "anthropic/claude-sonnet-5.5",
+ "model_slug": "anthropic--claude-sonnet-5.5",
+ "kind": "concept",
+ "concept_slug": "model-weights",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 500154328,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A vast illuminated control panel stretching into the distance, covered in thousands of small round dials of varying settings, with a few dials glowing brightly. Fine threads of light connect them into a web. In the foreground a small human figure studies the panel with a lantern, conveying that knowledge lives in the dial settings. Warm, clear editorial illustration style.",
+ "rendered_at_utc": "2026-12-08T10:04:04+00:00",
+ "seconds_waited": 552.0,
+ "vram_free_gb_before_start": 10.93
+}

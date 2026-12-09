@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-05-marches-against-ai",
+ "model_id": "qwen/qwen4-max",
+ "model_slug": "qwen--qwen4-max",
+ "kind": "story",
+ "concept_slug": null,
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2321403200,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A wide editorial illustration in flat vector style, muted slate and cream with one red accent and no lettering, showing a single crowd of marchers flowing down a city street that forks ahead of them into two roads. The crowd is deliberately mixed — a farmer in a flat cap, a teenager, a pensioner, a nurse, a man in a suit — carrying blank placards, two towering carnival puppets of billionaire heads on poles, and one small banner bearing a simple crossed-out server icon. The left fork climbs to a negotiating table under two plain flags where two empty chairs face each other across a sealed document, and beside the table a stack of computer chips is counted off on a tally grid, suggesting a treaty verified by hardware. The right fork leads to a modest parliament doorway and, just beyond it, a green field pegged out with surveyor stakes and string, half of it already shaded grey in the outline of a windowless warehouse. At the crowd's edge a lone photographer raises a camera, and a small empty caption bar floats beneath the photograph he is taking. Dusk light, clean geometry, generous negative space; the composition should make clear that one wave of protest contains two very different destinations.",
+ "rendered_at_utc": "2026-12-09T19:24:01+00:00",
+ "seconds_waited": 511.0,
+ "vram_free_gb_before_start": 10.93
+}

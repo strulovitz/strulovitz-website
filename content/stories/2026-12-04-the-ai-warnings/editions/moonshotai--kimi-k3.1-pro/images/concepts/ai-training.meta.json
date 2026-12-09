@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-04-the-ai-warnings",
+ "model_id": "moonshotai/kimi-k3.1-pro",
+ "model_slug": "moonshotai--kimi-k3.1-pro",
+ "kind": "concept",
+ "concept_slug": "ai-training",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 215298249,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A two-lane cutaway illustration that distinguishes training from use. In the upper lane, labelled example data and human feedback flow into an abstract network of numerical connections; an error signal travels back and adjusts those connections, with specialised computers and an evaluation checkpoint beside the process. A large pause symbol stops this lane before a newer, more capable model can emerge. In the lower lane, an already finished model remains available and answers ordinary user questions without returning through the training machinery. Security locks protect the finished model, and a testing gate stands before release. The picture makes clear that pausing further training need not mean switching off existing systems.",
+ "rendered_at_utc": "2026-12-08T20:35:44+00:00",
+ "seconds_waited": 369.5,
+ "vram_free_gb_before_start": 10.57
+}

@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-05-marches-against-ai",
+ "model_id": "moonshotai/kimi-k3.1-pro",
+ "model_slug": "moonshotai--kimi-k3.1-pro",
+ "kind": "concept",
+ "concept_slug": "artificial-superintelligence",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2321403200,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "An editorial infographic without words: on the left, four small machines are each confined to one tiled skill represented by a chessboard, a translation book, a microscope or musical notes; on the right, a single translucent network spans all those tiles and extends into uncharted tiles marked with question marks, rising above a line of diverse human silhouettes to suggest broader-than-human ability. A dashed, uncertain boundary and an empty evaluation clipboard show that no agreed test proves the threshold has been reached, while a large human hand remains near an emergency-stop lever to introduce the control problem. Keep it clean, non-apocalyptic and conceptual, with no brand logos or captions.",
+ "rendered_at_utc": "2026-12-08T23:11:36+00:00",
+ "seconds_waited": 244.4,
+ "vram_free_gb_before_start": 10.93
+}

@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-04-the-ai-warnings",
+ "model_id": "anthropic/claude-sonnet-5.5",
+ "model_slug": "anthropic--claude-sonnet-5.5",
+ "kind": "concept",
+ "concept_slug": "ai-security-institute",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 215298249,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "Scientists in a bright laboratory examine a large translucent glowing cube representing an AI model on a testing table, using instruments and screens, while a government building is visible through the window; calm, precise, semi-realistic illustration.",
+ "rendered_at_utc": "2026-12-08T19:42:48+00:00",
+ "seconds_waited": 363.5,
+ "vram_free_gb_before_start": 10.57
+}

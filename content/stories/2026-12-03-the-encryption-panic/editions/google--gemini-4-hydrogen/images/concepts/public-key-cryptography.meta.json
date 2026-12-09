@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-the-encryption-panic",
+ "model_id": "google/gemini-4-hydrogen",
+ "model_slug": "google--gemini-4-hydrogen",
+ "kind": "concept",
+ "concept_slug": "public-key-cryptography",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3051659884,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "An editorial illustration of a heavy brass and glass digital mailbox sitting on an open public bridge: anyone walking past can drop an envelope through a wide open slot labeled with a bright gold key hanging outside on a chain, while the only keyhole to retrieve the letters is tucked behind a locked vault door on the private side, surrounded by floating pairs of interlocking prime numbers and gentle sweeping curves.",
+ "rendered_at_utc": "2026-12-08T17:43:36+00:00",
+ "seconds_waited": 307.3,
+ "vram_free_gb_before_start": 9.72
+}

@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-the-encryption-panic",
+ "model_id": "qwen/qwen4-max",
+ "model_slug": "qwen--qwen4-max",
+ "kind": "concept",
+ "concept_slug": "post-quantum-cryptography",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3051659884,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A flat-vector editorial illustration, warm off-white background with ink-blue linework and a single orange accent, built as a before-and-after diptych joined by a long timeline. On the left, a classical padlock made of two giant prime numbers is being effortlessly unpicked by a ghostly chandelier-shaped quantum computer hanging in the background, its delicate gold-and-blue coils reaching down like tendrils. On the right, the same everyday laptop, phone and server rack sit unchanged, but the padlock protecting them is now woven from a dense many-dimensional grid of points, and the quantum machine's tendrils bend and fail against it, drawn as frayed threads. Along the bottom, a thin timeline shows the migration as a multi-year construction project: small icons of a certificate, a payment terminal, a satellite and a factory controller being swapped one by one from old padlocks to grid padlocks. No readable text.",
+ "rendered_at_utc": "2026-12-09T16:38:50+00:00",
+ "seconds_waited": 542.6,
+ "vram_free_gb_before_start": 10.93
+}

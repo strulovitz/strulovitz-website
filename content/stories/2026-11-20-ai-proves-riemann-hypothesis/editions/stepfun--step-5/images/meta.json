@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-20-ai-proves-riemann-hypothesis",
+ "model_id": "stepfun/step-5",
+ "model_slug": "stepfun--step-5",
+ "kind": "story",
+ "concept_slug": null,
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3257316728,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A wide editorial illustration of a mathematical breakthrough split between certainty and explanation. In the foreground, a laptop-like transparent formal checker displays a dense field of tiny connected proof symbols and green checks, representing the independently verified Lean proof of the Riemann hypothesis. Behind it, an enormous handwritten page unfolds into many dense pages, its main explanatory section still blank and faintly outlined, while human mathematicians examine a few emerging diagrams and summaries. A restrained $1 million award or medal remains distant and unresolved beside formal prize documents. Cool navy and slate palette with warm amber human light and small emerald verification lights; sense of scale, careful optimism and unfinished understanding; no readable words, no logos, no equations.",
+ "rendered_at_utc": "2026-12-09T11:50:39+00:00",
+ "seconds_waited": 388.4,
+ "vram_free_gb_before_start": 10.93
+}

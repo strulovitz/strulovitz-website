@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-16-ai-rewrites-itself",
+ "model_id": "moonshotai/kimi-k3.1-pro",
+ "model_slug": "moonshotai--kimi-k3.1-pro",
+ "kind": "concept",
+ "concept_slug": "open-weight-model",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 500154328,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "Two contrasting model containers on a laboratory bench. The first is a transparent, downloadable case filled with neatly arranged numerical parameter tiles, with independent researchers able to inspect, copy and run it on local hardware; beside it sit separate, partly empty boxes representing training data, source code and licence terms to show that these are not automatically included. The second container is a sealed remote service reachable only through an API doorway, returning answers while hiding its parameters. Include a magnifying glass struggling to interpret the enormous open tile field, showing that access and understanding are different.",
+ "rendered_at_utc": "2026-12-08T11:10:18+00:00",
+ "seconds_waited": 250.2,
+ "vram_free_gb_before_start": 10.93
+}

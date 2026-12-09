@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-16-ai-rewrites-itself",
+ "model_id": "stepfun/step-5",
+ "model_slug": "stepfun--step-5",
+ "kind": "concept",
+ "concept_slug": "gradient-free-editing",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 500154328,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "Split-panel editorial illustration without words. On the left, a conventional training landscape slopes downhill, with many tiny arrows nudging a network-shaped object along the gradient toward a target. On the right, the same kind of network sits beneath a magnifying glass; two comparison cards show one answer ending neatly and another repeating in a looping line. A single highlighted weight connection is between the cards and the magnifier, and a wrench changes only that connection. A test card with a check mark indicates verification, while the rest of the network’s dials stay unchanged.",
+ "rendered_at_utc": "2026-12-09T10:16:36+00:00",
+ "seconds_waited": 520.7,
+ "vram_free_gb_before_start": 10.93
+}

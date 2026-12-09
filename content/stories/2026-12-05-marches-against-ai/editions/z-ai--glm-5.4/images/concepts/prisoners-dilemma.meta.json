@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-05-marches-against-ai",
+ "model_id": "z-ai/glm-5.4",
+ "model_slug": "z-ai--glm-5.4",
+ "kind": "concept",
+ "concept_slug": "prisoners-dilemma",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2321403200,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "An illustration of the classic setup: two suspects in separate interrogation rooms, each facing two doors labelled 'stay silent' and 'betray', with arrows showing that betraying always looks better for the individual even though both cells end darker than a shared, brighter 'both silent' outcome sketched between them; faintly in the background the same diagram repeats with a lab icon and two national flags, showing how the trap applies to AI companies and countries racing one another.",
+ "rendered_at_utc": "2026-12-09T20:28:24+00:00",
+ "seconds_waited": 460.5,
+ "vram_free_gb_before_start": 10.93
+}

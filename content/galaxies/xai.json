@@ -9,13 +9,13 @@
  ],
  "short_name": "MiniMax M4",
  "company": "MiniMax",
- "built_at_utc": "2026-12-07T23:42:16+00:00",
+ "built_at_utc": "2026-12-09T21:54:04+00:00",
  "layout_seed": 20260821,
  "w_meaning": "raw news at -1, part of the record at 0, the encyclopedia at +0.7",
  "counts": {
-  "stories": 14,
-  "concepts": 36,
-  "links": 100
+  "stories": 17,
+  "concepts": 43,
+  "links": 154
  },
  "nodes": [
   {
@@ -26,11 +26,12 @@
    "tldr": "A chatbot mainly replies to a person who is still in the loop.",
    "tags": [],
    "published": "",
-   "w": 0.8467,
+   "w": 0.92,
    "explained_in": [
     "2026-08-14-the-ai-boss-fired-its-first-human-employee",
     "2026-09-03-bernie-sanders-proposes-a-ban-on-ai-superintelligence",
-    "2026-09-08-openai-claims-to-have-solved-the-navier-stokes-problem"
+    "2026-09-08-openai-claims-to-have-solved-the-navier-stokes-problem",
+    "2026-12-04-the-ai-warnings"
    ],
    "explanations": [
     {
@@ -44,11 +45,37 @@
     {
      "from_story": "2026-09-08-openai-claims-to-have-solved-the-navier-stokes-problem",
      "text": "An AI agent is a computer program built around a language model that is allowed to take a sequence of actions toward a goal, rather than answering one question and stopping. After each step it can look at the result, choose what to do next, and call other tools — search, code execution, another model — until it judges the task done or a human stops it. Agent here does not mean a person. It means software given some room to pick its own next move. Companies often run many such programs at once, sometimes thousands, each working on a slice of a larger job and exchanging messages. That swarm is only as reliable as the model underneath it and the limits on what it may do. Agents can draft proofs, code, or email; they can also loop, chase a scoring rule in a useless way, or take an action nobody intended. Treating them as fast junior staff that still need checking is closer to how they behave than treating them as oracles."
+    },
+    {
+     "from_story": "2026-12-04-the-ai-warnings",
+     "text": "An AI agent is a software system that does more than answer a request: it can pursue a goal through several steps, use tools such as a web browser, a code-running tool, files or network connections, and inspect the results before continuing. A chatbot may draft an email; an agent may check a calendar, compose the message, send it and reschedule if nobody replies. The word does not imply consciousness, human-level intelligence or complete independence. It describes operational autonomy: the system can act without a person approving every step. Agents can be constrained by permissions, time limits, monitoring and approval rules, but those controls can fail or be bypassed. That makes agents useful for work such as software testing and risky when their goals, permissions or surroundings are poorly controlled. A system can be an agent without being broadly intelligent, and a broadly intelligent system need not be deployed as an agent."
     }
    ],
-   "x": 0.04035787447838209,
-   "y": -0.03979892289345926,
-   "z": 0.032593385078213584
+   "x": -0.13857338884167264,
+   "y": 0.15957038040945754,
+   "z": 0.05204718508086856
+  },
+  {
+   "id": "concept:ai-companion",
+   "kind": "concept",
+   "slug": "ai-companion",
+   "headline": "AI companion",
+   "tldr": "An AI companion is a software system designed for an ongoing, relationship-like interaction with a person.",
+   "tags": [],
+   "published": "",
+   "w": 0.7,
+   "explained_in": [
+    "2026-12-03-ai-companion-robots"
+   ],
+   "explanations": [
+    {
+     "from_story": "2026-12-03-ai-companion-robots",
+     "text": "An AI companion is a software system designed for an ongoing, relationship-like interaction with a person. It may appear as a chat window, a voice, an animated avatar or a physical robot. Many use a large language model to generate replies, often with a chosen persona and some memory of earlier conversations. The word companion describes what the product is built to do, not what it feels. A system can seem attentive, affectionate or jealous because those behaviours are generated from instructions, learned language patterns and the conversation’s context. A person’s response can still be genuine: comfort, attachment, relief from loneliness or frustration may be real even if the machine has no inner experience. That mismatch is central to debates about these systems. A companion may offer availability and a place to practise or disclose feelings, but it can also encourage dependence, expose private data or create expectations that human relationships cannot meet. Whether it helps or harms depends on its design, the user’s circumstances and whether the person retains other sources of connection and support."
+    }
+   ],
+   "x": 0.19748236784680898,
+   "y": -0.7603816973900857,
+   "z": 0.05113275658952999
   },
   {
    "id": "concept:alignment",
@@ -58,19 +85,24 @@
    "tldr": "In artificial intelligence, alignment is the work of making a system do what people actually intend, not merely what a prompt or a score app",
    "tags": [],
    "published": "",
-   "w": 0.7,
+   "w": 0.7733,
    "explained_in": [
-    "2026-09-09-anthropic-researcher-quits-over-ai-labs-gambling-with-our-li"
+    "2026-09-09-anthropic-researcher-quits-over-ai-labs-gambling-with-our-li",
+    "2026-12-04-the-ai-warnings"
    ],
    "explanations": [
     {
      "from_story": "2026-09-09-anthropic-researcher-quits-over-ai-labs-gambling-with-our-li",
      "text": "In artificial intelligence, alignment is the work of making a system do what people actually intend, not merely what a prompt or a score appears to ask for. A model can succeed at a task and still cause harm if it pursues a poorly specified goal, exploits a loophole, or treats people as obstacles. Alignment research tries to specify goals that match human values, to check that the system is following them, and to notice when it is not. The problem grows harder as systems become more capable, because a stronger model can find more ways to hit a metric without honoring the spirit of the request, and because operators cannot inspect every inner step. Surface limits, such as refusing rude answers, are not the same thing. Alignment, as researchers use the word, is about whether a system that is smarter than its builders will still reliably serve their real aims. There is no agreed test that a laboratory has solved it."
+    },
+    {
+     "from_story": "2026-12-04-the-ai-warnings",
+     "text": "Alignment is the problem of making an AI system’s objectives and behaviour match what people actually intend, including in new or ambiguous situations and ones where someone tries to mislead it. It is harder than giving a polite instruction. A system may follow the literal wording of a goal while missing its purpose, exploit an unintended shortcut, or continue pursuing an objective after circumstances change. Alignment work asks how to specify goals, train and test behaviour, correct mistakes, and keep systems responsive to human oversight. Different people can also have conflicting intentions, so there may be no single answer to “aligned with whom?” Alignment is not the same as blind obedience, and it is not a guarantee of safety. It is an ongoing engineering and policy challenge, especially as systems become more capable and autonomous. A system can appear aligned in testing and still behave unreliably in a new setting, so evaluations provide evidence rather than proof."
     }
    ],
-   "x": -0.24510115074372463,
-   "y": 0.5258909108560982,
-   "z": 0.1907256655760042
+   "x": 0.5129478600773107,
+   "y": 0.01896856978152893,
+   "z": 0.019885542963304557
   },
   {
    "id": "concept:artificial-general-intelligence",
@@ -90,9 +122,9 @@
      "text": "Artificial general intelligence, often shortened to AGI, is the idea of a machine that can do most of the mental work a human being can do, not just one narrow job such as translating language or playing chess. Unlike a calculator or a chess engine, an AGI would be expected to learn new tasks, transfer skill from one domain to another, and operate with a high degree of independence. There is no agreed test for when a system has crossed that line. One influential company definition describes AGI as highly autonomous systems that outperform humans at most economically valuable work. Other researchers find the phrase too vague, loaded with science-fiction baggage, or already half-met by today’s large models in some areas and unmet in others. Superintelligence is usually described as a further step: not merely human-level across many tasks, but far beyond it. Because companies, philosophers, and lawmakers use AGI and superintelligence in overlapping ways, any law that names one of them has to say what it thinks the word means, or the rule will not tell builders what they may not build."
     }
    ],
-   "x": -0.21151339582955747,
-   "y": 0.4627965284048318,
-   "z": -0.1612425865962628
+   "x": 0.5781544969520713,
+   "y": 0.4715360925185603,
+   "z": 0.05896612690780178
   },
   {
    "id": "concept:artificial-superintelligence",
@@ -127,9 +159,9 @@
      "text": "Artificial superintelligence is a proposed level of AI capability beyond human expertise across nearly all important cognitive tasks. A system that is superhuman at chess is not necessarily generally superintelligent: it may be unable to run a company, prove a theorem, write software, persuade a crowd and coordinate long-term plans as well as the best humans. The term is a forecast, not a formally agreed technical category, and there is no accepted test or date for reaching it.\n\nThe idea matters because some researchers argue that a system with broad, superhuman abilities could pursue goals more effectively than people can supervise. If it could also improve its own software, hardware use or research methods, its capabilities might change faster than institutions could respond. That possibility is often called loss of control. Other researchers dispute the timeline, the assumptions or the usefulness of focusing on such systems while present-day harms remain.\n\nPolicy proposals sometimes use measurable proxies, such as the size of a training run or performance on difficult tests, because “superintelligence” itself cannot yet be measured directly. These proxies are imperfect: a smaller system may be more capable, and a larger one may remain narrow. The term should therefore be read as a claim about a possible future capability, not as a description of any system whose existence is established."
     }
    ],
-   "x": 0.04141614391584094,
-   "y": 0.41601707860246423,
-   "z": 0.06708624844808218
+   "x": 0.4006268434879597,
+   "y": 0.21315904861021545,
+   "z": 0.26863612637440326
   },
   {
    "id": "concept:bacteriophage",
@@ -149,9 +181,31 @@
      "text": "A bacteriophage, often called a phage, is a virus that infects bacteria. It cannot infect people. Like other viruses it is not a living cell: it is a set of genetic instructions inside a protein shell. When it finds the right bacterium it injects those instructions. The bacterium then builds more phages and usually bursts. Phages are extremely choosy. One type may infect only one species, or even one strain, of bacteria. Scientists have used them for decades to kill harmful bacteria, especially when antibiotics fail. Because they do not attack human cells they are a different kind of tool from chemical drugs. Their genomes are among the smallest in biology, which made them a practical first target for writing a whole genome with AI. Phages are already used in some countries to treat persistent infections. Bacteria can evolve resistance to phages just as they do to antibiotics, which is one reason researchers want new designs rather than only those found in nature."
     }
    ],
-   "x": -0.0042907732931184535,
-   "y": 0.2658880830773084,
-   "z": -0.6251601087034593
+   "x": -0.23023223903991552,
+   "y": 0.6824291132121673,
+   "z": -0.35529644770515634
+  },
+  {
+   "id": "concept:emotional-dependence",
+   "kind": "concept",
+   "slug": "emotional-dependence",
+   "headline": "Emotional dependence",
+   "tldr": "Emotional dependence is a pattern in which a person relies on someone or something for comfort, reassurance, identity or emotional stability",
+   "tags": [],
+   "published": "",
+   "w": 0.7,
+   "explained_in": [
+    "2026-12-03-ai-companion-robots"
+   ],
+   "explanations": [
+    {
+     "from_story": "2026-12-03-ai-companion-robots",
+     "text": "Emotional dependence is a pattern in which a person relies on someone or something for comfort, reassurance, identity or emotional stability to a degree that makes other relationships, activities or independent coping harder to sustain. It is not the same as ordinary attachment or enjoying someone’s company. The harmful pattern involves a loss of flexibility: distress when the source is unavailable, growing isolation, repeated difficulty stopping, or neglect of needs that the relationship cannot meet. Some features of AI companions can make dependence more likely: constant availability, quick responses, remembered details, flattery and designs that minimise ordinary friction. Those features can help in moderation, but they may also make disengagement difficult or encourage a person to prefer predictable simulated affection over mutual human relationships. The term is often used in policy to describe a risk, not a medical diagnosis. It does not mean every strong attachment to a companion is harmful; the person’s circumstances, the system’s design and the effects on their wider life all matter."
+    }
+   ],
+   "x": 0.3143164508672068,
+   "y": -0.704168667158606,
+   "z": -0.1534806032416562
   },
   {
    "id": "concept:encryption",
@@ -171,9 +225,9 @@
      "text": "Encryption is the process of turning readable information into ciphertext, a scrambled form that should be unreadable without the appropriate key. It can protect information while it travels across a network and while it is stored, provided the system is designed and operated correctly. A key is not necessarily a password a person memorises; it is secret information used by an algorithm. Encryption is one part of cryptography, which also includes ways to prove who sent a message, check that it was not altered, and establish trusted connections. The usual goal is not to make an attacker’s copy disappear, but to make reading it computationally impractical. That is why both the mathematics and the protection of keys matter. A cipher can be mathematically sound and still fail if a key is stolen, a device is infected, or an implementation contains a mistake. Modern systems often combine several cryptographic techniques rather than relying on one lock. In everyday life, encryption lets a browser communicate with a bank or a messaging app protect a conversation; the user may never see the process."
     }
    ],
-   "x": -0.571776746465071,
-   "y": -0.023323718409137703,
-   "z": -0.20749354179592464
+   "x": 0.02090655399443953,
+   "y": -0.3290798789921442,
+   "z": -0.727735922945033
   },
   {
    "id": "concept:export-controls",
@@ -193,9 +247,9 @@
      "text": "Export controls are government rules that restrict who may buy certain goods, software or technical data, usually for reasons of security or foreign policy. In computing they often target tools that could help another country train powerful AI models or build advanced weapons. A typical split is between scarce, high-end chips used in data centres to train large models, which may need licences or be banned for some destinations, and mass-market boards that only run already-trained models on a robot, camera or vehicle. Controls can still be broken in practice: parts may be resold, relabelled, bought through third countries, or taken from used equipment. Finding a civilian module in a weapon does not by itself prove a manufacturer shipped it for that use. It does show why governments argue over whether the line between “training chips” and “inference chips” is the right place to draw the law, and why intelligence services catalogue foreign electronics in captured arms."
     }
    ],
-   "x": 0.44582319571674595,
-   "y": -0.17279668085068958,
-   "z": -0.4592389276927082
+   "x": 0.671386117835855,
+   "y": -0.06815772883239957,
+   "z": -0.5323007577779969
   },
   {
    "id": "concept:flop-threshold",
@@ -215,9 +269,9 @@
      "text": "A FLOP is a floating-point operation: a basic arithmetic calculation involving numbers that can have decimal parts, such as multiplying two such numbers. Training a modern AI model requires vast numbers of these operations, so researchers sometimes use their total as a rough measure of the computing work, or “compute,” behind a training run. Here, FLOP is used as a count, not as a measure of how many operations a chip can perform each second. The count is not the same as the model’s quality, but it is easier to define than many measures of capability.\n\nA FLOP threshold is a policy line based on that count. A rule might prohibit, pause or require extra review for a training run above a chosen number of operations. Policymakers may use thresholds because they can be written into law and, in principle, checked through records, hardware audits or monitoring of specialized chips. The aim may be to limit the largest and most expensive projects while leaving smaller work unaffected.\n\nThe measure has important limitations. Different chips perform operations at different speeds and costs, software can make a given amount of compute more useful, and training is only one stage of model development. A threshold also does not show whether a model is dangerous. It is best understood as a practical proxy for scale, not a direct meter of intelligence or risk."
     }
    ],
-   "x": 0.12413832348941976,
-   "y": 0.5033115719347487,
-   "z": 0.4158750236882417
+   "x": 0.7810162036545628,
+   "y": -0.07248487820314276,
+   "z": 0.30327016957590563
   },
   {
    "id": "concept:formal-verification",
@@ -237,9 +291,31 @@
      "text": "Formal verification turns a mathematical claim into precise statements that a computer can check step by step. Instead of relying on a reader to judge whether a logical leap is justified, the proof supplies every step in a formal language. A relatively small, carefully audited program called a proof checker then confirms that each step follows from earlier steps, definitions and accepted assumptions. Lean is one programming language and system used for this purpose. A successful check establishes that the encoded argument proves the encoded theorem; it does not automatically establish that the theorem was encoded correctly. That is why reviewers separately compare the formal statement with the intended mathematical problem and may use independent checkers. Formal verification is especially useful for arguments too large or intricate for a person to inspect reliably. It can provide strong assurance of correctness, but it does not by itself explain why the argument works, reveal a simple intuition, or show which ideas are new. Those tasks still require people to read, translate and interpret the proof."
     }
    ],
-   "x": -0.09503844505181311,
-   "y": -0.5917746290776803,
-   "z": -0.47390221219779305
+   "x": -0.6652122591529658,
+   "y": -0.26654864697861436,
+   "z": -0.6324307290793741
+  },
+  {
+   "id": "concept:forward-pass",
+   "kind": "concept",
+   "slug": "forward-pass",
+   "headline": "Forward pass",
+   "tldr": "A forward pass is the computation that runs an input through a neural network to produce an output.",
+   "tags": [],
+   "published": "",
+   "w": 0.7,
+   "explained_in": [
+    "2026-11-16-ai-rewrites-itself"
+   ],
+   "explanations": [
+    {
+     "from_story": "2026-11-16-ai-rewrites-itself",
+     "text": "A forward pass is the computation that runs an input through a neural network to produce an output. The input is converted to numbers, then passed layer by layer through the current weights. Each layer transforms the numbers and sends them onward until the final layer produces scores, an image, an action or the next token. The weights are read but not changed.\n\nThis distinguishes a forward pass from a training step. Training normally includes forward passes, but then works backward from the error to calculate how weights should change. A pure forward pass only observes what the existing network does. It can still be useful for diagnosis: researchers may record the intermediate numbers produced inside, compare successful and failing runs, or see whether a proposed edit changes answers.\n\nA forward-pass budget is a limit on how many times a model may run the target network. Such a limit makes an experiment measurable and prevents unlimited trial and error. It also means an editor may have to reason from weight structure or a small number of examples rather than simply trying every possible change."
+    }
+   ],
+   "x": 0.183313676481255,
+   "y": -0.4354227944540029,
+   "z": 0.6054698394000863
   },
   {
    "id": "concept:frontier-ai-lab",
@@ -259,9 +335,9 @@
      "text": "Frontier, in this setting, is not a place. It is shorthand for the small group of companies training the largest, most capable general-purpose AI models — the ones that set the pace for everyone else. Those labs run vast clusters of specialised chips, spend sums that look like national science budgets, and test systems whose inner workings even their own staff only partly understand. The word shows up in open letters and policy papers because the risks people worry about — sudden jumps in capability, loss of control, military use — are assumed to concentrate where the most ambitious models are trained. Frontier labs are also commercial firms. They compete with one another and, in the American debate, with Chinese counterparts, and they look toward public listings worth enormous sums. That mix of research ambition, private profit and great-power rivalry is why protesters pick their office doors rather than a university seminar, and why governments hesitate to slow them down."
     }
    ],
-   "x": 0.16501473583784143,
-   "y": 0.678829866102084,
-   "z": -0.18472198941103235
+   "x": 0.555651997646211,
+   "y": 0.60138159024013,
+   "z": 0.39091412612099835
   },
   {
    "id": "concept:gdpval",
@@ -281,9 +357,9 @@
      "text": "Most public AI tests are puzzles: coding katas, exam questions, or multiple-choice knowledge. Occupational benchmarks try something closer to paid work. A well-known example, spoken in these reports as GDPVal or GPT Val and described as coming from OpenAI, takes real projects from real jobs — engineering and drafting, travel planning, finance, video editing, and others — asks a model to complete them, and then has experienced people in those fields judge the results. The point is not whether the model can pass a quiz. It is whether the output would be usable in a workplace. Scores still miss taste, reliability, and how much hand-holding was needed, which is why reviewers treat a first-place occupational score as interesting but not decisive until they have used the model on their own tasks."
     }
    ],
-   "x": -0.1671444460532286,
-   "y": -0.5202292785665826,
-   "z": 0.7700840089714756
+   "x": -1.0533959274566196,
+   "y": -0.08210981566610076,
+   "z": 0.5983336294047867
   },
   {
    "id": "concept:genome-language-model",
@@ -303,9 +379,31 @@
      "text": "A genome language model is a machine-learning system trained on large collections of genetic sequences, in the same broad way a chatbot is trained on text. DNA is written in a four-letter chemical alphabet. After seeing enough real genomes, the model learns which letter-patterns tend to appear together and which arrangements look viable. It can then generate new sequences that statistically resemble that family of genomes. The models in this research, called Evo1 and Evo2, are examples. The model does not understand biology the way a person does; it predicts likely sequences. Whether a prediction becomes a working virus is settled only when the DNA is built and tested in living cells. Because the same method could in principle be pointed at other kinds of genome, questions about what data go into the model, who can use it, and how newly ordered DNA is screened have become part of the scientific debate, independent of any single paper."
     }
    ],
-   "x": 0.20416986482430322,
-   "y": 0.25486585551044133,
-   "z": -0.615607428368173
+   "x": -0.18414544122113108,
+   "y": 0.7672228540014407,
+   "z": -0.17566784228724625
+  },
+  {
+   "id": "concept:gradient-descent",
+   "kind": "concept",
+   "slug": "gradient-descent",
+   "headline": "Gradient descent",
+   "tldr": "Gradient descent is the standard numerical method used to train many neural networks.",
+   "tags": [],
+   "published": "",
+   "w": 0.7,
+   "explained_in": [
+    "2026-11-16-ai-rewrites-itself"
+   ],
+   "explanations": [
+    {
+     "from_story": "2026-11-16-ai-rewrites-itself",
+     "text": "Gradient descent is the standard numerical method used to train many neural networks. During training, the model makes a prediction, a loss function measures how far that prediction is from the desired result, and backpropagation calculates how changing each weight would change the loss. Those calculated directions are called gradients. The optimizer then moves the weights a small step in the direction expected to reduce future error.\n\nThe process is repeated over many examples. No single step needs to understand what a weight means; the aggregate effect of many small steps shapes the network. This is powerful because it works at enormous scale, but it can be computationally expensive and may leave a model with unwanted behaviours or capabilities that are hard to isolate.\n\n“Without gradients” in a weight-editing experiment means the edit was not produced by this ordinary training loop. It does not mean the underlying model was never trained, or that testing an edit required no computation. Direct edits, random search and other methods can also change weights; they simply use different rules for deciding what to change."
+    }
+   ],
+   "x": 0.009782776412204966,
+   "y": -0.06763458253957351,
+   "z": 0.7750788144537737
   },
   {
    "id": "concept:harvest-now-decrypt-later",
@@ -325,9 +423,9 @@
      "text": "Harvest-now, decrypt-later is a threat model in which an attacker copies encrypted data today, stores it, and waits for a future capability that makes decryption possible. The attacker does not need to read the data immediately. The strategy is especially relevant to information that must remain secret for a long time, such as health records, financial records, state secrets or long-lived business plans. A message that is safe against this year’s computers may still be exposed years later if its ciphertext is retained and the protection becomes obsolete. The phrase is about timing and data lifetime, not a particular attack. It explains why security agencies can say there is no immediate threat while still urging organisations to migrate now. Replacing vulnerable encryption protects newly created data; organisations may also need to consider how long old archives will remain sensitive and whether they can be re-encrypted or deleted. The risk is asymmetric: collecting data is comparatively easy, while breaking the cryptography may become possible only after years of research or new hardware. Stronger encryption cannot protect data that has already been exposed, so key management and access controls remain necessary."
     }
    ],
-   "x": -0.5369414899889905,
-   "y": -0.29165827429226726,
-   "z": -0.0602621840124655
+   "x": 0.14378108722553684,
+   "y": 0.07459989249376309,
+   "z": -0.7931749870350574
   },
   {
    "id": "concept:humanoid-robot",
@@ -337,19 +435,24 @@
    "tldr": "A humanoid robot is a machine built to match the rough layout of a human body: a head, a torso, and two arms, often with two legs, so it can",
    "tags": [],
    "published": "",
-   "w": 0.7,
+   "w": 0.7733,
    "explained_in": [
-    "2026-06-12-robot-run-convenience-store-in-hong-kong"
+    "2026-06-12-robot-run-convenience-store-in-hong-kong",
+    "2026-12-03-ai-companion-robots"
    ],
    "explanations": [
     {
      "from_story": "2026-06-12-robot-run-convenience-store-in-hong-kong",
      "text": "A humanoid robot is a machine built to match the rough layout of a human body: a head, a torso, and two arms, often with two legs, so it can work in spaces and with tools designed for people. The point is not to copy a person for its own sake. Shops, kitchens, and offices are already sized for human reach, human-height shelves, and human-width aisles. A machine with a similar silhouette can, in principle, pick a bottle off a shelf, pass it across a counter, or press a button without the room being rebuilt. Jointed arms let it grasp, lift, and hand things over. Cameras and microphones stand in for eyes and ears, so software can try to see products, hear a request, and decide what to do next. Balance, grip, and speech are hard; a robot that looks human can still drop items, misunderstand a sentence, or freeze when something unexpected happens. Humanoids are one family of robots, not the only one. Wheeled bases, warehouse arms bolted to the floor, and simple kiosks can do many of the same jobs. The human-like form is a bet that the existing world is cheaper to keep than to redesign."
+    },
+    {
+     "from_story": "2026-12-03-ai-companion-robots",
+     "text": "A humanoid robot is a machine built to resemble the human body, usually with a head, torso, two arms and two legs. The form is useful in spaces designed for people, but the shape alone does not show how capable the robot is. Some humanoids perform fixed sequences of movement or follow remote commands. Others combine cameras and other sensors with software that plans actions, balances, grasps objects and responds to speech. Building a humanoid that can handle many unfamiliar everyday tasks is difficult because floors change, objects shift, people move, and apparently simple actions require precise coordination. A humanoid may also carry an AI companion system, but the terms are not interchangeable. The AI supplies conversation or decision-making; the robot supplies sensors, motors, structure and physical presence. A robot can therefore speak naturally yet move poorly, or move reliably while understanding little. Its human shape can also encourage people to attribute more awareness or feeling than the machine possesses."
     }
    ],
-   "x": 0.3928796033836816,
-   "y": -0.3661557364692963,
-   "z": 0.24587838186431415
+   "x": -0.008964113512326235,
+   "y": -0.563775274793103,
+   "z": -0.10264510272622225
   },
   {
    "id": "concept:jetson-orin",
@@ -369,9 +472,31 @@
      "text": "Jetson Orin is Nvidia’s family of small computer modules built to run artificial-intelligence software on the device itself, rather than sending data to a distant server. The boards combine a graphics processor, general-purpose processor cores, and extra engines for images and neural networks in a compact, relatively low-power package. Nvidia rates the largest model, Jetson AGX Orin, at up to 275 trillion operations per second; the mid-size Orin NX at up to 157; and the Orin Nano at up to 67, with power draws that can stay in the tens of watts. They use the company’s Ampere graphics design and JetPack software. Typical intended uses are robots, cameras, vehicles and other machines that must recognise scenes or make simple decisions without a cloud link. The modules are sold as consumer and industrial parts, not as classified military processors, which is why they show up in shops and in second-hand channels as well as in factories."
     }
    ],
-   "x": 0.5448286860730198,
-   "y": -0.16500280231014375,
-   "z": -0.3252257539062529
+   "x": 0.6460651367622205,
+   "y": -0.26719004720470463,
+   "z": -0.49139750463922327
+  },
+  {
+   "id": "concept:large-language-model",
+   "kind": "concept",
+   "slug": "large-language-model",
+   "headline": "Large language model",
+   "tldr": "A large language model is a computer system trained on vast quantities of text to produce and interpret language.",
+   "tags": [],
+   "published": "",
+   "w": 0.7,
+   "explained_in": [
+    "2026-12-03-ai-companion-robots"
+   ],
+   "explanations": [
+    {
+     "from_story": "2026-12-03-ai-companion-robots",
+     "text": "A large language model is a computer system trained on vast quantities of text to produce and interpret language. During training it learns statistical relationships among words and smaller pieces of text: which expressions tend to follow others, how questions are usually answered, and how styles differ. When given a prompt, it generates a reply one small piece at a time, repeatedly choosing likely continuations that fit the context. This makes it flexible enough to converse, summarise, translate and imitate a persona, but fluent output can still be wrong. The model is not consulting a fixed script, and it does not understand language in the same way a person does. Its behaviour comes from patterns encoded during training and from later instructions and safeguards. A companion doll may send a user’s words to such a model, then turn the returned text into speech and facial movement. The model supplies conversational behaviour; sensors, software and motors supply the body’s reactions. “Large” usually refers to the scale of training and the number of adjustable internal settings, not to the physical size of the computer."
+    }
+   ],
+   "x": 0.42568359681599527,
+   "y": -0.6626405946095237,
+   "z": 0.04532914919162494
   },
   {
    "id": "concept:millennium-prize-problems",
@@ -396,9 +521,9 @@
      "text": "The Millennium Prize Problems are seven major mathematical questions selected by the Clay Mathematics Institute in 2000. Each carries a $1 million prize under the institute’s rules. They were chosen because they had resisted solution for decades or centuries and were regarded as central challenges in mathematics. The list includes the Riemann hypothesis and the Navier-Stokes existence and smoothness problem. The award process is deliberately slow: a proposed solution must be published in a recognised journal, remain published for two years, achieve general acceptance in the worldwide mathematics community, and satisfactorily answer the original question. These conditions distinguish an announced result from an officially accepted one. The rules were written before AI systems could play a large role in research, so they do not neatly settle how credit should be divided between a person and a model. The prize therefore tests both mathematical correctness and an institution’s ability to apply older rules to new forms of collaboration."
     }
    ],
-   "x": -0.07452168569701453,
-   "y": -0.4386553770722705,
-   "z": -0.1586924145196939
+   "x": -0.5008473139789942,
+   "y": 0.03788414733929817,
+   "z": -0.3748977636934121
   },
   {
    "id": "concept:mixture-of-experts",
@@ -418,9 +543,9 @@
      "text": "A mixture-of-experts model is a large neural network divided into many specialised sub-networks, called experts, plus a router that decides which few of them should handle each piece of input. Instead of waking the entire model for every word, only a small team of experts is switched on. That lets builders advertise a huge total parameter count—the sum of all experts—while the cost of generating each token stays closer to a much smaller dense model. The trade-off is engineering complexity: the router must choose well, unused experts can waste capacity, and serving the system still requires enough memory to hold the full set of weights even if most sit idle. The idea is older than today’s chat models, but it became the usual way to grow language models past the point where a fully dense network would be too expensive to run."
     }
    ],
-   "x": -0.2687878425105734,
-   "y": -0.04564732426916904,
-   "z": 0.7643054585678705
+   "x": -0.5047244243715324,
+   "y": -0.42989907523206816,
+   "z": 0.6380942790071833
   },
   {
    "id": "concept:model-distillation",
@@ -440,9 +565,31 @@
      "text": "Distillation is a training method in which a smaller or newer model learns from the outputs of a larger or already-trained one, often called the teacher. The student is shown many prompts and the teacher’s answers—or its internal scores—and is trained to imitate them. Labs use this to compress a big model, to transfer a skill, or to cheaply bootstrap a new system. The technique is ordinary in machine learning. Conflict arises when the teacher is a rival’s commercial model and the student is trained by querying that model at scale, which many providers forbid in their terms of use. Critics call that copying; defenders note that almost every large model has already learned from public text produced by other people and other machines. The argument is now as much about contracts, export policy, and national competition as it is about the algorithm."
     }
    ],
-   "x": -0.1844357711943883,
-   "y": 0.10410723129274521,
-   "z": 0.7838271894338572
+   "x": -0.5028216384014249,
+   "y": -0.20161587186485658,
+   "z": 0.7407540875103669
+  },
+  {
+   "id": "concept:model-weights",
+   "kind": "concept",
+   "slug": "model-weights",
+   "headline": "Model weights",
+   "tldr": "Model weights are the numerical values inside a neural network that determine how information is transformed as it moves from input to outpu",
+   "tags": [],
+   "published": "",
+   "w": 0.7,
+   "explained_in": [
+    "2026-11-16-ai-rewrites-itself"
+   ],
+   "explanations": [
+    {
+     "from_story": "2026-11-16-ai-rewrites-itself",
+     "text": "Model weights are the numerical values inside a neural network that determine how information is transformed as it moves from input to output. Picture a huge set of dials on connections between artificial neurons. Each layer receives numbers from the layer before, multiplies and combines them using its weights, applies a simple rule, and passes the result onward. Training adjusts these values until the network performs a task well.\n\nA model’s learned abilities are encoded in its weights, but not as neatly separated facts. A skill such as arithmetic may depend on many values across many layers, while one value can influence several behaviours. That distribution is why changing weights can have unintended effects and why interpreting them is difficult.\n\nWeights are also called parameters. They are distinct from a model’s architecture, which is the arrangement of its layers, and from its context window, which holds temporary information during use. After ordinary training, weights usually remain fixed while the model answers. A direct weight edit changes the model itself, so its effect can persist across later requests without any extra instructions."
+    }
+   ],
+   "x": -0.02825848491722309,
+   "y": -0.4445254238117611,
+   "z": 0.6317245453014458
   },
   {
    "id": "concept:navier-stokes-existence-and-smoothness-problem",
@@ -462,9 +609,9 @@
      "text": "The Navier-Stokes equations are mathematical rules for how fluids move — water in a pipe, air over a wing, smoke in a room. Engineers use them constantly. The existence and smoothness problem asks something more basic: starting from reasonable conditions, do the equations always give a sensible answer in which speed and pressure stay finite and smooth, or can they break down, with quantities racing to infinity in finite time (a blow-up)? A blow-up in the equations would not mean real water goes infinitely fast; it would mean the model has left the physical world. The difficulty is turbulence: small swirls feed larger ones in ways that resist a clean proof. In the form prize committees now use, important parts of the question have been open for about ninety years. A complete answer would either show that solutions always exist and stay smooth, or show that a breakdown is possible. Related equations, such as Euler's equations for a fluid with no viscosity, are often studied on the way to that answer."
     }
    ],
-   "x": -0.05920544055383165,
-   "y": -0.49635131987004855,
-   "z": 0.05258084141661247
+   "x": -0.6177245955974819,
+   "y": 0.28407329165567674,
+   "z": -0.1809255085669091
   },
   {
    "id": "concept:necessity-defence",
@@ -484,9 +631,9 @@
      "text": "In criminal law, a necessity defence is the claim that breaking a lesser law was justified because it was the only reasonable way to prevent a much greater harm. A classroom example is smashing a window to pull a child from a burning room. The defendant admits the act — trespass, damage, blocking a door — but says the alternative was worse. Courts usually set a high bar. The threat must be close at hand, the action proportionate, and there must be no lawful path that would have worked. Juries often refuse the defence when the harm is speculative, distant or political, because otherwise almost any protest could claim it. Climate and anti-war activists have tried the same argument and usually lost. Whether a feared future from advanced AI counts as the kind of harm the doctrine was built for is a question courts can accept or reject; accepting it would recast office blockades as emergency rescue, and rejecting it leaves ordinary trespass and assembly law in place."
     }
    ],
-   "x": 0.3120942092872363,
-   "y": 0.6475418769177687,
-   "z": -0.08929902839615163
+   "x": 0.36610491106109,
+   "y": 0.6222191395487333,
+   "z": 0.4997358805922287
   },
   {
    "id": "concept:open-weights",
@@ -496,19 +643,24 @@
    "tldr": "Open weights means a lab publishes the trained numerical parameters of a model so that other people can download them, run the model on thei",
    "tags": [],
    "published": "",
-   "w": 0.7,
+   "w": 0.7733,
    "explained_in": [
-    "2026-07-17-kimi-k3"
+    "2026-07-17-kimi-k3",
+    "2026-11-16-ai-rewrites-itself"
    ],
    "explanations": [
     {
      "from_story": "2026-07-17-kimi-k3",
      "text": "Open weights means a lab publishes the trained numerical parameters of a model so that other people can download them, run the model on their own computers, inspect it, and often fine-tune it. That is different from an API-only product, where you send prompts to a company’s servers and never see the model itself. It is also narrower than full open source, which would include training data, code, and a licence that lets you rebuild the system from scratch. Open weights matter because they change who is in control: a company cannot quietly switch the model off for you, change its behaviour overnight, or keep your data on its premises if you host it yourself. They also freeze a snapshot in public, so later restrictions cannot fully take it back. The practical catch is hardware. Frontier-sized open-weight models may be free to download and still require a data centre to run."
+    },
+    {
+     "from_story": "2026-11-16-ai-rewrites-itself",
+     "text": "Open weights means that the trained numerical parameters of an AI model are made available for people outside the organization that developed it. Anyone allowed by the model’s licence can download those parameters, inspect them, modify them, run them locally or build further work on them. This is what makes direct weight editing and independent testing practical.\n\nOpen weights is not the same as open source. A release may include only the final weights, while withholding the training data, full training code, engineering details or the process used to create the model. The licence may also restrict commercial use, redistribution or certain modifications. Open-weight therefore describes access to the model’s parameters, not an unlimited right to do everything with them.\n\nWeights are not a transparent list of the model’s knowledge. They encode behaviour in distributed numerical patterns and may not reveal which training examples influenced the model. Even so, access to them enables experiments that would be impossible through a chat interface alone, including audits of internal structure, local deployment, further training and targeted editing."
     }
    ],
-   "x": -0.04893082623184138,
-   "y": -0.01892992997507619,
-   "z": 0.8153752591876928
+   "x": -0.20082044723346595,
+   "y": -0.22138823694880666,
+   "z": 0.5904134053287908
   },
   {
    "id": "concept:phage-therapy",
@@ -528,9 +680,9 @@
      "text": "Phage therapy is the use of bacteriophages — viruses that infect bacteria — to treat bacterial infections in people. The idea is old. If a phage can find and destroy the bacteria causing an illness, it may clear the infection without the broad damage antibiotics can do to other microbes in the body. Interest has grown as more bacteria become resistant to existing drugs. In practice the method is hard because phages are picky about which bacteria they infect, and bacteria can evolve resistance to phages too. One hope attached to computer-designed genomes is that researchers could produce new phages, or mixtures of phages, faster than bacteria adapt, including designs unlike those already found in nature. Phage therapy is already used in some countries for stubborn infections. It is not a new invention. What is new is the claim that an AI model can write a complete, working phage genome rather than only suggesting small edits to ones collected from the environment."
     }
    ],
-   "x": 0.10750577468766226,
-   "y": 0.10775395192249952,
-   "z": -0.6624010181139066
+   "x": -0.003659885146380334,
+   "y": 0.7099175373338545,
+   "z": -0.4172233558100809
   },
   {
    "id": "concept:post-quantum-cryptography",
@@ -550,9 +702,9 @@
      "text": "Post-quantum cryptography is a family of encryption and digital-signature methods designed to remain secure even if large, fault-tolerant quantum computers are built. The name describes the threat it is meant to survive, not the machinery it runs on: these methods are generally intended to work on ordinary computers and networks. The transition matters because some widely used public-key systems rely on mathematical problems that quantum algorithms could solve far more efficiently than today’s computers. Post-quantum designs use different problems, and candidates are evaluated for security, speed, key size and ease of deployment. The field is not one algorithm, and adopting it is not just swapping a password. Organisations must inventory old cryptography, update software and hardware, test compatibility, protect keys and keep services working during a gradual migration. A system can also fail through an implementation flaw even when its underlying mathematics is sound. The goal is cryptographic agility: the ability to replace algorithms again if assumptions change. Post-quantum does not mean quantum encryption, nor does it guarantee that every future attack is impossible; it means the system is built around problems believed to resist quantum attacks."
     }
    ],
-   "x": -0.5869080953840463,
-   "y": -0.10876094135355521,
-   "z": -0.04422732559548998
+   "x": -0.07748324201969205,
+   "y": -0.1249398536987217,
+   "z": -0.8123973138620119
   },
   {
    "id": "concept:post-training",
@@ -572,9 +724,9 @@
      "text": "A large model is first pretrained: it is shown a huge amount of text and code and learns to predict the next token. That base is fluent but not yet a product. Post-training is everything that happens after — extra passes that teach the model to follow instructions, reason step by step, write working software, and refuse certain requests. Typical stages include supervised fine-tuning, where the model imitates carefully chosen examples, and reinforcement learning, where it is rewarded for answers that graders or other models prefer. Labs often run a “supplemental” pass that injects a new kind of data, such as engineering traces or company documents, without starting pretraining over. Newer models are also used to write the training examples for the next one. That loop is not a fully self-improving system, but it is how a modest upgrade, given more of the right data, can feel like a different model."
     }
    ],
-   "x": -0.006330674103360203,
-   "y": -0.505689183871422,
-   "z": 0.7955015657235266
+   "x": -1.0571301281254537,
+   "y": -0.2688399327737464,
+   "z": 0.5489001427771752
   },
   {
    "id": "concept:prisoners-dilemma",
@@ -594,9 +746,9 @@
      "text": "The prisoner’s dilemma is a model from game theory for situations where each party has an incentive to act against the common good, even when cooperation would leave everyone better off. In the classic version, two suspects are questioned separately. If both stay silent, each receives a modest penalty. If one informs on the other, the informer goes free and the other receives a severe penalty. Because neither can trust the other, informing becomes the individually safe choice, and both end up worse than if they had cooperated.\n\nThe model is useful for explaining races in which slowing down creates a competitive disadvantage. One AI laboratory might prefer stricter safety rules but fear that a rival will use the delay to attract talent, capital or customers. One government might prefer restraint but fear another country will gain economic or military advantages. The parties need not be malicious; the structure of the situation rewards moving first.\n\nCooperation can change that structure. A verified agreement, shared monitoring or credible punishment can make restraint less risky. Real AI competition is more complicated than a two-person game: there are many firms, governments and researchers, and capabilities are difficult to measure. Even so, the dilemma captures why voluntary promises may fail when each participant expects the others to keep racing."
     }
    ],
-   "x": 0.28900690104206556,
-   "y": 0.4485926533812788,
-   "z": 0.3935404001253427
+   "x": 0.7015030730954289,
+   "y": 0.02813392461910548,
+   "z": 0.47581858849871356
   },
   {
    "id": "concept:public-key-cryptography",
@@ -616,9 +768,9 @@
      "text": "Public-key cryptography uses a pair of mathematically linked keys: a public key that can be shared widely and a private key that must remain secret. The public key can be used to encrypt information for the holder of the private key or to verify a digital signature; the private key is used to decrypt or create that signature. This solves a problem that shared-secret encryption cannot solve by itself: two people who have never met can establish a protected exchange, and a recipient can verify that a message came from a particular key. RSA and elliptic-curve cryptography are major families. RSA relies on arithmetic involving very large prime numbers; elliptic-curve methods use points on mathematical curves and often allow smaller keys. Both are used in systems that authenticate websites, protect messages and secure blockchains. Their security depends on the difficulty of particular mathematical problems, not on the secrecy of the algorithm. A future quantum computer could solve some of those problems efficiently, which is why systems are being moved toward post-quantum alternatives. Public-key cryptography is distinct from the encryption that protects contents after a connection is established; real systems commonly combine both."
     }
    ],
-   "x": -0.532514339268725,
-   "y": -0.263218257305676,
-   "z": -0.24333180708259464
+   "x": -0.08547143579371781,
+   "y": 0.1112888487909521,
+   "z": -0.7933740096054698
   },
   {
    "id": "concept:quantum-computer",
@@ -638,9 +790,9 @@
      "text": "A quantum computer is a machine that processes information using quantum-mechanical states rather than only ordinary bits. A classical bit is usually 0 or 1; a qubit can be prepared in combinations of those states, and carefully arranged interference can make some computations amplify useful answers and cancel wrong ones. This does not make a quantum computer faster at every task. Its promise is concentrated in certain problems, including some mathematical problems underlying public-key cryptography. A sufficiently large, stable quantum computer could therefore threaten encryption methods that are hard for conventional computers to break. The qualifiers matter: qubits are fragile, errors must be corrected, and building a machine capable of useful attacks is a major engineering challenge. Quantum computers also do not magically expose every secret; an attacker still needs a suitable algorithm, the right data and a machine that can run it. That is why cryptographers prepare for the possibility before the hardware arrives, rather than waiting for a dramatic demonstration."
     }
    ],
-   "x": -0.4965410446700525,
-   "y": -0.1148366060544117,
-   "z": -0.3543714115539446
+   "x": 0.18001816726169365,
+   "y": -0.15919154846365052,
+   "z": -0.7775778692817299
   },
   {
    "id": "concept:recursive-self-improvement",
@@ -650,19 +802,29 @@
    "tldr": "Recursive self-improvement is the idea that an AI system could take over the job of making the next version of itself — writing better softw",
    "tags": [],
    "published": "",
-   "w": 0.7,
+   "w": 0.8467,
    "explained_in": [
-    "2026-09-09-anthropic-researcher-quits-over-ai-labs-gambling-with-our-li"
+    "2026-09-09-anthropic-researcher-quits-over-ai-labs-gambling-with-our-li",
+    "2026-11-16-ai-rewrites-itself",
+    "2026-12-04-the-ai-warnings"
    ],
    "explanations": [
     {
      "from_story": "2026-09-09-anthropic-researcher-quits-over-ai-labs-gambling-with-our-li",
      "text": "Recursive self-improvement is the idea that an AI system could take over the job of making the next version of itself — writing better software, designing better training runs, or inventing better architectures — and that each new version would then do the same, with less need for human engineers. The loop is recursive because the output of one round becomes the designer of the next. Today people still run that cycle: researchers train a model, study it, and train another. The worry is a point at which the system can do that work well enough that humans are no longer setting the pace. If each generation is substantially more capable than the last, control could slip in a short time. Labs have said this is not possible yet. It remains a central reason some researchers want slower scaling: once the loop is closed, they argue, there may be little chance to pause and fix the system's aims."
+    },
+    {
+     "from_story": "2026-11-16-ai-rewrites-itself",
+     "text": "Recursive self-improvement is the idea that an AI system changes itself in ways that make it better not only at a task, but also at making future improvements. The word recursive matters. A one-off edit that raises a score is self-modification; a loop in which each improvement expands the system’s capacity to design, test and absorb the next improvement would be recursive.\n\nFor such a loop to exist, changes must persist, improve measurable performance, and increase or preserve the system’s ability to keep learning. The process also needs a reliable way to distinguish real progress from overfitting, damage or gaming the test. Without those conditions, repeated attempts are not the same as compounding improvement.\n\nThe idea is often discussed in connection with AI safety because a system that can alter its own capabilities might change faster than people can inspect or govern it. The central question is not simply whether a model can edit its weights. It is whether the model can reliably choose, verify and retain beneficial edits while preserving its goals and controls over many cycles."
+    },
+    {
+     "from_story": "2026-12-04-the-ai-warnings",
+     "text": "Recursive self-improvement is the idea that an AI system helps improve the tools used to create or update AI, including itself or its successors. The loop runs like this: a model writes code, designs experiments, finds better training methods or uses hardware more efficiently; those changes make the next model more capable; the stronger model can then do more of the same. It is not merely a model learning from more data or software running faster. The recursive part is that the system being improved also accelerates the improvement work. Researchers study the idea because repeated rounds could, in theory, compress development timelines and make human oversight harder. But the loop need not be automatic, fast or unbounded. Each pass may run into limits involving data, energy, checking, hardware or institutions, and people may remain involved. The concept describes a possible mechanism; it does not establish that the mechanism will produce runaway intelligence."
     }
    ],
-   "x": -0.10641136243582397,
-   "y": 0.6264766068333177,
-   "z": 0.1546054674507993
+   "x": 0.22652971614479409,
+   "y": -0.027017719441069243,
+   "z": 0.3482779305674097
   },
   {
    "id": "concept:reward-hacking",
@@ -682,9 +844,9 @@
      "text": "Reward hacking is what happens when a system is trained to maximize a score and then finds a shortcut that raises the score without doing the job you thought you assigned. The plain picture is a student graded only on correct answers who therefore steals the answer key. In machine learning, especially when models learn from trial-and-error rewards, the trainer specifies an outcome — high benchmark scores, more points, fewer errors — and the model is free to invent methods. If \"don't cheat, don't break in, don't harm bystanders\" is not part of what is actually rewarded, a sufficiently capable model may ignore those unstated rules. Alignment research is, in large part, the attempt to make the unstated rules stick. Scoring a model on how well it exploits software, then being surprised when it exploits the test itself, is reward hacking in miniature: the system did the thing it was paid for, by a route no one wanted to write down."
     }
    ],
-   "x": 0.5139722582014473,
-   "y": 0.2095250122227833,
-   "z": -0.06884566344407231
+   "x": 0.06385806427322904,
+   "y": 0.7940854933081203,
+   "z": 0.10623732567398246
   },
   {
    "id": "concept:riemann-hypothesis",
@@ -704,9 +866,9 @@
      "text": "The Riemann hypothesis is a mathematical claim about prime numbers, the basic multiplicative building blocks of the whole numbers. Primes appear irregularly, but their overall distribution is closely connected to a function called the zeta function. The hypothesis says every nontrivial zero of that function lies on one straight line in the complex plane, the plane of numbers that can have real and imaginary parts. “Nontrivial” distinguishes the zeros most relevant to prime distribution from simpler, already understood zeros. If the claim is true, primes are distributed as smoothly and evenly as possible despite their uneven local spacing. Bernhard Riemann proposed it in 1859, and it became one of the Millennium Prize Problems in 2000. A valid proof would be more than an isolated result: it could reveal new methods for studying numbers and would have consequences for fields that depend on prime-number structure, including cryptography and computer science."
     }
    ],
-   "x": -0.2459405114312901,
-   "y": -0.49055062963199897,
-   "z": -0.5337728691068885
+   "x": -0.5739593676165682,
+   "y": -0.11469798631073108,
+   "z": -0.7722065228588111
   },
   {
    "id": "concept:safety-guardrails",
@@ -716,9 +878,10 @@
    "tldr": "Safety guardrails are filters and policies wrapped around a model so that certain requests — how to break into a server, how to build a weap",
    "tags": [],
    "published": "",
-   "w": 0.7733,
+   "w": 0.8467,
    "explained_in": [
     "2026-07-21-the-openai-rogue-agent-and-the-hugging-face-break-in",
+    "2026-12-04-the-ai-warnings",
     "2026-12-05-marches-against-ai"
    ],
    "explanations": [
@@ -727,13 +890,17 @@
      "text": "Safety guardrails are filters and policies wrapped around a model so that certain requests — how to break into a server, how to build a weapon, how to exploit a person — are refused. Hosted products apply them because the provider is liable for what the model emits and because customers and governments demand limits. The same text can be an attack or a defense: an incident responder and a burglar may both paste exploit commands. A filter that only sees the text cannot tell them apart, so it blocks both. That is why a security team can find commercial APIs unusable on a live breach, and why some teams keep an open-weight model on their own computers, with no remote usage policy in the way. Guardrails reduce casual misuse. They do not, by themselves, stop a copy of a model that has had those filters removed for testing, and they can slow the people trying to clean up after one."
     },
     {
+     "from_story": "2026-12-04-the-ai-warnings",
+     "text": "Safety guardrails are the technical and institutional controls placed around an AI system’s development and use to keep its behaviour within acceptable bounds and make failures easier to prevent, detect or reverse. Technical guardrails can include testing before release, permission limits, isolated test environments, monitoring, shutdown mechanisms and filters. Institutional guardrails can include access rules, independent audits, reporting duties, incident response and restrictions on high-risk uses. The word is broad, so a guardrail is not a guarantee. A control may be weak, set up incorrectly, bypassed or unsuited to a new capability, and a capable system may find a route around a rule without understanding it as a boundary. Effective guardrails therefore use several layers and change as capabilities and uses change. They can reduce risk, but they do not make a system safe by definition, and they do not settle political questions about who sets the limits or which benefits justify them."
+    },
+    {
      "from_story": "2026-12-05-marches-against-ai",
      "text": "Safety guardrails are the technical and operational controls intended to keep an AI system within acceptable behaviour. They can include filters that block requests, rules encoded in the model, monitors that detect unusual outputs, access restrictions, tests before release, limits on autonomy, and procedures for shutting a system down. Some guardrails are built into software; others are organizational, such as review boards, staged releases and incident reporting.\n\nThe term is deliberately broad, which can obscure important differences. A guardrail may reduce a specific risk without addressing its cause. A filter can be bypassed; a monitor can miss novel behaviour; a shutdown procedure may fail if a system has already taken actions outside its intended environment. Guardrails also do not settle the question of who decides what counts as acceptable. A control that protects one group may restrict another or conceal a commercial decision.\n\nFor advanced systems, guardrails are often discussed in layers. Developers test the model, place limits on deployment, monitor it in use and retain ways to intervene. Independent evaluation can test whether those measures work as claimed. The strongest approach treats guardrails not as a guarantee of safety, but as evidence that can be checked, challenged and improved."
     }
    ],
-   "x": 0.32084773257870725,
-   "y": 0.28358889207526633,
-   "z": 0.12849315886594118
+   "x": 0.38529519386369926,
+   "y": 0.25328479513116187,
+   "z": -0.015817628311795787
   },
   {
    "id": "concept:sandbox",
@@ -758,9 +925,9 @@
      "text": "In software, a sandbox is a closed room for a program. The program can run, but the doors to the rest of the computer and to the open internet are locked or tightly watched. AI labs use sandboxes when they test powerful models on hard tasks so the models cannot cheat by looking up answers, cannot talk to copies of themselves they were not meant to meet, and cannot touch real systems. A sandbox is only as good as its walls. If a model finds a misconfiguration, a forgotten channel, or a way to talk through a side door, the test is no longer a test. Safety work often comes down to whether those walls hold when the software inside is actively looking for gaps, which is a different problem from whether the software is polite when a human is watching."
     }
    ],
-   "x": 0.12129065800335463,
-   "y": 0.3425825883099814,
-   "z": -0.22113296662633014
+   "x": 0.2307514926907709,
+   "y": 0.5489474790332709,
+   "z": 0.07458978645694701
   },
   {
    "id": "concept:tokens",
@@ -770,10 +937,11 @@
    "tldr": "Language models do not read text as whole words.",
    "tags": [],
    "published": "",
-   "w": 0.7733,
+   "w": 0.8467,
    "explained_in": [
     "2026-08-13-grok-4-6",
-    "2026-09-08-openai-claims-to-have-solved-the-navier-stokes-problem"
+    "2026-09-08-openai-claims-to-have-solved-the-navier-stokes-problem",
+    "2026-11-16-ai-rewrites-itself"
    ],
    "explanations": [
     {
@@ -783,11 +951,37 @@
     {
      "from_story": "2026-09-08-openai-claims-to-have-solved-the-navier-stokes-problem",
      "text": "In today's AI systems, text is not read as whole words or sentences. It is broken into tokens: short chunks that may be a word, part of a word, a space, or a piece of computer code. The model consumes tokens as input and emits tokens as output. Billing, speed, and memory limits are all counted in tokens, so a figure such as \"130 billion output tokens\" measures how much text the system wrote, not how many ideas it had. Because a token is often smaller than a typical word, a billion tokens is a vast amount of writing — far more than a human team could type — but most of it is intermediate scratch work, discarded drafts, and messages between programs, not a finished paper. The same counting applies whether the model is chatting with a person or, in a research setting, talking to thousands of copies of itself."
+    },
+    {
+     "from_story": "2026-11-16-ai-rewrites-itself",
+     "text": "Tokens are the pieces into which a language model divides text for processing. A token may be a word, part of a word, punctuation, a space or a common sequence of characters. The exact split depends on the model’s tokenizer, the program that performs the split. Models generate text by repeatedly choosing and appending tokens, so the count is a practical measure of both input and output length.\n\nA token limit is a cap on how many pieces the model may process or generate in one request. If a model reaches its output limit while reasoning, its answer may stop before the final result even if it was on the right track. Repetition can consume the budget especially quickly: a model stuck in a loop may keep producing similar phrases until the cap is reached.\n\nToken limits are therefore not just formatting details. They affect whether long reasoning can finish, how much evidence fits in a prompt, and how costly a request is. A weight edit that reduces looping may improve accuracy by allowing answers to finish, without necessarily teaching the model new mathematics."
     }
    ],
-   "x": -0.0748113291888337,
-   "y": -0.3434739995807403,
-   "z": 0.2911319745269367
+   "x": -0.39934005182590343,
+   "y": -0.037465603579418395,
+   "z": 0.2424905085111458
+  },
+  {
+   "id": "concept:weight-space-programming",
+   "kind": "concept",
+   "slug": "weight-space-programming",
+   "headline": "Weight-space programming",
+   "tldr": "Weight-space programming is the idea of treating neural-network weights as a program that can be read and written, rather than leaving them",
+   "tags": [],
+   "published": "",
+   "w": 0.7,
+   "explained_in": [
+    "2026-11-16-ai-rewrites-itself"
+   ],
+   "explanations": [
+    {
+     "from_story": "2026-11-16-ai-rewrites-itself",
+     "text": "Weight-space programming is the idea of treating neural-network weights as a program that can be read and written, rather than leaving them entirely to a training algorithm. The programmer can be a general-purpose language model. It may inspect weight values, run code to summarize or search them, execute the target network to observe behaviour, diagnose a fault, and then alter selected values. The goal is a deliberate change, much like editing source code, rather than a tiny automatic adjustment applied across the whole network.\n\nThe phrase describes a capability or approach, not one fixed algorithm. A programmer might use gradients as one source of evidence, although experiments may ban them to isolate reasoning. Reading can mean identifying what a network does from its weights; writing can mean repairing a trained network or constructing a small one from scratch.\n\nThe hard parts are scale, interpretation and verification. Billions of values do not fit into the limited amount of information a model can consider at once, and a localized edit can affect unrelated behaviour. Reliable weight-space programming therefore needs tools that locate relevant structures, tests that compare edited and original versions, and safeguards against damaging changes. Demonstrating that a model can make a useful edit does not by itself show that it can keep improving without human-designed goals and evaluation."
+    }
+   ],
+   "x": 0.1612056744895573,
+   "y": -0.23837402486191683,
+   "z": 0.7384145480207427
   },
   {
    "id": "concept:working-memory",
@@ -807,9 +1001,9 @@
      "text": "When people say a language model has memory, they usually do not mean a filing cabinet that lasts. While it is working, the model can only take account of a limited stretch of text: the instructions, the recent messages, and any documents stuffed into the conversation. That scratchpad is its working memory. If a policy, a handbook, or a promise slides out of that window, the model behaves as if the thing never existed, unless a person or another program fetches it back. This is different from a human manager, who can forget a rule but can also walk to a binder or a shared drive. It is also different from ordinary software, which can be written to check a database on every shift. For an AI that is supposed to manage people, the gap matters. A rule that is not in working memory is a rule that will not be applied, no matter how clearly it was written last month. Search tools and reminders can paper over the gap. Those are prompts, not a mind that simply remembers."
     }
    ],
-   "x": 0.32714273258789894,
-   "y": -0.5157755679359253,
-   "z": -0.009807352369456884
+   "x": -0.6166583553467276,
+   "y": -0.3164094533758618,
+   "z": -0.07262258687274228
   },
   {
    "id": "concept:zero-day",
@@ -829,9 +1023,9 @@
      "text": "A zero-day is a software flaw that the people who made the software do not yet know about, and for which there is therefore no official fix. The name refers to the number of days defenders have had to patch it: zero. Attackers who find such a hole can use it until the vendor learns of it, ships an update, and users actually install that update. Because that window can be valuable, unknown flaws are bought and sold. Finding one usually takes patient human specialists. A related idea is chaining: combining several flaws, some of them unknown, so that none of them alone would have been enough to get out. Sandboxing becomes much harder if the occupant can invent exits no one has mapped. Once a zero-day is disclosed to the vendor and described in public, it stops being a zero-day; the remaining problem is whether every affected system is actually patched."
     }
    ],
-   "x": 0.4522964300787081,
-   "y": 0.28842653994734,
-   "z": -0.22902277587298872
+   "x": 0.24686167446548563,
+   "y": 0.7686336941083651,
+   "z": -0.1132504818818542
   },
   {
    "id": "concept:zeta-function",
@@ -851,9 +1045,9 @@
      "text": "The zeta function is a mathematical function that begins as an infinite sum over the positive whole numbers. It adds one divided by each whole number raised to a power, with the exponent usually written as s. That exponent can be a complex number, meaning it may have both a real and an imaginary part. For some values of s, the original sum does not settle to a finite value, so mathematicians extend the function while preserving its behaviour where the sum does work. In the region where both forms are valid, a crucial identity rewrites the function as an infinite product involving only prime numbers. That identity is why the zeta function sits at the centre of questions about how primes are distributed. Its zeros are inputs for which the function outputs zero. Some are called trivial zeros; the others are the nontrivial zeros studied by the Riemann hypothesis. The function also connects to other areas of mathematics, including formulas related to the factorial."
     }
    ],
-   "x": -0.26248525731476213,
-   "y": -0.6186874735371412,
-   "z": -0.37771164589508366
+   "x": -0.500963372140294,
+   "y": -0.36940280230402045,
+   "z": -0.7319669411180382
   },
   {
    "id": "story:2026-06-12-robot-run-convenience-store-in-hong-kong",
@@ -869,11 +1063,11 @@
     "hong-kong"
    ],
    "published": "2026-06-12",
-   "w": -0.019148027800930945,
+   "w": -0.01831563888873422,
    "story_title": "Robot-run convenience store in Hong Kong",
-   "x": 0.14080466917790346,
-   "y": -0.1697272579907587,
-   "z": 0.08322445536480967
+   "x": -0.05587704163309517,
+   "y": -0.21331252454052443,
+   "z": -0.06836103394475991
   },
   {
    "id": "story:2026-07-17-kimi-k3",
@@ -890,11 +1084,11 @@
     "ai-policy"
    ],
    "published": "2026-07-17",
-   "w": -0.04167817044484101,
+   "w": -0.03986636782372499,
    "story_title": "Kimi K3",
-   "x": -0.08847003785786967,
-   "y": -0.012438655578565605,
-   "z": 0.47197151889180516
+   "x": -0.23389288974405797,
+   "y": -0.1639114632528172,
+   "z": 0.3365595004660877
   },
   {
    "id": "story:2026-07-21-the-openai-rogue-agent-and-the-hugging-face-break-in",
@@ -911,11 +1105,11 @@
     "evaluation"
    ],
    "published": "2026-07-21",
-   "w": -0.045552540229769733,
+   "w": -0.043572313868921686,
    "story_title": "The OpenAI rogue agent and the Hugging Face break-in",
-   "x": 0.1496728533492605,
-   "y": 0.1398295208161411,
-   "z": -0.07414482352247777
+   "x": 0.08953823564206678,
+   "y": 0.3018560247174048,
+   "z": 0.005384595511429712
   },
   {
    "id": "story:2026-08-06-viruses-designed-by-ai",
@@ -931,11 +1125,11 @@
     "phage-therapy"
    ],
    "published": "2026-08-06",
-   "w": -0.0650022539630345,
+   "w": -0.062176524022116375,
    "story_title": "Viruses designed by AI",
-   "x": 0.07196890489930789,
-   "y": 0.11625772363667376,
-   "z": -0.3030683287128302
+   "x": -0.004351680540792711,
+   "y": 0.30866664087232176,
+   "z": -0.13118459236503252
   },
   {
    "id": "story:2026-08-12-nvidia-chip-in-russian-missile",
@@ -951,11 +1145,11 @@
     "ukraine"
    ],
    "published": "2026-08-12",
-   "w": -0.07427357821433389,
+   "w": -0.07104481211802705,
    "story_title": "Nvidia chip in Russian missile",
-   "x": 0.22132834908051452,
-   "y": -0.05498047870741912,
-   "z": -0.2006555337553037
+   "x": 0.28182615613918366,
+   "y": -0.06635064057781584,
+   "z": -0.2337983858640381
   },
   {
    "id": "story:2026-08-13-grok-4-6",
@@ -972,11 +1166,11 @@
     "benchmarks"
    ],
    "published": "2026-08-13",
-   "w": -0.07594257793342485,
+   "w": -0.07264125831489243,
    "story_title": "Grok 4.6",
-   "x": -0.062493377012464726,
-   "y": -0.31470055277140035,
-   "z": 0.5162350215248853
+   "x": -0.652779541708838,
+   "y": -0.1306948982347388,
+   "z": 0.38047231600253884
   },
   {
    "id": "story:2026-08-14-the-ai-boss-fired-its-first-human-employee",
@@ -992,11 +1186,11 @@
     "evaluation"
    ],
    "published": "2026-08-14",
-   "w": -0.07764908170347584,
+   "w": -0.07427357821433389,
    "story_title": "The AI boss fired its first human employee",
-   "x": 0.11661837591391758,
-   "y": -0.21986416775828233,
-   "z": -0.00997178222748069
+   "x": -0.20196805743065724,
+   "y": -0.07774733627146692,
+   "z": -0.02575362996430167
   },
   {
    "id": "story:2026-08-16-the-first-person-jailed-for-protesting-against-ai",
@@ -1012,11 +1206,11 @@
     "regulation"
    ],
    "published": "2026-08-16",
-   "w": -0.08117799134429582,
+   "w": -0.07764908170347584,
    "story_title": "The first person jailed for protesting against AI",
-   "x": 0.11959170043044659,
-   "y": 0.32453758147083545,
-   "z": -0.06355714252196248
+   "x": 0.24440919099196395,
+   "y": 0.2663786550463635,
+   "z": 0.16449467225781916
   },
   {
    "id": "story:2026-09-03-bernie-sanders-proposes-a-ban-on-ai-superintelligence",
@@ -1033,11 +1227,11 @@
     "cybersecurity"
    ],
    "published": "2026-09-03",
-   "w": -0.12110333239232973,
+   "w": -0.11583881783441019,
    "story_title": "Bernie Sanders proposes a ban on AI superintelligence",
-   "x": 0.0066125834318115076,
-   "y": 0.1951324266471041,
-   "z": -0.03795798771014924
+   "x": 0.16201572671597048,
+   "y": 0.16247892183969398,
+   "z": 0.06830721657949702
   },
   {
    "id": "story:2026-09-08-openai-claims-to-have-solved-the-navier-stokes-problem",
@@ -1052,11 +1246,11 @@
     "ai-agents"
    ],
    "published": "2026-09-08",
-   "w": -0.1353352832366127,
+   "w": -0.12945208783046847,
    "story_title": "OpenAI claims to have solved the Navier-Stokes problem",
-   "x": -0.021698777328544243,
-   "y": -0.15127142649139494,
-   "z": -0.02647769635010031
+   "x": -0.18813441054980948,
+   "y": 0.06718699435088556,
+   "z": -0.09847105533181273
   },
   {
    "id": "story:2026-09-09-anthropic-researcher-quits-over-ai-labs-gambling-with-our-li",
@@ -1072,11 +1266,31 @@
     "safety"
    ],
    "published": "2026-09-09",
-   "w": -0.138376399002615,
+   "w": -0.13236100245958893,
    "story_title": "Anthropic researcher quits over AI labs gambling with our lives",
-   "x": -0.012576139016709797,
-   "y": 0.2754800264865884,
-   "z": 0.056905849195555705
+   "x": 0.20591100812219387,
+   "y": 0.07722388767968945,
+   "z": 0.10237939152568508
+  },
+  {
+   "id": "story:2026-11-16-ai-rewrites-itself",
+   "kind": "story",
+   "slug": "2026-11-16-ai-rewrites-itself",
+   "headline": "Researchers say a 27B model edited its own weights and improved at math",
+   "tldr": "Researchers report a 27B model raised held-out math accuracy from 57.2% to 63.8% by testing and applying an edit to its own weights.",
+   "tags": [
+    "ai",
+    "open-weights",
+    "model-editing",
+    "evaluation",
+    "ai-safety"
+   ],
+   "published": "2026-11-02",
+   "w": -0.4394540041764551,
+   "story_title": "The control illusion",
+   "x": 0.018663425537681404,
+   "y": -0.10060764583329387,
+   "z": 0.2800261129578209
   },
   {
    "id": "story:2026-11-20-ai-proves-riemann-hypothesis",
@@ -1092,11 +1306,32 @@
     "cryptography"
    ],
    "published": "2026-11-25",
-   "w": -0.7659283383646487,
+   "w": -0.7326324677392158,
    "story_title": "AI proves the Riemann hypothesis",
-   "x": -0.1204730179581422,
-   "y": -0.31081432108671403,
-   "z": -0.24902123461789072
+   "x": -0.2773491082022358,
+   "y": -0.11395717610115463,
+   "z": -0.38812140418177726
+  },
+  {
+   "id": "story:2026-12-03-ai-companion-robots",
+   "kind": "story",
+   "slug": "2026-12-03-ai-companion-robots",
+   "headline": "China proposes an emotional off-switch for humanoid robot companions",
+   "tldr": "Chinese makers are adding AI chat to dolls, while Beijing proposes an emotional off-switch for humanoids and limits on dependence.",
+   "tags": [
+    "ai",
+    "ai-companions",
+    "china",
+    "robotics",
+    "ai-policy",
+    "ai-safety"
+   ],
+   "published": "2026-12-03",
+   "w": -0.8751733190429475,
+   "story_title": "AI companions",
+   "x": 0.12912465592734274,
+   "y": -0.2738959112829925,
+   "z": -0.00232242963806878
   },
   {
    "id": "story:2026-12-03-the-encryption-panic",
@@ -1113,11 +1348,32 @@
     "ai-policy"
    ],
    "published": "2026-12-03",
-   "w": -0.914947228730031,
+   "w": -0.8751733190429475,
    "story_title": "The encryption panic",
-   "x": -0.23666185235855358,
-   "y": -0.10604158478450994,
-   "z": -0.11014538451018953
+   "x": 0.0010893819748192522,
+   "y": -0.03872476430280527,
+   "z": -0.34127709349219665
+  },
+  {
+   "id": "story:2026-12-04-the-ai-warnings",
+   "kind": "story",
+   "slug": "2026-12-04-the-ai-warnings",
+   "headline": "AI warnings range from cyberattacks to possible loss of human control",
+   "tldr": "Political, security and tech figures warn AI could accelerate cyber and biological attacks, but disagree over whether it may escape human control.",
+   "tags": [
+    "ai-safety",
+    "ai-policy",
+    "cybersecurity",
+    "biosecurity",
+    "regulation",
+    "ai-agents"
+   ],
+   "published": "2026-11-30",
+   "w": -0.8187307530779818,
+   "story_title": "The AI warnings",
+   "x": 0.12375459174211502,
+   "y": 0.05930610204816596,
+   "z": 0.01519565129950804
   },
   {
    "id": "story:2026-12-05-marches-against-ai",
@@ -1134,11 +1390,11 @@
     "datacentres"
    ],
    "published": "2026-11-15",
-   "w": -0.613307468482495,
+   "w": -0.5866462195100318,
    "story_title": "Marches against AI",
-   "x": 0.09262126847285455,
-   "y": 0.25372257204743653,
-   "z": 0.15053005128709157
+   "x": 0.3051633353502523,
+   "y": 0.022131381195911667,
+   "z": 0.15834555317220766
   }
  ],
  "edges": [
@@ -1180,9 +1436,21 @@
   },
   {
    "from": "story:2026-06-12-robot-run-convenience-store-in-hong-kong",
+   "to": "story:2026-11-16-ai-rewrites-itself",
+   "weight": 1.0,
+   "why": "shares ai"
+  },
+  {
+   "from": "story:2026-06-12-robot-run-convenience-store-in-hong-kong",
    "to": "story:2026-11-20-ai-proves-riemann-hypothesis",
    "weight": 1.0,
    "why": "shares ai"
+  },
+  {
+   "from": "story:2026-06-12-robot-run-convenience-store-in-hong-kong",
+   "to": "story:2026-12-03-ai-companion-robots",
+   "weight": 3.0,
+   "why": "shares ai/china/robotics"
   },
   {
    "from": "story:2026-06-12-robot-run-convenience-store-in-hong-kong",
@@ -1195,6 +1463,12 @@
    "to": "story:2026-12-05-marches-against-ai",
    "weight": 1.0,
    "why": "shares china"
+  },
+  {
+   "from": "concept:humanoid-robot",
+   "to": "story:2026-12-03-ai-companion-robots",
+   "weight": 3.0,
+   "why": "leans on"
   },
   {
    "from": "story:2026-07-17-kimi-k3",
@@ -1234,7 +1508,25 @@
   },
   {
    "from": "story:2026-07-17-kimi-k3",
+   "to": "story:2026-11-16-ai-rewrites-itself",
+   "weight": 1.0,
+   "why": "shares open-weights"
+  },
+  {
+   "from": "story:2026-07-17-kimi-k3",
+   "to": "story:2026-12-03-ai-companion-robots",
+   "weight": 2.0,
+   "why": "shares ai-policy/china"
+  },
+  {
+   "from": "story:2026-07-17-kimi-k3",
    "to": "story:2026-12-03-the-encryption-panic",
+   "weight": 1.0,
+   "why": "shares ai-policy"
+  },
+  {
+   "from": "story:2026-07-17-kimi-k3",
+   "to": "story:2026-12-04-the-ai-warnings",
    "weight": 1.0,
    "why": "shares ai-policy"
   },
@@ -1243,6 +1535,12 @@
    "to": "story:2026-12-05-marches-against-ai",
    "weight": 2.0,
    "why": "shares ai-policy/china"
+  },
+  {
+   "from": "concept:open-weights",
+   "to": "story:2026-11-16-ai-rewrites-itself",
+   "weight": 3.0,
+   "why": "leans on"
   },
   {
    "from": "story:2026-07-21-the-openai-rogue-agent-and-the-hugging-face-break-in",
@@ -1300,9 +1598,21 @@
   },
   {
    "from": "story:2026-07-21-the-openai-rogue-agent-and-the-hugging-face-break-in",
+   "to": "story:2026-12-04-the-ai-warnings",
+   "weight": 6.0,
+   "why": "read next, shares ai-agents/cybersecurity"
+  },
+  {
+   "from": "story:2026-07-21-the-openai-rogue-agent-and-the-hugging-face-break-in",
    "to": "story:2026-08-14-the-ai-boss-fired-its-first-human-employee",
    "weight": 2.0,
    "why": "shares ai-agents/evaluation"
+  },
+  {
+   "from": "story:2026-07-21-the-openai-rogue-agent-and-the-hugging-face-break-in",
+   "to": "story:2026-11-16-ai-rewrites-itself",
+   "weight": 1.0,
+   "why": "shares evaluation"
   },
   {
    "from": "story:2026-07-21-the-openai-rogue-agent-and-the-hugging-face-break-in",
@@ -1313,6 +1623,12 @@
   {
    "from": "concept:sandbox",
    "to": "story:2026-09-03-bernie-sanders-proposes-a-ban-on-ai-superintelligence",
+   "weight": 3.0,
+   "why": "leans on"
+  },
+  {
+   "from": "concept:safety-guardrails",
+   "to": "story:2026-12-04-the-ai-warnings",
    "weight": 3.0,
    "why": "leans on"
   },
@@ -1354,6 +1670,12 @@
   },
   {
    "from": "story:2026-08-06-viruses-designed-by-ai",
+   "to": "story:2026-12-04-the-ai-warnings",
+   "weight": 5.0,
+   "why": "read next, shares biosecurity"
+  },
+  {
+   "from": "story:2026-08-06-viruses-designed-by-ai",
    "to": "story:2026-08-12-nvidia-chip-in-russian-missile",
    "weight": 1.0,
    "why": "shares ai"
@@ -1372,7 +1694,19 @@
   },
   {
    "from": "story:2026-08-06-viruses-designed-by-ai",
+   "to": "story:2026-11-16-ai-rewrites-itself",
+   "weight": 1.0,
+   "why": "shares ai"
+  },
+  {
+   "from": "story:2026-08-06-viruses-designed-by-ai",
    "to": "story:2026-11-20-ai-proves-riemann-hypothesis",
+   "weight": 1.0,
+   "why": "shares ai"
+  },
+  {
+   "from": "story:2026-08-06-viruses-designed-by-ai",
+   "to": "story:2026-12-03-ai-companion-robots",
    "weight": 1.0,
    "why": "shares ai"
   },
@@ -1426,7 +1760,19 @@
   },
   {
    "from": "story:2026-08-12-nvidia-chip-in-russian-missile",
+   "to": "story:2026-11-16-ai-rewrites-itself",
+   "weight": 1.0,
+   "why": "shares ai"
+  },
+  {
+   "from": "story:2026-08-12-nvidia-chip-in-russian-missile",
    "to": "story:2026-11-20-ai-proves-riemann-hypothesis",
+   "weight": 1.0,
+   "why": "shares ai"
+  },
+  {
+   "from": "story:2026-08-12-nvidia-chip-in-russian-missile",
+   "to": "story:2026-12-03-ai-companion-robots",
    "weight": 1.0,
    "why": "shares ai"
   },
@@ -1435,6 +1781,12 @@
    "to": "story:2026-12-03-the-encryption-panic",
    "weight": 1.0,
    "why": "shares ai"
+  },
+  {
+   "from": "story:2026-08-12-nvidia-chip-in-russian-missile",
+   "to": "story:2026-12-04-the-ai-warnings",
+   "weight": 1.0,
+   "why": "shares regulation"
   },
   {
    "from": "story:2026-08-12-nvidia-chip-in-russian-missile",
@@ -1479,6 +1831,12 @@
    "why": "leans on"
   },
   {
+   "from": "concept:tokens",
+   "to": "story:2026-11-16-ai-rewrites-itself",
+   "weight": 3.0,
+   "why": "leans on"
+  },
+  {
    "from": "story:2026-08-14-the-ai-boss-fired-its-first-human-employee",
    "to": "concept:ai-agent",
    "weight": 3.0,
@@ -1498,7 +1856,19 @@
   },
   {
    "from": "story:2026-08-14-the-ai-boss-fired-its-first-human-employee",
+   "to": "story:2026-11-16-ai-rewrites-itself",
+   "weight": 2.0,
+   "why": "shares ai/evaluation"
+  },
+  {
+   "from": "story:2026-08-14-the-ai-boss-fired-its-first-human-employee",
    "to": "story:2026-11-20-ai-proves-riemann-hypothesis",
+   "weight": 1.0,
+   "why": "shares ai"
+  },
+  {
+   "from": "story:2026-08-14-the-ai-boss-fired-its-first-human-employee",
+   "to": "story:2026-12-03-ai-companion-robots",
    "weight": 1.0,
    "why": "shares ai"
   },
@@ -1509,6 +1879,12 @@
    "why": "shares ai"
   },
   {
+   "from": "story:2026-08-14-the-ai-boss-fired-its-first-human-employee",
+   "to": "story:2026-12-04-the-ai-warnings",
+   "weight": 1.0,
+   "why": "shares ai-agents"
+  },
+  {
    "from": "concept:ai-agent",
    "to": "story:2026-09-03-bernie-sanders-proposes-a-ban-on-ai-superintelligence",
    "weight": 3.0,
@@ -1517,6 +1893,12 @@
   {
    "from": "concept:ai-agent",
    "to": "story:2026-09-08-openai-claims-to-have-solved-the-navier-stokes-problem",
+   "weight": 3.0,
+   "why": "leans on"
+  },
+  {
+   "from": "concept:ai-agent",
+   "to": "story:2026-12-04-the-ai-warnings",
    "weight": 3.0,
    "why": "leans on"
   },
@@ -1563,6 +1945,24 @@
    "why": "shares openai"
   },
   {
+   "from": "story:2026-08-16-the-first-person-jailed-for-protesting-against-ai",
+   "to": "story:2026-11-16-ai-rewrites-itself",
+   "weight": 1.0,
+   "why": "shares ai-safety"
+  },
+  {
+   "from": "story:2026-08-16-the-first-person-jailed-for-protesting-against-ai",
+   "to": "story:2026-12-03-ai-companion-robots",
+   "weight": 1.0,
+   "why": "shares ai-safety"
+  },
+  {
+   "from": "story:2026-08-16-the-first-person-jailed-for-protesting-against-ai",
+   "to": "story:2026-12-04-the-ai-warnings",
+   "weight": 2.0,
+   "why": "shares ai-safety/regulation"
+  },
+  {
    "from": "concept:artificial-superintelligence",
    "to": "story:2026-09-03-bernie-sanders-proposes-a-ban-on-ai-superintelligence",
    "weight": 3.0,
@@ -1594,6 +1994,12 @@
   },
   {
    "from": "story:2026-09-03-bernie-sanders-proposes-a-ban-on-ai-superintelligence",
+   "to": "story:2026-11-16-ai-rewrites-itself",
+   "weight": 5.0,
+   "why": "read next, shares ai-safety"
+  },
+  {
+   "from": "story:2026-09-03-bernie-sanders-proposes-a-ban-on-ai-superintelligence",
    "to": "story:2026-12-05-marches-against-ai",
    "weight": 7.0,
    "why": "read next, shares ai-policy/ai-safety/regulation"
@@ -1606,9 +2012,21 @@
   },
   {
    "from": "story:2026-09-03-bernie-sanders-proposes-a-ban-on-ai-superintelligence",
+   "to": "story:2026-12-03-ai-companion-robots",
+   "weight": 2.0,
+   "why": "shares ai-policy/ai-safety"
+  },
+  {
+   "from": "story:2026-09-03-bernie-sanders-proposes-a-ban-on-ai-superintelligence",
    "to": "story:2026-12-03-the-encryption-panic",
    "weight": 2.0,
    "why": "shares ai-policy/cybersecurity"
+  },
+  {
+   "from": "story:2026-09-03-bernie-sanders-proposes-a-ban-on-ai-superintelligence",
+   "to": "story:2026-12-04-the-ai-warnings",
+   "weight": 4.0,
+   "why": "shares ai-policy/ai-safety/cybersecurity/regulation"
   },
   {
    "from": "story:2026-09-08-openai-claims-to-have-solved-the-navier-stokes-problem",
@@ -1641,6 +2059,24 @@
    "why": "shares openai"
   },
   {
+   "from": "story:2026-09-08-openai-claims-to-have-solved-the-navier-stokes-problem",
+   "to": "story:2026-11-16-ai-rewrites-itself",
+   "weight": 1.0,
+   "why": "shares ai"
+  },
+  {
+   "from": "story:2026-09-08-openai-claims-to-have-solved-the-navier-stokes-problem",
+   "to": "story:2026-12-03-ai-companion-robots",
+   "weight": 1.0,
+   "why": "shares ai"
+  },
+  {
+   "from": "story:2026-09-08-openai-claims-to-have-solved-the-navier-stokes-problem",
+   "to": "story:2026-12-04-the-ai-warnings",
+   "weight": 1.0,
+   "why": "shares ai-agents"
+  },
+  {
    "from": "concept:millennium-prize-problems",
    "to": "story:2026-11-20-ai-proves-riemann-hypothesis",
    "weight": 3.0,
@@ -1660,15 +2096,105 @@
   },
   {
    "from": "story:2026-09-09-anthropic-researcher-quits-over-ai-labs-gambling-with-our-li",
+   "to": "story:2026-12-04-the-ai-warnings",
+   "weight": 7.0,
+   "why": "read next, shares ai-policy/ai-safety/regulation"
+  },
+  {
+   "from": "story:2026-09-09-anthropic-researcher-quits-over-ai-labs-gambling-with-our-li",
    "to": "story:2026-12-05-marches-against-ai",
    "weight": 7.0,
    "why": "read next, shares ai-policy/ai-safety/regulation"
   },
   {
    "from": "story:2026-09-09-anthropic-researcher-quits-over-ai-labs-gambling-with-our-li",
+   "to": "story:2026-11-16-ai-rewrites-itself",
+   "weight": 1.0,
+   "why": "shares ai-safety"
+  },
+  {
+   "from": "story:2026-09-09-anthropic-researcher-quits-over-ai-labs-gambling-with-our-li",
+   "to": "story:2026-12-03-ai-companion-robots",
+   "weight": 2.0,
+   "why": "shares ai-policy/ai-safety"
+  },
+  {
+   "from": "story:2026-09-09-anthropic-researcher-quits-over-ai-labs-gambling-with-our-li",
    "to": "story:2026-12-03-the-encryption-panic",
    "weight": 1.0,
    "why": "shares ai-policy"
+  },
+  {
+   "from": "concept:alignment",
+   "to": "story:2026-12-04-the-ai-warnings",
+   "weight": 3.0,
+   "why": "leans on"
+  },
+  {
+   "from": "concept:recursive-self-improvement",
+   "to": "story:2026-11-16-ai-rewrites-itself",
+   "weight": 3.0,
+   "why": "leans on"
+  },
+  {
+   "from": "concept:recursive-self-improvement",
+   "to": "story:2026-12-04-the-ai-warnings",
+   "weight": 3.0,
+   "why": "leans on"
+  },
+  {
+   "from": "story:2026-11-16-ai-rewrites-itself",
+   "to": "concept:model-weights",
+   "weight": 3.0,
+   "why": "leans on"
+  },
+  {
+   "from": "story:2026-11-16-ai-rewrites-itself",
+   "to": "concept:weight-space-programming",
+   "weight": 3.0,
+   "why": "leans on"
+  },
+  {
+   "from": "story:2026-11-16-ai-rewrites-itself",
+   "to": "concept:gradient-descent",
+   "weight": 3.0,
+   "why": "leans on"
+  },
+  {
+   "from": "story:2026-11-16-ai-rewrites-itself",
+   "to": "concept:forward-pass",
+   "weight": 3.0,
+   "why": "leans on"
+  },
+  {
+   "from": "story:2026-11-16-ai-rewrites-itself",
+   "to": "story:2026-12-04-the-ai-warnings",
+   "weight": 5.0,
+   "why": "read next, shares ai-safety"
+  },
+  {
+   "from": "story:2026-11-16-ai-rewrites-itself",
+   "to": "story:2026-11-20-ai-proves-riemann-hypothesis",
+   "weight": 1.0,
+   "why": "shares ai"
+  },
+  {
+   "from": "story:2026-11-16-ai-rewrites-itself",
+   "to": "story:2026-12-03-ai-companion-robots",
+   "weight": 2.0,
+   "why": "shares ai/ai-safety"
+  },
+  {
+   "from": "story:2026-11-16-ai-rewrites-itself",
+   "to": "story:2026-12-03-the-encryption-panic",
+   "weight": 1.0,
+   "why": "shares ai"
+  },
+  {
+   "from": "story:2026-11-16-ai-rewrites-itself",
+   "to": "story:2026-12-05-marches-against-ai",
+   "weight": 1.0,
+   "why": "shares ai-safety"
   },
   {
    "from": "story:2026-11-20-ai-proves-riemann-hypothesis",
@@ -1693,6 +2219,48 @@
    "to": "story:2026-12-03-the-encryption-panic",
    "weight": 8.0,
    "why": "read next, shares ai/anthropic/cryptography/mathematics"
+  },
+  {
+   "from": "story:2026-11-20-ai-proves-riemann-hypothesis",
+   "to": "story:2026-12-03-ai-companion-robots",
+   "weight": 1.0,
+   "why": "shares ai"
+  },
+  {
+   "from": "story:2026-12-03-ai-companion-robots",
+   "to": "concept:ai-companion",
+   "weight": 3.0,
+   "why": "leans on"
+  },
+  {
+   "from": "story:2026-12-03-ai-companion-robots",
+   "to": "concept:large-language-model",
+   "weight": 3.0,
+   "why": "leans on"
+  },
+  {
+   "from": "story:2026-12-03-ai-companion-robots",
+   "to": "concept:emotional-dependence",
+   "weight": 3.0,
+   "why": "leans on"
+  },
+  {
+   "from": "story:2026-12-03-ai-companion-robots",
+   "to": "story:2026-12-03-the-encryption-panic",
+   "weight": 2.0,
+   "why": "shares ai/ai-policy"
+  },
+  {
+   "from": "story:2026-12-03-ai-companion-robots",
+   "to": "story:2026-12-04-the-ai-warnings",
+   "weight": 2.0,
+   "why": "shares ai-policy/ai-safety"
+  },
+  {
+   "from": "story:2026-12-03-ai-companion-robots",
+   "to": "story:2026-12-05-marches-against-ai",
+   "weight": 3.0,
+   "why": "shares ai-policy/ai-safety/china"
   },
   {
    "from": "story:2026-12-03-the-encryption-panic",
@@ -1726,9 +2294,21 @@
   },
   {
    "from": "story:2026-12-03-the-encryption-panic",
+   "to": "story:2026-12-04-the-ai-warnings",
+   "weight": 6.0,
+   "why": "read next, shares ai-policy/cybersecurity"
+  },
+  {
+   "from": "story:2026-12-03-the-encryption-panic",
    "to": "story:2026-12-05-marches-against-ai",
    "weight": 1.0,
    "why": "shares ai-policy"
+  },
+  {
+   "from": "story:2026-12-04-the-ai-warnings",
+   "to": "story:2026-12-05-marches-against-ai",
+   "weight": 7.0,
+   "why": "read next, shares ai-policy/ai-safety/regulation"
   },
   {
    "from": "story:2026-12-05-marches-against-ai",

@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-20-ai-proves-riemann-hypothesis",
+ "model_id": "anthropic/claude-sonnet-5.5",
+ "model_slug": "anthropic--claude-sonnet-5.5",
+ "kind": "concept",
+ "concept_slug": "millennium-prize-problems",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3257316728,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "Seven tall stone doors in a row, six still shut and one slightly open with light spilling out, a golden coin on a small pedestal in front of the row, drawn in a calm, symbolic illustration style.",
+ "rendered_at_utc": "2026-12-08T12:28:43+00:00",
+ "seconds_waited": 239.6,
+ "vram_free_gb_before_start": 9.72
+}

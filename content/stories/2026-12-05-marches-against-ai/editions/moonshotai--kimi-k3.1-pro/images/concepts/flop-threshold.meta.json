@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-05-marches-against-ai",
+ "model_id": "moonshotai/kimi-k3.1-pro",
+ "model_slug": "moonshotai--kimi-k3.1-pro",
+ "kind": "concept",
+ "concept_slug": "flop-threshold",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2321403200,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A cutaway illustration of an AI training run as a river of tiny arithmetic symbols flowing through a warehouse of computer chips into a growing neural network. A calibrated gate with a simple red line interrupts the river at a set quantity: a small stream passes freely, while an enormous stream trips a warning and requires inspection. Beside the gate, an inspector compares a ledger with identification tags on individual chips and follows cables to hidden side channels, showing both estimation through chip tracking and the difficulty of verification. A gauge with abstract ticks conveys cumulative computation rather than intelligence or safety, while a separate unanswered safety checklist makes that distinction visible. Use no readable captions or brand marks.",
+ "rendered_at_utc": "2026-12-08T23:21:59+00:00",
+ "seconds_waited": 620.8,
+ "vram_free_gb_before_start": 10.93
+}

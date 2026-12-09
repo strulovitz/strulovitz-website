@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-04-the-ai-warnings",
+ "model_id": "minimax/minimax-m4",
+ "model_slug": "minimax--minimax-m4",
+ "kind": "concept",
+ "concept_slug": "recursive-self-improvement",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 215298249,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "Create a circular cutaway factory showing recursive self-improvement without implying inevitable runaway. At the left, an AI model writes code and designs an experiment; arrows lead to improved training machinery, then to a visibly stronger next model, which loops back to the first station. Put thick gates labelled data, energy, verification and human review around the loop, with some gates partly closed, and show a human operator watching gauges outside the circle. The loop should brighten only in segments and become dotted toward the future, making clear that each pass may speed improvement but can also meet bottlenecks. Use a precise isometric editorial style and a restrained palette.",
+ "rendered_at_utc": "2026-12-09T17:33:29+00:00",
+ "seconds_waited": 537.1,
+ "vram_free_gb_before_start": 10.93
+}

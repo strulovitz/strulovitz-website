@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-16-ai-rewrites-itself",
+ "model_id": "minimax/minimax-m4",
+ "model_slug": "minimax--minimax-m4",
+ "kind": "concept",
+ "concept_slug": "open-weights",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 500154328,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A transparent model cabinet stands open, revealing grids of trained weights that researchers can download, inspect and modify with code tools. A licence gate in front of the cabinet allows some uses through and blocks others, showing that access can carry conditions. Behind a separate curtain, the training data, full code and development process remain only partly visible, making clear that released weights do not necessarily mean a fully open-source system. Include a local computer running the cabinet and a magnifying glass over its numerical structure. Clean editorial illustration.",
+ "rendered_at_utc": "2026-12-09T09:46:29+00:00",
+ "seconds_waited": 438.4,
+ "vram_free_gb_before_start": 10.93
+}

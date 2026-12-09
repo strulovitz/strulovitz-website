@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-04-the-ai-warnings",
+ "model_id": "google/gemini-4-hydrogen",
+ "model_slug": "google--gemini-4-hydrogen",
+ "kind": "concept",
+ "concept_slug": "autonomous-agent",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 215298249,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "An editorial illustration of a sleek, self-contained glowing robot-drone moving independently along a branching network of glowing computer pathways, opening doors, flipping switches, and using miniature digital tools at several workstations in sequence while a distant human operator watches its trail on a monitor from across a wide room.",
+ "rendered_at_utc": "2026-12-08T20:08:53+00:00",
+ "seconds_waited": 346.4,
+ "vram_free_gb_before_start": 10.57
+}

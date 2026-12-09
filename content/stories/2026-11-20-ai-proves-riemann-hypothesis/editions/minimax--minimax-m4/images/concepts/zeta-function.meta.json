@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-20-ai-proves-riemann-hypothesis",
+ "model_id": "minimax/minimax-m4",
+ "model_slug": "minimax--minimax-m4",
+ "kind": "concept",
+ "concept_slug": "zeta-function",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3257316728,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "Show one function in two equivalent forms. On the left, a stream of fraction cards representing terms of an infinite sum over whole numbers flows into a funnel labelled “sum.” On the right, the same stream emerges as a chain of factors built from prime-number symbols and enters a matching funnel labelled “product over primes.” Both paths meet at one glowing ζ(s) symbol, making their equivalence unmistakable. Behind it, a complex-plane grid shows the function’s output reaching zero at several marked points, with simpler zeros visually separated from highlighted nontrivial zeros. Use arrows to show that the sum is extended beyond the region where it originally converges, and include a small factorial symbol among faint connecting lines to suggest the function’s wider mathematical links.",
+ "rendered_at_utc": "2026-12-08T13:28:59+00:00",
+ "seconds_waited": 494.3,
+ "vram_free_gb_before_start": 10.57
+}

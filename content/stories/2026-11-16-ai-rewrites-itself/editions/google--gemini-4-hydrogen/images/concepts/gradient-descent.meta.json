@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-16-ai-rewrites-itself",
+ "model_id": "google/gemini-4-hydrogen",
+ "model_slug": "google--gemini-4-hydrogen",
+ "kind": "concept",
+ "concept_slug": "gradient-descent",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 500154328,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A conceptual editorial illustration of a rolling three-dimensional terraced landscape representing error height, with a small luminous sphere rolling step by step down a winding canyon toward a low glowing valley floor. Faint mathematical contour lines and tiny directional arrows along the slopes guide each short step downward, showing gradual trial-and-error adjustment without an aerial map of the whole terrain. Crisp modernist technical illustration style in slate, terracotta, and cream.",
+ "rendered_at_utc": "2026-12-08T10:31:26+00:00",
+ "seconds_waited": 417.1,
+ "vram_free_gb_before_start": 10.93
+}

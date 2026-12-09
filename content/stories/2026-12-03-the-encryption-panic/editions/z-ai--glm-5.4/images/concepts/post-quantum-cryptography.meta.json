@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-the-encryption-panic",
+ "model_id": "z-ai/glm-5.4",
+ "model_slug": "z-ai--glm-5.4",
+ "kind": "concept",
+ "concept_slug": "post-quantum-cryptography",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3051659884,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A sturdy vault door with two locks side by side: on the left, an old brass lock being spun open by a glowing, futuristic quantum computer; on the right, the same door refitted with a new, intricate lattice-patterned lock that stops both an ordinary desktop computer and the quantum machine, while a laptop holding the correct key opens it smoothly.",
+ "rendered_at_utc": "2026-12-09T16:01:42+00:00",
+ "seconds_waited": 278.6,
+ "vram_free_gb_before_start": 9.72
+}

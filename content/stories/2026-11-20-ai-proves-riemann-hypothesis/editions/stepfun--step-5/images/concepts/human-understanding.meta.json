@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-20-ai-proves-riemann-hypothesis",
+ "model_id": "stepfun/step-5",
+ "model_slug": "stepfun--step-5",
+ "kind": "concept",
+ "concept_slug": "human-understanding",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3257316728,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A single editorial illustration contrasting machine-checked certainty with conceptual understanding: on the left, a towering wall of tiny translucent proof steps is scanned by a beam emitting small green checkmarks; on the right, two human figures gather around a table covered with a few large geometric diagrams and arrows, one diagram mirroring a pattern from the proof wall. Warm cream light around the people, cool blue machinery on the left, no lettering or equations, clear visual separation but a visible bridge of ideas between the two sides.",
+ "rendered_at_utc": "2026-12-09T12:18:53+00:00",
+ "seconds_waited": 498.7,
+ "vram_free_gb_before_start": 10.93
+}

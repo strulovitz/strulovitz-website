@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-the-encryption-panic",
+ "model_id": "qwen/qwen4-max",
+ "model_slug": "qwen--qwen4-max",
+ "kind": "concept",
+ "concept_slug": "lattice-cryptography",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3051659884,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A single flat-vector editorial illustration on warm off-white with ink-blue linework and one orange accent, explaining hardness by dimension. The composition is a left-to-right progression of three grids: first a simple two-dimensional graph-paper lattice where an orange off-grid dot is connected to its nearest grid point by a short obvious arrow; then a three-dimensional cube lattice where the same search is a tangled but still traceable path; then, filling the right half, a dense overlapping storm of hundreds of nested, rotated grids fading into depth, where the orange dot's nearest-point arrow dissolves into thousands of faint dead-end threads. Two small machines sit at the bottom right — an ordinary computer and a ghostly chandelier-like quantum device — both drawn with their connecting threads frayed and broken against the dense grid, showing neither can find the path. A tiny padlock formed from grid points sits at the centre of the dense region. No readable text.",
+ "rendered_at_utc": "2026-12-09T16:29:45+00:00",
+ "seconds_waited": 399.0,
+ "vram_free_gb_before_start": 10.57
+}

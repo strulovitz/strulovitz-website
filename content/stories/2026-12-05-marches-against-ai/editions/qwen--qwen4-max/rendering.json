@@ -1,0 +1,115 @@
+{
+ "story": "2026-12-05-marches-against-ai",
+ "model_id": "qwen/qwen4-max",
+ "model_slug": "qwen--qwen4-max",
+ "model_served": "qwen/qwen4-max",
+ "seat": "alibaba",
+ "company": "Alibaba",
+ "short_name": "Qwen4 Max",
+ "rendered_at_utc": "2026-12-08T09:53:37+00:00",
+ "brief_version": "53b8927bb930",
+ "asked_with_strict_schema": true,
+ "bought_in_batch": false,
+ "cost_usd": 0.15540195,
+ "prompt_tokens": 7831,
+ "completion_tokens": 33741,
+ "reasoning_tokens": 28865,
+ "seconds_waited": 327.1679141521454,
+ "generation_id": "gen-1796723294-UKTgLF5ZW6Zd1vbHdUGP",
+ "understood": true,
+ "produced": {
+  "headline": "AI protesters want a treaty, a law, or no datacentre at all",
+  "tldr": "AI protests in late 2026 ranged from a 20-city demand for a US-China treaty to UK marches for regulation and a datacentre freeze.",
+  "article": "Three different marches sit behind the phrase \"protesting against AI\", and they wanted different things.\n\nOn Saturday 14 November, about 150 people gathered outside OpenAI's headquarters in San Francisco, one of roughly 20 cities where a movement called Stop The AI Race marched that day. (The Latin Times headline says four continents; its text lists five.) The routes were arguments: in Washington, from the Capitol towards the White House; in New York, from Trump Tower to China's UN mission. On 21 November, London held a March Against AI Extinction, recorded mainly in a Reuters photo caption attached to a Bloomberg opinion column. A Guardian report published on 5 December describes another London march — March Against the Machines, a separate event, differently named — with giant puppets of Elon Musk and Mark Zuckerberg above the crowd.\n\n## A treaty, enforced by counting chips\n\nStop The AI Race wants Washington and Beijing to agree to halt the development of artificial superintelligence — machines better than people at essentially every kind of thinking — until it can be done safely. Not a ban on AI: a pause on its next tier. Drafted by the Machine Intelligence Research Institute's technical governance team, the proposal's shrewdest part is the checking. Software is easy to hide, so it would cap the sheer amount of arithmetic a training run may use, measured in FLOPs, and verify that by tracking physical chips: countable, and made in very few places.\n\nIts founder, the French researcher Michaël Trazzi, told the crowd he feared an American or Chinese lab could build an AI that kills people before his niece Sophia can speak, according to AFP. Banners borrowed the title of a 2025 book by safety researchers Eliezer Yudkowsky and Nate Soares: *If Anyone Builds It, Everyone Dies*. That is a claim, not a finding.\n\nThe argument underneath is harder to wave away: nobody can stop first. \"The problem is they can't stop the race, unless other people stop,\" Trazzi said at an earlier demonstration in July. Zack M. Davis, a former software engineer, spelled it out in November: if Anthropic stopped alone, OpenAI pulls ahead; if the United States stopped alone, China does. Hence the shift from company doorsteps to the two leaders, days before their summit in Shenzhen.\n\n## A law, and no more datacentres\n\nThe British coalition wants something else. Pull the Plug's London march, backed by Amnesty International, Good Law Project and Black Lives Matter UK, went from BBC Broadcasting House along Oxford Street towards Downing Street. Its spokesperson, Ioan Marc Jones, asked for \"people-led regulation, not regulation defined by big tech\". That same Saturday, the MI6 chief, Blaise Metreweli, warned an audience in Doha that AI carries \"potentially catastrophic risks\".\n\nMany marchers came from places where datacentres — the warehouses of computers that run AI — are planned: Manchester, Devon, Cardiff. Cheryl Cottle-Hunkin, a farmer and Devon county councillor, said she was \"in tears for a week\" when a 344-hectare (850-acre) project at Great Torrington was announced this summer. Lianne Marie Mease of No Leeds Datacentre insisted this is not a not-in-my-backyard campaign — \"we don't want it in Leeds, we don't want it anywhere\" — and said the anger spans Reform, Conservative, Labour, Green and Lib Dem voters.\n\nOne group there, House of the People, has a concrete list: an AI safety act, a moratorium — a temporary halt — on new datacentres, and a ban on AI weapons. In November it ran the UK's first citizens' assembly on AI: 100 people from across the country, deciding what the rules should be.\n\n## What the summit gave them\n\nThe APEC summit in Shenzhen was scheduled for 18–19 November. China's readout offered one line: prevent AI security risks and keep the technology \"always under human control\". Trump said he and Xi agreed some \"joint guardrails\" were needed, without details. Treasury Secretary Scott Bessent added that AI should not be \"autonomous for major military actions\". Catherine Thorbecke, the Bloomberg columnist whose column carried that London photograph, called it \"the lowest imaginable bar\". That is her judgement; the public detail is thin. The White House's own AI framework commits the government to winning the competition, not restraining it.\n\nA precedent: the 2023 open letter demanding a pause on the largest AI experiments gathered more than 33,000 signatures and, by the Latin Times's account, no verifiable policy change at any major laboratory.\n\n## The boring version of progress\n\nThorbecke's column argues that self-interest may deliver more than a treaty. An analysis of 857 model releases between 2021 and 15 September 2026 found only 3.6% came with a published safety report from the developer. That is shifting: Tencent published an 81-page system card — a public report on a model's abilities and tests — for Hy4, with independent third-party checks of frontier risks, a first for a major Chinese AI company; DeepSeek commissioned an outside assessment of whether its V4 Pro could escape human control. A Shanghai safety lab with Fudan University ties tested five publicly downloadable models and found the building blocks of losing human control already there — and measurable.\n\nNone of that is what the banners asked for. A treaty asks two governments to bind themselves against their own incentives, and no marcher can check whether it holds. A field near Great Torrington is either built on or it isn't. Both are called marching against AI; only one has an answer you can go and stand in.",
+  "key_points": [
+   {
+    "point": "Stop The AI Race coordinated demonstrations in approximately 20 cities on Saturday 14 November 2026, timed for the APEC summit in Shenzhen, including about 150 protesters outside OpenAI's San Francisco headquarters.",
+    "source_url": "https://www.latintimes.com/protesters-demand-treaty-halt-advanced-ai-development-601363"
+   },
+   {
+    "point": "The movement's proposal, developed by the Machine Intelligence Research Institute's Technical Governance Team, would halt premature development of artificial superintelligence, restrict training scale through FLOP thresholds and verify compliance by tracking AI chips.",
+    "source_url": "https://www.latintimes.com/protesters-demand-treaty-halt-advanced-ai-development-601363"
+   },
+   {
+    "point": "The 2023 open letter calling for a pause on the largest AI experiments gathered more than 33,000 signatures without producing a single verifiable policy change at any major laboratory.",
+    "source_url": "https://www.latintimes.com/protesters-demand-treaty-halt-advanced-ai-development-601363"
+   },
+   {
+    "point": "A Reuters photo caption records protesters taking part in the March Against AI Extinction in London on 21 November 2026, calling for tighter regulation of artificial intelligence.",
+    "source_url": "https://www.japantimes.co.jp/commentary/2026/12/07/world/safety-ai-arms-race/"
+   },
+   {
+    "point": "An analysis of 857 model releases from 2021 to 15 September 2026 found that only 3.6% were accompanied by a published safety report from the developer.",
+    "source_url": "https://www.japantimes.co.jp/commentary/2026/12/07/world/safety-ai-arms-race/"
+   },
+   {
+    "point": "Tencent released an 81-page system card for its Hy4 model including independent third-party evaluations of frontier risks, becoming the first major Chinese AI company to do so, while DeepSeek commissioned an outside assessment of whether its V4 Pro could escape human control.",
+    "source_url": "https://www.japantimes.co.jp/commentary/2026/12/07/world/safety-ai-arms-race/"
+   },
+   {
+    "point": "Trump said he and Xi agreed some \"joint guardrails\" were required without giving details, and Treasury Secretary Scott Bessent said the technology should not be allowed to be autonomous for major military actions.",
+    "source_url": "https://www.japantimes.co.jp/commentary/2026/12/07/world/safety-ai-arms-race/"
+   },
+   {
+    "point": "The March Against the Machines in London was organised by Pull the Plug with supporting groups including Amnesty International, Good Law Project and Black Lives Matter UK, and marched from BBC Broadcasting House via Oxford Street towards Downing Street demanding people-led regulation.",
+    "source_url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation"
+   },
+   {
+    "point": "House of the People held the UK's first citizens' assembly on AI in November, asking 100 people from across the UK how the technology should be regulated, and is now calling for an AI safety act, a moratorium on new datacentres and a ban on AI weapons.",
+    "source_url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation"
+   },
+   {
+    "point": "Cheryl Cottle-Hunkin, a farmer and Devon county councillor marching with No Devon Data Centre, said she was \"in tears for a week\" when the 344-hectare (850-acre) Great Torrington project was announced in summer 2026.",
+    "source_url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation"
+   }
+  ],
+  "concepts": [
+   {
+    "term": "Artificial superintelligence",
+    "slug": "artificial-superintelligence",
+    "explanation": "A label for a machine that would outperform people at essentially every kind of mental work: not one skill, such as chess or translating, but learning unfamiliar subjects, planning over long horizons, persuading, and inventing. Existing systems are lopsided — superhuman at some narrow tasks, unreliable at things a child manages — so the term describes a shape of capability nobody has demonstrated, not a product you can buy.\n\nIt matters mostly because rules need boundaries. If a government wants to restrict the most dangerous systems, it has to say where the restricted category begins, and \"smarter than us at everything\" is not a test anybody can administer. That is why concrete proposals often lean on measurable stand-ins, such as how much computation was used to train a model, while admitting the stand-in is not the thing itself.\n\nTwo questions get tangled in arguments about it. One is whether such systems are years away, decades away, or impossible; honest experts disagree. The other is whether a system better than its supervisors at planning could be reliably steered by them. The second question is why the phrase appears in safety debates at all, and it does not settle the first.",
+    "image_prompt": "A wide, flat editorial illustration in muted slate and cream with one warm red accent and no lettering: on the left, a row of five small human figures, each holding a simple icon of a single skill (a chess knight, a stethoscope, a paintbrush, a calculator, a speech bubble), and beside each a small machine icon that clearly surpasses it in that one skill only; on the right, separated by a faint dotted vertical line, a single larger machine silhouette surrounded by copies of all five icons at once, each linked to it by thin lines, with the human figures now looking up at it; beyond the machine the background fades into an unfinished, sketchy outline suggesting something not yet built. Clean geometric shapes, generous negative space, the visual point being many narrow wins versus one general one, and uncertainty about what lies past it."
+   },
+   {
+    "term": "FLOP threshold",
+    "slug": "flop-threshold",
+    "explanation": "FLOP is short for floating-point operation: one small arithmetic calculation of the kind computers do when multiplying and adding numbers with decimal points. Training an AI model means performing an astronomical number of them, and the total — usually written as a huge power of ten — is a rough measure of how much raw computation went into building it.\n\nA FLOP threshold is a proposed legal ceiling on that total. Instead of trying to inspect code or judge intentions, a regulator would say: no training run above this much computation without a licence, a safety review, or at all. The appeal is that computation leaves a trail. It requires physical chips, buildings, electricity and money, all of which can be counted, shipped and audited and, unlike a file, not copied invisibly.\n\nThe weaknesses are real. As algorithms improve, the same amount of computation buys more capability, so a fixed number quietly loosens over time. A ceiling on training also says nothing about how much thinking a finished model may do afterwards. It is a knob that can be turned, not a definition of danger.",
+    "image_prompt": "A single flat vector illustration in a muted industrial palette with one red warning accent and no text: a vast warehouse of identical server racks drawn as neat repeating blocks, fed by a thick cable that passes through a large circular meter with a needle; a bold red line marks a point on the meter's dial and just past it a heavy shutter is drawn half-closed across the cable; beside the warehouse a stack of identical chip squares sits on a pallet with a tally-mark counting grid above it, and a tiny inspector figure with a clipboard checks the stack; overhead, a faint dotted curve rises past the red line to suggest capability growing while the dial stays fixed. Isometric perspective, clean geometry, no logos."
+   },
+   {
+    "term": "Prisoner's dilemma",
+    "slug": "prisoners-dilemma",
+    "explanation": "A situation where two parties, each acting sensibly for themselves, end up worse off than if they had cooperated — and where cooperating alone is the worst option of all. The name comes from a puzzle about two suspects questioned separately, but the shape shows up everywhere: arms races, overfished seas, price wars.\n\nApplied to competing laboratories or countries, it runs like this. Each would prefer a world where everybody slows down. But if one slows and the other does not, the one that slowed loses the lead, the funding, the talent and the ability to set the rules. So both keep going, and both end up in the race neither says it wants. The important implication is that this is a problem of structure, not of villainy: replace the people running the labs with saints and the incentives stay the same.\n\nWhich is why appeals to conscience tend not to work, and why proposals focus on changing the payoffs: agreements that bind everyone at once, verification so nobody has to trust anybody, and penalties for defecting. Without those, \"we would stop if they stopped\" is a true statement and a trap.",
+    "image_prompt": "One clean editorial illustration, flat vector, muted greens and greys with a single red accent and no lettering: two cyclists on parallel lanes of a road that narrows toward a broken bridge over a gorge, each glancing sideways at the other and leaning forward to accelerate, their speed shown by motion streaks; the road ahead of both ends in the same missing span, so neither can win by going faster; above and behind them, drawn as a faint ghosted alternative in lighter tones, the same two cyclists ride side by side at walking pace on an intact path curving safely around the gorge; in the lower corner a small two-by-two grid of four squares, three shaded pale and one shaded red, sits like a game board with two tiny arrows pointing into the red square. Wide composition, calm geometry, the point being that individually rational speed produces a shared crash."
+   },
+   {
+    "term": "Citizens' assembly",
+    "slug": "citizens-assembly",
+    "explanation": "A group of ordinary residents, chosen by lottery rather than election, brought together to study one question and recommend an answer. Organisers usually stratify the draw so the room resembles the wider public in age, gender, region, income and education, and cover expenses so that taking part is possible for people who are not professional campaigners.\n\nThe method is deliberation, not a snapshot. Members meet over several sessions, hear from experts and advocates with opposing views, question them, discuss in small facilitated groups, then write recommendations. That distinguishes an assembly from an opinion poll, which records what people think before they have studied anything, and from a protest, which shows how strongly people feel.\n\nAssemblies have been used for constitutional change, climate policy and other questions where elected politicians face short-term incentives. Their weakness is power: unless a government commits in advance to act on the result, an assembly's report is advice. Their claim to legitimacy is that the members look like the public and had the time to learn — something parliaments and petitions rarely combine.",
+    "image_prompt": "A warm, flat editorial illustration with no lettering, seen from slightly above: a large round table around which sit twelve visibly varied people — different ages, skin tones, clothing from work overalls to a headscarf to a suit — each with a notebook and a mug; at the centre of the table a small wire cage of numbered lottery balls shows how they were chosen; at one side a presenter stands beside a simple chart while a second presenter wearing an opposing coloured badge waits their turn, both drawn the same size to suggest balanced testimony; small speech bubbles of equal size ring the table; from the table's edge a single sheet of paper travels along a dotted line toward a small classical parliament building in the upper corner, where the line stops at a closed door, leaving the outcome visibly unresolved. Muted palette with one gold accent, generous space."
+   },
+   {
+    "term": "System card",
+    "slug": "system-card",
+    "explanation": "A document a developer publishes alongside an AI model describing what the system is and what is known about its behaviour: intended and prohibited uses, how it was built in outline, the tests it was given, the results, the failure modes found and the mitigations applied. Think of a specification sheet with the awkward parts left in.\n\nIt sits between a marketing post and a research paper. It is not peer-reviewed, there is no compulsory format, and publishing one is usually voluntary, so cards vary enormously in length and candour. The strongest include evaluations run by outside organisations, which matters because a lab grading its own homework is a weak guarantee; the weakest are brochures with a safety section.\n\nFor anyone outside the company — regulators, researchers, customers — the value is comparability and a record. A card makes claims specific enough to be checked later, and makes silence noticeable: if a dangerous capability was never tested, the gap is visible. Its limit is that a thorough card can still omit whatever the author would rather not discuss.",
+    "image_prompt": "A single flat vector illustration in a muted paper-and-ink palette with one red accent and no readable text: an oversized identity card, like a passport page, standing upright and bearing a simple geometric machine face made of a circle and a grid; unfolding from behind it, three connected panels show, in order, a row of small test tubes and check marks with one cross among them, a warning triangle beside a cracked-shield icon, and a stamp being pressed by a hand belonging to a figure standing outside the card's frame, marked as an external inspector by a different coloured jacket; a fourth panel behind these is left blank and outlined in dotted lines to show an untested area. Clean isometric layout, soft shadows, the visual argument being a public record of abilities, failures and outside checks, with a visible hole where nothing was examined."
+   }
+  ],
+  "tags": [
+   "ai-protest",
+   "ai-safety",
+   "regulation",
+   "ai-competition",
+   "datacentres",
+   "china"
+  ],
+  "related": [
+   "2026-08-16-the-first-person-jailed-for-protesting-against-ai",
+   "2026-09-03-bernie-sanders-proposes-a-ban-on-ai-superintelligence",
+   "2026-12-04-the-ai-warnings",
+   "2026-09-09-anthropic-researcher-quits-over-ai-labs-gambling-with-our-li",
+   "2026-11-16-ai-rewrites-itself"
+  ],
+  "image_prompt": "A wide editorial illustration in flat vector style, muted slate and cream with one red accent and no lettering, showing a single crowd of marchers flowing down a city street that forks ahead of them into two roads. The crowd is deliberately mixed — a farmer in a flat cap, a teenager, a pensioner, a nurse, a man in a suit — carrying blank placards, two towering carnival puppets of billionaire heads on poles, and one small banner bearing a simple crossed-out server icon. The left fork climbs to a negotiating table under two plain flags where two empty chairs face each other across a sealed document, and beside the table a stack of computer chips is counted off on a tally grid, suggesting a treaty verified by hardware. The right fork leads to a modest parliament doorway and, just beyond it, a green field pegged out with surveyor stakes and string, half of it already shaded grey in the outline of a windowless warehouse. At the crowd's edge a lone photographer raises a camera, and a small empty caption bar floats beneath the photograph he is taking. Dusk light, clean geometry, generous negative space; the composition should make clear that one wave of protest contains two very different destinations."
+ }
+}

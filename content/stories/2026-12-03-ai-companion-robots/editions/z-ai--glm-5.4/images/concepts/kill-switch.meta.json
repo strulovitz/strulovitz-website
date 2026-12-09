@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-ai-companion-robots",
+ "model_id": "z-ai/glm-5.4",
+ "model_slug": "z-ai--glm-5.4",
+ "kind": "concept",
+ "concept_slug": "kill-switch",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2510586358,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A large red emergency stop button mounted on a simple control console, with a cable leading to a friendly domestic robot whose glowing heart-shaped emotional indicator is visibly dimming as a human hand presses the button. The contrast between the warm, cuddly robot and the blunt industrial switch should carry the idea: one action ends the machine’s emotional mode. Bold, minimal editorial illustration.",
+ "rendered_at_utc": "2026-12-09T14:33:54+00:00",
+ "seconds_waited": 414.8,
+ "vram_free_gb_before_start": 10.93
+}

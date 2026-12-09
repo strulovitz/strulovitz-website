@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-ai-companion-robots",
+ "model_id": "minimax/minimax-m4",
+ "model_slug": "minimax--minimax-m4",
+ "kind": "concept",
+ "concept_slug": "emotional-dependence",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2510586358,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "An editorial illustration of a person seated beside a glowing AI companion device, with a soft cord of light linking them. The cord gradually tightens around the person’s daily life: nearby friends, a family meal, a walk outdoors and a therapist’s door become pale and distant, while the companion remains bright and available. A clock and a pause button suggest repeated use and difficulty disengaging, but the cord is not shown as unbreakable. A balanced composition should distinguish ordinary comfort from harmful reliance, showing that dependence is about lost flexibility and reduced connection rather than simply feeling attached.",
+ "rendered_at_utc": "2026-12-09T13:52:11+00:00",
+ "seconds_waited": 312.8,
+ "vram_free_gb_before_start": 10.93
+}

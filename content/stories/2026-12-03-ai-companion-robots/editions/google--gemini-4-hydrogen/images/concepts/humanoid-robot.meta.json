@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-ai-companion-robots",
+ "model_id": "google/gemini-4-hydrogen",
+ "model_slug": "google--gemini-4-hydrogen",
+ "kind": "concept",
+ "concept_slug": "humanoid-robot",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2510586358,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A warm editorial illustration of a sleek, articulated humanoid robot standing in an ordinary apartment doorway, proportioned like a person so it can reach a standard kitchen counter and doorknob, with subtle cutaway lines showing mechanical joints beneath a smooth shell and soft light indicating sensors in its eyes.",
+ "rendered_at_utc": "2026-12-08T15:24:31+00:00",
+ "seconds_waited": 311.7,
+ "vram_free_gb_before_start": 10.14
+}

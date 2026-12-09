@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-ai-companion-robots",
+ "model_id": "anthropic/claude-sonnet-5.5",
+ "model_slug": "anthropic--claude-sonnet-5.5",
+ "kind": "concept",
+ "concept_slug": "large-language-model",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2510586358,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A vast library whose books dissolve into streams of glowing words that funnel into a single luminous brain-like lattice, from which one clear speech bubble emerges on the other side. Clean infographic-style illustration in deep blues and warm gold, showing text going in, patterns forming, and a reply coming out.",
+ "rendered_at_utc": "2026-12-08T15:03:02+00:00",
+ "seconds_waited": 228.3,
+ "vram_free_gb_before_start": 10.93
+}

@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-05-marches-against-ai",
+ "model_id": "openai/gpt-6.1-terra",
+ "model_slug": "openai--gpt-6.1-terra",
+ "kind": "concept",
+ "concept_slug": "citizens-assembly",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2321403200,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "Depict a diverse group of ordinary citizens seated in a circle around a table, studying accessible evidence cards and discussing several policy options. Show an expert providing information at the edge of the room and a written recommendation being passed toward a separate parliamentary building, making clear that the assembly advises rather than directly makes law.",
+ "rendered_at_utc": "2026-12-08T21:40:40+00:00",
+ "seconds_waited": 277.1,
+ "vram_free_gb_before_start": 9.72
+}

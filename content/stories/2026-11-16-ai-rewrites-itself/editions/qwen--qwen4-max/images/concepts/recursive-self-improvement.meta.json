@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-16-ai-rewrites-itself",
+ "model_id": "qwen/qwen4-max",
+ "model_slug": "qwen--qwen4-max",
+ "kind": "concept",
+ "concept_slug": "recursive-self-improvement",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 500154328,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "An ascending spiral staircase built inside a tall tower, where each step is being laid by a mechanical arm mounted on the step below, so the structure builds itself upward; a heavy horizontal checkpoint gate with a small balance scale sits across the staircase at each turn, admitting only steps that pass a test, and several rejected steps lie discarded in a pile at the base; a faint dotted line shows an alternative broken path that loops back to the ground floor instead of rising, contrasting resetting with compounding; the top of the tower disappears into cloud so the endpoint is unknown; dramatic vertical perspective, muted steel and ochre palette, clean conceptual illustration, no text.",
+ "rendered_at_utc": "2026-12-09T11:27:30+00:00",
+ "seconds_waited": 375.2,
+ "vram_free_gb_before_start": 9.72
+}

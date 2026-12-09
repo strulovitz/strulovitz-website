@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-05-marches-against-ai",
+ "model_id": "qwen/qwen4-max",
+ "model_slug": "qwen--qwen4-max",
+ "kind": "concept",
+ "concept_slug": "system-card",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2321403200,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A single flat vector illustration in a muted paper-and-ink palette with one red accent and no readable text: an oversized identity card, like a passport page, standing upright and bearing a simple geometric machine face made of a circle and a grid; unfolding from behind it, three connected panels show, in order, a row of small test tubes and check marks with one cross among them, a warning triangle beside a cracked-shield icon, and a stamp being pressed by a hand belonging to a figure standing outside the card's frame, marked as an external inspector by a different coloured jacket; a fourth panel behind these is left blank and outlined in dotted lines to show an untested area. Clean isometric layout, soft shadows, the visual argument being a public record of abilities, failures and outside checks, with a visible hole where nothing was examined.",
+ "rendered_at_utc": "2026-12-09T21:02:39+00:00",
+ "seconds_waited": 270.7,
+ "vram_free_gb_before_start": 9.72
+}

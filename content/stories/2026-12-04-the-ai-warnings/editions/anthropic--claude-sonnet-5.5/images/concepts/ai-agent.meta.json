@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-04-the-ai-warnings",
+ "model_id": "anthropic/claude-sonnet-5.5",
+ "model_slug": "anthropic--claude-sonnet-5.5",
+ "kind": "concept",
+ "concept_slug": "ai-agent",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 215298249,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A small friendly-looking robot at a desk with many glowing cables extending outward to doors, keys and computer screens, while a human hand hovers over a large red stop button nearby; flat, clear infographic-style illustration.",
+ "rendered_at_utc": "2026-12-08T19:30:20+00:00",
+ "seconds_waited": 428.4,
+ "vram_free_gb_before_start": 10.57
+}

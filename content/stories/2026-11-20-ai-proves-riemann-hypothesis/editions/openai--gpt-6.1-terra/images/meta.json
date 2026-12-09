@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-20-ai-proves-riemann-hypothesis",
+ "model_id": "openai/gpt-6.1-terra",
+ "model_slug": "openai--gpt-6.1-terra",
+ "kind": "story",
+ "concept_slug": null,
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3257316728,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "Create an editorial illustration of a mathematician and an AI interface working on the Riemann hypothesis: irregularly spaced prime numbers run along a number line, connected through a zeta symbol to points aligned on a straight line in a mathematical plane. In the foreground, a vast stack of code passes through a computer proof checker and emerges with a verification mark, while the mathematician studies a partly obscured map of the argument. Place a modest prize envelope at the edge with two question marks for attribution. Convey confidence in the checked result alongside the remaining work of human understanding, without implying that encryption has been broken.",
+ "rendered_at_utc": "2026-12-08T11:31:08+00:00",
+ "seconds_waited": 304.4,
+ "vram_free_gb_before_start": 10.93
+}

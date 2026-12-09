@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-ai-companion-robots",
+ "model_id": "qwen/qwen4-max",
+ "model_slug": "qwen--qwen4-max",
+ "kind": "concept",
+ "concept_slug": "humanoid-robot",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2510586358,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A single illustration of a bipedal humanoid robot standing in the doorway of an ordinary human kitchen, one hand reaching for a mug on a worktop at human height, with a faint translucent overlay of a human skeleton and human proportions aligned to its frame to show why the shape matches the room. Its joints are highlighted as visible motors and actuators, and a small balance indicator near its feet shows it actively keeping upright. To one side, drawn small and greyed out for contrast, a fixed industrial robot arm bolted to a bench and a wheeled service cylinder, neither human-shaped. Warm domestic lighting, muted palette, precise technical-illustration style, no text.",
+ "rendered_at_utc": "2026-12-09T14:57:17+00:00",
+ "seconds_waited": 416.9,
+ "vram_free_gb_before_start": 10.93
+}

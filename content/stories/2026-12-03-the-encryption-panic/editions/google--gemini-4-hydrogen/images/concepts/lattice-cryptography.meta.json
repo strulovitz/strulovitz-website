@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-the-encryption-panic",
+ "model_id": "google/gemini-4-hydrogen",
+ "model_slug": "google--gemini-4-hydrogen",
+ "kind": "concept",
+ "concept_slug": "lattice-cryptography",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3051659884,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A luminous, deep-perspective illustration of an immense multidimensional crystalline grid stretching infinitely into space, where a tiny glowing red message spark hovers just slightly off-center in a dense thicket of intersections while searching beams wander lost, and a single hidden figure holding a golden angled compass cleanly traces a straight line straight back to the true grid node.",
+ "rendered_at_utc": "2026-12-08T17:32:09+00:00",
+ "seconds_waited": 314.8,
+ "vram_free_gb_before_start": 9.72
+}

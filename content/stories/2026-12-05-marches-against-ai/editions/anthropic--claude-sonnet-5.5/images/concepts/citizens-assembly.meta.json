@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-05-marches-against-ai",
+ "model_id": "anthropic/claude-sonnet-5.5",
+ "model_slug": "anthropic--claude-sonnet-5.5",
+ "kind": "concept",
+ "concept_slug": "citizens-assembly",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2321403200,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A round table seen from above with about a dozen very different people of varied ages and backgrounds, talking and voting with raised cards, while an expert at one side presents a chart; warm, friendly, editorial illustration.",
+ "rendered_at_utc": "2026-12-08T22:06:03+00:00",
+ "seconds_waited": 225.3,
+ "vram_free_gb_before_start": 9.72
+}

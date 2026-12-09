@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-04-the-ai-warnings",
+ "model_id": "moonshotai/kimi-k3.1-pro",
+ "model_slug": "moonshotai--kimi-k3.1-pro",
+ "kind": "concept",
+ "concept_slug": "human-control-of-ai",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 215298249,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A single split illustration contrasting nominal and meaningful human control. On one side, an overwhelmed reviewer rubber-stamps a huge queue of automated decisions after consequences have already spread into bank, hospital and infrastructure systems; the stop switch is disconnected and the status display is unreadable. On the other, a small accountable team has clear system-status displays, defined action boundaries, approval gates for consequential steps, an independent monitor, a manual fallback and a tested isolation control that genuinely disconnects external tools. Neither side portrays the AI as evil or conscious. The visual centre is whether people possess understandable information, enough time and effective authority to change course.",
+ "rendered_at_utc": "2026-12-08T20:43:45+00:00",
+ "seconds_waited": 478.7,
+ "vram_free_gb_before_start": 10.57
+}

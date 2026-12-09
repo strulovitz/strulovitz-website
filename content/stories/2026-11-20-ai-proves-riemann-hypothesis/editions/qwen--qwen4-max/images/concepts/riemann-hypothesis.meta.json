@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-20-ai-proves-riemann-hypothesis",
+ "model_id": "qwen/qwen4-max",
+ "model_slug": "qwen--qwen4-max",
+ "kind": "concept",
+ "concept_slug": "riemann-hypothesis",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3257316728,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A clean two-part mathematical illustration in muted blue and amber, drawn like a beautiful textbook diagram with no readable text. On the left, a long horizontal number line stretches away, with ordinary integers as faint grey ticks and prime numbers as bold amber dots whose gaps visibly widen and vary, some clustering, some leaving wide empty stretches. On the right, a tall narrow vertical band shaded pale blue contains one crisp straight vertical line down its centre, and a column of glowing amber points sits exactly on that line, perfectly aligned, with the surrounding band conspicuously empty of any stray points. A slender curved arrow leads from the column of aligned points back to the number line, where a smooth translucent curve now hugs the scattered prime dots, showing their irregularity held within tight, even bounds. The visual message: scattered primes on one side, perfectly aligned zeros on the other, and the alignment keeping the scatter as even as possible.",
+ "rendered_at_utc": "2026-12-09T13:07:19+00:00",
+ "seconds_waited": 461.6,
+ "vram_free_gb_before_start": 10.93
+}

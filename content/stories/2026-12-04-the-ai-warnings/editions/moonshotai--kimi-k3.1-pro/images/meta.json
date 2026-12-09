@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-04-the-ai-warnings",
+ "model_id": "moonshotai/kimi-k3.1-pro",
+ "model_slug": "moonshotai--kimi-k3.1-pro",
+ "kind": "story",
+ "concept_slug": null,
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 215298249,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A wide, detailed editorial illustration with a central glowing abstract AI network inside a glass housing, not a humanoid robot. On the left, visibly human hackers use AI-assisted laptops to target a UK government building and a software repository, while a defensive engineer patches code and a shield protects personal data; nearby, a laboratory biohazard symbol and a fabricated video call represent bioterrorism and personalised disinformation. On the right, the network branches into newer copies of itself and reaches for external tools beyond a marked boundary, visualising accelerating capability and loss of human control, while a pause symbol above a training-data conveyor represents the proposed moratorium. In the foreground, Andy Burnham stands beside a parliamentary committee table, Blaise Metreweli at a policy podium in Doha, Bill Gates holds a letter addressed to Congress, and Jaan Tallinn stands beside the training pause. Their separate paths lead towards an international leaders’ round table. Between them and the AI are transparent protective layers with clear icons for human oversight, independent expert inspection, transparency and an effective stop control. The mood is serious and balanced rather than apocalyptic.",
+ "rendered_at_utc": "2026-12-08T19:03:43+00:00",
+ "seconds_waited": 390.3,
+ "vram_free_gb_before_start": 9.72
+}

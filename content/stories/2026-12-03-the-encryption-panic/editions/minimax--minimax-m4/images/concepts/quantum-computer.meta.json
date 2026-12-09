@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-the-encryption-panic",
+ "model_id": "minimax/minimax-m4",
+ "model_slug": "minimax--minimax-m4",
+ "kind": "concept",
+ "concept_slug": "quantum-computer",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3051659884,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A cutaway illustration of a quantum computer with a few glowing qubits, alongside an ordinary laptop and a wall of mathematical symbols; show interference patterns guiding one path toward an answer while other paths fade, and a fragile qubit being protected from noise. Use a precise, approachable style, no logos or readable text.",
+ "rendered_at_utc": "2026-12-08T18:16:19+00:00",
+ "seconds_waited": 442.1,
+ "vram_free_gb_before_start": 10.93
+}

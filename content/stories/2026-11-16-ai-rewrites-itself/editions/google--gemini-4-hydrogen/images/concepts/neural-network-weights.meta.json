@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-16-ai-rewrites-itself",
+ "model_id": "google/gemini-4-hydrogen",
+ "model_slug": "google--gemini-4-hydrogen",
+ "kind": "concept",
+ "concept_slug": "neural-network-weights",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 500154328,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A clear conceptual editorial illustration of a translucent layered grid of interconnected glass nodes where every connecting wire passes through a small circular brass dial marked with positive and negative numbers, showing how high settings brighten a beam of light, zero blocks it, and negative settings dim the next node down the line. Viewed in three-quarter cutaway perspective against a deep indigo background, warm gold and teal light beams trace multiple paths from left to right, illustrating how knowledge lives in the exact settings of the dials. Clean geometric scientific illustration style.",
+ "rendered_at_utc": "2026-12-08T10:39:48+00:00",
+ "seconds_waited": 499.9,
+ "vram_free_gb_before_start": 10.93
+}

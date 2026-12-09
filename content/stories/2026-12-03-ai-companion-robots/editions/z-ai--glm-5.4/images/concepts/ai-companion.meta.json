@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-ai-companion-robots",
+ "model_id": "z-ai/glm-5.4",
+ "model_slug": "z-ai--glm-5.4",
+ "kind": "concept",
+ "concept_slug": "ai-companion",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2510586358,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A warm, quiet living room at night where a person sits on a couch holding a glowing smartphone; on the screen a friendly, attentive face made partly of soft pixels and thin circuit lines smiles back, with speech bubbles traveling in both directions and a small heart icon half organic, half digital. The room is otherwise empty of people, making the point that the only company present is the app. Warm lamplight, gentle colors, editorial illustration style.",
+ "rendered_at_utc": "2026-12-09T14:21:03+00:00",
+ "seconds_waited": 448.8,
+ "vram_free_gb_before_start": 9.5
+}

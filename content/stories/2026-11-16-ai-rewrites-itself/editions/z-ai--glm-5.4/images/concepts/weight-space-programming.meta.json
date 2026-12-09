@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-16-ai-rewrites-itself",
+ "model_id": "z-ai/glm-5.4",
+ "model_slug": "z-ai--glm-5.4",
+ "kind": "concept",
+ "concept_slug": "weight-space-programming",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 500154328,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "An illustration of a single document that transforms across the page: on the left, familiar lines of source code with a blinking cursor; toward the right, the same lines dissolve into a dense grid of tiny floating-point numbers. A calm robot figure reads the numbers through a jeweler's loupe and replaces one line of figures with a highlighted new value, as if editing text. The visual message: the same object can be treated as a program to be read and edited, not merely an inscrutable block of numbers.",
+ "rendered_at_utc": "2026-12-09T10:59:08+00:00",
+ "seconds_waited": 400.2,
+ "vram_free_gb_before_start": 10.93
+}

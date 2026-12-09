@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-04-the-ai-warnings",
+ "model_id": "minimax/minimax-m4",
+ "model_slug": "minimax--minimax-m4",
+ "kind": "concept",
+ "concept_slug": "ai-agent",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 215298249,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "Create a clean editorial cutaway of a software agent at work. In the centre, a small cursor-shaped machine follows a goal card and moves around a loop labelled observe, plan, act and check; it uses four visible tools—a browser window, a code panel, a file drawer and a network socket—and results from each tool curve back to it. Surround the loop with a translucent permissions fence, a human approval gate and an emergency stop, while one path stops at the fence to show that an agent is bounded software rather than a conscious being. Use a restrained blue-and-orange palette and simple shapes, with no dramatic robot face.",
+ "rendered_at_utc": "2026-12-09T17:19:03+00:00",
+ "seconds_waited": 487.9,
+ "vram_free_gb_before_start": 10.57
+}

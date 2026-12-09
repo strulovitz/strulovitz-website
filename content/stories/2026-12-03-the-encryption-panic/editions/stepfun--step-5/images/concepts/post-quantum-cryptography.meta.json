@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-the-encryption-panic",
+ "model_id": "stepfun/step-5",
+ "model_slug": "stepfun--step-5",
+ "kind": "concept",
+ "concept_slug": "post-quantum-cryptography",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3051659884,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A detailed conceptual illustration comparing encryption systems on a dark navy background. On the left, red mathematical number grids and curling elliptic curves glow beneath search beams labelled AI, showing weak foundations and cracks spreading through an old padlock. On the right, a luminous blue lattice of interconnected points forms the core of a new robust lock, with quantum and conventional computing symbols safely outside a dotted defensive perimeter. A small labelled timeline at the bottom runs from the old method on the left to a clean migration route on the right. Use a precise instructional-information design style, generous empty space and subtle gradients, with a coherent teal and amber colour scheme and no photographic elements.",
+ "rendered_at_utc": "2026-12-09T15:48:52+00:00",
+ "seconds_waited": 509.7,
+ "vram_free_gb_before_start": 10.93
+}

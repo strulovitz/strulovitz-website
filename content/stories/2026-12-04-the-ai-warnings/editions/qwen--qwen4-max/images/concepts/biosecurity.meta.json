@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-04-the-ai-warnings",
+ "model_id": "qwen/qwen4-max",
+ "model_slug": "qwen--qwen4-max",
+ "kind": "concept",
+ "concept_slug": "biosecurity",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 215298249,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A layered editorial illustration built as concentric protective rings around a central laboratory bench, in muted teal, cream and one alarm-orange accent. At the centre, a DNA synthesis machine prints a strand that immediately passes through a screening checkpoint — a scanner arch that turns one requested sequence green and blocks another in orange with a small padlock. Around it, three clearly separated rings show, from inside out: a sealed containment lab with gloved hands and a filtered airlock; a customs-style barrier checking a shipped vial; and a city skyline with a surveillance dashboard displaying an early spike on an outbreak graph. A single fork at the bottom of the image shows the same starting strand branching into a medicine vial on one side and a hazard symbol on the other, making dual use visible. Flat vector style, clean labels, no gore.",
+ "rendered_at_utc": "2026-12-09T18:34:44+00:00",
+ "seconds_waited": 354.6,
+ "vram_free_gb_before_start": 10.14
+}

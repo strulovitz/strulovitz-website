@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-ai-companion-robots",
+ "model_id": "moonshotai/kimi-k3.1-pro",
+ "model_slug": "moonshotai--kimi-k3.1-pro",
+ "kind": "concept",
+ "concept_slug": "humanoid-robot",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2510586358,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A clear educational cutaway illustration on a plain background, showing three objects side by side: a motionless human-shaped silicone figure with no internal machinery, a smartphone displaying a chatbot conversation, and a genuine humanoid robot with visible camera sensors, an onboard computer and motors at its shoulders, elbows, hips and knees. The robot is carefully holding a household cup while a dotted remote-control signal and an autonomous sensor loop illustrate two possible control modes. A small human silhouette provides scale. Labels distinguish body shape, conversation, sensing and physical action, making clear that these capabilities can exist separately.",
+ "rendered_at_utc": "2026-12-08T15:42:41+00:00",
+ "seconds_waited": 380.8,
+ "vram_free_gb_before_start": 10.57
+}

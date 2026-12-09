@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-05-marches-against-ai",
+ "model_id": "minimax/minimax-m4",
+ "model_slug": "minimax--minimax-m4",
+ "kind": "concept",
+ "concept_slug": "flop-threshold",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2321403200,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "An editorial cutaway of a datacentre shows rows of chips beneath a huge mechanical counter. Each chip sends small arithmetic beads into the counter, and a clear horizontal red line crosses it at a chosen level. A modest training job remains below the line, while a much larger job rises above it and is stopped by a gate. A human auditor compares chip records with the counter, showing that the threshold measures computing work as a proxy rather than intelligence itself. No logos or readable numbers.",
+ "rendered_at_utc": "2026-12-08T22:52:40+00:00",
+ "seconds_waited": 419.4,
+ "vram_free_gb_before_start": 10.93
+}

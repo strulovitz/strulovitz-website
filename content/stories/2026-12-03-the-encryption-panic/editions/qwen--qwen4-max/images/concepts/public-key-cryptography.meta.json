@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-the-encryption-panic",
+ "model_id": "qwen/qwen4-max",
+ "model_slug": "qwen--qwen4-max",
+ "kind": "concept",
+ "concept_slug": "public-key-cryptography",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3051659884,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A clean flat-vector editorial illustration on warm off-white paper with deep ink-blue linework and one orange accent, showing the one-way idea at the heart of public-key cryptography. On the left, a single figure hands out dozens of identical open orange padlocks (the public key) to a crowd of strangers, each of whom clicks one shut around a small envelope; on the right, only the original figure holds a single unique blue key in a pocket, and every locked envelope can be opened by that key alone. Beneath this scene, a horizontal one-way diagram: two large prime numbers flow easily through a funnel into one gigantic number, while the reverse arrow going back from the giant number to the primes is drawn as a shattered, tangled maze that dead-ends. A small cracked padlock icon at the maze's end hints that the difficulty is assumed, not guaranteed. No readable text or labels.",
+ "rendered_at_utc": "2026-12-09T16:44:03+00:00",
+ "seconds_waited": 255.0,
+ "vram_free_gb_before_start": 10.93
+}

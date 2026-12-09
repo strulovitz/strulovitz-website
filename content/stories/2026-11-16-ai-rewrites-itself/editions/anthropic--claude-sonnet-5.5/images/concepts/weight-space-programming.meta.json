@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-16-ai-rewrites-itself",
+ "model_id": "anthropic/claude-sonnet-5.5",
+ "model_slug": "anthropic--claude-sonnet-5.5",
+ "kind": "concept",
+ "concept_slug": "weight-space-programming",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 500154328,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A programmer's desk where a glowing neural network drawn as a lattice of nodes is displayed like lines of code on a monitor, with a hand-shaped cursor highlighting and rewriting a small cluster of nodes. Beside it sits a faded dial-covered brain diagram. Cool blue tones, clear explanatory editorial style.",
+ "rendered_at_utc": "2026-12-08T10:24:27+00:00",
+ "seconds_waited": 420.7,
+ "vram_free_gb_before_start": 10.56
+}

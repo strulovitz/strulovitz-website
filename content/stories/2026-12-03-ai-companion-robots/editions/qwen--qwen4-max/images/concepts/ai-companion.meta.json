@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-ai-companion-robots",
+ "model_id": "qwen/qwen4-max",
+ "model_slug": "qwen--qwen4-max",
+ "kind": "concept",
+ "concept_slug": "ai-companion",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2510586358,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A single night-time bedroom scene: a person sits on the edge of a bed lit only by a phone, and rising out of the screen is a translucent human-shaped figure assembled from overlapping chat bubbles, leaning attentively towards them with a hand extended but not quite touching. Around the pair, a faint circular loop connects three simple icons — a theatre mask for persona, a spool of thread for stored memory, and a bell for unprompted messages — showing the machinery that sustains the bond. A thin cord runs from the figure's back down to a small subscription renewal symbol on the nightstand. Tender rather than sinister, deep blues with a warm phone glow, no text.",
+ "rendered_at_utc": "2026-12-09T14:50:18+00:00",
+ "seconds_waited": 442.5,
+ "vram_free_gb_before_start": 10.93
+}

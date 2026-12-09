@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-04-the-ai-warnings",
+ "model_id": "openai/gpt-6.1-terra",
+ "model_slug": "openai--gpt-6.1-terra",
+ "kind": "concept",
+ "concept_slug": "ai-agent",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 215298249,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "Draw a clear conceptual illustration of an AI agent as a small central decision box connected in a loop to a computer screen, a search tool and a code editor. Arrows show the box choosing an action and receiving the result; a human hand at a separate approval switch can permit or stop a consequential action. Include no humanoid robot or suggestion of consciousness.",
+ "rendered_at_utc": "2026-12-08T19:09:31+00:00",
+ "seconds_waited": 346.5,
+ "vram_free_gb_before_start": 10.93
+}

@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-20-ai-proves-riemann-hypothesis",
+ "model_id": "moonshotai/kimi-k3.1-pro",
+ "model_slug": "moonshotai--kimi-k3.1-pro",
+ "kind": "concept",
+ "concept_slug": "riemann-hypothesis",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3257316728,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A clean, diagrammatic editorial illustration connecting two mathematical landscapes. On the left, a long ivory number line stretches into the distance, with prime positions glowing amber at visibly irregular intervals and small multiplication strands showing other numbers built from them. A translucent ribbon marked only with the zeta symbol rises from those primes and becomes a smooth, intricate surface over a complex coordinate plane on the right. Beneath the surface, every marked zero appears as a bright point on one perfectly straight luminous vertical line, making the proposed alignment immediately visible. A trail of checked points fades toward infinity to distinguish supporting examples from a universal proof. Use deep blue, ivory and amber, crisp geometry and no decorative equations.",
+ "rendered_at_utc": "2026-12-08T13:49:06+00:00",
+ "seconds_waited": 488.5,
+ "vram_free_gb_before_start": 10.93
+}

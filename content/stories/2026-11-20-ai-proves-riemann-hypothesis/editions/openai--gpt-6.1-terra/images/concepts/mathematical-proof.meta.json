@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-20-ai-proves-riemann-hypothesis",
+ "model_id": "openai/gpt-6.1-terra",
+ "model_slug": "openai--gpt-6.1-terra",
+ "kind": "concept",
+ "concept_slug": "mathematical-proof",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3257316728,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "Illustrate a mathematical proof as a bridge built from distinct, interlocking stepping stones across a gap: the first stone is labelled assumptions and the far bank conclusion, with each stone supported by the previous one. Beside the bridge, show a mathematician tracing the route and a small computer checking individual joints, emphasizing both human understanding and logical verification. Use clean, legible visual metaphors rather than decorative equations.",
+ "rendered_at_utc": "2026-12-08T12:08:03+00:00",
+ "seconds_waited": 370.5,
+ "vram_free_gb_before_start": 10.93
+}

@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-05-marches-against-ai",
+ "model_id": "minimax/minimax-m4",
+ "model_slug": "minimax--minimax-m4",
+ "kind": "concept",
+ "concept_slug": "safety-guardrails",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2321403200,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A cutaway editorial illustration shows an AI system as a bright engine enclosed by several distinct layers: an input filter at the entrance, a rule-bound gate around the engine, a monitoring dashboard above it, a restricted-access door and a large human-operated emergency stop. An independent inspector with a clipboard tests the layers from outside while a small user interacts at a safe distance. The layers are visibly separate, and some have cracks or gaps, showing that guardrails reduce risk but do not guarantee it. No logos or readable interface text.",
+ "rendered_at_utc": "2026-12-08T23:06:33+00:00",
+ "seconds_waited": 435.2,
+ "vram_free_gb_before_start": 10.93
+}

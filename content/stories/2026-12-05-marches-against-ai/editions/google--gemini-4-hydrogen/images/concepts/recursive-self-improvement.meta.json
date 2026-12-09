@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-05-marches-against-ai",
+ "model_id": "google/gemini-4-hydrogen",
+ "model_slug": "google--gemini-4-hydrogen",
+ "kind": "concept",
+ "concept_slug": "recursive-self-improvement",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2321403200,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A visual metaphor rendered in clean editorial printmaking style showing an ascending spiral of interlocking robotic drafting arms and glowing circuit blueprints, where each level redraws and enlarges the next higher blueprint without human hands touching the paper, while two human engineers at the bottom watch through magnifying glasses as the spiral climbs rapidly out of frame.",
+ "rendered_at_utc": "2026-12-08T22:39:10+00:00",
+ "seconds_waited": 227.0,
+ "vram_free_gb_before_start": 9.72
+}

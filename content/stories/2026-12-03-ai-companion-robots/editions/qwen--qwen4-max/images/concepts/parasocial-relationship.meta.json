@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-ai-companion-robots",
+ "model_id": "qwen/qwen4-max",
+ "model_slug": "qwen--qwen4-max",
+ "kind": "concept",
+ "concept_slug": "parasocial-relationship",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2510586358,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A single quiet illustration of asymmetry: a person seated on a sofa reaches out with an open hand towards a luminous figure standing inside a large screen, and a single bright arrow of affection travels from the person into the screen with no arrow returning. The screen figure's face is a soft mirror reflecting the person's own face back at them, and its speech bubbles contain fragments of the person's earlier words. On the figure's chest sits a small, plainly drawn reset button, and a faint second hand from outside the frame rests near it. Muted evening colours, sympathetic and unmocking, editorial illustration style, no text.",
+ "rendered_at_utc": "2026-12-09T15:12:07+00:00",
+ "seconds_waited": 482.7,
+ "vram_free_gb_before_start": 10.93
+}

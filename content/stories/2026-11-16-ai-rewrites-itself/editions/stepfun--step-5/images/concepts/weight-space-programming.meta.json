@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-16-ai-rewrites-itself",
+ "model_id": "stepfun/step-5",
+ "model_slug": "stepfun--step-5",
+ "kind": "concept",
+ "concept_slug": "weight-space-programming",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 500154328,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A cutaway illustration of a neural network shown as layers of connected dials and numeric grids. A second, larger diagram of an AI assistant stands to one side, holding a small surgical probe and writing instructions on a tablet. One glowing faulty pathway in the network loops back on itself; the probe is directed at a single connection on that loop, not at the whole network. A test card beside the repaired loop shows a short answer reaching a clear end, while the untouched sections remain visibly intact. No text or labels.",
+ "rendered_at_utc": "2026-12-09T10:29:55+00:00",
+ "seconds_waited": 408.8,
+ "vram_free_gb_before_start": 10.93
+}

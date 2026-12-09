@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-20-ai-proves-riemann-hypothesis",
+ "model_id": "stepfun/step-5",
+ "model_slug": "stepfun--step-5",
+ "kind": "concept",
+ "concept_slug": "formal-verification",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3257316728,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A single editorial illustration showing a vast mathematical argument represented as many small, connected geometric proof blocks flowing from a handwritten statement of the Riemann hypothesis into a transparent computer checker. Tiny checkmarks light up along each path, while two human figures examine the original statement at the entrance and study a large, still-blank explanatory page at the exit. Muted navy, cream and electric blue palette, clear silhouettes, no lettering or equations, one restrained symbolic scene about machine-checked certainty and human understanding.",
+ "rendered_at_utc": "2026-12-09T12:10:33+00:00",
+ "seconds_waited": 394.4,
+ "vram_free_gb_before_start": 10.93
+}

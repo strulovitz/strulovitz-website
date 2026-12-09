@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-05-marches-against-ai",
+ "model_id": "qwen/qwen4-max",
+ "model_slug": "qwen--qwen4-max",
+ "kind": "concept",
+ "concept_slug": "citizens-assembly",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2321403200,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A warm, flat editorial illustration with no lettering, seen from slightly above: a large round table around which sit twelve visibly varied people — different ages, skin tones, clothing from work overalls to a headscarf to a suit — each with a notebook and a mug; at the centre of the table a small wire cage of numbered lottery balls shows how they were chosen; at one side a presenter stands beside a simple chart while a second presenter wearing an opposing coloured badge waits their turn, both drawn the same size to suggest balanced testimony; small speech bubbles of equal size ring the table; from the table's edge a single sheet of paper travels along a dotted line toward a small classical parliament building in the upper corner, where the line stops at a closed door, leaving the outcome visibly unresolved. Muted palette with one gold accent, generous space.",
+ "rendered_at_utc": "2026-12-09T20:44:01+00:00",
+ "seconds_waited": 513.7,
+ "vram_free_gb_before_start": 10.93
+}

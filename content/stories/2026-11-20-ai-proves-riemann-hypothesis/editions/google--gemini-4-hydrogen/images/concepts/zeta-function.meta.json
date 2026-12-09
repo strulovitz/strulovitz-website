@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-20-ai-proves-riemann-hypothesis",
+ "model_id": "google/gemini-4-hydrogen",
+ "model_slug": "google--gemini-4-hydrogen",
+ "kind": "concept",
+ "concept_slug": "zeta-function",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3257316728,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "An artistic cross-section of a deep mathematical ocean where a chain of simple whole-number blocks on the left transforms through a shimmering glass prism into an endless cascade of prime-number crystals, radiating smooth concentric ripples across a vast two-dimensional complex plane dotted with luminous zero-point whirlpools.",
+ "rendered_at_utc": "2026-12-08T13:00:27+00:00",
+ "seconds_waited": 236.0,
+ "vram_free_gb_before_start": 10.14
+}

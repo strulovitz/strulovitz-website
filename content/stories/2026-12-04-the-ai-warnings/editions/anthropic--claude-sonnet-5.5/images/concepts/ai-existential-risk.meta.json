@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-04-the-ai-warnings",
+ "model_id": "anthropic/claude-sonnet-5.5",
+ "model_slug": "anthropic--claude-sonnet-5.5",
+ "kind": "concept",
+ "concept_slug": "ai-existential-risk",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 215298249,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A lone small figure stands on a cliff edge at dusk, holding a lantern, looking over a vast dark landscape where a gigantic glowing geometric structure rises on the horizon, partly hidden in fog, with a faint road of light leading toward it; painterly, dramatic, contemplative, no text.",
+ "rendered_at_utc": "2026-12-08T19:36:08+00:00",
+ "seconds_waited": 298.6,
+ "vram_free_gb_before_start": 10.93
+}

@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-04-the-ai-warnings",
+ "model_id": "z-ai/glm-5.4",
+ "model_slug": "z-ai--glm-5.4",
+ "kind": "concept",
+ "concept_slug": "cognitive-warfare",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 215298249,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A night crowd of people lit by their phones, every screen showing a different warped version of the same headline; from a hidden projector above, thin puppet strings made of pixels descend into the screens. One central figure lowers the phone and looks up, noticing the strings — the moment of noticing being the defence. Cool blues with a single warm figure to draw the eye.",
+ "rendered_at_utc": "2026-12-09T18:21:15+00:00",
+ "seconds_waited": 426.8,
+ "vram_free_gb_before_start": 10.57
+}

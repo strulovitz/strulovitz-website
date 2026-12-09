@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-20-ai-proves-riemann-hypothesis",
+ "model_id": "qwen/qwen4-max",
+ "model_slug": "qwen--qwen4-max",
+ "kind": "story",
+ "concept_slug": null,
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3257316728,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A wide editorial illustration in muted ink-blue with warm amber highlights, clean vector-like shapes and soft grain, containing no readable text. On the left, a colossal wall of tiny monospaced symbol-lines rises out of the frame, every line ending in a small green tick, with dozens of small human figures at its base holding magnifying glasses and laptops, checking it brick by brick; none can see the top. In the centre, a narrow pale vertical band holds one perfectly straight line of glowing amber dots, and beneath it a horizontal number line is speckled with irregular prime marks that a smooth translucent curve gently hugs. On the right, a lone mathematician sits at a desk with a thin four-page manuscript, an empty speech bubble floating above their head, facing a locked glass case that contains a gold medal and an hourglass whose sand has barely started to fall. Between the checking crowd and the seated mathematician, a second small figure feeds the towering wall of symbols into a machine that extrudes a slim booklet, still too thin to explain the tower. The overall reading: a proof certified by machines in days, a prize still locked behind procedure, and a human being left without the explanation.",
+ "rendered_at_utc": "2026-12-09T12:03:57+00:00",
+ "seconds_waited": 398.5,
+ "vram_free_gb_before_start": 10.93
+}

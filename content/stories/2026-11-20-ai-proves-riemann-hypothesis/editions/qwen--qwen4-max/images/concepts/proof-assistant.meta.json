@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-20-ai-proves-riemann-hypothesis",
+ "model_id": "qwen/qwen4-max",
+ "model_slug": "qwen--qwen4-max",
+ "kind": "concept",
+ "concept_slug": "proof-assistant",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3257316728,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A single clear conceptual illustration, muted blues with warm amber accents and no readable text: an immense tower built from thousands of tiny identical translucent bricks rises out of the top of the frame, each brick stamped with a small green tick, and the tower is so tall that the small human figures at its base cannot see its top. At the tower's foot sits a modest, brightly lit gateway — a simple mechanical gate with a single template shape cut into it — through which each brick must pass; bricks that match the template glow green and slot into place, one misshapen brick lies rejected on the ground beside it. To the right, a separate small pedestal holds a thin handwritten notebook of a few pages, and a lone mathematician stands between notebook and tower with a magnifying glass, able to inspect any single brick but visibly unable to take in the whole structure. The picture should read instantly as: every step machine-checked and certified, the complete argument still beyond human view.",
+ "rendered_at_utc": "2026-12-09T12:59:35+00:00",
+ "seconds_waited": 296.3,
+ "vram_free_gb_before_start": 9.72
+}

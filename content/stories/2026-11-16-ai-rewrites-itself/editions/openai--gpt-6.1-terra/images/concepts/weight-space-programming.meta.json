@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-16-ai-rewrites-itself",
+ "model_id": "openai/gpt-6.1-terra",
+ "model_slug": "openai--gpt-6.1-terra",
+ "kind": "concept",
+ "concept_slug": "weight-space-programming",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 500154328,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "Show a network represented as layered grids of numbers on a workbench, with a programmer’s tool highlighting a small region and placing a revised set of numbers beside it. A separate test panel compares the original and edited networks on new questions, including a visible caution mark for possible side effects. Make the distinction between inspecting, editing and checking immediately legible.",
+ "rendered_at_utc": "2026-12-08T09:45:40+00:00",
+ "seconds_waited": 482.8,
+ "vram_free_gb_before_start": 10.93
+}

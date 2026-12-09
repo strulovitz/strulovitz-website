@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-the-encryption-panic",
+ "model_id": "openai/gpt-6.1-terra",
+ "model_slug": "openai--gpt-6.1-terra",
+ "kind": "concept",
+ "concept_slug": "harvest-now-decrypt-later",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3051659884,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "Illustrate a timeline in two connected panels: on the left, an interceptor copies an encrypted message into a secure-looking archive while its contents remain unreadable; on the right, a later, more capable tool opens a copy and reveals the message. Include a visible calendar and a medical-record symbol to convey the passage of time and the lasting sensitivity of the information, without implying the attack is guaranteed to succeed.",
+ "rendered_at_utc": "2026-12-08T16:43:31+00:00",
+ "seconds_waited": 388.3,
+ "vram_free_gb_before_start": 10.93
+}

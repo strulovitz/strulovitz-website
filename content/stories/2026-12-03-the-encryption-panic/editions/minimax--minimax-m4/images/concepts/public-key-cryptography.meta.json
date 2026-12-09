@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-the-encryption-panic",
+ "model_id": "minimax/minimax-m4",
+ "model_slug": "minimax--minimax-m4",
+ "kind": "concept",
+ "concept_slug": "public-key-cryptography",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3051659884,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "An editorial illustration of two linked keys: a public key printed on a notice board and a private key held securely by one person; show the public key sealing a message and verifying a signature, while the private key opens the message and creates the signature. Include a browser, a messaging app and a blockchain-style ledger as examples, with no logos or readable text.",
+ "rendered_at_utc": "2026-12-08T18:08:55+00:00",
+ "seconds_waited": 276.9,
+ "vram_free_gb_before_start": 9.72
+}

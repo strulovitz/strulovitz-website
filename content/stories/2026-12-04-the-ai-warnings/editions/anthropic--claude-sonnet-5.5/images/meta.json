@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-04-the-ai-warnings",
+ "model_id": "anthropic/claude-sonnet-5.5",
+ "model_slug": "anthropic--claude-sonnet-5.5",
+ "kind": "story",
+ "concept_slug": null,
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 215298249,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A long conference table seen from above, with four figures around it, a prime minister in a suit, a spy chief, an elderly philanthropist with a letter, and an investor, all looking at a glowing, cracked digital globe at the centre where a bright wave of code streams across it; on one side a tall gauge needle tips from green toward red labelled with a tipping balance scale, on the other a small human hand firmly holds a leash attached to the globe; muted blues and amber, editorial illustration style, no text.",
+ "rendered_at_utc": "2026-12-08T18:49:05+00:00",
+ "seconds_waited": 349.6,
+ "vram_free_gb_before_start": 10.57
+}

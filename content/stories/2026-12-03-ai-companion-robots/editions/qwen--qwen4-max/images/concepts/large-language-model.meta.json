@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-ai-companion-robots",
+ "model_id": "qwen/qwen4-max",
+ "model_slug": "qwen--qwen4-max",
+ "kind": "concept",
+ "concept_slug": "large-language-model",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2510586358,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A single clear diagrammatic illustration of text prediction as a machine: on the left, a wide river of small printed words and sentence fragments flowing into a compact glowing engine made of layered lattices and gears; inside the engine, faint branching paths light up; on the right, the engine emits a fan of several candidate next words on floating cards, each with an unlabelled probability bar of different height, one card highlighted and chosen; a curved arrow carries that chosen word back into the incoming river on the left, making the loop visible. Cool blues and warm amber on a dark background, clean technical-illustration style, no readable sentences, no numbers, no human figures.",
+ "rendered_at_utc": "2026-12-09T15:04:01+00:00",
+ "seconds_waited": 402.4,
+ "vram_free_gb_before_start": 10.93
+}

@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-05-marches-against-ai",
+ "model_id": "moonshotai/kimi-k3.1-pro",
+ "model_slug": "moonshotai--kimi-k3.1-pro",
+ "kind": "concept",
+ "concept_slug": "prisoners-dilemma",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2321403200,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "Two rival AI laboratories face each other across a table, each with its own brake lever and accelerator and a finish flag in the distance. A four-panel outcome diagram is built into the scene: both accelerating produces two damaged cars and a cracked globe; one braking while the other accelerates leaves the braking laboratory behind; both braking leaves the cars intact and the globe protected. Above the actual laboratories, two representatives sign a mutual agreement while an inspector can see both dashboards, showing how verification can make shared restraint safer than unilateral restraint. Use simple shapes and arrows, no written words, and avoid portraying the analogy as a literal prediction.",
+ "rendered_at_utc": "2026-12-08T23:27:00+00:00",
+ "seconds_waited": 239.8,
+ "vram_free_gb_before_start": 9.72
+}

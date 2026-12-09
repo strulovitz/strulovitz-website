@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-05-marches-against-ai",
+ "model_id": "qwen/qwen4-max",
+ "model_slug": "qwen--qwen4-max",
+ "kind": "concept",
+ "concept_slug": "artificial-superintelligence",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2321403200,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A wide, flat editorial illustration in muted slate and cream with one warm red accent and no lettering: on the left, a row of five small human figures, each holding a simple icon of a single skill (a chess knight, a stethoscope, a paintbrush, a calculator, a speech bubble), and beside each a small machine icon that clearly surpasses it in that one skill only; on the right, separated by a faint dotted vertical line, a single larger machine silhouette surrounded by copies of all five icons at once, each linked to it by thin lines, with the human figures now looking up at it; beyond the machine the background fades into an unfinished, sketchy outline suggesting something not yet built. Clean geometric shapes, generous negative space, the visual point being many narrow wins versus one general one, and uncertainty about what lies past it.",
+ "rendered_at_utc": "2026-12-09T20:35:20+00:00",
+ "seconds_waited": 412.7,
+ "vram_free_gb_before_start": 10.57
+}

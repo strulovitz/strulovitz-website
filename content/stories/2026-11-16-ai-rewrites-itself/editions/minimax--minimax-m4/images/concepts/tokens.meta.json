@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-16-ai-rewrites-itself",
+ "model_id": "minimax/minimax-m4",
+ "model_slug": "minimax--minimax-m4",
+ "kind": "concept",
+ "concept_slug": "tokens",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 500154328,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A sentence enters a language-model machine and is split into differently coloured tiles, some containing whole words, others containing word fragments, punctuation or spaces. The tiles move one at a time through the model and are appended to an answer on the right. Above them, a large output meter fills as tokens are generated; a repeating loop of identical tiles pushes the meter to its limit before the answer can reach a final-result marker. The composition should make tokenization, sequential generation and output limits visible at once. Clean infographic style.",
+ "rendered_at_utc": "2026-12-09T10:00:27+00:00",
+ "seconds_waited": 230.6,
+ "vram_free_gb_before_start": 10.14
+}

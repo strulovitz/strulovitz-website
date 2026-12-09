@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-the-encryption-panic",
+ "model_id": "anthropic/claude-sonnet-5.5",
+ "model_slug": "anthropic--claude-sonnet-5.5",
+ "kind": "story",
+ "concept_slug": null,
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3051659884,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A massive bank-vault door standing slightly ajar in a dark hall, with a thin beam of light and faint glowing mathematical symbols slipping through the gap, while in the foreground engineers carry a new, intricately latticed door into place. In the background a faint quantum-computer silhouette and a falling cryptocurrency chart hint at the stakes, and a shelf of sealed, locked boxes stands to one side, suggesting data being stored for later. Calm, serious editorial illustration in deep blue and amber tones, conveying urgency without panic.",
+ "rendered_at_utc": "2026-12-08T16:04:31+00:00",
+ "seconds_waited": 486.2,
+ "vram_free_gb_before_start": 10.93
+}

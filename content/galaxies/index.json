@@ -1,5 +1,5 @@
 {
- "built_at_utc": "2026-12-07T23:42:16+00:00",
+ "built_at_utc": "2026-12-09T21:54:05+00:00",
  "default_model_slug": "openai",
  "editions": [
   {
@@ -15,7 +15,7 @@
     "links": 131
    },
    "is_default": true,
-   "built_at_utc": "2026-12-07T23:42:16+00:00"
+   "built_at_utc": "2026-12-09T21:54:02+00:00"
   },
   {
    "model_id": "anthropic/claude-sonnet-5.5",
@@ -30,7 +30,7 @@
     "links": 125
    },
    "is_default": false,
-   "built_at_utc": "2026-12-07T23:42:16+00:00"
+   "built_at_utc": "2026-12-09T21:54:03+00:00"
   },
   {
    "model_id": "google/gemini-4-hydrogen",
@@ -45,7 +45,7 @@
     "links": 136
    },
    "is_default": false,
-   "built_at_utc": "2026-12-07T23:42:16+00:00"
+   "built_at_utc": "2026-12-09T21:54:04+00:00"
   },
   {
    "model_id": "minimax/minimax-m4",
@@ -55,12 +55,12 @@
    "short_name": "MiniMax M4",
    "company": "MiniMax",
    "counts": {
-    "stories": 14,
-    "concepts": 36,
-    "links": 100
+    "stories": 17,
+    "concepts": 43,
+    "links": 154
    },
    "is_default": false,
-   "built_at_utc": "2026-12-07T23:42:16+00:00"
+   "built_at_utc": "2026-12-09T21:54:04+00:00"
   },
   {
    "model_id": "stepfun/step-5",
@@ -70,12 +70,12 @@
    "short_name": "Step 5",
    "company": "StepFun",
    "counts": {
-    "stories": 11,
-    "concepts": 24,
-    "links": 73
+    "stories": 17,
+    "concepts": 36,
+    "links": 157
    },
    "is_default": false,
-   "built_at_utc": "2026-12-07T23:42:16+00:00"
+   "built_at_utc": "2026-12-09T21:54:04+00:00"
   },
   {
    "model_id": "z-ai/glm-5.4",
@@ -85,12 +85,12 @@
    "short_name": "GLM 5.4",
    "company": "Z.ai",
    "counts": {
-    "stories": 11,
-    "concepts": 30,
-    "links": 73
+    "stories": 17,
+    "concepts": 46,
+    "links": 148
    },
    "is_default": false,
-   "built_at_utc": "2026-12-07T23:42:16+00:00"
+   "built_at_utc": "2026-12-09T21:54:04+00:00"
   },
   {
    "model_id": "qwen/qwen4-max",
@@ -100,12 +100,12 @@
    "short_name": "Qwen4 Max",
    "company": "Alibaba",
    "counts": {
-    "stories": 11,
-    "concepts": 34,
-    "links": 75
+    "stories": 17,
+    "concepts": 53,
+    "links": 154
    },
    "is_default": false,
-   "built_at_utc": "2026-12-07T23:42:16+00:00"
+   "built_at_utc": "2026-12-09T21:54:05+00:00"
   },
   {
    "model_id": "moonshotai/kimi-k3.1-pro",
@@ -120,7 +120,7 @@
     "links": 126
    },
    "is_default": false,
-   "built_at_utc": "2026-12-07T23:42:16+00:00"
+   "built_at_utc": "2026-12-09T21:54:05+00:00"
   }
  ]
 }

@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-16-ai-rewrites-itself",
+ "model_id": "google/gemini-4-hydrogen",
+ "model_slug": "google--gemini-4-hydrogen",
+ "kind": "concept",
+ "concept_slug": "recursive-self-improvement",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 500154328,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A conceptual editorial illustration of an ascending spiral staircase made of nested mechanical frames, where a drafting hand inside the middle frame sketches a slightly sharper, larger frame above it—yet the upper reaches fade into dotted speculative outlines blocked by a visible glass ceiling and calibration gauges. The composition captures both the looping upward ambition and the practical bottlenecks that halt endless self-upgrading. Crisp modernist editorial illustration in deep charcoal, amber, and sage.",
+ "rendered_at_utc": "2026-12-08T10:52:39+00:00",
+ "seconds_waited": 433.5,
+ "vram_free_gb_before_start": 10.57
+}

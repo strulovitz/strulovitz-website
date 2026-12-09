@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-16-ai-rewrites-itself",
+ "model_id": "z-ai/glm-5.4",
+ "model_slug": "z-ai--glm-5.4",
+ "kind": "concept",
+ "concept_slug": "recursive-self-improvement",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 500154328,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A stylized machine standing before a mirror at a drafting table, drawing an improved blueprint of itself; the blueprint shows the machine subtly upgraded, and a smaller inset shows that upgraded version in turn drawing an even better blueprint of itself. The successive versions climb a spiral staircase of modest steps rather than an exploding arrow, conveying a compounding loop as an idea and a prospect rather than an accomplished fact.",
+ "rendered_at_utc": "2026-12-09T10:52:26+00:00",
+ "seconds_waited": 394.4,
+ "vram_free_gb_before_start": 10.93
+}

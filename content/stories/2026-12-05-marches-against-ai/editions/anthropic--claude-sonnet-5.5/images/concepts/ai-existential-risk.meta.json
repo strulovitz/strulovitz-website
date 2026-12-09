@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-05-marches-against-ai",
+ "model_id": "anthropic/claude-sonnet-5.5",
+ "model_slug": "anthropic--claude-sonnet-5.5",
+ "kind": "concept",
+ "concept_slug": "ai-existential-risk",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2321403200,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A lone small figure standing on a cliff edge at dusk looking over a vast misty valley where a huge, faintly glowing geometric shape rises, partly hidden in cloud, symbolising a powerful unknown risk; calm, serious, painterly editorial illustration.",
+ "rendered_at_utc": "2026-12-08T21:54:43+00:00",
+ "seconds_waited": 455.1,
+ "vram_free_gb_before_start": 10.93
+}

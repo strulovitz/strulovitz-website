@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-16-ai-rewrites-itself",
+ "model_id": "qwen/qwen4-max",
+ "model_slug": "qwen--qwen4-max",
+ "kind": "concept",
+ "concept_slug": "weight-space-programming",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 500154328,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "An open ledger on a workbench whose pages are dense grids of small handwritten numbers instead of words; a reader's hand holds a pencil and is correcting a handful of entries inside one narrow highlighted column, while the surrounding thousands of entries stay untouched and faintly greyed; a desk lamp illuminates only the column being edited; beside the ledger lies a small transparent model of a layered network with one thread glowing red to show the traced fault, and a pair of fine tweezers rests on the page; warm lamplight, cool shadow, quiet scholarly workshop atmosphere, precise illustrative realism, no readable text.",
+ "rendered_at_utc": "2026-12-09T11:38:28+00:00",
+ "seconds_waited": 656.7,
+ "vram_free_gb_before_start": 10.93
+}

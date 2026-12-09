@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-20-ai-proves-riemann-hypothesis",
+ "model_id": "moonshotai/kimi-k3.1-pro",
+ "model_slug": "moonshotai--kimi-k3.1-pro",
+ "kind": "concept",
+ "concept_slug": "millennium-prize-problems",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3257316728,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A stately modern illustration of seven large mathematical plaques arranged along a quiet gallery wall, each representing a different unsolved field through a distinct symbol rather than dense writing. One plaque combines primes with a zeta landscape and aligned zeros; another shows smooth and turbulent fluid streams for Navier–Stokes. In front of the gallery, a single $1 million prize medal waits beyond four sequential gateways: a recognized journal, a calendar showing a two-year interval, a globe encircled by many mathematicians signifying general acceptance, and a complete answer fitting its question exactly. A newly announced result stands at the beginning of this route rather than already holding the medal, making clear that announcement, verification and institutional recognition are separate milestones.",
+ "rendered_at_utc": "2026-12-08T13:40:56+00:00",
+ "seconds_waited": 415.0,
+ "vram_free_gb_before_start": 10.57
+}

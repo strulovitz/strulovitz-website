@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-05-marches-against-ai",
+ "model_id": "openai/gpt-6.1-terra",
+ "model_slug": "openai--gpt-6.1-terra",
+ "kind": "concept",
+ "concept_slug": "data-centre",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2321403200,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "Show a data centre in cross-section: rows of computer racks inside a large building connect to power lines, cooling equipment and a communications network. Place a nearby community and landscape outside, with subtle visual cues for land, power, water and noise concerns. Make the building recognisably physical infrastructure rather than a robot or a floating cloud.",
+ "rendered_at_utc": "2026-12-08T21:47:07+00:00",
+ "seconds_waited": 343.5,
+ "vram_free_gb_before_start": 10.57
+}

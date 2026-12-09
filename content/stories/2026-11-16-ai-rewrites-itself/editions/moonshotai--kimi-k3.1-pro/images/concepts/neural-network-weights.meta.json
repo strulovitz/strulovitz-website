@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-16-ai-rewrites-itself",
+ "model_id": "moonshotai/kimi-k3.1-pro",
+ "model_slug": "moonshotai--kimi-k3.1-pro",
+ "kind": "concept",
+ "concept_slug": "neural-network-weights",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 500154328,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A clear cutaway editorial diagram of a neural network as several layers of nodes connected by hundreds of tiny dimmer dials, with a question entering on the left and an answer emerging on the right. Show a training pathway below in which repeated error signals make minute adjustments across the whole dial field, contrasted with a direct-editing pathway above in which a precision tool changes only a small highlighted cluster. Use faint branching lines from that cluster to several different behaviours to show that one edit can have broad side effects. Avoid brains, humanoid robots and science-fiction imagery; use a restrained blue, amber and coral palette with clean geometric shapes.",
+ "rendered_at_utc": "2026-12-08T11:05:25+00:00",
+ "seconds_waited": 472.1,
+ "vram_free_gb_before_start": 10.93
+}

@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-04-the-ai-warnings",
+ "model_id": "z-ai/glm-5.4",
+ "model_slug": "z-ai--glm-5.4",
+ "kind": "concept",
+ "concept_slug": "biosafety-and-biosecurity",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 215298249,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A cutaway of a high-containment laboratory protected by two doors set in one frame: the left door, marked with a hazard symbol, holds back accidents — a fully suited researcher and a sealed autoclave; the right door, fitted with a heavy lock, turns away a masked intruder. Inside, a petri dish sits safe under a glass dome, and a translucent shield arches over both doors together, showing one defence against accidents and intrusion alike.",
+ "rendered_at_utc": "2026-12-09T18:14:01+00:00",
+ "seconds_waited": 359.3,
+ "vram_free_gb_before_start": 10.14
+}

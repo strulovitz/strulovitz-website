@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-16-ai-rewrites-itself",
+ "model_id": "anthropic/claude-sonnet-5.5",
+ "model_slug": "anthropic--claude-sonnet-5.5",
+ "kind": "concept",
+ "concept_slug": "gradient-descent",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 500154328,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A hiker descending a foggy mountainside in small careful steps, with glowing footprints showing the path toward a valley. Faint arrows on the ground point downhill. Far behind, a long trail of earlier footprints suggests many repeated steps. Soft misty palette, clean educational illustration.",
+ "rendered_at_utc": "2026-12-08T09:54:50+00:00",
+ "seconds_waited": 535.4,
+ "vram_free_gb_before_start": 10.84
+}

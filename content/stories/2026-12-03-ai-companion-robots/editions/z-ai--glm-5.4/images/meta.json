@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-ai-companion-robots",
+ "model_id": "z-ai/glm-5.4",
+ "model_slug": "z-ai--glm-5.4",
+ "kind": "story",
+ "concept_slug": null,
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2510586358,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A split editorial illustration. Left side, in warm domestic colors: a cozy living room at night where a woman sits on a couch beside a lifelike silicone companion doll, a glowing phone propped between them showing a chat thread with a heart icon in a speech bubble. Right side, in cooler regulatory blues: the same doll seen from behind with an open panel on its back revealing a large red off switch, toward which reaches a hand in a dark suit sleeve with a small Chinese-flag cufflink. Behind both halves, a faint factory skyline with conveyor belts carrying rows of doll faces, and a small placard reading “She cannot say no” held by a tiny protest silhouette at the bottom edge, hinting at the controversy over objectification and consent.",
+ "rendered_at_utc": "2026-12-09T13:29:52+00:00",
+ "seconds_waited": 396.6,
+ "vram_free_gb_before_start": 10.93
+}

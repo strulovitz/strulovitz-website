@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-20-ai-proves-riemann-hypothesis",
+ "model_id": "google/gemini-4-hydrogen",
+ "model_slug": "google--gemini-4-hydrogen",
+ "kind": "concept",
+ "concept_slug": "formal-verification",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3257316728,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A precision optical and mechanical inspection bridge where a sprawling, towering scroll of complex mathematical symbols passes link by link through a crystalline prism gate; each tiny logical step locks together like precision watch gears illuminated by crisp green verification beams, ensuring no broken link or skipped step can pass through the gate unchecked.",
+ "rendered_at_utc": "2026-12-08T12:41:24+00:00",
+ "seconds_waited": 372.4,
+ "vram_free_gb_before_start": 10.93
+}

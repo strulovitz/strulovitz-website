@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-05-marches-against-ai",
+ "model_id": "stepfun/step-5",
+ "model_slug": "stepfun--step-5",
+ "kind": "concept",
+ "concept_slug": "artificial-superintelligence",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2321403200,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A single clear editorial illustration of artificial superintelligence: a vast transparent machine-lattice in the distance containing many connected chambers, each marked by a different simple human symbol—books, a microscope, a musical note, a chess piece, a blueprint—showing broad intellectual capability rather than raw size. A tiny human silhouette stands at the near edge for scale. No labels, no text, no logos. Use a restrained palette of deep blue, white and one warning-amber accent; the machine should feel immense but not magical.",
+ "rendered_at_utc": "2026-12-09T19:36:40+00:00",
+ "seconds_waited": 406.5,
+ "vram_free_gb_before_start": 10.57
+}

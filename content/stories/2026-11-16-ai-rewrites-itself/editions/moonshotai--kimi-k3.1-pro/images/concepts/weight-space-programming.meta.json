@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-16-ai-rewrites-itself",
+ "model_id": "moonshotai/kimi-k3.1-pro",
+ "model_slug": "moonshotai--kimi-k3.1-pro",
+ "kind": "concept",
+ "concept_slug": "weight-space-programming",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 500154328,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "An open technical notebook whose left page is a vast grid of numerical weights and whose right page resembles readable source code, connected by a magnifying lens that reveals a few meaningful geometric patterns rather than random digits. A general-purpose computer terminal uses small analysis tools to circle one compact faulty region, then applies a tiny patch with tweezers. A separate testing gate checks the patched network on reserved examples before accepting the change. Include a second network with a broadly distributed missing capability that the small patch cannot fix. Present the scene as precise systems engineering, not magic or consciousness.",
+ "rendered_at_utc": "2026-12-08T11:25:27+00:00",
+ "seconds_waited": 485.4,
+ "vram_free_gb_before_start": 10.81
+}

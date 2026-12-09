@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-05-marches-against-ai",
+ "model_id": "anthropic/claude-sonnet-5.5",
+ "model_slug": "anthropic--claude-sonnet-5.5",
+ "kind": "concept",
+ "concept_slug": "artificial-superintelligence",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2321403200,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A towering luminous silhouette of a mind-like structure made of circuits and light, dwarfing a small group of human figures at its base who look up at it, with a human-scale ladder beside them going nowhere near the top; clean, symbolic, editorial style.",
+ "rendered_at_utc": "2026-12-08T22:01:16+00:00",
+ "seconds_waited": 376.8,
+ "vram_free_gb_before_start": 10.93
+}

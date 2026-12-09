@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-20-ai-proves-riemann-hypothesis",
+ "model_id": "minimax/minimax-m4",
+ "model_slug": "minimax--minimax-m4",
+ "kind": "concept",
+ "concept_slug": "riemann-hypothesis",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3257316728,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "Create a clear two-layer mathematical illustration. Along the bottom, a long horizontal number line has bright dots at irregular prime-number positions, labelled “prime numbers.” Above it, a transparent coordinate plane represents the zeta function, with many glowing points where the function reaches zero. Every nontrivial zero is aligned on one luminous straight line labelled “all nontrivial zeros on one line.” Thin threads connect that line to the prime dots below, becoming more evenly distributed overall, showing that the line governs the smooth overall pattern of primes. Include a small “1859” marker beside a silhouette of Bernhard Riemann, while keeping the zeros, straight line and primes as the dominant visual elements.",
+ "rendered_at_utc": "2026-12-08T13:20:43+00:00",
+ "seconds_waited": 274.3,
+ "vram_free_gb_before_start": 10.93
+}

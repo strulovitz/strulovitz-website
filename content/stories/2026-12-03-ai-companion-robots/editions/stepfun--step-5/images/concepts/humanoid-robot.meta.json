@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-ai-companion-robots",
+ "model_id": "stepfun/step-5",
+ "model_slug": "stepfun--step-5",
+ "kind": "concept",
+ "concept_slug": "humanoid-robot",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2510586358,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A simple full-body humanoid robot stands in a room with a walking person and a chair beside a table, outlines showing joints such as a knee and shoulder; a small speech icon floats near its head to distinguish a human-shaped body from human comprehension.",
+ "rendered_at_utc": "2026-12-09T21:43:45+00:00",
+ "seconds_waited": 604.9,
+ "vram_free_gb_before_start": 10.93
+}

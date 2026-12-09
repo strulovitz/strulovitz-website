@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-05-marches-against-ai",
+ "model_id": "openai/gpt-6.1-terra",
+ "model_slug": "openai--gpt-6.1-terra",
+ "kind": "concept",
+ "concept_slug": "artificial-superintelligence",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2321403200,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "Create a clear conceptual illustration of a hypothetical superintelligent computer system: a central machine connects to several distinct human activities such as scientific research, planning and engineering, with human experts alongside for scale. Use a visibly dotted outline around the machine to show that it is a future possibility, not an established existing system. Avoid humanoid robots, apocalyptic scenes and claims that the machine is conscious.",
+ "rendered_at_utc": "2026-12-08T21:35:01+00:00",
+ "seconds_waited": 270.0,
+ "vram_free_gb_before_start": 9.72
+}

@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-16-ai-rewrites-itself",
+ "model_id": "qwen/qwen4-max",
+ "model_slug": "qwen--qwen4-max",
+ "kind": "concept",
+ "concept_slug": "mechanistic-interpretability",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 500154328,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A large sealed glass cabinet containing an intricate layered machine of translucent plates and bundled fibres; a researcher in a plain coat has opened one panel and is tracing a single glowing fibre with a probe, while a chalk-style diagram on a slate beside the cabinet maps that fibre's route through the layers as a simple labelled-free flow of boxes and arrows; most of the machine's interior remains dark and unresolved, only three pathways lit, showing that understanding is partial; a small side bench holds a switch that disconnects one pathway to test its role; cool laboratory light with warm highlights on the traced circuit, clear editorial illustration, no text.",
+ "rendered_at_utc": "2026-12-09T11:20:14+00:00",
+ "seconds_waited": 308.3,
+ "vram_free_gb_before_start": 10.93
+}

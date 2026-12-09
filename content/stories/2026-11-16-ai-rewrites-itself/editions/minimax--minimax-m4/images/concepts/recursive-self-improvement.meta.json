@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-16-ai-rewrites-itself",
+ "model_id": "minimax/minimax-m4",
+ "model_slug": "minimax--minimax-m4",
+ "kind": "concept",
+ "concept_slug": "recursive-self-improvement",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 500154328,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A circular engineering loop surrounds a neural-network model that inspects and revises its own blueprint. Each turn passes through three clearly separated stations: a precise edit, a test gate that compares behaviour, and a storage step that makes a successful change permanent. The loop grows slightly stronger on each completed turn, forming an upward spiral, while failed edits leave through a reject chute and a human-set safety frame remains around the entire mechanism. The picture should distinguish one isolated edit from a sustained, verified cycle of improvement. Clean technical editorial style.",
+ "rendered_at_utc": "2026-12-09T09:55:33+00:00",
+ "seconds_waited": 541.5,
+ "vram_free_gb_before_start": 10.93
+}

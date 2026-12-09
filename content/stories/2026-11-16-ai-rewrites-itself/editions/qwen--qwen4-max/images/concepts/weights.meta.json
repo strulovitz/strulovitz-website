@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-16-ai-rewrites-itself",
+ "model_id": "qwen/qwen4-max",
+ "model_slug": "qwen--qwen4-max",
+ "kind": "concept",
+ "concept_slug": "weights",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 500154328,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A cutaway view of a vast, dim machine hall shaped like a head in profile, its interior filled floor to ceiling with millions of tiny brass dials arranged in neat layered grids, each dial connected by thin glowing wires to dials in the next layer; a single bright thread of light enters at the left as a question and fans out through the dials, brightening some paths and dimming others, before converging into one narrow beam at the right; in the foreground a human hand holds a single dial up to a magnifying glass and cannot read it, emphasising that the individual settings are opaque even though the whole structure is visible; muted industrial palette, warm amber light against slate blue, precise technical-illustration style, no text or labels.",
+ "rendered_at_utc": "2026-12-09T11:44:08+00:00",
+ "seconds_waited": 339.4,
+ "vram_free_gb_before_start": 10.93
+}

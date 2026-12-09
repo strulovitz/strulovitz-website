@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-04-the-ai-warnings",
+ "model_id": "openai/gpt-6.1-terra",
+ "model_slug": "openai--gpt-6.1-terra",
+ "kind": "concept",
+ "concept_slug": "biosecurity",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 215298249,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "Show a biological research laboratory protected by several distinct layers: a secure access door, a screening checkpoint for an order, and a public-health monitoring screen watching for unusual outbreaks. Include a computer assisting a scientist behind the safeguards, with arrows showing both useful research and a blocked route towards misuse. Keep the scene factual and non-sensational.",
+ "rendered_at_utc": "2026-12-08T19:18:25+00:00",
+ "seconds_waited": 532.7,
+ "vram_free_gb_before_start": 10.57
+}

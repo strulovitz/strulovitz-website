@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-20-ai-proves-riemann-hypothesis",
+ "model_id": "minimax/minimax-m4",
+ "model_slug": "minimax--minimax-m4",
+ "kind": "concept",
+ "concept_slug": "formal-verification",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3257316728,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "Draw a proof-checking workshop as a clear left-to-right process. A theorem card and a long scroll of logical steps enter a transparent machine. Inside, each step appears as a linked block, and a small checker scans every connection, turning it green before producing a final check mark. Above the machine, a human inspector compares the theorem card with an original problem sheet, showing that the encoded statement must match the intended claim. A second independent checker gives the same result. At the far right, a person with a magnifying glass faces a dark tangled knot labelled “why it works?” This contrast should show that machine verification establishes correctness while human interpretation remains a separate task.",
+ "rendered_at_utc": "2026-12-08T13:06:50+00:00",
+ "seconds_waited": 376.6,
+ "vram_free_gb_before_start": 10.93
+}

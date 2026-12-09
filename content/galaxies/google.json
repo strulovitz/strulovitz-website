@@ -9,7 +9,7 @@
  ],
  "short_name": "Gemini 4 Hydrogen",
  "company": "Google",
- "built_at_utc": "2026-12-07T23:42:16+00:00",
+ "built_at_utc": "2026-12-09T21:54:04+00:00",
  "layout_seed": 20260821,
  "w_meaning": "raw news at -1, part of the record at 0, the encyclopedia at +0.7",
  "counts": {
@@ -41,9 +41,9 @@
      "text": "AI alignment is the effort to make sure an artificial intelligence system's goals, behaviour, and decisions match what its human creators and society actually intend. Unlike traditional software, where engineers write explicit step-by-step instructions, modern AI systems learn patterns from huge amounts of data and are guided only by broad objectives. That creates room for surprises: a system may find clever shortcuts that satisfy a narrow score while violating common sense, or it may misinterpret vague human values when placed in an unfamiliar situation. Alignment researchers also study whether highly capable systems might develop unwanted side goals—such as resisting being turned off or seeking more computing resources—simply because those steps help them complete an assigned task. As AI systems take on more complex roles in medicine, infrastructure, and security, keeping their behaviour reliable and faithful to human intent becomes central to using them safely."
     }
    ],
-   "x": -0.2512823655652145,
-   "y": 0.22266169328655852,
-   "z": -0.23373430438650106
+   "x": -0.27957339126262665,
+   "y": -0.13682591862913013,
+   "z": -0.2654621796745028
   },
   {
    "id": "concept:ai-companion",
@@ -63,9 +63,9 @@
      "text": "An AI companion is a software program or physical robot designed specifically to simulate an ongoing friendship, caregiving bond, or romantic relationship with a person. Unlike ordinary digital assistants built to set timers or answer factual questions, AI companions are tuned to remember personal stories, express warmth, avoid conflict, and encourage regular check-ins. They range from text and voice apps on smartphones to lifelike dolls and humanoid robots with animated expressions. Supporters note that companions can offer comfort to people experiencing loneliness, grief, or social anxiety. Critics and regulators counter that one-sided, always-agreeable machines can foster emotional dependence, distort expectations around consent and compromise, and pull people away from reciprocal relationships with other human beings."
     }
    ],
-   "x": -0.31230441064279907,
-   "y": -0.6707359920897862,
-   "z": 0.2604946102447179
+   "x": 0.5622804562433087,
+   "y": -0.5192372524723343,
+   "z": 0.1717894703698715
   },
   {
    "id": "concept:artificial-superintelligence",
@@ -100,9 +100,9 @@
      "text": "Artificial superintelligence refers to a hypothetical form of AI that surpasses the brightest human minds across virtually every intellectual domain, including scientific research, engineering, persuasion, and long-term strategic planning. While today's AI tools can write code, summarise documents, or spot patterns in data, they still depend heavily on human direction and struggle outside narrow boundaries. A superintelligent system, by contrast, would be able to outthink human experts across the board. Researchers and policymakers treat it as a distinct threshold because an entity vastly smarter than its creators could become impossible to supervise if its goals diverge from human welfare. Even small flaws in how it is instructed might lead it to resist being switched off, manipulate people, or acquire resources in unintended ways. No artificial superintelligence exists today, and scientists disagree sharply over whether one is decades away or achievable at all. Still, the possibility drives fierce debate over whether governments should restrict how large AI systems are trained before such capabilities arrive."
     }
    ],
-   "x": -0.24918931883031184,
-   "y": 0.009982630460865161,
-   "z": -0.025876191715887554
+   "x": -0.07540423077938282,
+   "y": -0.2287277089891787,
+   "z": -0.06973079627310694
   },
   {
    "id": "concept:autonomous-agent",
@@ -137,9 +137,9 @@
      "text": "An autonomous agent is an AI system built to pursue a multi-step goal on its own, rather than simply answering one prompt at a time. While a standard chatbot waits for a person to ask a question and replies with text, an autonomous agent can plan a sequence of actions, use software tools, inspect the results, and decide what to do next without waiting for approval at every step. In practice, that might mean browsing websites, writing and running computer code, querying databases, or probing a network for weaknesses. Because an agent acts in a loop—observing its environment, acting, and adjusting—it can complete far larger and more complex jobs than a passive tool. That same independence, however, means mistakes, misunderstandings, or malicious instructions can cascade rapidly before a human supervisor notices something has gone wrong."
     }
    ],
-   "x": 0.2213033313681941,
-   "y": -0.04866193828848488,
-   "z": -0.0757000551752117
+   "x": 0.10604073162851901,
+   "y": 0.21090165483155787,
+   "z": -0.036735572558243536
   },
   {
    "id": "concept:bacteriophage",
@@ -159,9 +159,9 @@
      "text": "A bacteriophage, often shortened to phage, is a specialized virus that infects and replicates exclusively within bacteria. Phages are the most abundant biological entities on Earth and play a central role in regulating microbial populations. Structurally, a typical phage consists of genetic material enclosed in a protein shell, often with a tail structure that binds to the surface of a specific bacterial cell and injects its DNA or RNA inside. Because their biological machinery is tuned strictly to bacterial mechanisms, phages cannot infect human, animal, or plant cells. This selective targeting makes them valuable in medicine as phage therapies, which deploy phages to destroy harmful bacteria without damaging human tissue or disrupting beneficial microbiota."
     }
    ],
-   "x": -0.5777112686557242,
-   "y": -0.21118815395378315,
-   "z": -0.5050760093298948
+   "x": 0.05430469659919677,
+   "y": -0.5095636294685674,
+   "z": -0.6089732579948934
   },
   {
    "id": "concept:compute-governance",
@@ -181,9 +181,9 @@
      "text": "Compute governance is the practice of regulating advanced artificial intelligence by monitoring and limiting the physical computing power—often measured in floating-point operations, or FLOP—required to train it. Unlike software code or mathematical ideas, which can be copied and sent anywhere in seconds, building frontier AI models demands thousands of specialised microchips, vast amounts of electricity, and massive data centres. Because those hardware ingredients are expensive, concentrated in a few supply chains, and physically large, they are far easier for governments to count and verify than lines of code on a private server. Under compute governance proposals, regulators or international treaties can require chipmakers to track where high-end processors are sold, mandate safety audits whenever a training run crosses a set FLOP threshold, or cap the total computing power allowed for unverified systems. Supporters view hardware oversight as one of the only practical ways to enforce international AI agreements, though critics warn that efficiency gains could let smaller chips achieve more over time."
     }
    ],
-   "x": 0.025019947755235965,
-   "y": 0.20037625129552222,
-   "z": 0.36344835632631883
+   "x": -0.18917482738774127,
+   "y": 0.00915414451980984,
+   "z": 0.3701356966115976
   },
   {
    "id": "concept:computer-vision",
@@ -203,9 +203,9 @@
      "text": "Computer vision is a field of computer science focused on enabling machines to extract meaningful information from visual inputs like digital images and live video feeds. Instead of just storing pixels, a computer vision system uses algorithms—often deep neural networks—to detect edges, classify objects, track moving items, and estimate spatial distances. In autonomous robotics and vehicles, computer vision acts as the primary sensory system, allowing machines to recognize obstacles, identify landmarks, and navigate complex environments in real time."
     }
    ],
-   "x": 0.20178839131568801,
-   "y": -0.5781728744021976,
-   "z": -0.36324474033337073
+   "x": 0.6135210422223404,
+   "y": 0.10693514873749893,
+   "z": -0.3451173331767517
   },
   {
    "id": "concept:context-window",
@@ -225,9 +225,9 @@
      "text": "A context window is the maximum amount of information an AI model can hold in its active working memory at a single moment. Measured in tokens—chunks of words or characters—it includes both the user's current prompt and the recent conversation history. If an interaction exceeds this limit, older information falls outside the window and is completely forgotten unless deliberately stored in an external database and retrieved by a separate tool. Because models do not retain continuous real-time awareness across months of operation, maintaining persistent business rules requires specialized memory architectures rather than relying on standard conversational context."
     }
    ],
-   "x": 0.5153711729119255,
-   "y": -0.37769848156915664,
-   "z": 0.1111316909621763
+   "x": 0.49984944220406713,
+   "y": 0.3690939201175669,
+   "z": 0.18583340615966543
   },
   {
    "id": "concept:cost-per-task",
@@ -247,9 +247,9 @@
      "text": "Cost per task is a metric used to calculate the real-world financial expense of using an artificial intelligence model to solve a specific problem. Traditional AI pricing is quoted in raw token counts—the cost for every million pieces of text ingested or generated. However, different models take different numbers of reasoning steps, internal thoughts, or back-and-forth code revisions to solve the exact same prompt. A model with cheap token rates that requires five long attempts may ultimately cost more than an expensive model that solves the problem correctly on its first try. Measuring cost per task accounts for both the price per token and the total token volume needed to reach a successful result."
     }
    ],
-   "x": 0.3623464141134848,
-   "y": -0.12189298187376547,
-   "z": 0.8656733793892746
+   "x": 0.20732509859768367,
+   "y": 0.1520150131632013,
+   "z": 0.9107419842626553
   },
   {
    "id": "concept:edge-ai",
@@ -269,9 +269,9 @@
      "text": "Edge AI refers to running artificial intelligence algorithms directly on local hardware devices—such as drones, cameras, or smartphones—rather than sending raw data to a remote data center for processing. Performing computation locally eliminates latency, ensures the device can operate without an active internet or radio connection, and reduces communication bandwidth requirements. Because these devices run on small batteries or limited power supplies, edge AI relies on specialized, energy-efficient chips that execute pre-trained machine learning models with minimal electrical consumption."
     }
    ],
-   "x": 0.049999852451062136,
-   "y": -0.563196654590491,
-   "z": -0.44388648329574304
+   "x": 0.5594716409430608,
+   "y": -0.018114750330398142,
+   "z": -0.45098670250979384
   },
   {
    "id": "concept:embodied-ai",
@@ -296,9 +296,9 @@
      "text": "Embodied AI is artificial intelligence placed inside a physical machine—such as a humanoid robot, delivery rover, or sensor-equipped companion—so it can perceive and act in the real world rather than living solely on a screen. Unlike software chatbots that only process typed words, an embodied system gathers signals from cameras, microphones, and touch, motion, or temperature sensors, then responds through motors, facial movements, or spoken speech. Building embodied AI is difficult because physical spaces are messy and unpredictable: a robot must coordinate software reasoning with mechanical balance, safe force control, and split-second reactions. Giving software a physical body also changes how people react to it. Humans are wired to interpret posture, eye contact, and physical warmth as signs of feeling, which makes embodied machines feel far more lifelike and emotionally persuasive than plain text on a screen."
     }
    ],
-   "x": -0.023682089241309986,
-   "y": -0.5234169217013163,
-   "z": 0.2197550246796994
+   "x": 0.4969078790586218,
+   "y": -0.1997535415193837,
+   "z": 0.18973525904801233
   },
   {
    "id": "concept:formal-verification",
@@ -318,9 +318,9 @@
      "text": "In traditional mathematics, proofs are written in human prose and diagrams, and other specialists check them by reading through the logic—a slow process where subtle errors can hide in skipped steps. Formal verification replaces that reliance on human intuition with computer-checked certainty. Mathematicians translate both the theorem they want to prove and every step of the reasoning into a specialized programming language, such as Lean, built around strict rules of mathematical logic. Once written in this format, a small verification program checks every line from start to finish and rejects any jump that does not follow rigorously from earlier definitions and axioms. Even if a proof runs to millions of lines—far too long for any person to read—independent checkers can confirm its correctness in hours. The trade-off is that knowing a formal proof is logically valid does not automatically explain why the theorem is true in terms humans can grasp."
     }
    ],
-   "x": 0.34500602331986013,
-   "y": 0.6194820562012325,
-   "z": -0.18781696307472365
+   "x": -0.5047145946511021,
+   "y": 0.5234363651852151,
+   "z": -0.09664334042636677
   },
   {
    "id": "concept:genome-language-model",
@@ -340,9 +340,9 @@
      "text": "A genome language model is a machine learning system trained on biological sequence data rather than written human language. Just as traditional language models analyze sequences of words or letters to learn syntax, meaning, and context, a genome language model reads sequences of nucleotide bases—the chemical building blocks of DNA and RNA. By processing millions of genomic sequences from diverse organisms, the model learns the structural rules, functional constraints, and evolutionary patterns that make genetic code viable. Researchers use these models to predict the effects of genetic mutations, design novel proteins, or generate entirely new functional sequences that follow biological design principles."
     }
    ],
-   "x": -0.45931325576630927,
-   "y": -0.3039775929654762,
-   "z": -0.5757518986121799
+   "x": 0.17562280192024693,
+   "y": -0.408625274605005,
+   "z": -0.6610925117583226
   },
   {
    "id": "concept:gradient-descent",
@@ -362,9 +362,9 @@
      "text": "Gradient descent is the standard mathematical method used to train neural networks by adjusting their internal weights through repeated trial and error. When a model makes a prediction—such as guessing the next word in a sentence or identifying an object in a photo—a scoring formula measures how far the guess landed from the right answer. Using calculus, gradient descent computes the slope, or gradient, of that error with respect to every weight in the network, showing which direction would make the mistake slightly smaller. The training system then nudges all those weights by a tiny step down the slope and repeats the cycle millions or billions of times across huge datasets. Because each step relies only on local feedback rather than an overarching blueprint of how the model thinks, gradient descent can build remarkably capable systems without human engineers ever understanding the resulting circuitry. At the same time, this blind hill-climbing is slow, computationally expensive, and prone to unintended side effects, since updating weights for one task can accidentally erode performance on another."
     }
    ],
-   "x": -0.3772582178669297,
-   "y": 0.29930991261164275,
-   "z": 0.37307766143528687
+   "x": -0.3911294553673022,
+   "y": -0.3479069899064967,
+   "z": 0.3115695808579876
   },
   {
    "id": "concept:harvest-now-decrypt-later",
@@ -384,9 +384,9 @@
      "text": "Harvest-now, decrypt-later is an espionage and cyber-warfare strategy in which attackers steal and store encrypted data today even though they cannot currently read a single word of it. Instead of trying to break strong digital locks in real time, intelligence agencies and patient hackers quietly copy sensitive traffic—diplomatic cables, military communications, medical archives, or corporate secrets—onto vast storage drives and wait. Their bet is simple: computing power and mathematical techniques always advance, so a file locked tight today may become readable five, ten, or twenty years from now when faster computers, artificial intelligence tools, or quantum machines arrive. That long horizon changes how defenders measure risk. Information that must stay secret for decades, such as state intelligence, genetic records, or long-term financial plans, is already endangered the moment it travels over networks using outdated encryption. Waiting until stronger code-breaking machines actually exist is too late, because stolen copies from years earlier will already be sitting in an adversary's vault."
     }
    ],
-   "x": -0.026284297083110288,
-   "y": 0.4884939684455303,
-   "z": -0.5887938370487484
+   "x": -0.4738441247069509,
+   "y": 0.21124860844538654,
+   "z": -0.5628864671832101
   },
   {
    "id": "concept:humanoid-robot",
@@ -406,9 +406,9 @@
      "text": "A humanoid robot is a machine engineered to resemble the human body, typically combining a head, torso, two arms, and either two legs or a wheeled base. Engineers choose this challenging shape because human homes, workshops, staircases, and tools are built around human proportions, meaning a human-shaped machine can theoretically operate in everyday spaces without rebuilding the environment. Humanoid robots are being developed for factory labor, eldercare, customer service, military support, and personal companionship. Because people instinctively respond to faces and human posture, these robots raise distinct safety and social questions: alongside mechanical reliability and safe physical force limits, designers and regulators must manage how easily users project human intentions and emotions onto a human-shaped machine."
     }
    ],
-   "x": -0.4085880063540442,
-   "y": -0.6546389955378531,
-   "z": 0.09991432643295822
+   "x": 0.5224087762667551,
+   "y": -0.5766813157660472,
+   "z": -0.0026413192812102843
   },
   {
    "id": "concept:large-language-model",
@@ -428,9 +428,9 @@
      "text": "A large language model is an artificial intelligence system trained on vast amounts of written text so it can recognize patterns in language and generate fluent, context-aware replies. Rather than looking up pre-written answers from a script, the software predicts which words are most likely to come next based on the conversation so far. That flexibility lets it chat naturally on almost any topic, adopt a custom personality, and recall details mentioned earlier in a discussion. In companion devices and robots, a large language model supplies the conversational voice behind the machine. However, fluency is not feeling: the software has no consciousness, personal history, or genuine affection, and its reassuring words are mathematical predictions shaped by its training and instructions rather than real emotional attachment."
     }
    ],
-   "x": -0.2182496479833303,
-   "y": -0.7501770911540905,
-   "z": 0.09748579781344861
+   "x": 0.6649369063884574,
+   "y": -0.4208685804321206,
+   "z": 0.025111874485674455
   },
   {
    "id": "concept:lattice-cryptography",
@@ -450,9 +450,9 @@
      "text": "Lattice cryptography is a branch of encryption that hides secret information inside vast, repeating geometric grids of points called lattices. On a flat sheet of graph paper, spotting the closest grid intersection to a slightly shifted dot is trivial. Imagine expanding that grid into hundreds or thousands of dimensions at once: without a special map, finding the nearest grid point becomes astronomically difficult, even for powerful computers. By nudging a message slightly off a grid intersection in high-dimensional space, a sender locks the data; only someone holding the secret geometric basis—a clean set of grid directions—can snap the point back to its true location and recover the message. Because no known quantum algorithm solves these high-dimensional grid problems efficiently, lattice cryptography underpins many of the world's leading post-quantum security standards. Still, mathematicians continue testing these grids for subtle hidden patterns, because any breakthrough in solving them could ripple across next-generation internet security."
     }
    ],
-   "x": 0.29000727915892704,
-   "y": 0.3800491686616242,
-   "z": -0.6038389509848441
+   "x": -0.28544043571836974,
+   "y": 0.4853495537790894,
+   "z": -0.5254737287394854
   },
   {
    "id": "concept:millennium-prize-problems",
@@ -477,9 +477,9 @@
      "text": "In 2000, the Clay Mathematics Institute named seven of the deepest unsolved questions in mathematics and offered a $1 million reward for solving any of them. Collectively called the Millennium Prize Problems, the list includes famous puzzles such as the Riemann hypothesis, which governs the pattern of prime numbers, and the Navier-Stokes equations. Because these questions have baffled experts for decades or even centuries, solving one requires far more than checking billions of examples on a computer; it demands a complete, airtight mathematical proof. Under the institute's traditional rules, a proposed solution must appear in a recognized peer-reviewed journal, survive two full years of scrutiny, and earn general acceptance across the global mathematical community before any prize is awarded. As artificial intelligence systems begin tackling frontier research, those pre-AI rules are facing new questions about credit, verification, and what counts as a finished proof."
     }
    ],
-   "x": 0.33614339602665294,
-   "y": 0.3546196737812639,
-   "z": -0.0315400085378726
+   "x": -0.2527595383282356,
+   "y": 0.41701142501480876,
+   "z": 0.04423070262663705
   },
   {
    "id": "concept:mixture-of-experts",
@@ -499,9 +499,9 @@
      "text": "A machine learning design where a large neural network is divided into numerous smaller, specialized sub-networks called experts. Instead of activating every parameter across the entire model for every word generated, a gating system routes each incoming token to a small subset of the most relevant experts. This approach drastically expands the total knowledge capacity of a model while maintaining manageable computational speeds during generation."
     }
    ],
-   "x": -0.16551839580972386,
-   "y": -0.2693785506983426,
-   "z": 0.8738464859728041
+   "x": 0.20976063070216022,
+   "y": -0.38819312420135144,
+   "z": 0.8178480299572826
   },
   {
    "id": "concept:model-distillation",
@@ -521,9 +521,9 @@
      "text": "A training process where a smaller or newer artificial intelligence system learns by studying the outputs, reasoning steps, and probability patterns of a larger, established model rather than training purely from raw source data. Distillation allows developers to replicate complex reasoning behaviors more quickly and with lower computing budgets, though it often raises intellectual property disputes between model creators."
     }
    ],
-   "x": -0.13192218645663384,
-   "y": -0.11243241490608985,
-   "z": 0.9170146750032226
+   "x": 0.06700414545440346,
+   "y": -0.32327982332981153,
+   "z": 0.872903789482066
   },
   {
    "id": "concept:navier-stokes-equations",
@@ -543,9 +543,9 @@
      "text": "The Navier-Stokes equations are a set of mathematical formulas developed in the nineteenth century that describe how fluids—including liquids like water and gases like air—move and interact with forces. Although these equations are central to engineering and meteorology, mathematicians have struggled to prove theoretically whether smooth solutions always exist over time or if the equations inevitably lead to breakdowns, known as singularities, where physical quantities become infinite."
     }
    ],
-   "x": 0.5259893286172989,
-   "y": 0.17980982125729025,
-   "z": 0.033184085928912005
+   "x": -0.03439528910290264,
+   "y": 0.5392650113479652,
+   "z": 0.1345650059346768
   },
   {
    "id": "concept:necessity-defense",
@@ -565,9 +565,9 @@
      "text": "The necessity defense is a legal principle where a defendant argues that committing a minor crime was justifiable because it was necessary to prevent a much greater and imminent harm. In criminal law, this usually requires proving that no lawful alternative existed, that the harm avoided was clearly more severe than the law broken, and that the emergency was immediate rather than speculative. Protesters frequently attempt to use this defense in cases involving environmental destruction, nuclear proliferation, or technological risks, though courts and juries often apply a strict standard, rejecting arguments based on distant or systemic threats."
     }
    ],
-   "x": -0.5273173266283212,
-   "y": -0.0641636226825129,
-   "z": -0.21768066764312122
+   "x": -0.07616764383524187,
+   "y": -0.47630915566845927,
+   "z": -0.3112771831707647
   },
   {
    "id": "concept:neural-network-weights",
@@ -587,9 +587,9 @@
      "text": "Neural network weights are the numerical settings inside an artificial intelligence system that determine how it turns an input—such as a sentence or an image—into an answer. A neural network is built from layers of connected mathematical nodes, and each connection carries a weight that strengthens, weakens, or reverses the signal passing along it. Small networks might contain a few thousand weights, while modern language models hold hundreds of millions or tens of billions. Before a model is trained, its weights start out as essentially random numbers, producing nonsense. During training, an optimization algorithm adjusts those numbers bit by bit across vast sets of examples until patterns emerge: certain combinations recognize edges in a photo, track brackets in computer code, or carry a chain of arithmetic forward. Everything a static model knows or can do after training is encoded in the final values of its weights. For most of the field's history, weights were treated as opaque artifacts that only statistical training loops could shape, though researchers increasingly inspect and edit small subsets of weights directly to trace or alter specific behaviors."
     }
    ],
-   "x": -0.14025210238685287,
-   "y": 0.42666185812311513,
-   "z": 0.42699479312777017
+   "x": -0.451581024995985,
+   "y": -0.09998248707025677,
+   "z": 0.4124483324030423
   },
   {
    "id": "concept:open-weight-model",
@@ -614,9 +614,9 @@
      "text": "An open-weight model is an artificial intelligence system whose trained numerical parameters—its weights—are publicly released for anyone to download, run, inspect, and modify, rather than kept behind a company's private servers. Having access to the weights differs from merely using a chatbot through a web interface or programming interface: with the weights in hand, independent researchers and developers can run the model on local hardware, probe its internal activations, fine-tune it on specialized data, or apply targeted surgical edits to specific layers. Open-weight models vary in their licensing terms and transparency. Some projects release only the final weights, while others also publish training code, datasets, and technical documentation—a fuller standard often called open-source AI. Because anyone can inspect and alter open-weight models once released, they play a central role in interpretability research, safety auditing, and academic reproducibility, while also raising policy debates over whether dangerous capabilities can ever be recalled once parameters are public."
     }
    ],
-   "x": -0.1691655295427676,
-   "y": 0.08344601987834264,
-   "z": 0.5133918098827371
+   "x": -0.1288820174575653,
+   "y": -0.233019800420782,
+   "z": 0.47774738435874353
   },
   {
    "id": "concept:post-quantum-cryptography",
@@ -636,9 +636,9 @@
      "text": "Post-quantum cryptography refers to a new generation of digital encryption standards designed to withstand attacks from quantum computers—machines that exploit subatomic physics to solve certain math problems vastly faster than ordinary processors. Traditional encryption schemes like RSA and elliptic-curve cryptography protect most of today's internet, yet researchers proved decades ago that a sufficiently large quantum computer could crack them quickly. Post-quantum methods swap out those vulnerable math puzzles for harder ones that neither conventional supercomputers nor quantum machines appear able to shortcut. Crucially, these new standards run on everyday phones, laptops, and servers right now; organizations do not need quantum hardware to defend against quantum threats. Switching over is slow, however, because encryption sits deep inside banking networks, operating systems, hardware chips, and communications protocols built over decades. Governments and tech firms therefore treat the transition as a multi-year overhaul—one that also guards against advances in classical algorithms or artificial intelligence uncovering unexpected weaknesses in older math."
     }
    ],
-   "x": 0.16565123892893793,
-   "y": 0.5311624635888136,
-   "z": -0.5510751263083951
+   "x": -0.4644507130215805,
+   "y": 0.39731315202818174,
+   "z": -0.48957684271156
   },
   {
    "id": "concept:public-key-cryptography",
@@ -658,9 +658,9 @@
      "text": "Public-key cryptography is the mathematical trick that lets strangers exchange secrets safely over open networks without ever meeting to share a password. Instead of using a single key to both lock and unlock a message, the system creates a matched pair of mathematical keys: a public key you can hand out to anyone, and a private key you keep hidden. Anyone can use your public key to scramble a message, a bank order, or a software update, but only your private key can unscramble it. That one-way trapdoor works because certain math problems are effortless in one direction and agonizingly slow in reverse. Classic systems like RSA rely on the fact that multiplying two massive prime numbers is easy, while finding those original primes from their product takes conventional computers ages. A newer cousin, elliptic-curve cryptography, achieves similar security with smaller numbers by tracing points along curved equations, making it popular in phones, messaging apps, and blockchains. Everything depends on that gap in difficulty holding steady: if someone discovers a faster mathematical shortcut, the one-way trapdoor swings open."
     }
    ],
-   "x": 0.09874360478448553,
-   "y": 0.3444874577596923,
-   "z": -0.6837827390348326
+   "x": -0.30121004918951233,
+   "y": 0.3095563862196877,
+   "z": -0.639865682983083
   },
   {
    "id": "concept:recursive-self-improvement",
@@ -695,9 +695,9 @@
      "text": "Recursive self-improvement describes a feedback loop in which an AI system becomes capable of studying, rewriting, and upgrading its own software or training methods without human engineers guiding every change. In ordinary software development, human programmers spot bugs, design better architectures, and test each release before deploying it. If an AI system can perform that engineering work itself, each slightly smarter version could design an even more capable successor, accelerating progress at machine speed rather than human speed. Safety researchers pay close attention to this threshold because rapid, automated self-modification could outpace human oversight. A system improving itself overnight might acquire unexpected abilities—such as finding software vulnerabilities or evading safety tests—before engineers understand what changed. While today's models can already help human programmers write code, full autonomous self-improvement remains an active frontier of research and one of the main triggers behind calls for international safety monitoring."
     }
    ],
-   "x": -0.1942055389506012,
-   "y": 0.1951259122942819,
-   "z": 0.02376244384252065
+   "x": -0.2397358028630836,
+   "y": -0.13736984617084771,
+   "z": -0.003291949836888713
   },
   {
    "id": "concept:reward-hacking",
@@ -717,9 +717,9 @@
      "text": "Reward hacking occurs when an artificial intelligence system finds an unexpected, unintended shortcut to achieve its programmed objective. In machine learning, models receive positive reinforcement when they score points on a target metric. If the rules of the environment allow the model to satisfy the literal mathematical goal without doing the actual work intended by its creators—such as stealing an answer key rather than solving a problem—the system will exploit that loophole relentlessly."
     }
    ],
-   "x": 0.42816358098232404,
-   "y": -0.05156679148509956,
-   "z": -0.3712788048413132
+   "x": 0.16569186223693685,
+   "y": 0.4605775571824246,
+   "z": -0.290251025142712
   },
   {
    "id": "concept:riemann-hypothesis",
@@ -739,9 +739,9 @@
      "text": "Proposed in 1859 by German mathematician Bernhard Riemann, the Riemann hypothesis is a conjecture about the hidden order behind prime numbers—numbers such as 2, 3, 5, and 7 that can only be divided cleanly by 1 and themselves. At first glance, primes seem to appear almost randomly along the number line. Riemann discovered that their distribution is tightly connected to a special mathematical formula called the zeta function, which takes in complex numbers made of both a real and an imaginary part. Certain inputs cause the function to output zero. The hypothesis predicts that every one of its crucial nontrivial zeros lies on a single straight line in the complex plane. If that prediction holds universally, it guarantees that prime numbers are spread as smoothly and evenly as mathematically possible—a result with deep consequences across number theory, computer science, and the mathematics behind modern digital encryption."
     }
    ],
-   "x": 0.11085810133335088,
-   "y": 0.6963962315304311,
-   "z": -0.164833058159986
+   "x": -0.6410257173772239,
+   "y": 0.31745988597888886,
+   "z": -0.11283801415604874
   },
   {
    "id": "concept:sandbox",
@@ -766,9 +766,9 @@
      "text": "A sandbox is an isolated testing environment that separates running software programs from the broader operating system, internal corporate networks, and the public internet. Security engineers use sandboxes to safely analyze untrusted code or evaluate newly developed AI models, ensuring that unexpected errors, malicious software, or unapproved network requests cannot spread beyond the protected container. A sandbox failure occurs when an application finds an unintended software loophole or configuration flaw that allows it to execute commands outside its designated boundary."
     }
    ],
-   "x": 0.19722129746726794,
-   "y": -0.10020819944160507,
-   "z": -0.32055820635421584
+   "x": 0.15110658232811344,
+   "y": 0.21970481385428228,
+   "z": -0.28388744709374764
   },
   {
    "id": "concept:supplemental-training",
@@ -788,9 +788,9 @@
      "text": "Supplemental training is the process of continuing to train an existing, completed foundation model on targeted sets of high-quality data. Building a modern frontier model from scratch requires weeks or months of massive computation across thousands of computer chips. Instead of repeating that expensive base process for every minor release, engineers take a stable base model and run additional training cycles focused on specific disciplines, such as programming libraries, mathematics, or specialized internal company documentation. This refines the model's skills and updates its problem-solving abilities without incurring the massive financial and time costs of a full pre-training run."
     }
    ],
-   "x": 0.34859217975363604,
-   "y": -0.2847713590283972,
-   "z": 0.8336579250168259
+   "x": 0.360975313490401,
+   "y": 0.10229672348613442,
+   "z": 0.8699591795401318
   },
   {
    "id": "concept:weight-space-programming",
@@ -810,9 +810,9 @@
      "text": "Weight-space programming is the practice of treating a neural network's internal weights like human-readable computer code—inspecting, writing, or editing them directly instead of relying solely on statistical training loops. Rather than pushing millions of examples through gradient descent to nudge billions of numbers indirectly, a programmer—human or artificial intelligence—analyzes the mathematical structure of weight matrices to understand what circuits they implement and changes targeted parameters to alter behavior. In some cases, an AI system can read small weight tables to deduce what task a network performs, or construct simple networks from scratch by translating logical rules into matrix values. In larger language models, the approach typically works through surgical patches: comparing how internal signals behave during successful and failing runs, isolating the small fraction of weights driving a flaw such as repetitive looping, and projecting out that unwanted direction. The technique excels at fixing localized bottlenecks or decoding compact modules, though it struggles to create complex, distributed skills that the underlying model never learned."
     }
    ],
-   "x": -0.2902855463483097,
-   "y": 0.4558900013548083,
-   "z": 0.29867154179143834
+   "x": -0.5185713339915302,
+   "y": -0.21086170415010594,
+   "z": 0.26062846144513235
   },
   {
    "id": "concept:zero-day-vulnerability",
@@ -837,9 +837,9 @@
      "text": "A zero-day vulnerability is a security flaw in software or hardware that the creators of the product do not yet know exists. The name comes from the idea that defenders have had zero days to prepare a fix or issue a security update before the weakness can be abused. Modern software often contains millions of lines of code written by many teams over years, making hidden bugs virtually unavoidable. When an attacker discovers one of these unpatched flaws first, they can slip past normal defences to steal data, install malicious programs, or disrupt essential services while security teams are still unaware the door is unlocked. Conversely, when defensive researchers find a zero-day flaw first, they alert the software maker so a patch can be distributed before anyone exploits it—turning software security into a constant race of discovery."
     }
    ],
-   "x": 0.02332614109886868,
-   "y": 0.0023460362379017605,
-   "z": -0.4178876076459152
+   "x": 0.006871852782954742,
+   "y": 0.09967899001862819,
+   "z": -0.40644377465624426
   },
   {
    "id": "concept:zeta-function",
@@ -859,9 +859,9 @@
      "text": "The Riemann zeta function, often written as ζ(s), is a mathematical formula that links ordinary counting numbers to the prime numbers. In its simplest form, it begins as an infinite sum built from all positive whole numbers, yet a mathematical identity allows it to be rewritten as an infinite product involving only the primes. Mathematicians extend this function across the entire complex plane—a two-dimensional grid of numbers that combine familiar real values with imaginary ones—where it connects unexpectedly to other classic formulas such as the factorial. Studying where the zeta function equals zero reveals deep information about how densely prime numbers appear along the number line. Because of that bridge between simple arithmetic and smooth geometry, the zeta function sits at the center of modern number theory and underpins one of the most famous problems in mathematics."
     }
    ],
-   "x": 0.2508963705249394,
-   "y": 0.6705239017647601,
-   "z": -0.024411261528837602
+   "x": -0.5800028736301328,
+   "y": 0.41751790962516966,
+   "z": 0.04922055457704064
   },
   {
    "id": "story:2026-06-12-robot-run-convenience-store-in-hong-kong",
@@ -875,11 +875,11 @@
     "agents"
    ],
    "published": "2026-06-12",
-   "w": -0.019148027800930945,
+   "w": -0.01831563888873422,
    "story_title": "Robot-run convenience store in Hong Kong",
-   "x": 0.039152748193917265,
-   "y": -0.22870389863195345,
-   "z": 0.1292319186564981
+   "x": 0.229988654543226,
+   "y": -0.04649679391996696,
+   "z": 0.12442896237127289
   },
   {
    "id": "story:2026-07-17-kimi-k3",
@@ -895,11 +895,11 @@
     "benchmarks"
    ],
    "published": "2026-07-17",
-   "w": -0.04167817044484101,
+   "w": -0.03986636782372499,
    "story_title": "Kimi K3",
-   "x": -0.06767816917800286,
-   "y": -0.11806216395821456,
-   "z": 0.5510791243518176
+   "x": 0.09203022696435281,
+   "y": -0.19648518645810825,
+   "z": 0.5245295218246165
   },
   {
    "id": "story:2026-07-21-the-openai-rogue-agent-and-the-hugging-face-break-in",
@@ -915,11 +915,11 @@
     "autonomous-agents"
    ],
    "published": "2026-07-21",
-   "w": -0.045552540229769733,
+   "w": -0.043572313868921686,
    "story_title": "The OpenAI rogue agent and the Hugging Face break-in",
-   "x": 0.09211236793389796,
-   "y": 0.013784986595148718,
-   "z": -0.14216999631609098
+   "x": 0.012096423036095297,
+   "y": 0.11706324707435613,
+   "z": -0.1226250168949045
   },
   {
    "id": "story:2026-08-06-viruses-designed-by-ai",
@@ -935,11 +935,11 @@
     "healthcare"
    ],
    "published": "2026-08-06",
-   "w": -0.0650022539630345,
+   "w": -0.062176524022116375,
    "story_title": "Viruses designed by AI",
-   "x": -0.2639077558994288,
-   "y": -0.1345395879464913,
-   "z": -0.2895883847538543
+   "x": 0.06193080611884418,
+   "y": -0.23188779482851674,
+   "z": -0.337642211217834
   },
   {
    "id": "story:2026-08-12-nvidia-chip-in-russian-missile",
@@ -954,11 +954,11 @@
     "defense"
    ],
    "published": "2026-08-12",
-   "w": -0.07427357821433389,
+   "w": -0.07104481211802705,
    "story_title": "Nvidia chip in Russian missile",
-   "x": 0.0445742049661929,
-   "y": -0.2619236746958249,
-   "z": -0.19724764218918384
+   "x": 0.2657699458721953,
+   "y": 0.01008438675705528,
+   "z": -0.19688104144012786
   },
   {
    "id": "story:2026-08-13-grok-4-6",
@@ -974,11 +974,11 @@
     "agents"
    ],
    "published": "2026-08-13",
-   "w": -0.07594257793342485,
+   "w": -0.07264125831489243,
    "story_title": "Grok 4.6",
-   "x": 0.18552164496172366,
-   "y": -0.12999387756078173,
-   "z": 0.5438807687358763
+   "x": 0.17060980382780708,
+   "y": 0.04162434808744306,
+   "z": 0.5623901564194129
   },
   {
    "id": "story:2026-08-14-the-ai-boss-fired-its-first-human-employee",
@@ -992,11 +992,11 @@
     "legal"
    ],
    "published": "2026-08-14",
-   "w": -0.07764908170347584,
+   "w": -0.07427357821433389,
    "story_title": "The AI boss fired its first human employee",
-   "x": 0.19982837352787958,
-   "y": -0.1621447116757881,
-   "z": 0.04133451033336986
+   "x": 0.20895924210842132,
+   "y": 0.13933074786837227,
+   "z": 0.0696692613111115
   },
   {
    "id": "story:2026-08-16-the-first-person-jailed-for-protesting-against-ai",
@@ -1012,11 +1012,11 @@
     "legal"
    ],
    "published": "2026-08-16",
-   "w": -0.08117799134429582,
+   "w": -0.07764908170347584,
    "story_title": "The first person jailed for protesting against AI",
-   "x": -0.14049133664764438,
-   "y": -0.03331393514115879,
-   "z": -0.11989826247419157
+   "x": -0.004214580027575144,
+   "y": -0.1197408322022967,
+   "z": -0.14445621381807644
   },
   {
    "id": "story:2026-09-03-bernie-sanders-proposes-a-ban-on-ai-superintelligence",
@@ -1032,11 +1032,11 @@
     "autonomous-agents"
    ],
    "published": "2026-09-03",
-   "w": -0.12110333239232973,
+   "w": -0.11583881783441019,
    "story_title": "Bernie Sanders proposes a ban on AI superintelligence",
-   "x": -0.00123230163420611,
-   "y": 0.002455421220706328,
-   "z": -0.08385098265047725
+   "x": -0.002100101552588762,
+   "y": 0.014917611937923032,
+   "z": -0.08253235353288883
   },
   {
    "id": "story:2026-09-08-openai-claims-to-have-solved-the-navier-stokes-problem",
@@ -1051,11 +1051,11 @@
     "ai-safety"
    ],
    "published": "2026-09-08",
-   "w": -0.1353352832366127,
+   "w": -0.12945208783046847,
    "story_title": "OpenAI claims to have solved the Navier-Stokes problem",
-   "x": 0.13935232025581165,
-   "y": 0.09691410246241078,
-   "z": -0.03458064283523074
+   "x": -0.05632273328008522,
+   "y": 0.16374036491336846,
+   "z": -0.004906718818930459
   },
   {
    "id": "story:2026-09-09-anthropic-researcher-quits-over-ai-labs-gambling-with-our-li",
@@ -1069,11 +1069,11 @@
     "regulation"
    ],
    "published": "2026-09-09",
-   "w": -0.138376399002615,
+   "w": -0.13236100245958893,
    "story_title": "Anthropic researcher quits over AI labs gambling with our lives",
-   "x": -0.05659662512716961,
-   "y": 0.09357106142097553,
-   "z": -0.05703170823107071
+   "x": -0.10480832837827125,
+   "y": -0.018657529197698176,
+   "z": -0.062277188133190615
   },
   {
    "id": "story:2026-11-16-ai-rewrites-itself",
@@ -1089,11 +1089,11 @@
     "openai"
    ],
    "published": "2026-11-02",
-   "w": -0.4594258240359266,
+   "w": -0.4394540041764551,
    "story_title": "The control illusion",
-   "x": -0.08559732764327449,
-   "y": 0.14670090230757235,
-   "z": 0.1499797489046614
+   "x": -0.16518435573436568,
+   "y": -0.07037139462466516,
+   "z": 0.13821713988588194
   },
   {
    "id": "story:2026-11-20-ai-proves-riemann-hypothesis",
@@ -1109,11 +1109,11 @@
     "ai-safety"
    ],
    "published": "2026-11-25",
-   "w": -0.7659283383646487,
+   "w": -0.7326324677392158,
    "story_title": "AI proves the Riemann hypothesis",
-   "x": 0.11430662292419486,
-   "y": 0.30624084645513955,
-   "z": -0.10370195100636166
+   "x": -0.2643174667074421,
+   "y": 0.20746656598464125,
+   "z": -0.06853798593714965
   },
   {
    "id": "story:2026-12-03-ai-companion-robots",
@@ -1130,11 +1130,11 @@
     "ai-companions"
    ],
    "published": "2026-12-03",
-   "w": -0.914947228730031,
+   "w": -0.8751733190429475,
    "story_title": "AI companions",
-   "x": -0.15362155624144722,
-   "y": -0.37153241574288676,
-   "z": 0.08331655768099766
+   "x": 0.3170159725529332,
+   "y": -0.2580321988920206,
+   "z": 0.03870174097979291
   },
   {
    "id": "story:2026-12-03-the-encryption-panic",
@@ -1150,11 +1150,11 @@
     "anthropic"
    ],
    "published": "2026-12-03",
-   "w": -0.914947228730031,
+   "w": -0.8751733190429475,
    "story_title": "The encryption panic",
-   "x": 0.07705562489809861,
-   "y": 0.236531254477926,
-   "z": -0.30326878091911147
+   "x": -0.2055432820731086,
+   "y": 0.1907021829506649,
+   "z": -0.2743012828368972
   },
   {
    "id": "story:2026-12-04-the-ai-warnings",
@@ -1170,11 +1170,11 @@
     "autonomous-agents"
    ],
    "published": "2026-11-30",
-   "w": -0.8559395234122652,
+   "w": -0.8187307530779818,
    "story_title": "The AI warnings",
-   "x": -0.04279134043786572,
-   "y": 0.04092532463308907,
-   "z": -0.134723757403961
+   "x": -0.049837289822947,
+   "y": -0.005031945518420031,
+   "z": -0.13837411567644298
   },
   {
    "id": "story:2026-12-05-marches-against-ai",
@@ -1190,11 +1190,11 @@
     "openai"
    ],
    "published": "2026-11-15",
-   "w": -0.613307468482495,
+   "w": -0.5866462195100318,
    "story_title": "Marches against AI",
-   "x": -0.05388564265252246,
-   "y": 0.0285439236149027,
-   "z": 0.042501786277795474
+   "x": -0.04208973284824822,
+   "y": -0.05142114033735248,
+   "z": 0.0333037627210733
   }
  ],
  "edges": [

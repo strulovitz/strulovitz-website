@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-05-marches-against-ai",
+ "model_id": "openai/gpt-6.1-terra",
+ "model_slug": "openai--gpt-6.1-terra",
+ "kind": "story",
+ "concept_slug": null,
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2321403200,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "Create a grounded editorial illustration of distinct AI protests: in the foreground, a London street march moves from a broadcasting building towards government with banners calling for public-led AI rules and a pause on data centres; nearby, a proposed data centre sits on a landscape plan. In the background, separate smaller crowds in other cities carry a banner calling for a US–China treaty to halt the race toward superintelligence. Include a distant diplomatic table with two national delegations and an unsigned agreement, showing the gap between protest demands and broad official statements. Make the gatherings visibly separate, avoid invented slogans or logos, and keep the tone sober rather than apocalyptic.",
+ "rendered_at_utc": "2026-12-08T20:55:16+00:00",
+ "seconds_waited": 370.9,
+ "vram_free_gb_before_start": 10.57
+}

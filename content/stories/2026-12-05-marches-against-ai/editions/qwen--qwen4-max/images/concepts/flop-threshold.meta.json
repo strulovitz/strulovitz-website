@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-05-marches-against-ai",
+ "model_id": "qwen/qwen4-max",
+ "model_slug": "qwen--qwen4-max",
+ "kind": "concept",
+ "concept_slug": "flop-threshold",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2321403200,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A single flat vector illustration in a muted industrial palette with one red warning accent and no text: a vast warehouse of identical server racks drawn as neat repeating blocks, fed by a thick cable that passes through a large circular meter with a needle; a bold red line marks a point on the meter's dial and just past it a heavy shutter is drawn half-closed across the cable; beside the warehouse a stack of identical chip squares sits on a pallet with a tally-mark counting grid above it, and a tiny inspector figure with a clipboard checks the stack; overhead, a faint dotted curve rises past the red line to suggest capability growing while the dial stays fixed. Isometric perspective, clean geometry, no logos.",
+ "rendered_at_utc": "2026-12-09T20:49:27+00:00",
+ "seconds_waited": 308.8,
+ "vram_free_gb_before_start": 10.93
+}

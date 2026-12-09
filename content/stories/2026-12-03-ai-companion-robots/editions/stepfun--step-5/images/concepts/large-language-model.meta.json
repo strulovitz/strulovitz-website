@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-ai-companion-robots",
+ "model_id": "stepfun/step-5",
+ "model_slug": "stepfun--step-5",
+ "kind": "concept",
+ "concept_slug": "large-language-model",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2510586358,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A transparent dialogue panel beside a small humanoid robot displays a flowing exchange between a person and the machine, with visible words arranged as language patterns within a neural network; simple labels distinguish the human input and the generated response, without suggesting genuine emotion.",
+ "rendered_at_utc": "2026-12-09T21:50:41+00:00",
+ "seconds_waited": 414.5,
+ "vram_free_gb_before_start": 10.93
+}

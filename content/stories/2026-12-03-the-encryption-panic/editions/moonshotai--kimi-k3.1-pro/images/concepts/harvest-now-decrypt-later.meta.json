@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-the-encryption-panic",
+ "model_id": "moonshotai/kimi-k3.1-pro",
+ "model_slug": "moonshotai--kimi-k3.1-pro",
+ "kind": "concept",
+ "concept_slug": "harvest-now-decrypt-later",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3051659884,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A single warehouse scene explaining delayed decryption. At the entrance, an attacker quietly copies sealed, pattern-covered data canisters from networks carrying medical, financial and government records; the originals remain in place, showing that this is collection rather than immediate reading. The copied canisters move into rows of long-term storage beneath a sequence of calendar pages stretching into the future. At the far end, a much more advanced computing device attempts to open one canister with a newly discovered mathematical key: one weak container cracks ominously, while a strongly protected container remains opaque. The image should make the time delay unmistakable and show that future decryption is a possibility, not a certainty. No words or captions.",
+ "rendered_at_utc": "2026-12-08T18:29:19+00:00",
+ "seconds_waited": 274.7,
+ "vram_free_gb_before_start": 9.72
+}

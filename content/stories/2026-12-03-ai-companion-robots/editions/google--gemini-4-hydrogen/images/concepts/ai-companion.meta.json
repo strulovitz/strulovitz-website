@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-ai-companion-robots",
+ "model_id": "google/gemini-4-hydrogen",
+ "model_slug": "google--gemini-4-hydrogen",
+ "kind": "concept",
+ "concept_slug": "ai-companion",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 2510586358,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A thoughtful editorial illustration of a person sitting alone at a dimly lit table looking warmly at a glowing holographic figure rising from a smartphone and a tabletop robot speaker, while faint silhouettes of real people walk past a bright window in the background, capturing both the comfort of simulated closeness and the quiet distance from everyday human life.",
+ "rendered_at_utc": "2026-12-08T15:09:37+00:00",
+ "seconds_waited": 380.1,
+ "vram_free_gb_before_start": 10.57
+}

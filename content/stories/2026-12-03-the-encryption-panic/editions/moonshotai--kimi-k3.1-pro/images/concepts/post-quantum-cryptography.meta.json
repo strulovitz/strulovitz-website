@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-the-encryption-panic",
+ "model_id": "moonshotai/kimi-k3.1-pro",
+ "model_slug": "moonshotai--kimi-k3.1-pro",
+ "kind": "concept",
+ "concept_slug": "post-quantum-cryptography",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3051659884,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "One editorial illustration showing cryptography being replaced before a future machine arrives. In the foreground, engineers using ordinary laptops and network equipment install a new lock built from an intricate, interlocking lattice around streams of encrypted data. Beside it stands an older lock based on a simple arch of numbers and curves. In the background, beyond a clear timeline receding into the distance, a large but dormant quantum computer casts a beam that fractures the old arch, while the foreground lattice remains intact. The engineers work methodically with inventories and replacement components rather than fighting an active disaster, making clear that the new algorithms run on today’s hardware and that migration is preparation. No captions or brand logos.",
+ "rendered_at_utc": "2026-12-08T18:37:14+00:00",
+ "seconds_waited": 472.3,
+ "vram_free_gb_before_start": 10.93
+}

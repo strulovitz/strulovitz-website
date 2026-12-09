@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-04-the-ai-warnings",
+ "model_id": "moonshotai/kimi-k3.1-pro",
+ "model_slug": "moonshotai--kimi-k3.1-pro",
+ "kind": "concept",
+ "concept_slug": "safety-guardrails",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 215298249,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A single isometric cutaway of an AI data centre connected to useful everyday tools, surrounded by several distinct protective layers rather than one wall: a laboratory clipboard for pre-release testing, an independent inspector looking through a transparent audit window, locked gates limiting access to data and external software, a monitor recording each action, and a large accessible stop control under a human supervisor’s hand. Some safe outputs pass through the layers, while a hazardous action is stopped and logged. Use clear visual icons and restrained colours, with no humanoid robot, making plain that guardrails are overlapping technical and institutional checks that reduce risk without promising perfection.",
+ "rendered_at_utc": "2026-12-08T20:49:04+00:00",
+ "seconds_waited": 257.3,
+ "vram_free_gb_before_start": 9.72
+}

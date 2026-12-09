@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-20-ai-proves-riemann-hypothesis",
+ "model_id": "minimax/minimax-m4",
+ "model_slug": "minimax--minimax-m4",
+ "kind": "concept",
+ "concept_slug": "millennium-prize-problems",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3257316728,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "Draw a symmetrical grand hall containing seven tall sealed doors, each bearing a different mathematical motif, including a zeta symbol and a swirling fluid pattern. Every door has a $1 million prize plaque, establishing that these are seven separate challenges. Before the doors stands one shared gate with four distinct locks labelled “recognised journal,” “two years,” “general acceptance,” and “satisfactory answer.” A scroll, a calendar, a globe of mathematicians and a completed proof each visually correspond to one lock. At the front, a human mathematician and a glowing AI system stand beside an unfinished balance scale, suggesting that the rules predate this kind of collaboration and do not clearly settle shared credit.",
+ "rendered_at_utc": "2026-12-08T13:15:27+00:00",
+ "seconds_waited": 475.5,
+ "vram_free_gb_before_start": 10.57
+}

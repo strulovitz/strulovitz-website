@@ -1,0 +1,18 @@
+{
+ "story": "2026-11-16-ai-rewrites-itself",
+ "model_id": "z-ai/glm-5.4",
+ "model_slug": "z-ai--glm-5.4",
+ "kind": "concept",
+ "concept_slug": "model-weights",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 500154328,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A vast dark wall covered with thousands of small numbered dials, like a colossal mixing console stretching beyond the frame. Over one small patch, a magnifying circle enlarges a few dials that glow amber while a hand turns one of them with fine tweezers; every other dial stays grey and untouched. Warm light on the edited patch makes clear that the model's behavior lives in these settings and only a tiny few are being changed.",
+ "rendered_at_utc": "2026-12-09T10:45:49+00:00",
+ "seconds_waited": 558.8,
+ "vram_free_gb_before_start": 10.93
+}

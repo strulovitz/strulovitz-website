@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-the-encryption-panic",
+ "model_id": "stepfun/step-5",
+ "model_slug": "stepfun--step-5",
+ "kind": "concept",
+ "concept_slug": "harvest-now-decrypt-later",
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3051659884,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A clear organizational metaphor for harvesting encrypted data now for decryption later. Show a warehouse of neat sealed glass data capsules being filled by streams of coded packets, stamped with dates going back in time. Each capsule carries a small keyhole and a clock icon demonstrating sensitive information remains valuable in the future. Alongside, a futuristic cryptanalysis device is being built piece by piece outside, while at the right a bright new post-quantum lock wraps newly arriving data capsules in a protective lattice shield. Use a warm cream background, black technical line drawings, and restrained teal highlights, in an infographic editorial style without human figures or text-heavy labels.",
+ "rendered_at_utc": "2026-12-09T15:40:21+00:00",
+ "seconds_waited": 447.2,
+ "vram_free_gb_before_start": 10.93
+}

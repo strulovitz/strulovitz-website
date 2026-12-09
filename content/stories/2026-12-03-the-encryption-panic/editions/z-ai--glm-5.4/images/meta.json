@@ -1,0 +1,18 @@
+{
+ "story": "2026-12-03-the-encryption-panic",
+ "model_id": "z-ai/glm-5.4",
+ "model_slug": "z-ai--glm-5.4",
+ "kind": "story",
+ "concept_slug": null,
+ "image_model": "flux2-dev",
+ "quantization": "Q4_K_M",
+ "seed": 3051659884,
+ "steps": 28,
+ "guidance": 4.0,
+ "width": 1024,
+ "height": 1024,
+ "prompt": "A huge old brass padlock holds shut a vault door covered with familiar icons of digital life — a bank, a hospital, chat bubbles, a passport — while on one side a robotic arm and a ghostly quantum machine probe the lock's mechanism; on the other side engineers hurry to bolt a new, heavier lattice-patterned lock into place, urged on by a badge-wearing official holding a stopwatch; through a barred window in the background, silhouettes stack sealed boxes in a warehouse; in the foreground an ordinary person calmly taps 'update' on a phone.",
+ "rendered_at_utc": "2026-12-09T15:26:40+00:00",
+ "seconds_waited": 564.0,
+ "vram_free_gb_before_start": 10.93
+}
