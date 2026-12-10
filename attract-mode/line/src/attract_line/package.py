@@ -28,6 +28,37 @@ PACKAGES = AM / "packages"
 UPLOAD = BIG / "packages"
 KITS = AM / "kits"
 
+
+def source_folder(name: str, edition: str = "en") -> pathlib.Path:
+    """English is the source at levels/NAME; another edition lives beside it
+    under levels/NAME/editions/EDITION (D138)."""
+    base = LEVELS / name
+    if edition == "en":
+        return base
+    return base / "editions" / edition
+
+
+def pack_root(name: str, edition: str = "en") -> pathlib.Path:
+    if edition == "en":
+        return PACKAGES / f"level-{name}"
+    return PACKAGES / f"level-{name}-{edition}"
+
+
+def upload_root(name: str, edition: str = "en") -> pathlib.Path:
+    if edition == "en":
+        return UPLOAD / f"level-{name}"
+    return UPLOAD / f"level-{name}-{edition}"
+
+
+def edition_suffix(edition: str) -> str:
+    return "" if edition == "en" else "-" + edition
+
+
+def edition_title(edition: str) -> str:
+    if edition == "he":
+        return " (Hebrew)"
+    return "" if edition == "en" else " (" + edition + ")"
+
 KIND_TAG = re.compile(r"\((.+)\)")
 TITLES = {
     1: "The mirror twin 🪞: find the distance from the lamp to the spot. 📏",
@@ -243,29 +274,30 @@ def manifest(title: str, identifier: str, files: list[str] | None = None,
 """
 
 
-def build_guide(name: str) -> pathlib.Path:
-    folder = LEVELS / name
-    numbers = level.load_numbers(folder)
+def build_guide(name: str, edition: str = "en") -> pathlib.Path:
+    base = LEVELS / name
+    folder = source_folder(name, edition)
+    numbers = level.load_numbers(base)
     pages = level.parse_pages((folder / "guide.md").read_text(encoding="utf-8"))
-    out = PACKAGES / f"level-{name}" / "guide"
+    out = pack_root(name, edition) / "guide"
     if out.exists():
         shutil.rmtree(out)
     out.mkdir(parents=True)
     (out / "index.html").write_text(guide_html(name, pages, numbers), encoding="utf-8")
     (out / "player.js").write_text(guide_js(), encoding="utf-8")
     (out / "look.css").write_text(look_css(), encoding="utf-8")
-    pic_names = sorted(p.name for p in (folder / "pictures").glob("*") if p.suffix.lower() in (".svg", ".jpg", ".png"))
+    pic_names = sorted(p.name for p in (base / "pictures").glob("*") if p.suffix.lower() in (".svg", ".jpg", ".png"))
     guide_files = ["index.html", "player.js", "look.css"] + ["pictures/" + n for n in pic_names]
     (out / "imsmanifest.xml").write_text(
-        manifest("How does a mirror know what stands in front of it? -- Guide",
-                 f"am-level-{name}-guide", guide_files), encoding="utf-8")
+        manifest("How does a mirror know what stands in front of it? -- Guide" + edition_title(edition),
+                 f"am-level-{name}{edition_suffix(edition)}-guide", guide_files), encoding="utf-8")
     pics = out / "pictures"
     pics.mkdir()
-    src = folder / "pictures"
+    src = base / "pictures"
     for pattern in ("*.svg", "*.jpg", "*.png"):
         for path in src.glob(pattern):
             shutil.copy2(path, pics / path.name)
-    upload = UPLOAD / f"level-{name}" / "guide"
+    upload = upload_root(name, edition) / "guide"
     if upload.exists():
         shutil.rmtree(upload)
     shutil.copytree(out, upload)
@@ -475,8 +507,8 @@ button { font-size: 18px; min-height: 48px; padding: 8px 16px; border-radius: 8p
 """
 
 
-def read_questions(name: str, numbers) -> list[dict]:
-    folder = LEVELS / name
+def read_questions(name: str, numbers, edition: str = "en") -> list[dict]:
+    folder = source_folder(name, edition)
     text = (folder / "challenge.md").read_text(encoding="utf-8")
     blocks = re.split(r"^QUESTION\s+(\d+)\s+--\s+PICK\s*(?:\((.*?)\))?$", text, flags=re.M)
     out: list[dict] = []
@@ -549,11 +581,11 @@ def read_questions(name: str, numbers) -> list[dict]:
     return out
 
 
-def build_challenge(name: str) -> pathlib.Path:
-    folder = LEVELS / name
-    numbers = level.load_numbers(folder)
-    questions = read_questions(name, numbers)
-    out = PACKAGES / f"level-{name}" / "challenge"
+def build_challenge(name: str, edition: str = "en") -> pathlib.Path:
+    base = LEVELS / name
+    numbers = level.load_numbers(base)
+    questions = read_questions(name, numbers, edition)
+    out = pack_root(name, edition) / "challenge"
     if out.exists():
         shutil.rmtree(out)
     out.mkdir(parents=True)
@@ -561,16 +593,16 @@ def build_challenge(name: str) -> pathlib.Path:
     (out / "player.js").write_text(challenge_js(), encoding="utf-8")
     (out / "look.css").write_text(challenge_look(), encoding="utf-8")
     (out / "imsmanifest.xml").write_text(
-        manifest("How does a mirror know what stands in front of it? -- Challenge",
-                 f"am-level-{name}-challenge"), encoding="utf-8")
+        manifest("How does a mirror know what stands in front of it? -- Challenge" + edition_title(edition),
+                 f"am-level-{name}{edition_suffix(edition)}-challenge"), encoding="utf-8")
     shutil.copy2(KITS / "toys" / "mirror-bounce" / "toy.html", out / "toy.html")
     pics = out / "pictures"
     pics.mkdir()
-    src = folder / "pictures"
+    src = base / "pictures"
     for pattern in ("*.svg", "*.jpg", "*.png"):
         for path in src.glob(pattern):
             shutil.copy2(path, pics / path.name)
-    upload = UPLOAD / f"level-{name}" / "challenge"
+    upload = upload_root(name, edition) / "challenge"
     if upload.exists():
         shutil.rmtree(upload)
     shutil.copytree(out, upload)
@@ -583,17 +615,24 @@ def build_challenge(name: str) -> pathlib.Path:
 
 
 
-def build_toy(name: str) -> pathlib.Path:
-    folder = LEVELS / name
-    out = PACKAGES / f"level-{name}" / "toy"
+def build_toy(name: str, edition: str = "en") -> pathlib.Path:
+    folder = source_folder(name, edition)
+    out = pack_root(name, edition) / "toy"
     if out.exists():
         shutil.rmtree(out)
     out.mkdir(parents=True)
-    shutil.copy2(KITS / "toys" / "mirror-bounce" / "toy.html", out / "toy.html")
+    toy_source = KITS / "toys" / "mirror-bounce" / "toy.html"
+    if edition != "en":
+        toy_source = folder / "toy.html"
+        if not toy_source.is_file():
+            raise FileNotFoundError(
+                f"levels/{name}/editions/{edition}/toy.html: the toy's words are missing for this edition."
+            )
+    shutil.copy2(toy_source, out / "toy.html")
     (out / "imsmanifest.xml").write_text(
-        manifest("The toy -- How does a mirror know what stands in front of it?",
-                 f"am-level-{name}-toy", ["toy.html"], "toy.html"), encoding="utf-8")
-    upload = UPLOAD / f"level-{name}" / "toy"
+        manifest("The toy -- How does a mirror know what stands in front of it?" + edition_title(edition),
+                 f"am-level-{name}{edition_suffix(edition)}-toy", ["toy.html"], "toy.html"), encoding="utf-8")
+    upload = upload_root(name, edition) / "toy"
     if upload.exists():
         shutil.rmtree(upload)
     shutil.copytree(out, upload)
@@ -605,11 +644,11 @@ def build_toy(name: str) -> pathlib.Path:
     return out
 
 
-def build_quiz(name: str) -> pathlib.Path:
-    folder = LEVELS / name
-    numbers = level.load_numbers(folder)
-    questions = read_questions(name, numbers)
-    out = PACKAGES / f"level-{name}" / "quiz"
+def build_quiz(name: str, edition: str = "en") -> pathlib.Path:
+    base = LEVELS / name
+    numbers = level.load_numbers(base)
+    questions = read_questions(name, numbers, edition)
+    out = pack_root(name, edition) / "quiz"
     if out.exists():
         shutil.rmtree(out)
     out.mkdir(parents=True)
@@ -618,16 +657,16 @@ def build_quiz(name: str) -> pathlib.Path:
     (out / "look.css").write_text(challenge_look(), encoding="utf-8")
     pics = out / "pictures"
     pics.mkdir()
-    src = folder / "pictures"
+    src = base / "pictures"
     for pattern in ("*.svg", "*.jpg", "*.png"):
         for path in src.glob(pattern):
             shutil.copy2(path, pics / path.name)
     pic_names = sorted(p.name for p in pics.glob("*"))
     files = ["index.html", "player.js", "look.css"] + ["pictures/" + n for n in pic_names]
     (out / "imsmanifest.xml").write_text(
-        manifest("The Challenge -- How does a mirror know what stands in front of it?",
-                 f"am-level-{name}-quiz", files), encoding="utf-8")
-    upload = UPLOAD / f"level-{name}" / "quiz"
+        manifest("The Challenge -- How does a mirror know what stands in front of it?" + edition_title(edition),
+                 f"am-level-{name}{edition_suffix(edition)}-quiz", files), encoding="utf-8")
+    upload = upload_root(name, edition) / "quiz"
     if upload.exists():
         shutil.rmtree(upload)
     shutil.copytree(out, upload)
@@ -683,20 +722,28 @@ a.button:active {{ transform: translateY(3px); box-shadow: 0 2px 0 #1b1f24; }}
 """
 
 
-def build_preview(name: str) -> pathlib.Path:
-    out = PACKAGES / f"level-{name}"
+def build_preview(name: str, edition: str = "en") -> pathlib.Path:
+    out = pack_root(name, edition)
     out.mkdir(parents=True, exist_ok=True)
     path = out / "preview.html"
+    if edition != "en":
+        source = source_folder(name, edition) / "preview.html"
+        if not source.is_file():
+            raise FileNotFoundError(
+                f"levels/{name}/editions/{edition}/preview.html: the Level page's words are missing for this edition."
+            )
+        shutil.copy2(source, path)
+        return path
     path.write_text(preview_html(name), encoding="utf-8")
     return path
 
 
-def open_preview(name: str) -> int:
+def open_preview(name: str, edition: str = "en") -> int:
     """Open the Level page over local http, not file://, so the YouTube player
     is allowed to answer (the file:// origin gives error 153)."""
     import webbrowser
 
-    path = build_preview(name)
+    path = build_preview(name, edition)
     port_file = pathlib.Path("/tmp/opencode/am-level-port")
     port = None
     if port_file.is_file():
@@ -719,30 +766,36 @@ def open_preview(name: str) -> int:
         port_file.parent.mkdir(parents=True, exist_ok=True)
         port_file.write_text(str(port))
         time.sleep(0.5)
-    url = f"http://127.0.0.1:{port}/level-{name}/preview.html"
+    label = pack_root(name, edition).name
+    url = f"http://127.0.0.1:{port}/{label}/preview.html"
     webbrowser.open(url)
-    print(f"level-{name}: opened {url}")
+    print(f"{label}: opened {url}")
     print("The page is served from this PC only; the game video is the full broadcast.")
     return 0
 
 
 def command(argv: list[str]) -> int:
     if len(argv) < 2 or argv[0] not in ("pack", "open"):
-        print("am level pack NAME | open NAME")
+        print("am level pack NAME [en|he] | open NAME [en|he]")
         return 2
     name = argv[1]
+    edition = argv[2] if len(argv) > 2 else "en"
+    if edition not in ("en", "he"):
+        print(f"am level: unknown edition '{edition}' -- use en or he.")
+        return 2
+    label = pack_root(name, edition).name
     if argv[0] == "open":
-        return open_preview(name)
+        return open_preview(name, edition)
     try:
-        guide = build_guide(name)
-        toy = build_toy(name)
-        quiz = build_quiz(name)
-        preview = build_preview(name)
+        guide = build_guide(name, edition)
+        toy = build_toy(name, edition)
+        quiz = build_quiz(name, edition)
+        preview = build_preview(name, edition)
     except Exception as exc:
-        print(f"level-{name}: the pack stopped: {exc}")
+        print(f"{label}: the pack stopped: {exc}")
         return 1
-    print(f"level-{name}: the Guide is in {guide}")
-    print(f"level-{name}: the toy is in {toy}")
-    print(f"level-{name}: the Challenge (quiz) is in {quiz}")
-    print(f"level-{name}: the Level page is {preview}")
+    print(f"{label}: the Guide is in {guide}")
+    print(f"{label}: the toy is in {toy}")
+    print(f"{label}: the Challenge (quiz) is in {quiz}")
+    print(f"{label}: the Level page is {preview}")
     return 0

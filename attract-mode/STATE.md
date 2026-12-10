@@ -9,9 +9,13 @@ batch + sentence cache; selftest 14 checks; both engines verified on Nir's voice
 The Hebrew and English references are RECORDED with Audacity and PUBLIC in Git:
 hebrew.wav (1:45) + hebrew.txt, english.wav (1:53) + english.txt. The adapter
 takes --language he|en and picks that language's reference and Drama 3 text.
-NEXT (when Nir says): (1) the two-edition pipeline for a Level (English source,
-Hebrew edition); (2) design the Moodle layout for two editions BEFORE building
-it; (3) then the golden Level's film.
+The packer is EDITION-AWARE: `am level pack NAME en|he`; the English package was
+rebuilt byte-identical, and the Hebrew package waits for the four files in
+levels/silent-hill-2/editions/he/ (guide.md, challenge.md, toy.html,
+preview.html). NEXT (when Nir says): (1) the Hebrew translation of the golden
+Level (a Hebrew-capable model writes it; Nir or Madie checks it); (2) the Moodle
+layout for two editions, designed before building; (3) then the golden Level's
+film.
 
 2026-12-06 (evening: desktop verified; payment live; all 80 hand-over checks pass), desktop-linux
 

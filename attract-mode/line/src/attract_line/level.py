@@ -165,17 +165,17 @@ def status(name: str) -> int:
 
 def command(argv: list[str]) -> int:
     if not argv or argv[0] in ("-h", "--help"):
-        print("am level check NAME | status NAME | pictures NAME")
+        print("am level check NAME | status NAME | pictures NAME | pack NAME [en|he] | open NAME [en|he]")
         return 0 if argv else 2
     if argv[0] == "pictures" and len(argv) > 1:
         from . import drawer
         return drawer.command(["pictures", argv[1]])
     if argv[0] == "pack" and len(argv) > 1:
         from . import package
-        return package.command(["pack", argv[1]])
+        return package.command(argv)
     if argv[0] == "open" and len(argv) > 1:
         from . import package
-        return package.command(["open", argv[1]])
+        return package.command(argv)
     if argv[0] == "check" and len(argv) > 1:
         fails = check(argv[1])
         if fails:
