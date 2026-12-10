@@ -194,13 +194,65 @@ def _fill(text: str, numbers) -> str:
     return BRA.sub(one, text)
 
 
-def _spoken(text: str, numbers) -> str:
+HE_M = ["אפס", "אחד", "שניים", "שלושה", "ארבעה", "חמישה", "שישה", "שבעה", "שמונה", "תשעה"]
+HE_F = ["אפס", "אחת", "שתיים", "שלוש", "ארבע", "חמש", "שש", "שבע", "שמונה", "תשע"]
+HE_TEEN_M = {10: "עשרה", 11: "אחד עשר", 12: "שנים עשר", 13: "שלושה עשר",
+             14: "ארבעה עשר", 15: "חמישה עשר", 16: "שישה עשר", 17: "שבעה עשר",
+             18: "שמונה עשר", 19: "תשעה עשר"}
+HE_TEEN_F = {10: "עשר", 11: "אחת עשרה", 12: "שתים עשרה", 13: "שלוש עשרה",
+             14: "ארבע עשרה", 15: "חמש עשרה", 16: "שש עשרה", 17: "שבע עשרה",
+             18: "שמונה עשרה", 19: "תשע עשרה"}
+HE_TENS = {2: "עשרים", 3: "שלושים", 4: "ארבעים", 5: "חמישים",
+           6: "שישים", 7: "שבעים", 8: "שמונים", 9: "תשעים"}
+HE_HUNDREDS = {1: "מאה", 2: "מאתיים", 3: "שלוש מאות", 4: "ארבע מאות",
+               5: "חמש מאות", 6: "שש מאות", 7: "שבע מאות",
+               8: "שמונה מאות", 9: "תשע מאות"}
+
+
+def _he_int(n: int, feminine: bool = False) -> str:
+    if n < 10:
+        return (HE_F if feminine else HE_M)[n]
+    if n < 20:
+        return (HE_TEEN_F if feminine else HE_TEEN_M)[n]
+    if n < 100:
+        tens, rem = divmod(n, 10)
+        out = HE_TENS[tens]
+        if rem:
+            out += " ו" + _he_int(rem, feminine)
+        return out
+    if n < 1000:
+        hundreds, rem = divmod(n, 100)
+        out = HE_HUNDREDS[hundreds]
+        if rem:
+            out += " ו" + _he_int(rem, feminine)
+        return out
+    return str(n)
+
+
+def _he_digits(digits: str) -> str:
+    return " ".join(HE_F[int(d)] for d in digits)
+
+
+def _hebrew_numbers(text: str) -> str:
+    def one(match):
+        token = match.group(0)
+        if "." in token:
+            whole, fraction = token.split(".", 1)
+            return _he_int(int(whole), True) + " נקודה " + _he_digits(fraction)
+        return _he_int(int(token), False)
+
+    return re.sub(r"\d+(?:\.\d+)?", one, text)
+
+
+def _spoken(text: str, numbers, language: str = "en") -> str:
     text = _fill(text, numbers)
     text = EMOJI.sub("", text)
+    if language == "he":
+        text = _hebrew_numbers(text)
     return " ".join(text.split())
 
 
-def _records(folder: pathlib.Path, numbers) -> list[dict]:
+def _records(folder: pathlib.Path, numbers, language: str = "en") -> list[dict]:
     """The film's pages: the Guide without TRY, ANSWER and CREDITS (Part 06, 6.7)."""
     records: list[dict] = []
     for page in parse_pages((folder / "guide.md").read_text(encoding="utf-8")):
@@ -215,7 +267,7 @@ def _records(folder: pathlib.Path, numbers) -> list[dict]:
         else:
             parts = [part for part in SENT.split(" ".join(lines)) if part.strip()]
         for index, raw in enumerate(parts, 1):
-            text = _spoken(raw, numbers)
+            text = _spoken(raw, numbers, language)
             if not re.search(r"[A-Za-z\u0590-\u05ff]", text):
                 continue
             records.append(
@@ -234,7 +286,7 @@ def voice(name: str, edition: str = "en", engine: str = "voxcpm2", list_only: bo
         print(f"levels/{name}/editions/{edition}/guide.md: there is no Guide for this edition.")
         return 2
     numbers = load_numbers(base)
-    records = _records(folder, numbers)
+    records = _records(folder, numbers, edition)
     if page is not None:
         records = [r for r in records if r["page"] == page]
     if not records:

@@ -21,11 +21,13 @@ English quiz also got a real fix: two wrong-answer slips showed literal {…};
 they are filled now, so re-upload the English quiz when convenient.
 The VOICE STEP is BUILT and RUN: `am level voice NAME [en|he] [voxcpm2|drama3]
 [--page N] [--list]` speaks the Guide's film pages. The FULL narration is DONE in
-both editions, 86 sentences each: English 451.7 s, Hebrew 378.4 s, in
+both editions, 86 sentences each: English 451.7 s, Hebrew 394.4 s, in
 ~/attract-mode-files/masters/level-silent-hill-2-<edition>/voice/ with the
 manifests in levels/silent-hill-2/voice/<edition>/voice.json. Combined files for
 listening: ~/voxcpm2/outputs/walkthrough-narration-en.wav and -he.wav.
 VoxCPM2's long-batch CUDA OOM is fixed: 8-sentence chunks with per-chunk cache.
+The Hebrew voice speaks every number as Hebrew words (level.py); the Guide display
+still shows digits. The Hebrew narration was re-spoken after that fix.
 NEXT: (1) the ear check on the narration; (2) the Walkthrough film (timeline,
 Manim, picture lists); (3) the Moodle layout for two editions, designed before
 building.
