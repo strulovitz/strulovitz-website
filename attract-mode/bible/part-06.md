@@ -300,6 +300,24 @@ picks a screen recorder for Linux.
 6.6 THE VOICE
 --------------------------------------------------------------------------------
 
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-10, with Nir's permission.
+What Nir means: the voice reference recordings and their exact texts are PUBLIC
+and kept in Git (attract-mode/kits/voice/reference/), and in the local folder
+attract-mode-files/voice/reference/. They are no longer guarded like a password.
+The rest of AM-LAW 13 stands: Moodle's data, passwords, keys, customers and
+session recordings never enter Git or a chat.
+Why: Nir publishes his voice on YouTube; a reference that lives on one PC is not
+backed up, and its text was already lost once.
+How it now stands: item 3 below is corrected. One reference per language serves
+BOTH engines; Drama 3 also uses its text.
+Wrong wording: "It is kept at attract-mode-files/voice/. Whoever holds this
+file can make 'Nir' say anything. It is guarded like a password: never GitHub,
+never a chat."
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 ONCE: THE SAMPLE.
 1. "am voice sample" shows a text of about one minute. The EXPERT
    writes it once: plain sentences like those of a Guide, with

@@ -713,6 +713,26 @@ internet never starts by itself. Content travels by Git. Moodle's
 data travels directly between the two PCs, encrypted, and is
 never stored with any company. Part 09 owns the procedure.
 
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-10, with Nir's permission.
+What Nir means: the VOICE REFERENCE RECORDINGS and their texts are public and
+live in Git, both in the repository (attract-mode/kits/voice/reference/) and in
+the local voice folder. Everything else in this law stands unchanged: Moodle's
+data, passwords, keys, customers, session recordings and every other private
+file stay out of Git and out of chats. Nir said plainly that his voice is not a
+secret -- the project publishes his voice in videos -- and he does not want to
+lose the reference or its text again.
+Why: the sample text was lost once already; a reference that lives only on one
+PC is not backed up and cannot reach the other laptop.
+How it now stands: the words "Nir's voice sample" in this law do NOT cover the
+reference recordings stored in attract-mode/kits/voice/reference/ and its local
+mirror; those are public by this block. The rest of AM-LAW 13 is unchanged.
+Wrong wording: "Never committed to Git, never pasted into a chat, never written
+into a hand-off file: ... Nir's voice sample."
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 AM-LAW 13 -- THE PRIVATE DATA LAW.
 Never committed to Git, never pasted into a chat, never written
 into a hand-off file: Moodle's database or any export of it,

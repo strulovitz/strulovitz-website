@@ -2,11 +2,11 @@
 # One file, both PCs. Plain text. The adapter reads it; nothing else does.
 # A setting is:  key = value        Comments start with #.
 #
-# THE REFERENCE RECORDING IS PRIVATE. It lives only under
-# attract-mode-files/voice/ -- never in Git, never in a chat (AM-LAW 13).
-# The adapter never copies it anywhere public.
+# THE REFERENCE RECORDINGS ARE PUBLIC (Nir, D139). They live in Git under
+# attract-mode/kits/voice/reference/ and in ~/attract-mode-files/voice/reference/.
+# Only these voice files are public; the rest of AM-LAW 13 stands.
 
-reference = ~/attract-mode-files/voice/sample.wav
+reference = ~/attract-mode-files/voice/reference/hebrew.wav
 cache = ~/attract-mode-files/voice/cache
 
 # VOXCPM2 -- started by its own command-line tool. The model is loaded once
@@ -29,7 +29,7 @@ drama3_autostart = yes
 drama3_keep_running = no
 # Drama 3 refuses voice cloning without the reference recording's EXACT words.
 # Put that transcript here, or pass --reference-text on the command.
-drama3_reference_text =
+drama3_reference_text = אור יוצא ממנורה ופוגע בכביש רטוב. הכביש שטוח, והאור חוזר אל העין שלך. המנורה תלויה שלושה ריבועים מעל הכביש. העין נמצאת ריבוע אחד מעל הכביש, והמרחק ביניהן לאורך הכביש הוא שמונה ריבועים. נקודת הפגיעה נמצאת שישה ריבועים מהמנורה. הדרך פנימה היא חמישה ריבועים, וגם הדרך החוצה היא חמישה ריבועים. שתי הזוויות שוות. זה כל הטריק: התאום של המנורה נמצא שלושה ריבועים מתחת לכביש. נצייר קו ישר מהעין אל התאום, והוא חוצה את הכביש בדיוק בנקודת הפגיעה. כך כביש רטוב מחזיק עיר שלמה הפוכה. עכשיו בעיה מתחרות אמיתית. חייל בודק שדה משולש עם גלאי שמגיע עד חצי הגובה. ההליכה הקצרה ביותר היא השורש של הצלע בריבוע ועוד הגובה בריבוע, פחות חצי מהגובה. בצלע שאורכה שמונה, ההליכה הקצרה ביותר היא בערך שבע נקודה אחת שתיים. המראה היא קו חצי הגובה שאף אחד לא צייר. זה סוף הדגימה.
 
 # THE SAY-AS LIST. Words the voice gets wrong, each with a spelling it gets
 # right. One line each, in this shape; the words may be Hebrew:

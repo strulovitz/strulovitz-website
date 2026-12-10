@@ -1,8 +1,8 @@
 # THE HEBREW TEST SAMPLE -- ITS TEXT
 
-The private recording `nir-hebrew-sample-2026-12-10.wav` (25.4 s, 44.1 kHz
-stereo) is kept only under `attract-mode-files/voice/` or the studios'
-outputs folders. The RECORDING is private (AM-LAW 13); this TEXT is not.
+The earlier test recording `nir-hebrew-sample-2026-12-10.wav` (25.4 s, 44.1 kHz
+stereo) lives in the studios' outputs. Nir's D139 (2026-12-10) makes the voice
+reference recordings and their texts public; the rest of AM-LAW 13 stands.
 
 The text was recovered on 2026-12-10 with Whisper large-v3 (openai-whisper
 20250625, CUDA), language Hebrew, from that exact recording. It is the

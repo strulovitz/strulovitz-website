@@ -9,14 +9,15 @@ line and a voice engine.
 
 The adapter is not wired into "am" yet. It runs on its own.
 
-## BEFORE THE FIRST SOUND: THE PRIVATE REFERENCE
+## BEFORE THE FIRST SOUND: THE REFERENCE
 
-Nir's one-minute reading must be at the path in `config/voice`, by default:
+Nir's one-minute reading lives at the path in `config/voice`, by default:
 
-    ~/attract-mode-files/voice/sample.wav
+    ~/attract-mode-files/voice/reference/hebrew.wav
 
-It is private: never Git, never a chat, never a public folder (AM-LAW 13).
-Any test take may be used with `--reference FILE`; that take is private too.
+It is PUBLIC by Nir's decision D139 (2026-12-10): the recording and its text
+are also committed under `kits/voice/reference/`. The rest of AM-LAW 13 stands;
+only the voice reference files are public.
 
 ## THE COMMANDS
 

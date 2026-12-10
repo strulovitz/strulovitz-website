@@ -1071,3 +1071,16 @@ Why: local Israeli teenagers want Hebrew; English keeps the project open to the
 world and stays the source of truth.
 Decided by: Nir, 2026-12-10. Adds marked blocks to Part 00, Part 06 and Part 08.
 Implementation details are the EXPERT's. Nothing is deleted.
+
+2026-12-10 -- D139 -- Voice reference recordings and their texts are public in Git
+Nir, plainly: the voice reference recordings and their exact texts are committed
+to Git and pushed, in attract-mode/kits/voice/reference/, and also kept in the
+local folder attract-mode-files/voice/reference/. They are not secret. Everything
+else private stays private: Moodle's data, passwords, keys, customers and session
+recordings.
+Why: his voice is already public in the videos; he does not want to search again
+for the text, run Whisper again, or reconnect the microphone, and a reference on
+one PC is not backed up.
+This corrects AM-LAW 13's "Nir's voice sample", Part 01 1.7 Place 3 item 8, and
+Part 06 6.6; marked blocks stand before those places. Nothing is deleted.
+Decided by: Nir, 2026-12-10.

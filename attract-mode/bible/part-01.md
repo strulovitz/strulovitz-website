@@ -349,6 +349,21 @@ release, never left only on one PC.
 ===============================================================================
 CORRECTION FROM NIR -- END
 ===============================================================================
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-10, with Nir's permission.
+What Nir means: the voice reference recordings and their exact texts are public
+and live in Git, not in the big-files folder only. Item 8 of Place 3 is
+corrected: the local copy stays in attract-mode-files/voice/reference/, and the
+same files are committed under attract-mode/kits/voice/reference/. Everything
+else in this Part stands: passwords, Moodle's data and customers stay out of Git.
+Why: a reference that lives only on one PC is not backed up; the sample text was
+lost once already.
+How it now stands: Place 3 item 8 is read with this block.
+Wrong wording: "voice/ Nir's voice sample, kept like a password (Part 06)."
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 PLACE 3 -- THE BIG FILES. One ordinary folder in the home folder,
 named attract-mode-files/ . It exists because GitHub refuses large
 files and because the GitHub folder is public. The two PCs copy it to

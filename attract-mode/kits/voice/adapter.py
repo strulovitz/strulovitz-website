@@ -14,8 +14,8 @@ Two things this file is careful about:
 1. THE SENTENCE FINGERPRINT. A sound file is named after the sentence, so a
    sentence is never spoken twice. Change one sentence and only that one is
    spoken again.
-2. THE PRIVATE REFERENCE. Nir's reference recording is read, never copied
-   into Git, never printed, never written into a sound file's name.
+2. THE REFERENCE RECORDING. Nir's reference is public by his decision D139; it
+   is read, never printed, and never written into a sound file's name.
 
 Usage (plain, no other libraries):
     python3 adapter.py speak  --engine voxcpm2 --text "..." --out FILE
