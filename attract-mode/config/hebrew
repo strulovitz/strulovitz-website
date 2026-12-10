@@ -16,7 +16,14 @@ aloud once and says whether it sounds like a person from here. The English text
 stays the source. The Hebrew is a translation and edition, never a replacement.
 The two-model rule (D86) still holds for a Boss's solution; for the Hebrew text the
 native reader is the check. No paid OCR. No cloud transcription. The Hebrew text is
-kept in Git as plain text; the voice sample stays private.
+kept in Git as plain text; the voice reference recordings and their texts are
+public by D139 (Nir, 2026-12-10).
 
 MOODLE. Install the Hebrew language pack (owner act). Set each course's language to
 Hebrew. RTL works. The English course stays; the Hebrew course is its local edition.
+
+TWIN AND KEY (D141). The twin of a point (or a lamp) is feminine: תאומה,
+construct תאומת, plural התאומות; never masculine תאום, which the TTS reads as
+"coordination". מפתח in the Boss story is a key; the voice must say mafteakh,
+not mefateakh ("developer"). The pointed forms live in config/voice's say-as list.
+Nir, 2026-12-10.

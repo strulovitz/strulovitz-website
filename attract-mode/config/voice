@@ -39,3 +39,13 @@ drama3_reference_text_en = Light leaves a lamp and touches a wet street. The str
 # right. One line each, in this shape; the words may be Hebrew:
 #   say <what is written> = <how the voice should say it>
 # The adapter replaces whole words only, never parts of words.
+# D141: תאום is read as "coordination"; the twin is feminine here, and the
+# pointed forms force te-o-ma. מפתח is a key, not a developer (mefateakh).
+say תאומה = תְּאוֹמָה
+say התאומה = הַתְּאוֹמָה
+say לתאומה = לַתְּאוֹמָה
+say מהתאומה = מֵהַתְּאוֹמָה
+say תאומת = תְּאוֹמַת
+say תאומות = תְּאוֹמוֹת
+say התאומות = הַתְּאוֹמוֹת
+say מפתח = מַפְתֵּחַ

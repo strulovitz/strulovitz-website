@@ -1096,3 +1096,14 @@ not Level text.
 Why: the narration must say "mirror" clearly and unambiguously.
 This adds a Hebrew wording rule for every Level and edition. Nothing is deleted.
 Decided by: Nir, 2026-12-10.
+
+2026-12-10 -- D141 -- The Hebrew twin is feminine; מפתח is the key, said mafteakh
+Nir, plainly: the twin of a point (or a lamp) is feminine: תאומה, construct
+תאומת, plural התאומות; never masculine תאום, because the TTS reads תאום as
+"coordination". And מפתח in this problem is a key; the voice must say mafteakh,
+not mefateakh ("developer"), because both are written the same. The pointed forms
+are in config/voice's say-as list.
+Why: both written forms are ambiguous to the voice; the listener must hear the
+right word.
+This adds a Hebrew wording/pronunciation rule for every Level and edition.
+Nothing is deleted. Decided by: Nir, 2026-12-10.
