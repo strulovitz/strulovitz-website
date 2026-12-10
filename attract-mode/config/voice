@@ -7,6 +7,8 @@
 # Only these voice files are public; the rest of AM-LAW 13 stands.
 
 reference = ~/attract-mode-files/voice/reference/hebrew.wav
+reference_he = ~/attract-mode-files/voice/reference/hebrew.wav
+reference_en = ~/attract-mode-files/voice/reference/english.wav
 cache = ~/attract-mode-files/voice/cache
 
 # VOXCPM2 -- started by its own command-line tool. The model is loaded once
@@ -29,7 +31,9 @@ drama3_autostart = yes
 drama3_keep_running = no
 # Drama 3 refuses voice cloning without the reference recording's EXACT words.
 # Put that transcript here, or pass --reference-text on the command.
-drama3_reference_text = אור יוצא ממנורה ופוגע בכביש רטוב. הכביש שטוח, והאור חוזר אל העין שלך. המנורה תלויה שלושה ריבועים מעל הכביש. העין נמצאת ריבוע אחד מעל הכביש, והמרחק ביניהן לאורך הכביש הוא שמונה ריבועים. נקודת הפגיעה נמצאת שישה ריבועים מהמנורה. הדרך פנימה היא חמישה ריבועים, וגם הדרך החוצה היא חמישה ריבועים. שתי הזוויות שוות. זה כל הטריק: התאום של המנורה נמצא שלושה ריבועים מתחת לכביש. נצייר קו ישר מהעין אל התאום, והוא חוצה את הכביש בדיוק בנקודת הפגיעה. כך כביש רטוב מחזיק עיר שלמה הפוכה. עכשיו בעיה מתחרות אמיתית. חייל בודק שדה משולש עם גלאי שמגיע עד חצי הגובה. ההליכה הקצרה ביותר היא השורש של הצלע בריבוע ועוד הגובה בריבוע, פחות חצי מהגובה. בצלע שאורכה שמונה, ההליכה הקצרה ביותר היא בערך שבע נקודה אחת שתיים. המראה היא קו חצי הגובה שאף אחד לא צייר. זה סוף הדגימה.
+drama3_reference_text =
+drama3_reference_text_he = אור יוצא ממנורה ופוגע בכביש רטוב. הכביש שטוח, והאור חוזר אל העין שלך. המנורה תלויה שלושה ריבועים מעל הכביש. העין נמצאת ריבוע אחד מעל הכביש, והמרחק ביניהן לאורך הכביש הוא שמונה ריבועים. נקודת הפגיעה נמצאת שישה ריבועים מהמנורה. הדרך פנימה היא חמישה ריבועים, וגם הדרך החוצה היא חמישה ריבועים. שתי הזוויות שוות. זה כל הטריק: התאום של המנורה נמצא שלושה ריבועים מתחת לכביש. נצייר קו ישר מהעין אל התאום, והוא חוצה את הכביש בדיוק בנקודת הפגיעה. כך כביש רטוב מחזיק עיר שלמה הפוכה. עכשיו בעיה מתחרות אמיתית. חייל בודק שדה משולש עם גלאי שמגיע עד חצי הגובה. ההליכה הקצרה ביותר היא השורש של הצלע בריבוע ועוד הגובה בריבוע, פחות חצי מהגובה. בצלע שאורכה שמונה, ההליכה הקצרה ביותר היא בערך שבע נקודה אחת שתיים. המראה היא קו חצי הגובה שאף אחד לא צייר. זה סוף הדגימה.
+drama3_reference_text_en = Light leaves a lamp and touches a wet street. The street is flat, and the light bounces into your eye. A lamp hangs three squares above the street. An eye is one square above the street. They are eight squares apart. The bounce spot is six squares from the lamp. The way in is five squares. The way out is five squares too. The two angles are the same. This is the whole trick: the mirror twin of the lamp lies three squares under the street. Draw a straight line from the eye to the twin. It crosses the street at the bounce spot. That is how a wet street holds a whole city upside down. Now a problem from a real competition: a soldier checks a triangular field with a detector that reaches half the height. The least walk is the square root of the side squared plus the height squared, minus half the height. For a side of eight, the least walk is about seven point one two. The mirror is the half-height line nobody drew. That is the end of the sample.
 
 # THE SAY-AS LIST. Words the voice gets wrong, each with a spelling it gets
 # right. One line each, in this shape; the words may be Hebrew:

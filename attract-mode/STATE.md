@@ -6,14 +6,12 @@ texts are PUBLIC in Git -- attract-mode/kits/voice/reference/ and the local
 folder attract-mode-files/voice/reference/; the rest of AM-LAW 13 stands.
 The voice adapter is BUILT: kits/voice/adapter.py, engine=voxcpm2|drama3,
 batch + sentence cache; selftest 14 checks; both engines verified on Nir's voice.
-The Hebrew reference is RECORDED with Audacity: hebrew.wav (1:45, mono 44.1 kHz)
-and hebrew.txt (the exact text). One reference per language serves both engines;
-Drama 3 also reads the text.
-NEXT (when Nir says): (1) record the English reference the same way (Audacity on
-the big partition); (2) per-language settings in config/voice; (3) the
-two-edition pipeline for a Level (English source, Hebrew edition); (4) design the
-Moodle layout for two editions BEFORE building it; (5) then the golden Level's
-film.
+The Hebrew and English references are RECORDED with Audacity and PUBLIC in Git:
+hebrew.wav (1:45) + hebrew.txt, english.wav (1:53) + english.txt. The adapter
+takes --language he|en and picks that language's reference and Drama 3 text.
+NEXT (when Nir says): (1) the two-edition pipeline for a Level (English source,
+Hebrew edition); (2) design the Moodle layout for two editions BEFORE building
+it; (3) then the golden Level's film.
 
 2026-12-06 (evening: desktop verified; payment live; all 80 hand-over checks pass), desktop-linux
 

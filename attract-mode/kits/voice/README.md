@@ -11,13 +11,15 @@ The adapter is not wired into "am" yet. It runs on its own.
 
 ## BEFORE THE FIRST SOUND: THE REFERENCE
 
-Nir's one-minute reading lives at the path in `config/voice`, by default:
+Nir's one-minute readings live at the paths in `config/voice`, by default:
 
     ~/attract-mode-files/voice/reference/hebrew.wav
+    ~/attract-mode-files/voice/reference/english.wav
 
-It is PUBLIC by Nir's decision D139 (2026-12-10): the recording and its text
-are also committed under `kits/voice/reference/`. The rest of AM-LAW 13 stands;
-only the voice reference files are public.
+They are PUBLIC by Nir's decision D139 (2026-12-10): the recordings and their
+texts are also committed under `kits/voice/reference/`. The rest of AM-LAW 13
+stands; only the voice reference files are public. `--language he|en` chooses
+the pair (default `he`).
 
 ## THE COMMANDS
 
@@ -25,6 +27,7 @@ Speak one sentence:
 
     python3 attract-mode/kits/voice/adapter.py speak \
         --engine voxcpm2 \
+        --language he \
         --text "THE SENTENCE" \
         --out /tmp/one.wav
 
@@ -32,6 +35,7 @@ Speak a whole file, one sentence per line, once per sentence:
 
     python3 attract-mode/kits/voice/adapter.py batch \
         --engine drama3 \
+        --language en \
         --input /tmp/sentences.txt \
         --out-dir /tmp/sounds
 

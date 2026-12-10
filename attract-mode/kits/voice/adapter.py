@@ -18,8 +18,8 @@ Two things this file is careful about:
    is read, never printed, and never written into a sound file's name.
 
 Usage (plain, no other libraries):
-    python3 adapter.py speak  --engine voxcpm2 --text "..." --out FILE
-    python3 adapter.py batch  --engine drama3 --input sentences.txt --out-dir DIR
+    python3 adapter.py speak  --engine voxcpm2 --language he --text "..." --out FILE
+    python3 adapter.py batch  --engine drama3 --language en --input sentences.txt --out-dir DIR
     python3 adapter.py engines
     python3 adapter.py selftest
 """
@@ -48,7 +48,9 @@ GPU_BUSY_MB = 3000  # D68: one big AI app at a time
 ENGINES = ("voxcpm2", "drama3")
 
 DEFAULTS = {
-    "reference": "~/attract-mode-files/voice/sample.wav",
+    "reference": "~/attract-mode-files/voice/reference/hebrew.wav",
+    "reference_he": "~/attract-mode-files/voice/reference/hebrew.wav",
+    "reference_en": "~/attract-mode-files/voice/reference/english.wav",
     "cache": "~/attract-mode-files/voice/cache",
     "voxcpm2_bin": "~/voxcpm2/env/bin/voxcpm",
     "voxcpm2_hf_home": "~/voxcpm2/hf",
@@ -63,6 +65,8 @@ DEFAULTS = {
     "drama3_autostart": "yes",
     "drama3_keep_running": "no",
     "drama3_reference_text": "",
+    "drama3_reference_text_he": "",
+    "drama3_reference_text_en": "",
 }
 
 
@@ -115,18 +119,32 @@ def yes(value: str) -> bool:
     return value.strip().lower() in ("yes", "true", "1", "on")
 
 
-def reference_path(cfg: dict[str, str], override: str | None = None) -> pathlib.Path:
-    return pathlib.Path(expand(override if override else cfg["reference"]))
+def reference_path(cfg: dict[str, str], override: str | None = None, language: str = "he") -> pathlib.Path:
+    if override:
+        return pathlib.Path(expand(override))
+    for key in ("reference_%s" % language, "reference"):
+        value = cfg.get(key, "").strip()
+        if value:
+            return pathlib.Path(expand(value))
+    return pathlib.Path(expand(DEFAULTS["reference"]))
 
 
-def require_reference(cfg: dict[str, str], override: str | None = None) -> pathlib.Path:
-    ref = reference_path(cfg, override)
+def require_reference(cfg: dict[str, str], override: str | None = None, language: str = "he") -> pathlib.Path:
+    ref = reference_path(cfg, override, language)
     if not ref.is_file():
         raise AdapterError(
-            "THE REFERENCE RECORDING IS MISSING: %s -- put Nir's one-minute reading there "
-            "(private: never Git, never a chat), or pass --reference FILE." % ref
+            "THE REFERENCE RECORDING IS MISSING: %s -- put Nir's %s reference there "
+            "(public in Git by D139), or pass --reference FILE." % (ref, language)
         )
     return ref
+
+
+def reference_text_for(cfg: dict[str, str], language: str = "he") -> str:
+    for key in ("drama3_reference_text_%s" % language, "drama3_reference_text"):
+        value = cfg.get(key, "").strip()
+        if value:
+            return value
+    return ""
 
 
 # ---------------------------------------------------------------------------
@@ -193,7 +211,7 @@ def _write_meta(engine: str, key: str, spoken: str, path: pathlib.Path, duration
         "text": spoken,
         "seconds": duration,
         "created": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-        "reference": ref.name,  # the name only; the recording never leaves its private folder
+        "reference": ref.name,  # name only; the recording stays in its public reference folder
     }
     (path.parent / (key + ".json")).write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
 
@@ -433,18 +451,19 @@ def produce(
     force: bool,
     work_dir: pathlib.Path | None,
     reference_text_override: str | None = None,
+    language: str = "he",
 ) -> list[tuple[pathlib.Path, bool]]:
     if engine not in ENGINES:
         raise AdapterError("UNKNOWN ENGINE: %s -- use voxcpm2 or drama3." % engine)
 
-    ref = require_reference(cfg, ref_override)
+    ref = require_reference(cfg, ref_override, language)
     reference_text = (
-        reference_text_override if reference_text_override is not None else cfg.get("drama3_reference_text", "")
+        reference_text_override if reference_text_override is not None else reference_text_for(cfg, language)
     ).strip()
     if engine == "drama3" and not reference_text:
         raise AdapterError(
-            "DRAMA 3 NEEDS THE REFERENCE'S EXACT TEXT: set drama3_reference_text in config/voice, "
-            "or pass --reference-text. Drama 3 refuses voice cloning without it."
+            "DRAMA 3 NEEDS THE REFERENCE'S EXACT TEXT: set drama3_reference_text_%s in config/voice, "
+            "or pass --reference-text. Drama 3 refuses voice cloning without it." % language
         )
     spoken = [say_as(normalize_text(t), say) for t in texts]
     keys = [cache_key(engine, s, cfg, ref) for s in spoken]
@@ -499,7 +518,7 @@ def cmd_speak(args: argparse.Namespace) -> int:
 
     results = produce(
         args.engine, [text], cfg, say, args.reference, args.no_cache,
-        pathlib.Path(args.work_dir) if args.work_dir else None, args.reference_text,
+        pathlib.Path(args.work_dir) if args.work_dir else None, args.reference_text, args.language,
     )
     src, cached = results[0]
     out = pathlib.Path(expand(args.out))
@@ -522,7 +541,7 @@ def cmd_batch(args: argparse.Namespace) -> int:
 
     results = produce(
         args.engine, lines, cfg, say, args.reference, args.no_cache,
-        pathlib.Path(args.work_dir) if args.work_dir else None, args.reference_text,
+        pathlib.Path(args.work_dir) if args.work_dir else None, args.reference_text, args.language,
     )
 
     out_dir = pathlib.Path(expand(args.out_dir))
@@ -542,14 +561,19 @@ def cmd_batch(args: argparse.Namespace) -> int:
 
 def cmd_engines(args: argparse.Namespace) -> int:
     cfg, say = load_config()
-    ref = reference_path(cfg)
     print("THE VOICE ADAPTER", flush=True)
     print("  settings  %s" % config_path(), flush=True)
-    if ref.is_file():
-        seconds = wav_duration(ref)
-        print("  reference %s%s -- found" % (ref, " (%.2f s)" % seconds if seconds else ""), flush=True)
-    else:
-        print("  reference %s -- MISSING (private; never Git)" % ref, flush=True)
+    for language in ("he", "en"):
+        ref = reference_path(cfg, None, language)
+        if ref.is_file():
+            seconds = wav_duration(ref)
+            print(
+                "  reference %s %s%s -- found"
+                % (language, ref, " (%.2f s)" % seconds if seconds else ""),
+                flush=True,
+            )
+        else:
+            print("  reference %s %s -- MISSING" % (language, ref), flush=True)
     binary = pathlib.Path(expand(cfg["voxcpm2_bin"]))
     print("  voxcpm2   %s -- %s" % (binary, "ready" if binary.is_file() else "NOT FOUND"), flush=True)
     print("  drama3    %s -- %s" % (cfg["drama3_url"], "running" if drama3_running(cfg) else "not running"), flush=True)
@@ -582,6 +606,11 @@ def cmd_selftest(args: argparse.Namespace) -> int:
     check("a changed sentence has another key", cache_key("voxcpm2", "a b", cfg, pathlib.Path("/etc/hostname")) != cache_key("voxcpm2", "a c", cfg, pathlib.Path("/etc/hostname")))
     check("another engine has another key", cache_key("voxcpm2", "a b", cfg, pathlib.Path("/etc/hostname")) != cache_key("drama3", "a b", cfg, pathlib.Path("/etc/hostname")))
     check("the cache sits under the engine", "drama3" in str(cache_file("drama3", "k", cfg)))
+    check(
+        "a language picks its own reference",
+        reference_path({"reference_he": "/a/he.wav", "reference_en": "/a/en.wav"}, None, "en")
+        == pathlib.Path("/a/en.wav"),
+    )
 
     with tempfile.TemporaryDirectory(prefix="am-voice-selftest-") as tmp:
         wav = pathlib.Path(tmp) / "one.wav"
@@ -630,7 +659,8 @@ def build_parser() -> argparse.ArgumentParser:
     group.add_argument("--text")
     group.add_argument("--text-file")
     s.add_argument("--out", required=True)
-    s.add_argument("--reference", help="override the reference recording (private)")
+    s.add_argument("--language", choices=("he", "en"), default="he", help="which reference pair to use")
+    s.add_argument("--reference", help="override the reference recording (public by D139)")
     s.add_argument("--reference-text", help="the exact words of that recording (Drama 3 requires it)")
     s.add_argument("--no-cache", action="store_true", help="speak again even if this sentence was spoken before")
     s.add_argument("--work-dir", help="scratch folder for the engine's own output")
@@ -640,6 +670,7 @@ def build_parser() -> argparse.ArgumentParser:
     b.add_argument("--engine", required=True, choices=ENGINES)
     b.add_argument("--input", required=True, help="one sentence per line")
     b.add_argument("--out-dir", required=True)
+    b.add_argument("--language", choices=("he", "en"), default="he")
     b.add_argument("--reference")
     b.add_argument("--reference-text")
     b.add_argument("--no-cache", action="store_true")

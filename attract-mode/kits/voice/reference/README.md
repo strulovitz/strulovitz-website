@@ -5,7 +5,8 @@ in the local folder `~/attract-mode-files/voice/reference/`.
 
 - `hebrew.wav` -- Nir's one-minute Hebrew reference (1:45, mono 44.1 kHz).
 - `hebrew.txt` -- the exact words of that recording.
-- `english.wav` + `english.txt` -- the English reference, next.
+- `english.wav` -- Nir's one-minute English reference (1:53, mono 44.1 kHz).
+- `english.txt` -- the exact words of that recording.
 
 One reference per language serves BOTH engines (VoxCPM2 and Drama 3).
 Drama 3 also needs the matching text; VoxCPM2 needs only the sound.
