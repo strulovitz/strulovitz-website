@@ -6,6 +6,11 @@ GUI today (VoxCPM2 CLI; Drama 3 /v1/audio/speech; Drama 3 cold start ~10 min,
 then ~9.5 s/sentence; VoxCPM2 cold total 146 s). Chatterbox is out for Hebrew.
 Voice test clips and the 23 s Hebrew sample are in /home/nir/voxcpm2/outputs/.
 Nothing in Moodle was changed today.
+NEXT (when Nir says): (1) build kits/voice/adapter.py taking engine=voxcpm2|drama3,
+with a batch mode that speaks every sentence once and caches by sentence
+fingerprint; (2) the two-edition pipeline for a Level (English source, Hebrew
+edition); (3) design the Moodle layout for two editions BEFORE building it;
+(4) record the real one-minute Hebrew sample; (5) then the golden Level's film.
 
 2026-12-06 (evening: desktop verified; payment live; all 80 hand-over checks pass), desktop-linux
 
