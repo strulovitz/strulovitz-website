@@ -1,0 +1,59 @@
+# THE VOICE ADAPTER
+
+Part 06, section 6.6. Nir's decision D137: both voice engines stay, and one
+sentence may be spoken by either. This folder holds the ONE door between the
+line and a voice engine.
+
+    kits/voice/adapter.py     the code (plain Python, no other libraries)
+    ../../config/voice        the settings and the say-as list
+
+The adapter is not wired into "am" yet. It runs on its own.
+
+## BEFORE THE FIRST SOUND: THE PRIVATE REFERENCE
+
+Nir's one-minute reading must be at the path in `config/voice`, by default:
+
+    ~/attract-mode-files/voice/sample.wav
+
+It is private: never Git, never a chat, never a public folder (AM-LAW 13).
+Any test take may be used with `--reference FILE`; that take is private too.
+
+## THE COMMANDS
+
+Speak one sentence:
+
+    python3 attract-mode/kits/voice/adapter.py speak \
+        --engine voxcpm2 \
+        --text "THE SENTENCE" \
+        --out /tmp/one.wav
+
+Speak a whole file, one sentence per line, once per sentence:
+
+    python3 attract-mode/kits/voice/adapter.py batch \
+        --engine drama3 \
+        --input /tmp/sentences.txt \
+        --out-dir /tmp/sounds
+
+See what is installed:
+
+    python3 attract-mode/kits/voice/adapter.py engines
+
+Checks that need no engine and no sound:
+
+    python3 attract-mode/kits/voice/adapter.py selftest
+
+## WHAT IT PROMISES
+
+1. A sentence is spoken ONCE. The sound file is named after the sentence's
+   fingerprint, in `cache`. Change one sentence and only that one is spoken
+   again. `--no-cache` forces a fresh take.
+2. The engine is a parameter: `voxcpm2` or `drama3`. Nothing outside this
+   folder needs to know which one spoke.
+3. VoxCPM2 runs by its own command-line tool and loads its model once per
+   batch. Drama 3 is its own local server; the first sentence loads its model
+   (about ten minutes), then a batch is fast. The adapter starts the server,
+   reuses one that is already running, and stops only the one it started.
+4. One big AI app at the graphics card at a time (D68). If more than 3000 MB
+   are already used, the adapter refuses and says so.
+5. A sentence is never printed into a file name; the sound files are
+   fingerprints, and the text lives in a small `.json` beside each one.

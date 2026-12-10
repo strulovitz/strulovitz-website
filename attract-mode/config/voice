@@ -1,0 +1,35 @@
+# ATTRACT MODE -- THE VOICE (Part 06, section 6.6; D137)
+# One file, both PCs. Plain text. The adapter reads it; nothing else does.
+# A setting is:  key = value        Comments start with #.
+#
+# THE REFERENCE RECORDING IS PRIVATE. It lives only under
+# attract-mode-files/voice/ -- never in Git, never in a chat (AM-LAW 13).
+# The adapter never copies it anywhere public.
+
+reference = ~/attract-mode-files/voice/sample.wav
+cache = ~/attract-mode-files/voice/cache
+
+# VOXCPM2 -- started by its own command-line tool. The model is loaded once
+# for a whole batch, so a batch is much cheaper than one call per sentence.
+voxcpm2_bin = ~/voxcpm2/env/bin/voxcpm
+voxcpm2_hf_home = ~/voxcpm2/hf
+voxcpm2_modelscope_cache = ~/voxcpm2/modelscope
+voxcpm2_normalize = yes
+voxcpm2_denoise = yes
+
+# DRAMA 3 -- its own local server (audio.cpp), POST /v1/audio/speech.
+# The first request loads the large model (about ten minutes); keep it
+# running for a batch and every next sentence is fast.
+drama3_url = http://127.0.0.1:8035
+drama3_model = drama-3
+drama3_server_bin = ~/drama3/audio.cpp/build/linux-cuda-release/bin/audiocpp_server
+drama3_server_config = ~/drama3/drama3-server.json
+drama3_server_log = ~/drama3/server.log
+drama3_autostart = yes
+drama3_keep_running = no
+drama3_reference_text =
+
+# THE SAY-AS LIST. Words the voice gets wrong, each with a spelling it gets
+# right. One line each, in this shape; the words may be Hebrew:
+#   say <what is written> = <how the voice should say it>
+# The adapter replaces whole words only, never parts of words.
