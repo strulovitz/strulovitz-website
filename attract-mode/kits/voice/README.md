@@ -53,6 +53,9 @@ Checks that need no engine and no sound:
    batch. Drama 3 is its own local server; the first sentence loads its model
    (about ten minutes), then a batch is fast. The adapter starts the server,
    reuses one that is already running, and stops only the one it started.
+   Drama 3 also needs the reference recording's EXACT words: set
+   `drama3_reference_text` in `config/voice`, or pass `--reference-text`.
+   Without them it refuses, before loading its model.
 4. One big AI app at the graphics card at a time (D68). If more than 3000 MB
    are already used, the adapter refuses and says so.
 5. A sentence is never printed into a file name; the sound files are

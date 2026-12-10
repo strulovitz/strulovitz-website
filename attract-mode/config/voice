@@ -27,6 +27,8 @@ drama3_server_config = ~/drama3/drama3-server.json
 drama3_server_log = ~/drama3/server.log
 drama3_autostart = yes
 drama3_keep_running = no
+# Drama 3 refuses voice cloning without the reference recording's EXACT words.
+# Put that transcript here, or pass --reference-text on the command.
 drama3_reference_text =
 
 # THE SAY-AS LIST. Words the voice gets wrong, each with a spelling it gets

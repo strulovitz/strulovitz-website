@@ -302,14 +302,23 @@ def voxcpm2_batch(texts: list[str], ref: pathlib.Path, cfg: dict[str, str], work
 def _http(url: str, path: str, payload: dict | None = None, timeout: float = 30) -> bytes:
     data = json.dumps(payload, ensure_ascii=False).encode("utf-8") if payload is not None else None
     req = urllib.request.Request(url.rstrip("/") + path, data=data, headers={"Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=timeout) as response:  # noqa: S310 (local address only)
-        return response.read()
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as response:  # noqa: S310 (local address only)
+            return response.read()
+    except urllib.error.HTTPError as e:
+        try:
+            body = e.read().decode("utf-8", "replace").strip()
+        except OSError:
+            body = ""
+        raise AdapterError("THE ENGINE ANSWERED HTTP %d: %s" % (e.code, body[:1200] or e.reason)) from e
 
 
 def drama3_running(cfg: dict[str, str]) -> bool:
     try:
         _http(cfg["drama3_url"], "/health", None, timeout=3)
         return True
+    except AdapterError:
+        return True  # it answered with an HTTP error, so something is listening
     except (urllib.error.URLError, OSError, ValueError):
         return False
 
@@ -375,7 +384,9 @@ def stop_drama3(proc: subprocess.Popen | None, cfg: dict[str, str]) -> None:
         pass
 
 
-def drama3_batch(texts: list[str], ref: pathlib.Path, cfg: dict[str, str], work: pathlib.Path) -> dict[int, pathlib.Path]:
+def drama3_batch(
+    texts: list[str], ref: pathlib.Path, cfg: dict[str, str], work: pathlib.Path, reference_text: str
+) -> dict[int, pathlib.Path]:
     work.mkdir(parents=True, exist_ok=True)
     out_dir = work / "drama3"
     if out_dir.exists():
@@ -391,10 +402,8 @@ def drama3_batch(texts: list[str], ref: pathlib.Path, cfg: dict[str, str], work:
                 "model": cfg.get("drama3_model", "drama-3"),
                 "input": text,
                 "voice_ref": {"type": "path", "path": str(ref)},
+                "reference_text": reference_text,
             }
-            reference_text = cfg.get("drama3_reference_text", "").strip()
-            if reference_text:
-                payload["reference_text"] = reference_text
             started = time.time()
             print("[drama3] %d/%d: %s" % (i + 1, total, text[:60]), flush=True)
             body = _http(cfg["drama3_url"], "/v1/audio/speech", payload, timeout=1800)
@@ -423,11 +432,20 @@ def produce(
     ref_override: str | None,
     force: bool,
     work_dir: pathlib.Path | None,
+    reference_text_override: str | None = None,
 ) -> list[tuple[pathlib.Path, bool]]:
     if engine not in ENGINES:
         raise AdapterError("UNKNOWN ENGINE: %s -- use voxcpm2 or drama3." % engine)
 
     ref = require_reference(cfg, ref_override)
+    reference_text = (
+        reference_text_override if reference_text_override is not None else cfg.get("drama3_reference_text", "")
+    ).strip()
+    if engine == "drama3" and not reference_text:
+        raise AdapterError(
+            "DRAMA 3 NEEDS THE REFERENCE'S EXACT TEXT: set drama3_reference_text in config/voice, "
+            "or pass --reference-text. Drama 3 refuses voice cloning without it."
+        )
     spoken = [say_as(normalize_text(t), say) for t in texts]
     keys = [cache_key(engine, s, cfg, ref) for s in spoken]
     files = [cache_file(engine, k, cfg) for k in keys]
@@ -448,7 +466,7 @@ def produce(
         if engine == "voxcpm2":
             made = voxcpm2_batch(subset, ref, cfg, work)
         else:
-            made = drama3_batch(subset, ref, cfg, work)
+            made = drama3_batch(subset, ref, cfg, work, reference_text)
 
         for position, original_index in enumerate(missing):
             src = made.get(position)
@@ -479,7 +497,10 @@ def cmd_speak(args: argparse.Namespace) -> int:
     if not text:
         raise AdapterError("NOTHING TO SAY: give --text or --text-file.")
 
-    results = produce(args.engine, [text], cfg, say, args.reference, args.no_cache, pathlib.Path(args.work_dir) if args.work_dir else None)
+    results = produce(
+        args.engine, [text], cfg, say, args.reference, args.no_cache,
+        pathlib.Path(args.work_dir) if args.work_dir else None, args.reference_text,
+    )
     src, cached = results[0]
     out = pathlib.Path(expand(args.out))
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -499,7 +520,10 @@ def cmd_batch(args: argparse.Namespace) -> int:
     if not lines:
         raise AdapterError("THE SENTENCE FILE IS EMPTY: %s" % input_path)
 
-    results = produce(args.engine, lines, cfg, say, args.reference, args.no_cache, pathlib.Path(args.work_dir) if args.work_dir else None)
+    results = produce(
+        args.engine, lines, cfg, say, args.reference, args.no_cache,
+        pathlib.Path(args.work_dir) if args.work_dir else None, args.reference_text,
+    )
 
     out_dir = pathlib.Path(expand(args.out_dir))
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -583,6 +607,13 @@ def cmd_selftest(args: argparse.Namespace) -> int:
             ok = "UNKNOWN ENGINE" in str(e)
         check("an unknown engine is refused", ok)
 
+        try:
+            produce("drama3", ["x"], cfg, [], str(wav), False, pathlib.Path(tmp))
+            ok = False
+        except AdapterError as e:
+            ok = "EXACT TEXT" in str(e)
+        check("drama3 asks for the reference text", ok)
+
     print("SELFTEST: %d checks passed." % len(checks), flush=True)
     for name in checks:
         print("  OK  %s" % name, flush=True)
@@ -600,6 +631,7 @@ def build_parser() -> argparse.ArgumentParser:
     group.add_argument("--text-file")
     s.add_argument("--out", required=True)
     s.add_argument("--reference", help="override the reference recording (private)")
+    s.add_argument("--reference-text", help="the exact words of that recording (Drama 3 requires it)")
     s.add_argument("--no-cache", action="store_true", help="speak again even if this sentence was spoken before")
     s.add_argument("--work-dir", help="scratch folder for the engine's own output")
     s.set_defaults(func=cmd_speak)
@@ -609,6 +641,7 @@ def build_parser() -> argparse.ArgumentParser:
     b.add_argument("--input", required=True, help="one sentence per line")
     b.add_argument("--out-dir", required=True)
     b.add_argument("--reference")
+    b.add_argument("--reference-text")
     b.add_argument("--no-cache", action="store_true")
     b.add_argument("--work-dir")
     b.set_defaults(func=cmd_batch)
