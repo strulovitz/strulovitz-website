@@ -298,8 +298,12 @@ def voice(name: str, edition: str = "en", engine: str = "voxcpm2", list_only: bo
                 "language": edition,
             }
         )
+    try:
+        audio_dir = str(voice_dir.relative_to(pathlib.Path.home()))
+    except ValueError:
+        audio_dir = str(voice_dir)
     data = {"level": name, "edition": edition, "engine": engine,
-            "audio_dir": str(voice_dir), "sentences": rows}
+            "audio_dir": audio_dir, "sentences": rows}
     text = json.dumps(data, ensure_ascii=False, indent=2)
     (voice_dir / "voice.json").write_text(text, encoding="utf-8")
     workshop = base / "voice" / edition

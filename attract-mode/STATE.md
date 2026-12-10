@@ -19,13 +19,16 @@ never מראה; the TTS confuses מראה with "sight". The golden Level's Hebre
 updated. The
 English quiz also got a real fix: two wrong-answer slips showed literal {…};
 they are filled now, so re-upload the English quiz when convenient.
-The VOICE STEP is BUILT: `am level voice NAME [en|he] [voxcpm2|drama3]
-[--page N] [--list]` speaks the Guide's film pages (86 sentences per edition)
-and caches every sentence. Page 1 was spoken in both languages; proofs are
-~/voxcpm2/outputs/walkthrough-proof-en-page01.wav and -he-page01.wav.
-NEXT: (1) listen to the page-1 proofs; (2) speak the remaining sentences in both
-editions; (3) the ear check and the Walkthrough film; (4) the Moodle layout for
-two editions, designed before building.
+The VOICE STEP is BUILT and RUN: `am level voice NAME [en|he] [voxcpm2|drama3]
+[--page N] [--list]` speaks the Guide's film pages. The FULL narration is DONE in
+both editions, 86 sentences each: English 451.7 s, Hebrew 378.4 s, in
+~/attract-mode-files/masters/level-silent-hill-2-<edition>/voice/ with the
+manifests in levels/silent-hill-2/voice/<edition>/voice.json. Combined files for
+listening: ~/voxcpm2/outputs/walkthrough-narration-en.wav and -he.wav.
+VoxCPM2's long-batch CUDA OOM is fixed: 8-sentence chunks with per-chunk cache.
+NEXT: (1) the ear check on the narration; (2) the Walkthrough film (timeline,
+Manim, picture lists); (3) the Moodle layout for two editions, designed before
+building.
 
 2026-12-06 (evening: desktop verified; payment live; all 80 hand-over checks pass), desktop-linux
 

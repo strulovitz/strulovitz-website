@@ -44,6 +44,7 @@ import wave
 from datetime import datetime, timezone
 
 VERSION = "1"  # bump when a setting would change every sound file
+VOXCPM2_CHUNK = 8  # sentences per batch; a long batch grows CUDA memory and can OOM
 GPU_BUSY_MB = 3000  # D68: one big AI app at a time
 ENGINES = ("voxcpm2", "drama3")
 
@@ -482,19 +483,40 @@ def produce(
             % (engine, len(subset), len(texts) - len(subset)),
             flush=True,
         )
-        if engine == "voxcpm2":
-            made = voxcpm2_batch(subset, ref, cfg, work)
-        else:
-            made = drama3_batch(subset, ref, cfg, work, reference_text)
+        failed: list[int] = []
 
-        for position, original_index in enumerate(missing):
-            src = made.get(position)
-            if src is None:
-                raise AdapterError("THE ENGINE DID NOT RETURN SENTENCE %d." % (original_index + 1))
+        def store(original_index, source):
+            if source is None:
+                failed.append(original_index)
+                return
             dest = files[original_index]
             dest.parent.mkdir(parents=True, exist_ok=True)
-            shutil.copyfile(src, dest)
+            shutil.copyfile(source, dest)
             _write_meta(engine, keys[original_index], spoken[original_index], dest, wav_duration(dest), ref)
+
+        if engine == "voxcpm2":
+            chunks = [missing[i:i + VOXCPM2_CHUNK] for i in range(0, len(missing), VOXCPM2_CHUNK)]
+            for number, chunk in enumerate(chunks, 1):
+                print(
+                    "[adapter] voxcpm2 chunk %d/%d: %d sentence(s); finished chunks are cached."
+                    % (number, len(chunks), len(chunk)),
+                    flush=True,
+                )
+                made = voxcpm2_batch(
+                    [spoken[i] for i in chunk], ref, cfg, work / ("chunk-%02d" % number)
+                )
+                for position, original_index in enumerate(chunk):
+                    store(original_index, made.get(position))
+        else:
+            made = drama3_batch(subset, ref, cfg, work, reference_text)
+            for position, original_index in enumerate(missing):
+                store(original_index, made.get(position))
+
+        if failed:
+            raise AdapterError(
+                "THE ENGINE DID NOT SPEAK SENTENCE(S): %s -- run again; the cached ones are kept."
+                % ", ".join(str(i + 1) for i in failed)
+            )
     else:
         print("[adapter] engine %s: all %d sentence(s) are already cached." % (engine, len(texts)), flush=True)
 
