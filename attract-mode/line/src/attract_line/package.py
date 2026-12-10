@@ -813,7 +813,7 @@ a.button:active {{ transform: translateY(3px); box-shadow: 0 2px 0 #1b1f24; }}
 <h2>The toy and the Challenge 🎮🧩</h2>
 <p>The toy is the job of the moment, first by hand, then done by the machine. 🎮 The Challenge is the scored questions. 📝 In Moodle both sit in Insert Coin. 🪙</p>
 <a class="button" href="quiz/index.html">&#9654; Open the Challenge 🎯</a>
-<a class="button" href="toy/index.html">&#9654; Open the toy 🎮</a>
+<a class="button" href="toy/toy.html">&#9654; Open the toy 🎮</a>
 <h2>Where this path goes 🏕️🏔️</h2>
 <p>You have walked the base camp of a real IMO problem. 🏕️ The full climb is longer: the real problem asks for the least path for every triangle, not just the numbers we tried. 🏔️ One day, after more training, you may choose to climb the whole mountain. 💪 For now you have seen the footsteps, and that is real. 👣🌟</p>
 <p class="tag">Narration: Nir Strulovitz's own voice, made with a voice model. 🎙️ The three Stage 2 plans are credited in the design note; the Level is Nir's. 📚</p>
