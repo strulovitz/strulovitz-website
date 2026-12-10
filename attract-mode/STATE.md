@@ -16,8 +16,10 @@ packages/level-silent-hill-2-he/ (Hebrew texts, RTL, Hebrew player words, ids
 ending -he). It waits for Nir's or Madie's Hebrew check before Moodle.
 HEBREW WORDING (D140): write ראי (masculine) for a mirror in every Hebrew edition,
 never מראה; the TTS confuses מראה with "sight". The golden Level's Hebrew text is
-updated. D141: the twin of a point is feminine (תאומה/תאומת/התאומות), and מפתח
-is a key said mafteakh; pointed say-as forms are in config/voice. The
+updated. D141: the twin of a point is feminine (תאומה/תאומת/התאומות). D142:
+the pointed say-as made sentences faint and fast, so all niqqud is removed; the
+twin is unpointed and normal, and the neutral retelling uses מטבע (a coin) instead
+of the ambiguous מפתח. The Hebrew full was re-spoken: 393.9 s. The
 English quiz also got a real fix: two wrong-answer slips showed literal {…};
 they are filled now, so re-upload the English quiz when convenient.
 The VOICE STEP is BUILT and RUN: `am level voice NAME [en|he] [voxcpm2|drama3]

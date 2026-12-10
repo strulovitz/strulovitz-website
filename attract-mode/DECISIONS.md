@@ -1107,3 +1107,12 @@ Why: both written forms are ambiguous to the voice; the listener must hear the
 right word.
 This adds a Hebrew wording/pronunciation rule for every Level and edition.
 Nothing is deleted. Decided by: Nir, 2026-12-10.
+
+2026-12-10 -- D142 -- No pointed Hebrew in the voice; twin unpointed; key becomes a coin
+Nir heard the pointed say-as sentences as faint and fast (measured -20 to -38 dB,
+against -13 to -15 dB for the normal ones). The fix: no niqqud in the voice text.
+The feminine twin is written unpointed (תאומה / תאומת / התאומות) and reads at
+normal volume; the neutral retelling uses מטבע (a lost coin), not the ambiguous
+מפתח, because the TTS insists on "developer" and the pointed key broke the audio.
+The official Boss problem is unchanged. D141's wording rule stands; its pointed
+implementation is replaced. Nothing is deleted. Decided by: Nir, 2026-12-10.

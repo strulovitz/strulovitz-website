@@ -109,7 +109,7 @@
       "sentence": 2,
       "text": "התאומה שלה תלויה שלושה ריבועים מתחת לקו, ישר למטה.",
       "file": "page-03-s02.wav",
-      "seconds": 2.72,
+      "seconds": 4.64,
       "cached": false,
       "engine": "voxcpm2",
       "language": "he"
@@ -142,7 +142,7 @@
       "sentence": 5,
       "text": "המרחק מהתאומה לנקודה הוא חמישה.",
       "file": "page-03-s05.wav",
-      "seconds": 1.44,
+      "seconds": 3.04,
       "cached": false,
       "engine": "voxcpm2",
       "language": "he"
@@ -164,7 +164,7 @@
       "sentence": 1,
       "text": "תאומת הראי",
       "file": "page-04-s01.wav",
-      "seconds": 0.64,
+      "seconds": 1.44,
       "cached": false,
       "engine": "voxcpm2",
       "language": "he"
@@ -175,7 +175,7 @@
       "sentence": 2,
       "text": "התאומה של נקודה נמצאת באותו מרחק מכל נקודה על קו הראי, בדיוק כמו הנקודה עצמה.",
       "file": "page-04-s02.wav",
-      "seconds": 5.28,
+      "seconds": 6.56,
       "cached": false,
       "engine": "voxcpm2",
       "language": "he"
@@ -296,7 +296,7 @@
       "sentence": 2,
       "text": "הדרך הקצרה ביותר לנקודה שחייבת לגעת בקו היא הקו הישר אל תאומת הראי, מקופל בחזרה.",
       "file": "page-08-s02.wav",
-      "seconds": 5.92,
+      "seconds": 8.64,
       "cached": false,
       "engine": "voxcpm2",
       "language": "he"
@@ -494,7 +494,7 @@
       "sentence": 3,
       "text": "תנו לכל נקודה את התאומה שלה מתחת לכביש.",
       "file": "page-19-s03.wav",
-      "seconds": 1.6,
+      "seconds": 3.36,
       "cached": false,
       "engine": "voxcpm2",
       "language": "he"
@@ -505,7 +505,7 @@
       "sentence": 4,
       "text": "יחד התאומות יוצרות שוב את השלט, הפוך.",
       "file": "page-19-s04.wav",
-      "seconds": 2.24,
+      "seconds": 4.0,
       "cached": false,
       "engine": "voxcpm2",
       "language": "he"
@@ -516,7 +516,7 @@
       "sentence": 5,
       "text": "המשחק בונה את עולם התאומות הזה לכל מנורה, בכל פריים, ומצייר אותו דרך פני השטח.",
       "file": "page-19-s05.wav",
-      "seconds": 6.24,
+      "seconds": 7.36,
       "cached": false,
       "engine": "voxcpm2",
       "language": "he"
@@ -613,9 +613,9 @@
       "page": 21,
       "kind": "BOSS: STEP 1",
       "sentence": 1,
-      "text": "סיפור ניטרלי: מחפש עם גלאי מתכות בודק שדה משולש אחר מפתח אבוד.",
+      "text": "סיפור ניטרלי: מחפש עם גלאי מתכות בודק שדה משולש אחר מטבע אבוד.",
       "file": "page-21-s01.wav",
-      "seconds": 5.92,
+      "seconds": 6.72,
       "cached": false,
       "engine": "voxcpm2",
       "language": "he"
@@ -635,9 +635,9 @@
       "page": 21,
       "kind": "BOSS: STEP 1",
       "sentence": 3,
-      "text": "מפתח יכול להיות בדיוק ב־B או ב־C, ולכן הדרך חייבת להיכנס למעגל סביב B ולמעגל סביב C.",
+      "text": "המטבע יכול להיות בדיוק ב־B או ב־C, ולכן הדרך חייבת להיכנס למעגל סביב B ולמעגל סביב C.",
       "file": "page-21-s03.wav",
-      "seconds": 5.6,
+      "seconds": 7.68,
       "cached": false,
       "engine": "voxcpm2",
       "language": "he"
@@ -747,7 +747,7 @@
       "sentence": 2,
       "text": "התאומה של B נמצאת שש נקודה תשע שתיים שמונה שתיים מעל B, בגובה שש נקודה תשע שתיים שמונה שתיים.",
       "file": "page-24-s02.wav",
-      "seconds": 7.36,
+      "seconds": 9.12,
       "cached": false,
       "engine": "voxcpm2",
       "language": "he"
@@ -758,7 +758,7 @@
       "sentence": 3,
       "text": "לקו הישר מ־A אל התאומה יש ריבוע מאה ושנים עשר, ולכן אורכו עשר נקודה חמש שמונה שלוש.",
       "file": "page-24-s03.wav",
-      "seconds": 5.6,
+      "seconds": 8.16,
       "cached": false,
       "engine": "voxcpm2",
       "language": "he"
@@ -824,7 +824,7 @@
       "sentence": 3,
       "text": "דרך התאומה שלו עושה קודם את B ואז את C.",
       "file": "page-25-s03.wav",
-      "seconds": 2.24,
+      "seconds": 4.16,
       "cached": false,
       "engine": "voxcpm2",
       "language": "he"
@@ -923,7 +923,7 @@
       "sentence": 2,
       "text": "המעבר הקצר ביותר הוא הקו הישר מ־A אל תאומת הראי של B, מקוצר בטווח של הגלאי.",
       "file": "page-27-s02.wav",
-      "seconds": 6.08,
+      "seconds": 8.16,
       "cached": false,
       "engine": "voxcpm2",
       "language": "he"

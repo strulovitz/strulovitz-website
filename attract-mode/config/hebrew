@@ -25,5 +25,6 @@ Hebrew. RTL works. The English course stays; the Hebrew course is its local edit
 TWIN AND KEY (D141). The twin of a point (or a lamp) is feminine: תאומה,
 construct תאומת, plural התאומות; never masculine תאום, which the TTS reads as
 "coordination". מפתח in the Boss story is a key; the voice must say mafteakh,
-not mefateakh ("developer"). The pointed forms live in config/voice's say-as list.
-Nir, 2026-12-10.
+not mefateakh ("developer"). D142: NO niqqud in the voice; the pointed say-as made
+sentences faint and fast. The twin stays unpointed; the neutral retelling uses
+מטבע (a coin) instead of מפתח. Nir, 2026-12-10.
