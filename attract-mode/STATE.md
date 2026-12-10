@@ -16,8 +16,13 @@ packages/level-silent-hill-2-he/ (Hebrew texts, RTL, Hebrew player words, ids
 ending -he). It waits for Nir's or Madie's Hebrew check before Moodle. The
 English quiz also got a real fix: two wrong-answer slips showed literal {…};
 they are filled now, so re-upload the English quiz when convenient.
-NEXT: (1) the Moodle layout for two editions, designed before building;
-(2) Nir/Madie check the Hebrew; (3) the golden Level's film.
+The VOICE STEP is BUILT: `am level voice NAME [en|he] [voxcpm2|drama3]
+[--page N] [--list]` speaks the Guide's film pages (86 sentences per edition)
+and caches every sentence. Page 1 was spoken in both languages; proofs are
+~/voxcpm2/outputs/walkthrough-proof-en-page01.wav and -he-page01.wav.
+NEXT: (1) listen to the page-1 proofs; (2) speak the remaining sentences in both
+editions; (3) the ear check and the Walkthrough film; (4) the Moodle layout for
+two editions, designed before building.
 
 2026-12-06 (evening: desktop verified; payment live; all 80 hand-over checks pass), desktop-linux
 

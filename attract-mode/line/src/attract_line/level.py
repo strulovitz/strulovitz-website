@@ -5,17 +5,33 @@ Part 04, 4.15; the checks a script can run now.
 from __future__ import annotations
 
 import importlib.util
+import json
 import pathlib
 import re
+import shutil
+import subprocess
+import sys
 
 from . import vault
 
 AM = pathlib.Path(__file__).resolve().parents[3]
 LEVELS = AM / "levels"
+BIG = pathlib.Path.home() / "attract-mode-files"
 
 BRA = re.compile(r"\{([a-z0-9-]+)\}")
 DIGIT = re.compile(r"\d")
 PAGE = re.compile(r"^PAGE\s+(\d+)\s+--\s+(.+)$")
+SENT = re.compile(r"(?<=[.!?\u2026])\s+")
+EMOJI = re.compile(
+    "["
+    "\U0001F000-\U0001FAFF"
+    "\U00002600-\U000027BF"
+    "\U00002190-\U000021FF"
+    "\U00002B00-\U00002BFF"
+    "\U0000FE0F\U0000200D\U0000203C\U00002049"
+    "\U00002122\U000000A9\U000000AE"
+    "]+"
+)
 
 
 def load_numbers(folder: pathlib.Path) -> dict:
@@ -163,9 +179,145 @@ def status(name: str) -> int:
     return 0
 
 
+def edition_folder(name: str, edition: str = "en") -> pathlib.Path:
+    base = LEVELS / name
+    return base if edition == "en" else base / "editions" / edition
+
+
+def _fill(text: str, numbers) -> str:
+    def one(match):
+        value = numbers.NUMBERS.get(match.group(1))
+        if value is None:
+            return match.group(0)
+        return f"{value:g}" if isinstance(value, float) else str(value)
+
+    return BRA.sub(one, text)
+
+
+def _spoken(text: str, numbers) -> str:
+    text = _fill(text, numbers)
+    text = EMOJI.sub("", text)
+    return " ".join(text.split())
+
+
+def _records(folder: pathlib.Path, numbers) -> list[dict]:
+    """The film's pages: the Guide without TRY, ANSWER and CREDITS (Part 06, 6.7)."""
+    records: list[dict] = []
+    for page in parse_pages((folder / "guide.md").read_text(encoding="utf-8")):
+        kind = page["kind"].split("(")[0].strip()
+        if kind.startswith(("TRY", "ANSWER", "CREDITS")):
+            continue
+        lines = [line.strip() for line in page["body"] if line.strip()]
+        if not lines:
+            continue
+        if kind.startswith("NAME") and len(lines) >= 2:
+            parts = [lines[0], " ".join(lines[1:])]
+        else:
+            parts = [part for part in SENT.split(" ".join(lines)) if part.strip()]
+        for index, raw in enumerate(parts, 1):
+            text = _spoken(raw, numbers)
+            if not re.search(r"[A-Za-z\u0590-\u05ff]", text):
+                continue
+            records.append(
+                {"page": page["number"], "kind": kind, "sentence": index, "text": text}
+            )
+    return records
+
+
+def voice(name: str, edition: str = "en", engine: str = "voxcpm2", list_only: bool = False,
+          page: int | None = None) -> int:
+    """Speak the Guide's film pages in Nir's cloned voice (Part 06, 6.6)."""
+    base = LEVELS / name
+    folder = edition_folder(name, edition)
+    guide = folder / "guide.md"
+    if not guide.is_file():
+        print(f"levels/{name}/editions/{edition}/guide.md: there is no Guide for this edition.")
+        return 2
+    numbers = load_numbers(base)
+    records = _records(folder, numbers)
+    if page is not None:
+        records = [r for r in records if r["page"] == page]
+    if not records:
+        print(f"level-{name}: the Guide has no film pages to speak.")
+        return 2
+    if list_only:
+        print(f"level-{name} ({edition}): {len(records)} sentence(s) on the film pages.")
+        for record in records:
+            print(f"  page {record['page']:02d} s{record['sentence']:02d}  {record['text']}")
+        return 0
+
+    work = pathlib.Path("/tmp/opencode") / f"am-voice-{name}-{edition}"
+    work.mkdir(parents=True, exist_ok=True)
+    sentences = work / "sentences.txt"
+    sentences.write_text("\n".join(r["text"] for r in records) + "\n", encoding="utf-8")
+    out = work / "out"
+    if out.exists():
+        shutil.rmtree(out)
+    out.mkdir(parents=True)
+
+    adapter = AM / "kits" / "voice" / "adapter.py"
+    command = [
+        sys.executable, str(adapter), "batch",
+        "--engine", engine, "--language", edition,
+        "--input", str(sentences), "--out-dir", str(out),
+    ]
+    print(
+        f"level-{name} ({edition}, {engine}): speaking {len(records)} sentence(s). "
+        "Each sentence is cached, so a re-run speaks only what changed.",
+        flush=True,
+    )
+    result = subprocess.run(command)
+    if result.returncode != 0:
+        print(f"level-{name}: the voice step stopped; the adapter said why above.")
+        return 1
+
+    manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
+    if len(manifest) != len(records):
+        print(f"level-{name}: the adapter returned {len(manifest)} files for {len(records)} sentences.")
+        return 1
+
+    voice_dir = BIG / "masters" / f"level-{name}-{edition}" / "voice"
+    voice_dir.mkdir(parents=True, exist_ok=True)
+    rows = []
+    for record, item in zip(records, manifest):
+        source = out / item["file"]
+        destination = voice_dir / (
+            f"page-{record['page']:02d}-s{record['sentence']:02d}.wav"
+        )
+        shutil.copyfile(source, destination)
+        rows.append(
+            {
+                "page": record["page"],
+                "kind": record["kind"],
+                "sentence": record["sentence"],
+                "text": record["text"],
+                "file": destination.name,
+                "seconds": item.get("seconds"),
+                "cached": item.get("cached"),
+                "engine": engine,
+                "language": edition,
+            }
+        )
+    data = {"level": name, "edition": edition, "engine": engine,
+            "audio_dir": str(voice_dir), "sentences": rows}
+    text = json.dumps(data, ensure_ascii=False, indent=2)
+    (voice_dir / "voice.json").write_text(text, encoding="utf-8")
+    workshop = base / "voice" / edition
+    workshop.mkdir(parents=True, exist_ok=True)
+    (workshop / "voice.json").write_text(text, encoding="utf-8")
+
+    total = sum(float(row["seconds"] or 0) for row in rows)
+    print(
+        f"level-{name} ({edition}): {len(rows)} sound file(s), {total:.1f} s, in {voice_dir}."
+    )
+    print("The ear check and the Walkthrough film are the next parts of the video line.")
+    return 0
+
+
 def command(argv: list[str]) -> int:
     if not argv or argv[0] in ("-h", "--help"):
-        print("am level check NAME | status NAME | pictures NAME | pack NAME [en|he] | open NAME [en|he]")
+        print("am level check NAME | status NAME | pictures NAME | pack NAME [en|he] | "
+              "open NAME [en|he] | voice NAME [en|he] [voxcpm2|drama3] [--list] [--page N]")
         return 0 if argv else 2
     if argv[0] == "pictures" and len(argv) > 1:
         from . import drawer
@@ -176,6 +328,28 @@ def command(argv: list[str]) -> int:
     if argv[0] == "open" and len(argv) > 1:
         from . import package
         return package.command(argv)
+    if argv[0] == "voice" and len(argv) > 1:
+        name = argv[1]
+        edition, engine, list_only, page = "en", "voxcpm2", False, None
+        args = list(argv[2:])
+        while args:
+            arg = args.pop(0)
+            if arg in ("en", "he"):
+                edition = arg
+            elif arg in ("voxcpm2", "drama3"):
+                engine = arg
+            elif arg == "--list":
+                list_only = True
+            elif arg == "--page" and args:
+                try:
+                    page = int(args.pop(0))
+                except ValueError:
+                    print("am level voice: --page needs a number.")
+                    return 2
+            else:
+                print(f"am level voice: unknown word '{arg}'.")
+                return 2
+        return voice(name, edition, engine, list_only, page)
     if argv[0] == "check" and len(argv) > 1:
         fails = check(argv[1])
         if fails:

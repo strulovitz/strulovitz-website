@@ -16,7 +16,7 @@ WORDS = {
     "backup": "stick -- the weekly AMBACKUP copy (Part 09, 9.10)",
     "tidy": "lists what could go; deletes nothing without Nir (Part 09, 9.8)",
     "vault": "check | find WORDS | list -- the cards of Part 02",
-    "level": "check NAME | status NAME | pictures NAME | pack NAME [en|he] | open NAME [en|he] (Part 04)",
+    "level": "check NAME | status NAME | pictures NAME | pack NAME [en|he] | open NAME [en|he] | voice NAME [en|he] [voxcpm2|drama3] [--list] (Parts 04, 06)",
     "voice": "sample | test -- the one minute of reading for Nir's cloned voice (Part 06)",
     "today": "prints the one list WAITING FOR NIR (Part 11, 11.12)",
     "build": "builds the plain files and course files into work/ (Part 05 -- not built yet)",
