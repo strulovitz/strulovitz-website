@@ -120,18 +120,24 @@ def yes(value: str) -> bool:
     return value.strip().lower() in ("yes", "true", "1", "on")
 
 
-def reference_path(cfg: dict[str, str], override: str | None = None, language: str = "he") -> pathlib.Path:
+def reference_path(cfg: dict[str, str], override: str | None = None, language: str = "he",
+                   engine: str | None = None) -> pathlib.Path:
     if override:
         return pathlib.Path(expand(override))
-    for key in ("reference_%s" % language, "reference"):
+    keys = []
+    if engine:
+        keys.append("%s_reference_%s" % (engine, language))
+    keys += ["reference_%s" % language, "reference"]
+    for key in keys:
         value = cfg.get(key, "").strip()
         if value:
             return pathlib.Path(expand(value))
     return pathlib.Path(expand(DEFAULTS["reference"]))
 
 
-def require_reference(cfg: dict[str, str], override: str | None = None, language: str = "he") -> pathlib.Path:
-    ref = reference_path(cfg, override, language)
+def require_reference(cfg: dict[str, str], override: str | None = None, language: str = "he",
+                      engine: str | None = None) -> pathlib.Path:
+    ref = reference_path(cfg, override, language, engine)
     if not ref.is_file():
         raise AdapterError(
             "THE REFERENCE RECORDING IS MISSING: %s -- put Nir's %s reference there "
@@ -425,14 +431,17 @@ def drama3_batch(
             }
             started = time.time()
             print("[drama3] %d/%d: %s" % (i + 1, total, text[:60]), flush=True)
-            body = _http(cfg["drama3_url"], "/v1/audio/speech", payload, timeout=1800)
-            if not body.startswith(b"RIFF"):
-                snippet = body[:200].decode("utf-8", "replace")
-                raise AdapterError("DRAMA 3 DID NOT RETURN A WAV FILE: %s" % snippet)
-            out = out_dir / ("output_%03d.wav" % (i + 1))
-            out.write_bytes(body)
-            found[i] = out
-            print("[drama3] %d/%d done in %.1f s." % (i + 1, total, time.time() - started), flush=True)
+            try:
+                body = _http(cfg["drama3_url"], "/v1/audio/speech", payload, timeout=1800)
+                if not body.startswith(b"RIFF"):
+                    snippet = body[:200].decode("utf-8", "replace")
+                    raise AdapterError("DRAMA 3 DID NOT RETURN A WAV FILE: %s" % snippet)
+                out = out_dir / ("output_%03d.wav" % (i + 1))
+                out.write_bytes(body)
+                found[i] = out
+                print("[drama3] %d/%d done in %.1f s." % (i + 1, total, time.time() - started), flush=True)
+            except Exception as exc:
+                print("[drama3] %d/%d FAILED: %s" % (i + 1, total, exc), flush=True)
     finally:
         stop_drama3(proc, cfg)
     return found
@@ -457,7 +466,7 @@ def produce(
     if engine not in ENGINES:
         raise AdapterError("UNKNOWN ENGINE: %s -- use voxcpm2 or drama3." % engine)
 
-    ref = require_reference(cfg, ref_override, language)
+    ref = require_reference(cfg, ref_override, language, engine)
     reference_text = (
         reference_text_override if reference_text_override is not None else reference_text_for(cfg, language)
     ).strip()
@@ -585,17 +594,18 @@ def cmd_engines(args: argparse.Namespace) -> int:
     cfg, say = load_config()
     print("THE VOICE ADAPTER", flush=True)
     print("  settings  %s" % config_path(), flush=True)
-    for language in ("he", "en"):
-        ref = reference_path(cfg, None, language)
-        if ref.is_file():
-            seconds = wav_duration(ref)
-            print(
-                "  reference %s %s%s -- found"
-                % (language, ref, " (%.2f s)" % seconds if seconds else ""),
-                flush=True,
-            )
-        else:
-            print("  reference %s %s -- MISSING" % (language, ref), flush=True)
+    for engine in ENGINES:
+        for language in ("he", "en"):
+            ref = reference_path(cfg, None, language, engine)
+            if ref.is_file():
+                seconds = wav_duration(ref)
+                print(
+                    "  reference %s %s %s%s -- found"
+                    % (engine, language, ref, " (%.2f s)" % seconds if seconds else ""),
+                    flush=True,
+                )
+            else:
+                print("  reference %s %s %s -- MISSING" % (engine, language, ref), flush=True)
     binary = pathlib.Path(expand(cfg["voxcpm2_bin"]))
     print("  voxcpm2   %s -- %s" % (binary, "ready" if binary.is_file() else "NOT FOUND"), flush=True)
     print("  drama3    %s -- %s" % (cfg["drama3_url"], "running" if drama3_running(cfg) else "not running"), flush=True)

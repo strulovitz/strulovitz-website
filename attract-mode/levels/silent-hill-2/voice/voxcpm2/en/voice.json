@@ -2,7 +2,7 @@
   "level": "silent-hill-2",
   "edition": "en",
   "engine": "voxcpm2",
-  "audio_dir": "attract-mode-files/masters/level-silent-hill-2-en/voice",
+  "audio_dir": "attract-mode-files/masters/level-silent-hill-2-en-voxcpm2/voice",
   "sentences": [
     {
       "page": 1,

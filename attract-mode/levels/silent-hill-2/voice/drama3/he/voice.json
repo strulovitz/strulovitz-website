@@ -1,8 +1,8 @@
 {
   "level": "silent-hill-2",
   "edition": "he",
-  "engine": "voxcpm2",
-  "audio_dir": "attract-mode-files/masters/level-silent-hill-2-he/voice",
+  "engine": "drama3",
+  "audio_dir": "attract-mode-files/masters/level-silent-hill-2-he-drama3/voice",
   "sentences": [
     {
       "page": 1,
@@ -10,9 +10,9 @@
       "sentence": 1,
       "text": "בתחילת המשחק, ראי בחדר חשוך מחזיר אליך את החדר.",
       "file": "page-01-s01.wav",
-      "seconds": 4.32,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 6.037,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -21,9 +21,9 @@
       "sentence": 2,
       "text": "בהמשך, העיירה הרטובה מציגה את האורות שלה הפוכים.",
       "file": "page-01-s02.wav",
-      "seconds": 4.48,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 5.526,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -32,9 +32,9 @@
       "sentence": 3,
       "text": "אף אחד לא צייר את התמונות האלה ביד.",
       "file": "page-01-s03.wav",
-      "seconds": 3.04,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 3.762,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -43,9 +43,9 @@
       "sentence": 4,
       "text": "איך הראי יודע מה עומד מולו?",
       "file": "page-01-s04.wav",
-      "seconds": 2.08,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 3.019,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -54,9 +54,9 @@
       "sentence": 1,
       "text": "נקטין את זה: מנורה אחת מעל כביש רטוב.",
       "file": "page-02-s01.wav",
-      "seconds": 3.68,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 3.529,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -65,9 +65,9 @@
       "sentence": 2,
       "text": "האור יוצא מהמנורה, פוגע בכביש, וקופץ אל העין שלך.",
       "file": "page-02-s02.wav",
-      "seconds": 4.8,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 6.223,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -76,9 +76,9 @@
       "sentence": 3,
       "text": "התפקיד הוא למצוא את הנקודה על הכביש שבה קופץ האור.",
       "file": "page-02-s03.wav",
-      "seconds": 4.64,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 5.248,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -87,9 +87,9 @@
       "sentence": 4,
       "text": "עשו זאת לכל נקודה בשלט, ותקבלו את ההשתקפות.",
       "file": "page-02-s04.wav",
-      "seconds": 4.64,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 5.387,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -98,9 +98,9 @@
       "sentence": 1,
       "text": "מנורה תלויה שלושה ריבועים מעל קו ראי.",
       "file": "page-03-s01.wav",
-      "seconds": 3.68,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 4.458,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -109,9 +109,9 @@
       "sentence": 2,
       "text": "התאומה שלה תלויה שלושה ריבועים מתחת לקו, ישר למטה.",
       "file": "page-03-s02.wav",
-      "seconds": 4.64,
+      "seconds": 6.455,
       "cached": false,
-      "engine": "voxcpm2",
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -120,9 +120,9 @@
       "sentence": 3,
       "text": "קחו את הנקודה על הקו, ארבעה ריבועים לאורך.",
       "file": "page-03-s03.wav",
-      "seconds": 4.16,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 4.737,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -131,9 +131,9 @@
       "sentence": 4,
       "text": "המרחק מהמנורה לנקודה הוא חמישה.",
       "file": "page-03-s04.wav",
-      "seconds": 2.88,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 3.669,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -142,9 +142,9 @@
       "sentence": 5,
       "text": "המרחק מהתאומה לנקודה הוא חמישה.",
       "file": "page-03-s05.wav",
-      "seconds": 3.04,
+      "seconds": 3.669,
       "cached": false,
-      "engine": "voxcpm2",
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -153,9 +153,9 @@
       "sentence": 6,
       "text": "שניהם שווים, כי שני המשולשים ישרי הזווית שווים, אחד הפוך של השני.",
       "file": "page-03-s06.wav",
-      "seconds": 5.28,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 7.059,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -164,9 +164,9 @@
       "sentence": 1,
       "text": "תאומת הראי",
       "file": "page-04-s01.wav",
-      "seconds": 1.44,
+      "seconds": 1.718,
       "cached": false,
-      "engine": "voxcpm2",
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -175,9 +175,9 @@
       "sentence": 2,
       "text": "התאומה של נקודה נמצאת באותו מרחק מכל נקודה על קו הראי, בדיוק כמו הנקודה עצמה.",
       "file": "page-04-s02.wav",
-      "seconds": 6.56,
+      "seconds": 9.52,
       "cached": false,
-      "engine": "voxcpm2",
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -186,9 +186,9 @@
       "sentence": 1,
       "text": "שני רצים, A ו־B, עומדים מעל קיר.",
       "file": "page-07-s01.wav",
-      "seconds": 4.0,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 4.83,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -197,9 +197,9 @@
       "sentence": 2,
       "text": "A נמצא שלושה מעל הקיר.",
       "file": "page-07-s02.wav",
-      "seconds": 2.56,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 2.879,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -208,9 +208,9 @@
       "sentence": 3,
       "text": "B נמצא שלושה מעל הקיר.",
       "file": "page-07-s03.wav",
-      "seconds": 2.4,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 3.065,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -219,9 +219,9 @@
       "sentence": 4,
       "text": "המרחק ביניהם הוא שמונה.",
       "file": "page-07-s04.wav",
-      "seconds": 1.92,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 3.204,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -230,9 +230,9 @@
       "sentence": 5,
       "text": "נגיעה בקיר מתחת ל־A: הדרך היא אחת עשרה נקודה חמש ארבע ארבע.",
       "file": "page-07-s05.wav",
-      "seconds": 4.8,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 7.291,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -241,9 +241,9 @@
       "sentence": 6,
       "text": "נגיעה ב־שניים לאורך: עשר נקודה שלוש אחת שלוש שמונה.",
       "file": "page-07-s06.wav",
-      "seconds": 5.6,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 7.663,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -252,9 +252,9 @@
       "sentence": 7,
       "text": "נגיעה ב־ארבעה לאורך: עשרה.",
       "file": "page-07-s07.wav",
-      "seconds": 3.2,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 2.879,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -263,9 +263,9 @@
       "sentence": 8,
       "text": "האחרונה היא הקצרה ביותר.",
       "file": "page-07-s08.wav",
-      "seconds": 2.4,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 3.111,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -274,9 +274,9 @@
       "sentence": 9,
       "text": "עכשיו קפלו.",
       "file": "page-07-s09.wav",
-      "seconds": 1.44,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 2.322,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -285,9 +285,9 @@
       "sentence": 1,
       "text": "פתיחת הקיפול",
       "file": "page-08-s01.wav",
-      "seconds": 1.44,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 1.811,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -296,9 +296,9 @@
       "sentence": 2,
       "text": "הדרך הקצרה ביותר לנקודה שחייבת לגעת בקו היא הקו הישר אל תאומת הראי, מקופל בחזרה.",
       "file": "page-08-s02.wav",
-      "seconds": 8.64,
+      "seconds": 9.613,
       "cached": false,
-      "engine": "voxcpm2",
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -307,9 +307,9 @@
       "sentence": 1,
       "text": "מטבע נמצא במרחק עשרה צעדים.",
       "file": "page-11-s01.wav",
-      "seconds": 3.04,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 3.669,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -318,9 +318,9 @@
       "sentence": 2,
       "text": "הגלאי שלך מגיע ל־ארבעה.",
       "file": "page-11-s02.wav",
-      "seconds": 2.88,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 3.111,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -329,9 +329,9 @@
       "sentence": 3,
       "text": "לכו שישה ישר אליו ועצרו.",
       "file": "page-11-s03.wav",
-      "seconds": 2.4,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 3.669,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -340,9 +340,9 @@
       "sentence": 4,
       "text": "כל דרך אחרת ארוכה יותר: ההליכה ועוד הטווח הם לפחות עשרה.",
       "file": "page-11-s04.wav",
-      "seconds": 6.08,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 7.43,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -351,9 +351,9 @@
       "sentence": 5,
       "text": "במבט מהרצפה: המטבע תלוי עשרה למעלה.",
       "file": "page-11-s05.wav",
-      "seconds": 4.8,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 2.74,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -362,9 +362,9 @@
       "sentence": 6,
       "text": "הנקודה הנמוכה ביותר של המעגל שלו היא שישה למעלה, ישר מתחתיו.",
       "file": "page-11-s06.wav",
-      "seconds": 6.24,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 7.198,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -373,9 +373,9 @@
       "sentence": 1,
       "text": "מעגל הטווח",
       "file": "page-12-s01.wav",
-      "seconds": 1.44,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 1.672,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -384,9 +384,9 @@
       "sentence": 2,
       "text": "נקודה מתגלה כאשר הדרך נכנסת לטווח של הגלאי ממנה.",
       "file": "page-12-s02.wav",
-      "seconds": 4.96,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 6.316,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -395,9 +395,9 @@
       "sentence": 1,
       "text": "לחותמת עגולה יש רדיוס חמישה.",
       "file": "page-15-s01.wav",
-      "seconds": 3.52,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 3.808,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -406,9 +406,9 @@
       "sentence": 2,
       "text": "הריבוע שלה הוא עשרים וחמישה.",
       "file": "page-15-s02.wav",
-      "seconds": 2.88,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 3.576,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -417,9 +417,9 @@
       "sentence": 3,
       "text": "לשלושה קודקודים יש ריבועי מרחק שישה עשר, תשעה ו־עשרים וחמישה מהמרכז.",
       "file": "page-15-s03.wav",
-      "seconds": 5.6,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 8.916,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -428,9 +428,9 @@
       "sentence": 4,
       "text": "כולם לכל היותר עשרים וחמישה, ולכן החותמת מכסה את המשולש.",
       "file": "page-15-s04.wav",
-      "seconds": 5.76,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 7.245,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -439,9 +439,9 @@
       "sentence": 5,
       "text": "הזיזו קודקוד אחד ל־ארבעה לרוחב ול־ארבעה למעלה: הריבוע שלו הוא שלושים ושניים, יותר מ־עשרים וחמישה, ולכן הקודקוד הזה בולט החוצה.",
       "file": "page-15-s05.wav",
-      "seconds": 14.08,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 15.047,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -450,9 +450,9 @@
       "sentence": 1,
       "text": "כלל הקודקודים",
       "file": "page-16-s01.wav",
-      "seconds": 1.44,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 2.229,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -461,9 +461,9 @@
       "sentence": 2,
       "text": "חותמת עגולה שמכסה את שלושת הקודקודים של משולש מכסה את כל המשולש.",
       "file": "page-16-s02.wav",
-      "seconds": 6.72,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 7.384,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -472,9 +472,9 @@
       "sentence": 1,
       "text": "עכשיו כל השלט.",
       "file": "page-19-s01.wav",
-      "seconds": 1.28,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 2.508,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -483,9 +483,9 @@
       "sentence": 2,
       "text": "שלט הוא אלפי נקודות אור.",
       "file": "page-19-s02.wav",
-      "seconds": 2.24,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 3.715,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -494,9 +494,9 @@
       "sentence": 3,
       "text": "תנו לכל נקודה את התאומה שלה מתחת לכביש.",
       "file": "page-19-s03.wav",
-      "seconds": 3.36,
+      "seconds": 5.248,
       "cached": false,
-      "engine": "voxcpm2",
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -505,9 +505,9 @@
       "sentence": 4,
       "text": "יחד התאומות יוצרות שוב את השלט, הפוך.",
       "file": "page-19-s04.wav",
-      "seconds": 4.0,
+      "seconds": 4.876,
       "cached": false,
-      "engine": "voxcpm2",
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -516,9 +516,9 @@
       "sentence": 5,
       "text": "המשחק בונה את עולם התאומות הזה לכל מנורה, בכל פריים, ומצייר אותו דרך פני השטח.",
       "file": "page-19-s05.wav",
-      "seconds": 7.36,
+      "seconds": 9.381,
       "cached": false,
-      "engine": "voxcpm2",
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -527,9 +527,9 @@
       "sentence": 6,
       "text": "כך כביש רטוב יכול להחזיק עיר שלמה.",
       "file": "page-19-s06.wav",
-      "seconds": 3.2,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 4.04,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -538,9 +538,9 @@
       "sentence": 1,
       "text": "זו הבעיה הרשמית של הרמה הזו, בתרגום נאמן לעברית.",
       "file": "page-20-s01.wav",
-      "seconds": 4.48,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 6.362,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -549,9 +549,9 @@
       "sentence": 2,
       "text": "חייל צריך לבדוק את נוכחות המוקשים באזור בצורת משולש שווה־צלעות.",
       "file": "page-20-s02.wav",
-      "seconds": 5.92,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 7.152,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -560,9 +560,9 @@
       "sentence": 3,
       "text": "רדיוס הפעולה של הגלאי שלו שווה לחצי מגובה המשולש.",
       "file": "page-20-s03.wav",
-      "seconds": 4.8,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 6.037,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -571,9 +571,9 @@
       "sentence": 4,
       "text": "החייל יוצא מקודקוד אחד של המשולש.",
       "file": "page-20-s04.wav",
-      "seconds": 4.0,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 4.272,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -582,9 +582,9 @@
       "sentence": 5,
       "text": "איזו דרך עליו לבחור כדי לעבור את המרחק הקצר ביותר האפשרי ועדיין להשלים את המשימה?",
       "file": "page-20-s05.wav",
-      "seconds": 7.52,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 8.87,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -593,9 +593,9 @@
       "sentence": 6,
       "text": "אפשר לעצור כאן ולחפש את הרעיון בעצמכם.",
       "file": "page-20-s06.wav",
-      "seconds": 3.52,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 4.69,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -604,9 +604,9 @@
       "sentence": 7,
       "text": "אין לחץ.",
       "file": "page-20-s07.wav",
-      "seconds": 1.12,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 1.486,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -615,9 +615,9 @@
       "sentence": 1,
       "text": "סיפור ניטרלי: מחפש עם גלאי מתכות בודק שדה משולש אחר מטבע אבוד.",
       "file": "page-21-s01.wav",
-      "seconds": 6.72,
+      "seconds": 8.22,
       "cached": false,
-      "engine": "voxcpm2",
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -626,9 +626,9 @@
       "sentence": 2,
       "text": "הגלאי מגיע ל־שלוש נקודה ארבע שש ארבע אחת.",
       "file": "page-21-s02.wav",
-      "seconds": 3.68,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 5.712,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -637,9 +637,9 @@
       "sentence": 3,
       "text": "המטבע יכול להיות בדיוק ב־B או ב־C, ולכן הדרך חייבת להיכנס למעגל סביב B ולמעגל סביב C.",
       "file": "page-21-s03.wav",
-      "seconds": 7.68,
+      "seconds": 10.495,
       "cached": false,
-      "engine": "voxcpm2",
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -648,9 +648,9 @@
       "sentence": 4,
       "text": "אתם עושים את זה!",
       "file": "page-21-s04.wav",
-      "seconds": 1.28,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 1.672,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -659,9 +659,9 @@
       "sentence": 1,
       "text": "המעגל של C יושב על קו חצי הגובה.",
       "file": "page-22-s01.wav",
-      "seconds": 4.32,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 4.04,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -670,9 +670,9 @@
       "sentence": 2,
       "text": "הנקודה הנמוכה ביותר של המעגל הזה היא שלוש נקודה ארבע שש ארבע אחת מתחת ל־C, בגובה שש נקודה תשע שתיים שמונה שתיים פחות שלוש נקודה ארבע שש ארבע אחת.",
       "file": "page-22-s02.wav",
-      "seconds": 12.96,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 20.387,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -681,9 +681,9 @@
       "sentence": 3,
       "text": "לכן הדרך חייבת להגיע לקו הזה.",
       "file": "page-22-s03.wav",
-      "seconds": 2.56,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 4.087,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -692,9 +692,9 @@
       "sentence": 4,
       "text": "הקו הוא הראי הנסתר.",
       "file": "page-22-s04.wav",
-      "seconds": 1.76,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 2.879,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -703,9 +703,9 @@
       "sentence": 1,
       "text": "כניסה למעגל של B עולה לפחות המרחק ל־B פחות שלוש נקודה ארבע שש ארבע אחת.",
       "file": "page-23-s01.wav",
-      "seconds": 8.64,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 10.217,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -714,9 +714,9 @@
       "sentence": 2,
       "text": "לכן מכל נקודה X על הקו, הדרך ל־B היא לפחות האורך XB פחות שלוש נקודה ארבע שש ארבע אחת.",
       "file": "page-23-s02.wav",
-      "seconds": 8.48,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 11.564,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -725,9 +725,9 @@
       "sentence": 3,
       "text": "המשיכו!",
       "file": "page-23-s03.wav",
-      "seconds": 1.12,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 1.115,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -736,9 +736,9 @@
       "sentence": 1,
       "text": "קפלו.",
       "file": "page-24-s01.wav",
-      "seconds": 0.96,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 1.347,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -747,9 +747,9 @@
       "sentence": 2,
       "text": "התאומה של B נמצאת שש נקודה תשע שתיים שמונה שתיים מעל B, בגובה שש נקודה תשע שתיים שמונה שתיים.",
       "file": "page-24-s02.wav",
-      "seconds": 9.12,
+      "seconds": 11.842,
       "cached": false,
-      "engine": "voxcpm2",
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -758,9 +758,9 @@
       "sentence": 3,
       "text": "לקו הישר מ־A אל התאומה יש ריבוע מאה ושנים עשר, ולכן אורכו עשר נקודה חמש שמונה שלוש.",
       "file": "page-24-s03.wav",
-      "seconds": 8.16,
+      "seconds": 11.378,
       "cached": false,
-      "engine": "voxcpm2",
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -769,9 +769,9 @@
       "sentence": 4,
       "text": "שום דבר לא מנצח אותו.",
       "file": "page-24-s04.wav",
-      "seconds": 1.92,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 2.926,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -780,9 +780,9 @@
       "sentence": 5,
       "text": "הרצפה היא עשר נקודה חמש שמונה שלוש פחות שלוש נקודה ארבע שש ארבע אחת, שזה שבע נקודה אחת אחת שמונה תשע.",
       "file": "page-24-s05.wav",
-      "seconds": 10.4,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 12.399,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -791,9 +791,9 @@
       "sentence": 6,
       "text": "זה הלב של הבעיה.",
       "file": "page-24-s06.wav",
-      "seconds": 1.6,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 2.276,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -802,9 +802,9 @@
       "sentence": 1,
       "text": "הדרך מ־A ל־M, ואז לכיוון B בעצירה שלוש נקודה ארבע שש ארבע אחת לפני הסוף ב־N, מגיעה לרצפה הזו.",
       "file": "page-25-s01.wav",
-      "seconds": 8.64,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 11.889,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -813,9 +813,9 @@
       "sentence": 2,
       "text": "M הוא אמצע הגובה.",
       "file": "page-25-s02.wav",
-      "seconds": 1.6,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 2.229,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -824,9 +824,9 @@
       "sentence": 3,
       "text": "דרך התאומה שלו עושה קודם את B ואז את C.",
       "file": "page-25-s03.wav",
-      "seconds": 4.16,
+      "seconds": 5.201,
       "cached": false,
-      "engine": "voxcpm2",
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -835,9 +835,9 @@
       "sentence": 4,
       "text": "שתי הזוויות על הקו שוות.",
       "file": "page-25-s04.wav",
-      "seconds": 2.24,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 2.554,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -846,9 +846,9 @@
       "sentence": 5,
       "text": "עכשיו אתם רואים את זה!",
       "file": "page-25-s05.wav",
-      "seconds": 1.44,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 2.601,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -857,9 +857,9 @@
       "sentence": 1,
       "text": "שלוש חותמות ב־K, M ו־N מכסות את ארבעת המשולשים הקטנים.",
       "file": "page-26-s01.wav",
-      "seconds": 5.76,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 7.152,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -868,9 +868,9 @@
       "sentence": 2,
       "text": "לעיגול אין שקעים: החיבור הישר בין שתי נקודות מכוסות נשאר מכוסה.",
       "file": "page-26-s02.wav",
-      "seconds": 5.6,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 7.523,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -879,9 +879,9 @@
       "sentence": 3,
       "text": "הריבועים הם שבעה, שלושה, ארבעה, שנים עשר, שבעה ו־שלושה; כולם לכל היותר שנים עשר.",
       "file": "page-26-s03.wav",
-      "seconds": 7.04,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 10.403,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -890,9 +890,9 @@
       "sentence": 4,
       "text": "נקודת העזר L נותנת את גבול שתי הקפיצות של החותמת השלישית: NL הוא אפס נקודה שמונה אחת שמונה שלוש חמש, ו־NF הוא לכל היותר שלוש נקודה ארבע שש.",
       "file": "page-26-s04.wav",
-      "seconds": 13.12,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 18.622,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -901,9 +901,9 @@
       "sentence": 5,
       "text": "זה השלב הקשה ביותר, ואתם עדיין כאן.",
       "file": "page-26-s05.wav",
-      "seconds": 3.2,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 4.598,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -912,9 +912,9 @@
       "sentence": 1,
       "text": "התשובה היא שבע נקודה אחת אחת שמונה תשע, שזה אפס נקודה שמונה תשע מצלע אחת, בערך תשע עשיריות.",
       "file": "page-27-s01.wav",
-      "seconds": 7.04,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 11.471,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -923,9 +923,9 @@
       "sentence": 2,
       "text": "המעבר הקצר ביותר הוא הקו הישר מ־A אל תאומת הראי של B, מקוצר בטווח של הגלאי.",
       "file": "page-27-s02.wav",
-      "seconds": 8.16,
+      "seconds": 9.752,
       "cached": false,
-      "engine": "voxcpm2",
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -934,9 +934,9 @@
       "sentence": 3,
       "text": "החלק הקשה היחיד היה לשים לב שהראי הוא קו חצי הגובה שאף אחד לא צייר.",
       "file": "page-27-s03.wav",
-      "seconds": 6.08,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 7.895,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     },
     {
@@ -945,9 +945,9 @@
       "sentence": 4,
       "text": "הלכתם את כל מחנה הבסיס!",
       "file": "page-27-s04.wav",
-      "seconds": 2.08,
-      "cached": true,
-      "engine": "voxcpm2",
+      "seconds": 3.111,
+      "cached": false,
+      "engine": "drama3",
       "language": "he"
     }
   ]

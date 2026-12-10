@@ -7,19 +7,19 @@ line and a voice engine.
     kits/voice/adapter.py     the code (plain Python, no other libraries)
     ../../config/voice        the settings and the say-as list
 
-The adapter is not wired into "am" yet. It runs on its own.
+The adapter is used by `am level voice`; the `am voice` word is not wired to it yet.
 
 ## BEFORE THE FIRST SOUND: THE REFERENCE
 
-Nir's one-minute readings live at the paths in `config/voice`, by default:
+The references live at the paths in `config/voice`. `--language he|en` chooses
+the pair (default `he`). Each engine has its own:
 
-    ~/attract-mode-files/voice/reference/hebrew.wav
-    ~/attract-mode-files/voice/reference/english.wav
+    VoxCPM2:  hebrew.wav, english.wav          (the long one-minute readings)
+    Drama 3:  hebrew-25s.wav, english-25s.wav  (short; its 12 GB codec OOMs on 105 s)
 
 They are PUBLIC by Nir's decision D139 (2026-12-10): the recordings and their
 texts are also committed under `kits/voice/reference/`. The rest of AM-LAW 13
-stands; only the voice reference files are public. `--language he|en` chooses
-the pair (default `he`).
+stands; only the voice reference files are public.
 
 ## THE COMMANDS
 

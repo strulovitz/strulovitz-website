@@ -328,7 +328,7 @@ def voice(name: str, edition: str = "en", engine: str = "voxcpm2", list_only: bo
         print(f"level-{name}: the adapter returned {len(manifest)} files for {len(records)} sentences.")
         return 1
 
-    voice_dir = BIG / "masters" / f"level-{name}-{edition}" / "voice"
+    voice_dir = BIG / "masters" / f"level-{name}-{edition}-{engine}" / "voice"
     voice_dir.mkdir(parents=True, exist_ok=True)
     rows = []
     for record, item in zip(records, manifest):
@@ -358,7 +358,7 @@ def voice(name: str, edition: str = "en", engine: str = "voxcpm2", list_only: bo
             "audio_dir": audio_dir, "sentences": rows}
     text = json.dumps(data, ensure_ascii=False, indent=2)
     (voice_dir / "voice.json").write_text(text, encoding="utf-8")
-    workshop = base / "voice" / edition
+    workshop = base / "voice" / engine / edition
     workshop.mkdir(parents=True, exist_ok=True)
     (workshop / "voice.json").write_text(text, encoding="utf-8")
 
