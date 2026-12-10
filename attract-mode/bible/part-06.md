@@ -319,6 +319,26 @@ ONCE: THE ADAPTER.
    into a studio (Part 01, 1.6).
 3. Everything else in the line knows only the adapter. If the
    voice model is changed one day, only this file changes.
+
+===============================================================================
+ADDITION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-10, with Nir's permission.
+This is an ADDITION, not a correction. D137 and D138.
+What Nir means: BOTH local voice engines stay installed and usable forever:
+VoxCPM2 and Drama 3. Neither is the only one. The adapter takes one more input:
+the ENGINE's name ("voxcpm2" or "drama3"). A sentence, a page or a whole Level may
+be spoken by either; a second take can be made with the other engine and kept.
+Every film is produced TWICE: a Hebrew edition and an English edition (D138).
+Both were proven scriptable on 2026-12-10 without any GUI: VoxCPM2 by its own
+"voxcpm clone" command; Drama 3 by its local POST /v1/audio/speech API. Drama 3's
+first request loads its large model (about ten minutes); after that it is fast,
+so a batch keeps it loaded. Chatterbox is not used for Hebrew.
+Why: one text may be clearer or warmer in one engine; he wants to switch, always.
+How it now stands: 6.6 is read with this block; the ear check and the length
+check apply to both engines. Nothing is deleted.
+===============================================================================
+ADDITION FROM NIR -- END
+===============================================================================
 4. If no local voice model can be started by a script, Nir gets a
    choice. A: one voice model is installed in its own environment;
    the EXPERT proposes which, after a search that Nir carries.

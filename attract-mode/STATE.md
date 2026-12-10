@@ -1,4 +1,12 @@
 ATTRACT MODE -- STATE
+2026-12-10 -- D137/D138 (Nir): BOTH voice engines stay (VoxCPM2 and Drama 3),
+switchable per sentence/Level; every thing we make has a Hebrew edition and an
+English edition, side by side. Both engines were proven scriptable without the
+GUI today (VoxCPM2 CLI; Drama 3 /v1/audio/speech; Drama 3 cold start ~10 min,
+then ~9.5 s/sentence; VoxCPM2 cold total 146 s). Chatterbox is out for Hebrew.
+Voice test clips and the 23 s Hebrew sample are in /home/nir/voxcpm2/outputs/.
+Nothing in Moodle was changed today.
+
 2026-12-06 (evening: desktop verified; payment live; all 80 hand-over checks pass), desktop-linux
 
 2026-12-06 EVENING -- HAND-OVER TO THE DESKTOP (DONE -- verified on the desktop)

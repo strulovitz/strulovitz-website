@@ -1048,3 +1048,26 @@ worried; they know Strulovitz.
 This adds the marked block at the top of Part 00 and changes only the PayPal brand
 name; the six style Pages 37-42 and all site content stay as they are. Nothing is
 deleted. Decided by: Nir, 2026-12-06.
+
+2026-12-10 -- D137 -- Both voice engines stay; the voice line can switch between them
+Nir, plainly: VoxCPM2 and Drama 3 both stay installed and both remain usable for
+the narration, forever. Neither is dropped. One sentence or one whole Level may be
+spoken by either engine; the voice adapter takes the engine's name as a parameter.
+Chatterbox is out for Hebrew. Both were proven scriptable on 2026-12-10 WITHOUT the
+GUI: VoxCPM2 by its own CLI, Drama 3 by its local /v1/audio/speech API.
+Why: one text may sound better or clearer in one engine; he wants the freedom to
+switch at any time, per sentence if needed.
+Decided by: Nir, 2026-12-10. Adds a marked block to Part 06, 6.6. Nothing is
+deleted.
+
+2026-12-10 -- D138 -- Every thing we make has two editions: Hebrew and English
+Nir, plainly: every artifact of this project is produced in TWO editions, Hebrew
+and English: every Level, every Guide, every Challenge, every toy's words, every
+film's narration and text, every package and every Moodle section. The English
+stays the source (Part 00); the Hebrew is the local edition, written by a
+Hebrew-capable model and checked by a native reader (Nir or Madie). Neither
+edition replaces the other; both live side by side and the visitor can switch.
+Why: local Israeli teenagers want Hebrew; English keeps the project open to the
+world and stays the source of truth.
+Decided by: Nir, 2026-12-10. Adds marked blocks to Part 00, Part 06 and Part 08.
+Implementation details are the EXPERT's. Nothing is deleted.

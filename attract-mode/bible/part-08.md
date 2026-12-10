@@ -326,6 +326,24 @@ CORRECTION FROM NIR -- END
 8.4 THE LAYOUT
 --------------------------------------------------------------------------------
 
+===============================================================================
+ADDITION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-10, with Nir's permission.
+This is an ADDITION, not a correction. D138.
+What Nir means: every Level exists in Moodle as TWO editions, an English one and
+a Hebrew one, side by side. The same holds for every Guide, Challenge, toy, film,
+section and package. The English edition is the source; the Hebrew edition is the
+local edition. A visitor can switch between the two. How the two editions are
+laid out (two sections, two courses or another arrangement) is the EXPERT's
+design, written down before it is built; it must never hide one edition behind a
+login that the free one does not need.
+Why: the site serves Israeli teenagers in Hebrew and the world in English.
+How it now stands: 8.4 and the later sections of this Part are read with this
+block. Nothing is deleted.
+===============================================================================
+ADDITION FROM NIR -- END
+===============================================================================
+
 THE FRONT PAGE, from the top:
 1. The name Attract Mode, and the tagline.
 2. The newest Level: its question and its Attract, ready to

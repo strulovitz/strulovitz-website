@@ -128,6 +128,25 @@ CORRECTION FROM NIR -- END
 ===============================================================================
 Public language: English and Hebrew.
 
+===============================================================================
+ADDITION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-10, with Nir's permission.
+This is an ADDITION, not a correction. D138.
+What Nir means: every thing we make has TWO editions, Hebrew and English -- every
+Level, every Guide, every Challenge, every toy's words, every film's narration and
+text, every package and every Moodle section. English stays the source; Hebrew is
+the local edition, written by a Hebrew-capable model and checked by a native
+reader (Nir or Madie). Neither edition replaces the other. The visitor can switch.
+The two voice engines both stay installed and usable (D137, Part 06, 6.6); the
+voice adapter takes the engine's name as a parameter, so one sentence may be
+spoken by VoxCPM2 and another by Drama 3.
+Why: Israeli teenagers want Hebrew; English keeps the project open to the world.
+How it now stands: 0.1 and every later Part are read with this block; nothing is
+deleted.
+===============================================================================
+ADDITION FROM NIR -- END
+===============================================================================
+
 The closest precedent is "Pixar in a Box" (Khan Academy with
 Pixar): how films are made, taught with school maths. We evoke
 that genre for games. We imitate nothing of it: no names, no
