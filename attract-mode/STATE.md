@@ -1,4 +1,5 @@
 ATTRACT MODE -- STATE
+2026-12-11 -- END OF DAY: read handoffs/2026-12-11-voice-four-versions-and-hebrew-edition-handoff.md FIRST. The four narrations are done and in Git; the Hebrew edition is built; D143 makes the four versions law. Next: the four Walkthrough films, then the four Moodle links.
 2026-12-10 -- D137/D138/D139 (Nir): BOTH voice engines stay (VoxCPM2 and Drama 3),
 switchable per sentence/Level; every thing we make has a Hebrew edition and an
 English edition, side by side. D139: the voice reference recordings and their
