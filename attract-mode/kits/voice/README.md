@@ -8,6 +8,9 @@ line and a voice engine.
     ../../config/voice        the settings and the say-as list
 
 The adapter is used by `am level voice`; the `am voice` word is not wired to it yet.
+D143: every voiced thing is produced in FOUR versions -- Drama 3 English (best),
+VoxCPM2 English (alternative), VoxCPM2 Hebrew (best), Drama 3 Hebrew
+(alternative) -- and all four are linked on the Level page, the visitor choosing.
 
 ## BEFORE THE FIRST SOUND: THE REFERENCE
 

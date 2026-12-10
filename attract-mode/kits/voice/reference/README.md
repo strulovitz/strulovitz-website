@@ -13,6 +13,10 @@ Drama 3 uses a SHORT reference because its codec encode graph cannot hold the
 105 s reference on a 12 GB card. The short English text was transcribed from its
 own clip with Whisper large-v3, so it matches that audio.
 
+The standard FOUR versions (D143): Drama 3 English (best), VoxCPM2 English
+(alternative), VoxCPM2 Hebrew (best), Drama 3 Hebrew (alternative). The visitor
+chooses; all four are linked on the Level page.
+
 The rest of AM-LAW 13 stands: Moodle's data, passwords, keys, customers and
 session recordings never enter Git. Do not delete these files, and do not
 rename them without updating `config/voice`.

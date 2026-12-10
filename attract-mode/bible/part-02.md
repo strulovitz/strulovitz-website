@@ -450,6 +450,25 @@ Level's LINKS; the workshop is the truth about its CONTENT.
 Folder: levels/ . Id: "level-" and the game's short name. That short
 name is also the Level's NAME in its short link (Part 01, 1.4).
 
+
+===============================================================================
+ADDITION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-10, with Nir's permission.
+This is an ADDITION, not a correction. D143.
+What Nir means: a Level card carries FOUR walkthrough-video addresses, one for
+each voice/language combination, and all four are shown in Moodle:
+walkthrough-video-drama3-en   -- Drama 3, English (best English)
+walkthrough-video-voxcpm2-en  -- VoxCPM2, English (alternative English)
+walkthrough-video-voxcpm2-he  -- VoxCPM2, Hebrew (best Hebrew)
+walkthrough-video-drama3-he   -- Drama 3, Hebrew (alternative Hebrew)
+The old single walkthrough-video is not deleted; it is read as these four.
+Why: the visitor chooses the voice and the language; no version is hidden.
+How it now stands: 2.10 is read with this block; Part 08 shows the four links, and
+Part 06 produces the four.
+===============================================================================
+ADDITION FROM NIR -- END
+===============================================================================
+
 PROPERTIES:
 1. id, kind (level).
 2. hook -- link. The game, the HEADLINE IDEA, the link type and the

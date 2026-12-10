@@ -2,6 +2,11 @@
 # One file, both PCs. Plain text. The adapter reads it; nothing else does.
 # A setting is:  key = value        Comments start with #.
 #
+# D143: FOUR VERSIONS, ALWAYS. The visitor chooses in Moodle:
+#   best English = drama3; alternative English = voxcpm2
+#   best Hebrew  = voxcpm2; alternative Hebrew  = drama3
+# Every voiced thing is produced in all four; the Level page links all four.
+#
 # THE REFERENCE RECORDINGS ARE PUBLIC (Nir, D139). They live in Git under
 # attract-mode/kits/voice/reference/ and in ~/attract-mode-files/voice/reference/.
 # Only these voice files are public; the rest of AM-LAW 13 stands.

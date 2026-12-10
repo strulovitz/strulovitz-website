@@ -357,6 +357,29 @@ check apply to both engines. Nothing is deleted.
 ===============================================================================
 ADDITION FROM NIR -- END
 ===============================================================================
+
+===============================================================================
+ADDITION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-10, with Nir's permission.
+This is an ADDITION, not a correction. D143.
+What Nir means: every narration and every Walkthrough is produced in FOUR
+versions, not two:
+1. Drama 3, English -- the BEST English.
+2. VoxCPM2, English -- the alternative English.
+3. VoxCPM2, Hebrew -- the BEST Hebrew.
+4. Drama 3, Hebrew -- the alternative Hebrew.
+All four are kept, labelled, and shown side by side on the Level page; the
+visitor chooses. The "produced TWICE" line in the D137 block above is superseded
+by this four-version rule; nothing is deleted. The four narrations use the same
+text edition per language (D138) and the same adapter with its engine and
+language parameters; the four films are the same Guide with the four sound
+tracks.
+Why: each engine is better in a different language; the visitor should choose.
+How it now stands: 6.6 is read with this block; Part 08 carries the four links.
+===============================================================================
+ADDITION FROM NIR -- END
+===============================================================================
+
 4. If no local voice model can be started by a script, Nir gets a
    choice. A: one voice model is installed in its own environment;
    the EXPERT proposes which, after a search that Nir carries.

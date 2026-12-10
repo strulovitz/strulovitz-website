@@ -344,6 +344,25 @@ block. Nothing is deleted.
 ADDITION FROM NIR -- END
 ===============================================================================
 
+===============================================================================
+ADDITION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-10, with Nir's permission.
+This is an ADDITION, not a correction. D143.
+What Nir means: the Level's Moodle page shows FOUR links, side by side, each
+labelled, and the visitor chooses:
+"Walkthrough -- Drama 3, English (best)"
+"Walkthrough -- VoxCPM2, English (alternative)"
+"Walkthrough -- VoxCPM2, Hebrew (best)"
+"Walkthrough -- Drama 3, Hebrew (alternative)"
+All four sit in the free Level section. The two text editions of D138 stay. No
+link is hidden and no default is imposed; the labels say best or alternative.
+Why: the visitor should pick the voice and language that fits.
+How it now stands: 8.4 and the Level page builder are read with this block; the
+four links are part of the layout designed before it is built. Nothing is deleted.
+===============================================================================
+ADDITION FROM NIR -- END
+===============================================================================
+
 THE FRONT PAGE, from the top:
 1. The name Attract Mode, and the tagline.
 2. The newest Level: its question and its Attract, ready to

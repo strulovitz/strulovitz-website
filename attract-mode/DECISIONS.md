@@ -1116,3 +1116,19 @@ normal volume; the neutral retelling uses מטבע (a lost coin), not the ambigu
 מפתח, because the TTS insists on "developer" and the pointed key broke the audio.
 The official Boss problem is unchanged. D141's wording rule stands; its pointed
 implementation is replaced. Nothing is deleted. Decided by: Nir, 2026-12-10.
+
+2026-12-10 -- D143 -- Four voice versions of every voiced thing; the visitor chooses
+Nir, plainly: every voiced artifact (each Level's Walkthrough, every film, every
+narration) is produced in FOUR versions and all four are linked side by side in
+Moodle:
+1. Drama 3, English -- best English.
+2. VoxCPM2, English -- alternative English.
+3. VoxCPM2, Hebrew -- best Hebrew.
+4. Drama 3, Hebrew -- alternative Hebrew.
+The visitor chooses; no version is hidden and no default is imposed; the labels
+say best or alternative. The text editions stay two (D138). This is the rule for
+every future thing in Attract Mode.
+Why: different engines sound different in each language; the visitor should
+choose what fits, as in our other projects.
+This adds ADDITION blocks to Parts 00, 02, 06 and 08. Nothing is deleted.
+Decided by: Nir, 2026-12-10.

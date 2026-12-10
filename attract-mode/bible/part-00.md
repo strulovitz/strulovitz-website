@@ -147,6 +147,29 @@ deleted.
 ADDITION FROM NIR -- END
 ===============================================================================
 
+===============================================================================
+ADDITION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-10, with Nir's permission.
+This is an ADDITION, not a correction. D143.
+What Nir means: every voiced thing in Attract Mode is produced in FOUR versions,
+side by side, and the visitor chooses:
+1. Drama 3, English -- the BEST English.
+2. VoxCPM2, English -- the alternative English.
+3. VoxCPM2, Hebrew -- the BEST Hebrew.
+4. Drama 3, Hebrew -- the alternative Hebrew.
+No version is hidden behind another and no default is imposed; the labels say
+BEST or ALTERNATIVE. The four are the standard for every future Level, Guide
+film, Challenge narration, toy words and every voiced artifact. The TEXT editions
+stay two (0.1 and D138: English source, Hebrew edition); the four are the
+voice/language combinations of each voiced artifact.
+Why: different engines sound different in each language; the visitor should pick
+the one that fits, as in our other projects.
+How it now stands: 0.1 and every later Part are read with this block; 6.6, 8.4
+and the Level card carry the detail. Nothing is deleted.
+===============================================================================
+ADDITION FROM NIR -- END
+===============================================================================
+
 The closest precedent is "Pixar in a Box" (Khan Academy with
 Pixar): how films are made, taught with school maths. We evoke
 that genre for games. We imitate nothing of it: no names, no
