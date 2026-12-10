@@ -72,6 +72,18 @@ TITLES = {
     9: "The Boss 🏆: the shortest sweep of the soldier. 🧭",
     10: "The reach ⭕: the square the Boss uses. 🧮",
 }
+TITLES_HE = {
+    1: "תאום המראה 🪞: מצאו את המרחק מהמנורה לנקודה. 📏",
+    2: "אותו מרחק, במבט מהתאום. 🪞🔁",
+    3: "פתחו את הקיפול 🔁: הדרך הקצרה שנוגעת בקיר. 📐",
+    4: "איפה נוחתת הפגיעה 🎯: קו התאום קובע את הנקודה. 🪞",
+    5: "מעגל הטווח ⭕: עצרו טווח אחד לפני המטבע. 🪙",
+    6: "נקודת הנגיעה 🎯: נקודה אחת על הקו רואה את המטבע. ⭕",
+    7: "החותמת 🔵: הריבוע של הרדיוס. 📐",
+    8: "הקודקוד 🔵: בתוך החותמת או בחוץ? 😮",
+    9: "הבוס 🏆: המעבר הקצר ביותר של החייל. 🧭",
+    10: "הטווח ⭕: הריבוע שהבוס משתמש בו. 🧮",
+}
 BRA = re.compile(r"\{([a-z0-9-]+)\}")
 
 
@@ -95,13 +107,27 @@ def says_of(picture: list[str]) -> str:
     return ""
 
 
-def page_tag(kind: str) -> str:
+def page_tag(kind: str, edition: str = "en") -> str:
     match = KIND_TAG.search(kind)
     if match:
         inner = match.group(1).strip()
         if inner.startswith("checkpoint"):
+            if edition == "he":
+                return "נקודת ביקורת " + inner.split()[-1] + " מתוך 4 🎯"
             return "Checkpoint " + inner.split()[-1] + " of 4 🎯"
     upper = kind.upper()
+    if edition == "he":
+        if upper.startswith("QUESTION"):
+            return "השאלה ❓"
+        if upper.startswith("JOB"):
+            return "העבודה 🛠️"
+        if upper.startswith("MACHINE"):
+            return "המכונה ⚙️"
+        if upper.startswith("BOSS: PROBLEM") or upper.startswith("BOSS: STEP"):
+            return "הבוס 🏆"
+        if upper.startswith("CREDITS"):
+            return "קרדיטים 📚"
+        return kind.title()
     if upper.startswith("QUESTION"):
         return "The question ❓"
     if upper.startswith("JOB"):
@@ -128,11 +154,11 @@ def picture_file(name: str, page: dict) -> str | None:
     return None
 
 
-def guide_html(name: str, pages: list[dict], numbers) -> str:
+def guide_html(name: str, pages: list[dict], numbers, edition: str = "en") -> str:
     blocks = []
     for page in pages:
         text = fill("\n".join(page["body"]).strip(), numbers)
-        tag = page_tag(page["kind"])
+        tag = page_tag(page["kind"], edition)
         pic = picture_file(name, page)
         image = ""
         if pic:
@@ -145,9 +171,16 @@ def guide_html(name: str, pages: list[dict], numbers) -> str:
             f'{image}<div class="words">{html.escape(text)}</div>'
             f'</section>'
         )
-    title = "How does a mirror know what stands in front of it?"
+    if edition == "he":
+        title = "איך מראה יודעת מה עומד מולה?"
+        lang, direction = "he", ' dir="rtl"'
+        guide_word, back, next_word = "מדריך 🎯", "הקודם", "הבא"
+    else:
+        title = "How does a mirror know what stands in front of it?"
+        lang, direction = "en", ""
+        guide_word, back, next_word = "Guide 🎯", "Back", "Next"
     return f"""<!doctype html>
-<html lang="en">
+<html lang="{lang}"{direction}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -156,12 +189,12 @@ def guide_html(name: str, pages: list[dict], numbers) -> str:
 </head>
 <body>
 <header><span class="name">📖 {html.escape(title)}</span>
-<span class="tag">Guide 🎯</span><span id="where"></span></header>
+<span class="tag">{guide_word}</span><span id="where"></span></header>
 <main id="pages">
 {''.join(blocks)}
 </main>
-<nav><button id="back">Back</button><span id="counter"></span>
-<button id="next">Next</button></nav>
+<nav><button id="back">{back}</button><span id="counter"></span>
+<button id="next">{next_word}</button></nav>
 <script src="player.js"></script>
 </body>
 </html>
@@ -283,13 +316,13 @@ def build_guide(name: str, edition: str = "en") -> pathlib.Path:
     if out.exists():
         shutil.rmtree(out)
     out.mkdir(parents=True)
-    (out / "index.html").write_text(guide_html(name, pages, numbers), encoding="utf-8")
+    (out / "index.html").write_text(guide_html(name, pages, numbers, edition), encoding="utf-8")
     (out / "player.js").write_text(guide_js(), encoding="utf-8")
     (out / "look.css").write_text(look_css(), encoding="utf-8")
     pic_names = sorted(p.name for p in (base / "pictures").glob("*") if p.suffix.lower() in (".svg", ".jpg", ".png"))
     guide_files = ["index.html", "player.js", "look.css"] + ["pictures/" + n for n in pic_names]
     (out / "imsmanifest.xml").write_text(
-        manifest("How does a mirror know what stands in front of it? -- Guide" + edition_title(edition),
+        manifest("איך מראה יודעת מה עומד מולה? -- מדריך" if edition == "he" else "How does a mirror know what stands in front of it? -- Guide",
                  f"am-level-{name}{edition_suffix(edition)}-guide", guide_files), encoding="utf-8")
     pics = out / "pictures"
     pics.mkdir()
@@ -309,7 +342,7 @@ def build_guide(name: str, edition: str = "en") -> pathlib.Path:
     return out
 
 
-def challenge_js(with_toy: bool = True) -> str:
+def challenge_js(with_toy: bool = True, edition: str = "en") -> str:
     js = """'use strict';
 var QUESTIONS = window.QUESTIONS || [];
 var i = 0, state = [], submitted = false;
@@ -426,20 +459,76 @@ window.addEventListener('load', function () {
         js = js.replace("document.getElementById('start').onclick = function () { document.getElementById('toybox').hidden = true; startQuestions(); };\n", "")
         js = js.replace("window.addEventListener('load', function () {\n  document.getElementById('toyframe').src = 'toy.html';\n  fresh();\n  show('toy');\n});", "window.addEventListener('load', function () { fresh(); i = 0; show('question'); render(); });")
         js = js.replace("function reset() { fresh(); i = 0; try { localStorage.removeItem('am-challenge-score'); } catch (e) {} document.getElementById('toybox').hidden = false; show('toy'); }", "function reset() { fresh(); i = 0; try { localStorage.removeItem('am-challenge-score'); } catch (e) {} show('question'); render(); }")
+    if edition == "he":
+        pairs = [
+            ("document.getElementById('title').textContent = 'Step ' + (i + 1) + ' of ' + QUESTIONS.length + ' -- ' + q.title;",
+             "document.getElementById('title').textContent = 'שלב ' + (i + 1) + ' מתוך ' + QUESTIONS.length + ' -- ' + q.title;"),
+            ("img.alt = q.picture_says || 'A picture for this question.';",
+             "img.alt = q.picture_says || 'תמונה לשאלה הזו.';"),
+            ("fb.textContent = q.slips[st.chosen] || ('Not this one. Look at the picture. The idea is at ' + q.checkpoint + '.');",
+             "fb.textContent = q.slips[st.chosen] || ('לא זה עדיין. הסתכלו בתמונה. הרעיון נמצא ב' + q.checkpoint + '.');"),
+            ("document.getElementById('progress').textContent = solved() + ' of ' + QUESTIONS.length + ' solved';",
+             "document.getElementById('progress').textContent = solved() + ' מתוך ' + QUESTIONS.length + ' נפתרו';"),
+            ("document.getElementById('next').textContent = i === QUESTIONS.length - 1 ? 'Go to the result 🎯' : 'Next ➡️';",
+             "document.getElementById('next').textContent = i === QUESTIONS.length - 1 ? 'לתוצאה 🎯' : 'הבא ➡️';"),
+            ("document.getElementById('result').textContent = 'You solved ' + solved() + ' of ' + QUESTIONS.length + '.';",
+             "document.getElementById('result').textContent = 'פתרתם ' + solved() + ' מתוך ' + QUESTIONS.length + '.';"),
+            ("p.textContent = q.checkpoint + ' -- ' + q.idea + ': the Guide shows the way.';",
+             "p.textContent = q.checkpoint + ' -- ' + q.idea + ': המדריך מראה את הדרך.';"),
+            ("document.getElementById('submitted').textContent = 'Saved. You solved ' + solved() + ' of ' + QUESTIONS.length + '. You can take it again.';",
+             "document.getElementById('submitted').textContent = 'נשמר. פתרתם ' + solved() + ' מתוך ' + QUESTIONS.length + '. אפשר לנסות שוב.';"),
+        ]
+        for old, new in pairs:
+            js = js.replace(old, new)
     return js
 
 
-def challenge_html(name: str, questions: list[dict], with_toy: bool = True) -> str:
+def challenge_html(name: str, questions: list[dict], with_toy: bool = True, edition: str = "en") -> str:
     import json
 
-    title = "How does a mirror know what stands in front of it?"
-    toy_html = """<section id="toy" class="page on">
-<p class="words">Play with the lamp and the puddle first. 🪞✨ Slide the spot, then press Next task ▶️. On Task 3, press Run the machine ▶️. 🤖 Then start the questions. You can go back and try again as many times as you want. 🙂💪</p>
-<div id="toybox"><iframe id="toyframe" title="The mirror-bounce toy"></iframe></div>
-<button id="start">Start the questions ▶️</button>
-</section>""" if with_toy else '<section id="toy" class="page"></section>'
+    if edition == "he":
+        title = "איך מראה יודעת מה עומד מולה?"
+        lang, direction = "he", ' dir="rtl"'
+        tag = "אתגר 🎯"
+        toy_intro = ("שחקו קודם עם המנורה והשלולית. 🪞✨ החליקו את הנקודה, ואז לחצו על המשימה הבאה ▶️. "
+                     "במשימה השלישית, לחצו על הפעל את המכונה ▶️. 🤖 ואז התחילו את השאלות. אפשר לחזור ולנסות "
+                     "שוב כמה פעמים שתרצו. 🙂💪")
+        start_word = "התחילו את השאלות ▶️"
+        back, next_word = "הקודם ⬅️", "הבא ➡️"
+        end_title = "מה עברתם עכשיו 🏕️"
+        end_text = ("הלכתם את מחנה הבסיס של בעיית IMO אמיתית. 🏕️ הטיפוס המלא ארוך יותר: הבעיה האמיתית מבקשת "
+                    "את הדרך הקצרה ביותר לכל משולש, לא רק למספרים שניסינו. 🏔️ יום אחד, אחרי עוד אימון, אולי "
+                    "תבחרו לטפס את כל ההר. 💪 בינתיים ראיתם את טביעות הרגל, וזה אמיתי. 👣🌟 יצאתם מאזור "
+                    "הנוחות שלכם, וזה שווה משהו. 😊")
+        submit_word = "שלחו ושמרו את הניקוד ✅"
+        again_word = "נסו שוב 🔁"
+        reset_word = "אפסו את הניקוד והתחילו מחדש 🔄"
+    else:
+        title = "How does a mirror know what stands in front of it?"
+        lang, direction = "en", ""
+        tag = "Challenge 🎯"
+        toy_intro = ("Play with the lamp and the puddle first. 🪞✨ Slide the spot, then press Next task ▶️. "
+                     "On Task 3, press Run the machine ▶️. 🤖 Then start the questions. You can go back and try "
+                     "again as many times as you want. 🙂💪")
+        start_word = "Start the questions ▶️"
+        back, next_word = "Back ⬅️", "Next ➡️"
+        end_title = "What you just walked 🏕️"
+        end_text = ("You have walked the base camp of a real IMO problem. 🏕️ The full climb is longer: the real "
+                    "problem asks for the least path for every triangle, not just the numbers we tried. 🏔️ One "
+                    "day, after more training, you may choose to climb the whole mountain. 💪 For now you have "
+                    "seen the footsteps, and that is real. 👣🌟 You got out of your comfort zone, and that is "
+                    "worth something. 😊")
+        submit_word = "Submit and save my score ✅"
+        again_word = "Take the quiz again 🔁"
+        reset_word = "Reset the score and start over 🔄"
+
+    toy_html = (f'<section id="toy" class="page on">\n'
+                f'<p class="words">{toy_intro}</p>\n'
+                f'<div id="toybox"><iframe id="toyframe" title="The mirror-bounce toy"></iframe></div>\n'
+                f'<button id="start">{start_word}</button>\n'
+                f'</section>') if with_toy else '<section id="toy" class="page"></section>'
     return f"""<!doctype html>
-<html lang="en">
+<html lang="{lang}"{direction}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -448,7 +537,7 @@ def challenge_html(name: str, questions: list[dict], with_toy: bool = True) -> s
 </head>
 <body>
 <header><span class="name">{html.escape(title)}</span>
-<span class="tag">Challenge 🎯</span></header>
+<span class="tag">{tag}</span></header>
 <main>
 {toy_html}
 <section id="question" class="page">
@@ -459,16 +548,16 @@ def challenge_html(name: str, questions: list[dict], with_toy: bool = True) -> s
 <div id="answers"></div>
 <p id="feedback" class="feedback"></p>
 <p id="progress" class="tag"></p>
-<div class="nav"><button id="back">Back ⬅️</button><button id="next">Next ➡️</button></div>
+<div class="nav"><button id="back">{back}</button><button id="next">{next_word}</button></div>
 </section>
 <section id="end" class="page">
-<h2>What you just walked 🏕️</h2>
-<p class="words">You have walked the base camp of a real IMO problem. 🏕️ The full climb is longer: the real problem asks for the least path for every triangle, not just the numbers we tried. 🏔️ One day, after more training, you may choose to climb the whole mountain. 💪 For now you have seen the footsteps, and that is real. 👣🌟 You got out of your comfort zone, and that is worth something. 😊</p>
+<h2>{end_title}</h2>
+<p class="words">{end_text}</p>
 <p id="result" class="result"></p>
 <div id="missed"></div>
 <p id="submitted" class="feedback"></p>
-<button id="submit">Submit and save my score ✅</button>
-<div class="nav"><button id="again" hidden>Take the quiz again 🔁</button><button id="reset" hidden>Reset the score and start over 🔄</button></div>
+<button id="submit">{submit_word}</button>
+<div class="nav"><button id="again" hidden>{again_word}</button><button id="reset" hidden>{reset_word}</button></div>
 </section>
 </main>
 <script>window.QUESTIONS = {json.dumps(questions)};</script>
@@ -558,13 +647,23 @@ def read_questions(name: str, numbers, edition: str = "en") -> list[dict]:
         checkpoint = "The checkpoint"
         if where.startswith("checkpoint"):
             n = where.split()[-1]
-            based = {"1": "Mirror twin", "2": "Unfold the bounce",
-                     "3": "Reach circle", "4": "Corner rule"}
-            idea = based.get(n, "The idea")
-            checkpoint = "Checkpoint " + n
+            if edition == "he":
+                based = {"1": "תאום המראה", "2": "פתיחת הקיפול",
+                         "3": "מעגל הטווח", "4": "כלל הקודקודים"}
+                idea = based.get(n, "הרעיון")
+                checkpoint = "נקודת ביקורת " + n
+            else:
+                based = {"1": "Mirror twin", "2": "Unfold the bounce",
+                         "3": "Reach circle", "4": "Corner rule"}
+                idea = based.get(n, "The idea")
+                checkpoint = "Checkpoint " + n
         else:
-            idea = "The Boss"
-            checkpoint = "The Boss"
+            if edition == "he":
+                idea = "הבוס"
+                checkpoint = "הבוס"
+            else:
+                idea = "The Boss"
+                checkpoint = "The Boss"
         out.append({
             "ask": fill(ask, numbers),
             "options": options,
@@ -573,8 +672,9 @@ def read_questions(name: str, numbers, edition: str = "en") -> list[dict]:
             "why": fill(why, numbers),
             "picture": picture,
             "picture_says": picture_says,
-            "slips": slip_feedback,
-            "title": TITLES.get(number, "The idea"),
+            "slips": [fill(s, numbers) for s in slip_feedback],
+            "title": (TITLES_HE if edition == "he" else TITLES).get(
+                number, "הרעיון" if edition == "he" else "The idea"),
             "idea": idea,
             "checkpoint": checkpoint,
         })
@@ -589,11 +689,11 @@ def build_challenge(name: str, edition: str = "en") -> pathlib.Path:
     if out.exists():
         shutil.rmtree(out)
     out.mkdir(parents=True)
-    (out / "index.html").write_text(challenge_html(name, questions), encoding="utf-8")
-    (out / "player.js").write_text(challenge_js(), encoding="utf-8")
+    (out / "index.html").write_text(challenge_html(name, questions, True, edition), encoding="utf-8")
+    (out / "player.js").write_text(challenge_js(True, edition), encoding="utf-8")
     (out / "look.css").write_text(challenge_look(), encoding="utf-8")
     (out / "imsmanifest.xml").write_text(
-        manifest("How does a mirror know what stands in front of it? -- Challenge" + edition_title(edition),
+        manifest("איך מראה יודעת מה עומד מולה? -- אתגר" if edition == "he" else "How does a mirror know what stands in front of it? -- Challenge",
                  f"am-level-{name}{edition_suffix(edition)}-challenge"), encoding="utf-8")
     shutil.copy2(KITS / "toys" / "mirror-bounce" / "toy.html", out / "toy.html")
     pics = out / "pictures"
@@ -630,7 +730,7 @@ def build_toy(name: str, edition: str = "en") -> pathlib.Path:
             )
     shutil.copy2(toy_source, out / "toy.html")
     (out / "imsmanifest.xml").write_text(
-        manifest("The toy -- How does a mirror know what stands in front of it?" + edition_title(edition),
+        manifest("הצעצוע -- איך מראה יודעת מה עומד מולה?" if edition == "he" else "The toy -- How does a mirror know what stands in front of it?",
                  f"am-level-{name}{edition_suffix(edition)}-toy", ["toy.html"], "toy.html"), encoding="utf-8")
     upload = upload_root(name, edition) / "toy"
     if upload.exists():
@@ -652,8 +752,8 @@ def build_quiz(name: str, edition: str = "en") -> pathlib.Path:
     if out.exists():
         shutil.rmtree(out)
     out.mkdir(parents=True)
-    (out / "index.html").write_text(challenge_html(name, questions, with_toy=False), encoding="utf-8")
-    (out / "player.js").write_text(challenge_js(with_toy=False), encoding="utf-8")
+    (out / "index.html").write_text(challenge_html(name, questions, with_toy=False, edition=edition), encoding="utf-8")
+    (out / "player.js").write_text(challenge_js(with_toy=False, edition=edition), encoding="utf-8")
     (out / "look.css").write_text(challenge_look(), encoding="utf-8")
     pics = out / "pictures"
     pics.mkdir()
@@ -664,7 +764,7 @@ def build_quiz(name: str, edition: str = "en") -> pathlib.Path:
     pic_names = sorted(p.name for p in pics.glob("*"))
     files = ["index.html", "player.js", "look.css"] + ["pictures/" + n for n in pic_names]
     (out / "imsmanifest.xml").write_text(
-        manifest("The Challenge -- How does a mirror know what stands in front of it?" + edition_title(edition),
+        manifest("האתגר -- איך מראה יודעת מה עומד מולה?" if edition == "he" else "The Challenge -- How does a mirror know what stands in front of it?",
                  f"am-level-{name}{edition_suffix(edition)}-quiz", files), encoding="utf-8")
     upload = upload_root(name, edition) / "quiz"
     if upload.exists():
