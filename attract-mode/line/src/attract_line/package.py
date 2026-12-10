@@ -73,7 +73,7 @@ TITLES = {
     10: "The reach ⭕: the square the Boss uses. 🧮",
 }
 TITLES_HE = {
-    1: "תאום המראה 🪞: מצאו את המרחק מהמנורה לנקודה. 📏",
+    1: "תאום הראי 🪞: מצאו את המרחק מהמנורה לנקודה. 📏",
     2: "אותו מרחק, במבט מהתאום. 🪞🔁",
     3: "פתחו את הקיפול 🔁: הדרך הקצרה שנוגעת בקיר. 📐",
     4: "איפה נוחתת הפגיעה 🎯: קו התאום קובע את הנקודה. 🪞",
@@ -172,7 +172,7 @@ def guide_html(name: str, pages: list[dict], numbers, edition: str = "en") -> st
             f'</section>'
         )
     if edition == "he":
-        title = "איך מראה יודעת מה עומד מולה?"
+        title = "איך הראי יודע מה עומד מולו?"
         lang, direction = "he", ' dir="rtl"'
         guide_word, back, next_word = "מדריך 🎯", "הקודם", "הבא"
     else:
@@ -322,7 +322,7 @@ def build_guide(name: str, edition: str = "en") -> pathlib.Path:
     pic_names = sorted(p.name for p in (base / "pictures").glob("*") if p.suffix.lower() in (".svg", ".jpg", ".png"))
     guide_files = ["index.html", "player.js", "look.css"] + ["pictures/" + n for n in pic_names]
     (out / "imsmanifest.xml").write_text(
-        manifest("איך מראה יודעת מה עומד מולה? -- מדריך" if edition == "he" else "How does a mirror know what stands in front of it? -- Guide",
+        manifest("איך הראי יודע מה עומד מולו? -- מדריך" if edition == "he" else "How does a mirror know what stands in front of it? -- Guide",
                  f"am-level-{name}{edition_suffix(edition)}-guide", guide_files), encoding="utf-8")
     pics = out / "pictures"
     pics.mkdir()
@@ -487,7 +487,7 @@ def challenge_html(name: str, questions: list[dict], with_toy: bool = True, edit
     import json
 
     if edition == "he":
-        title = "איך מראה יודעת מה עומד מולה?"
+        title = "איך הראי יודע מה עומד מולו?"
         lang, direction = "he", ' dir="rtl"'
         tag = "אתגר 🎯"
         toy_intro = ("שחקו קודם עם המנורה והשלולית. 🪞✨ החליקו את הנקודה, ואז לחצו על המשימה הבאה ▶️. "
@@ -648,7 +648,7 @@ def read_questions(name: str, numbers, edition: str = "en") -> list[dict]:
         if where.startswith("checkpoint"):
             n = where.split()[-1]
             if edition == "he":
-                based = {"1": "תאום המראה", "2": "פתיחת הקיפול",
+                based = {"1": "תאום הראי", "2": "פתיחת הקיפול",
                          "3": "מעגל הטווח", "4": "כלל הקודקודים"}
                 idea = based.get(n, "הרעיון")
                 checkpoint = "נקודת ביקורת " + n
@@ -693,7 +693,7 @@ def build_challenge(name: str, edition: str = "en") -> pathlib.Path:
     (out / "player.js").write_text(challenge_js(True, edition), encoding="utf-8")
     (out / "look.css").write_text(challenge_look(), encoding="utf-8")
     (out / "imsmanifest.xml").write_text(
-        manifest("איך מראה יודעת מה עומד מולה? -- אתגר" if edition == "he" else "How does a mirror know what stands in front of it? -- Challenge",
+        manifest("איך הראי יודע מה עומד מולו? -- אתגר" if edition == "he" else "How does a mirror know what stands in front of it? -- Challenge",
                  f"am-level-{name}{edition_suffix(edition)}-challenge"), encoding="utf-8")
     shutil.copy2(KITS / "toys" / "mirror-bounce" / "toy.html", out / "toy.html")
     pics = out / "pictures"
@@ -730,7 +730,7 @@ def build_toy(name: str, edition: str = "en") -> pathlib.Path:
             )
     shutil.copy2(toy_source, out / "toy.html")
     (out / "imsmanifest.xml").write_text(
-        manifest("הצעצוע -- איך מראה יודעת מה עומד מולה?" if edition == "he" else "The toy -- How does a mirror know what stands in front of it?",
+        manifest("הצעצוע -- איך הראי יודע מה עומד מולו?" if edition == "he" else "The toy -- How does a mirror know what stands in front of it?",
                  f"am-level-{name}{edition_suffix(edition)}-toy", ["toy.html"], "toy.html"), encoding="utf-8")
     upload = upload_root(name, edition) / "toy"
     if upload.exists():
@@ -764,7 +764,7 @@ def build_quiz(name: str, edition: str = "en") -> pathlib.Path:
     pic_names = sorted(p.name for p in pics.glob("*"))
     files = ["index.html", "player.js", "look.css"] + ["pictures/" + n for n in pic_names]
     (out / "imsmanifest.xml").write_text(
-        manifest("האתגר -- איך מראה יודעת מה עומד מולה?" if edition == "he" else "The Challenge -- How does a mirror know what stands in front of it?",
+        manifest("האתגר -- איך הראי יודע מה עומד מולו?" if edition == "he" else "The Challenge -- How does a mirror know what stands in front of it?",
                  f"am-level-{name}{edition_suffix(edition)}-quiz", files), encoding="utf-8")
     upload = upload_root(name, edition) / "quiz"
     if upload.exists():

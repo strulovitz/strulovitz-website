@@ -1084,3 +1084,15 @@ one PC is not backed up.
 This corrects AM-LAW 13's "Nir's voice sample", Part 01 1.7 Place 3 item 8, and
 Part 06 6.6; marked blocks stand before those places. Nothing is deleted.
 Decided by: Nir, 2026-12-10.
+
+2026-12-10 -- D140 -- The Hebrew word for mirror is ראי, masculine
+Nir, plainly: in every Hebrew edition write ראי (masculine) for a mirror, never
+מראה. The text-to-speech voice confuses מראה with "sight", so the listener hears
+the wrong word; ראי has no confusing alternative. All agreement follows the
+masculine (הראי יודע, הראי הוא, הראי הנסתר). The golden Level's Hebrew text is
+updated; the rule is written in config/hebrew. The old voice reference recording
+still says מראה and its transcript stays matched to that audio; it is a sample,
+not Level text.
+Why: the narration must say "mirror" clearly and unambiguously.
+This adds a Hebrew wording rule for every Level and edition. Nothing is deleted.
+Decided by: Nir, 2026-12-10.

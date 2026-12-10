@@ -13,7 +13,10 @@ The packer is EDITION-AWARE: `am level pack NAME en|he`. The Hebrew edition of
 the golden Level is TRANSLATED and BUILT: guide.md, challenge.md, toy.html and
 preview.html in levels/silent-hill-2/editions/he/, and packages in
 packages/level-silent-hill-2-he/ (Hebrew texts, RTL, Hebrew player words, ids
-ending -he). It waits for Nir's or Madie's Hebrew check before Moodle. The
+ending -he). It waits for Nir's or Madie's Hebrew check before Moodle.
+HEBREW WORDING (D140): write ראי (masculine) for a mirror in every Hebrew edition,
+never מראה; the TTS confuses מראה with "sight". The golden Level's Hebrew text is
+updated. The
 English quiz also got a real fix: two wrong-answer slips showed literal {…};
 they are filled now, so re-upload the English quiz when convenient.
 The VOICE STEP is BUILT: `am level voice NAME [en|he] [voxcpm2|drama3]
