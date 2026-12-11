@@ -127,7 +127,10 @@ Length checks: all four under the 12-minute limit (7:24 to 9:23).
    description and the chapters. Nir uploads; paste the four addresses back.
    Answers: public, not made for kids, AI use NO (Part 06, 6.13: cloning one's
    own voice and gameplay need no disclosure), embedding allowed.
-3. THE TWO MOODLE LINKS (D149; D143 said four), NOT BUILT YET.
+3. THE TWO MOODLE LINKS (D149; D143 said four) -- BUILT AND LIVE on
+   2026-12-11: "Walkthrough -- Drama 3, English (best)" and
+   "Walkthrough -- VoxCPM2, Hebrew (best)" are two URL activities in the Free
+   Play Level section (builder: line/moodle/build-walkthrough-links.php).
    - Level card: add `walkthrough-video-drama3-en`, `walkthrough-video-voxcpm2-en`,
      `walkthrough-video-voxcpm2-he`, `walkthrough-video-drama3-he`; the old
      single property stays, read as the four.

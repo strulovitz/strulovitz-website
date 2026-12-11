@@ -40,7 +40,7 @@ VOXCPM2, ENGLISH -- 500.4 s (8:20)
   ~/attract-mode-files/masters/level-silent-hill-2-en-voxcpm2/film/silent-hill-2-imo-1973-4-voxcpm2-en.mp4
 
 VOXCPM2, HEBREW -- PUBLISHED -- 444.1 s (7:24)
-  YouTube: (the second link Nir gives)
+  YouTube: https://www.youtube.com/watch?v=HEmTzQrg2b4
   ~/attract-mode-files/masters/level-silent-hill-2-he-voxcpm2/film/silent-hill-2-imo-1973-4-voxcpm2-he.mp4
 
 DRAMA 3, HEBREW -- 562.8 s (9:23)

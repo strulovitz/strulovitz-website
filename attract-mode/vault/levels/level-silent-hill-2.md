@@ -7,7 +7,7 @@ state: planned
 attract-video: https://www.youtube.com/watch?v=aW7qt7-wqG8
 walkthrough-video: none yet
 walkthrough-video-drama3-en: https://www.youtube.com/watch?v=9sQV3RXsyrw
-walkthrough-video-voxcpm2-he: none yet
+walkthrough-video-voxcpm2-he: https://www.youtube.com/watch?v=HEmTzQrg2b4
 ---
 ## Checkpoint 1
 idea: [[m-mirror-twin]]
