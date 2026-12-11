@@ -32,13 +32,15 @@ and never shown.
 Same Guide pages and pictures; four sound tracks; 1920x1080, 30 fps.
 Not in Git (video); they live in the big-files masters and go to YouTube.
 
-DRAMA 3, ENGLISH -- 537.8 s (8:58)
+DRAMA 3, ENGLISH -- PUBLISHED -- 537.8 s (8:58)
+  YouTube: https://www.youtube.com/watch?v=9sQV3RXsyrw
   ~/attract-mode-files/masters/level-silent-hill-2-en-drama3/film/silent-hill-2-imo-1973-4-drama3-en.mp4
 
 VOXCPM2, ENGLISH -- 500.4 s (8:20)
   ~/attract-mode-files/masters/level-silent-hill-2-en-voxcpm2/film/silent-hill-2-imo-1973-4-voxcpm2-en.mp4
 
-VOXCPM2, HEBREW -- 444.1 s (7:24)
+VOXCPM2, HEBREW -- PUBLISHED -- 444.1 s (7:24)
+  YouTube: (the second link Nir gives)
   ~/attract-mode-files/masters/level-silent-hill-2-he-voxcpm2/film/silent-hill-2-imo-1973-4-voxcpm2-he.mp4
 
 DRAMA 3, HEBREW -- 562.8 s (9:23)

@@ -6,6 +6,8 @@ boss: "[[m-imo-1973-4]]"
 state: planned
 attract-video: https://www.youtube.com/watch?v=aW7qt7-wqG8
 walkthrough-video: none yet
+walkthrough-video-drama3-en: https://www.youtube.com/watch?v=9sQV3RXsyrw
+walkthrough-video-voxcpm2-he: none yet
 ---
 ## Checkpoint 1
 idea: [[m-mirror-twin]]
