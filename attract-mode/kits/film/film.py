@@ -251,15 +251,57 @@ class Film(Scene):
                 new.append((s, thing))
             else:
                 self.add(thing)             # already there
-        new.sort(key=lambda pair: pair[0]["at"])
+        # The spoken numbers are events too: while the voice says a number,
+        # its meaning and value stand under the picture.
+        events = [(s["at"], "shape", s, thing) for s, thing in new]
+        for note in page.get("notes", []):
+            events.append((note["at"], "note", note, None))
+        for travel in page.get("travels", []):
+            events.append((travel["at"], "travel", travel, None))
+        events.sort(key=lambda event: event[0])
+        note_now = None
         i = 0
-        while i < len(new):
-            at = new[i][0]["at"]
-            together = [pair for pair in new[i:] if pair[0]["at"] == at]
+        while i < len(events):
+            at = events[i][0]
             self.until(at)
-            self.play(*[appear(s, thing) for s, thing in together],
-                      run_time=together[0][0]["takes"])
+            together = [event for event in events[i:] if event[0] == at]
+            anims, run = [], 0.0
+            for _, kind, payload, thing in together:
+                if kind == "shape":
+                    anims.append(appear(payload, thing))
+                    run = max(run, payload["takes"])
+                elif kind == "note":
+                    group = self.note_group(payload["rows"])
+                    if note_now is None:
+                        anims.append(FadeIn(group))
+                    else:
+                        anims.append(FadeOut(note_now))
+                        anims.append(FadeIn(group))
+                    note_now = group
+                    run = max(run, 0.3)
+                else:
+                    # The light itself: a small dot along the rays.
+                    road = VMobject().set_points_as_corners(
+                        [place(point) for point in payload["path"]])
+                    spark = Dot(place(payload["path"][0]), radius=0.09,
+                                color=RAY)
+                    anims.append(MoveAlongPath(spark, road))
+                    run = max(run, payload["seconds"])
+            self.play(*anims, run_time=max(run, 0.3))
             i += len(together)
+
+    def note_group(self, rows):
+        """The spoken numbers, under the picture: meaning and value."""
+        items = [words(row, 18) for row in rows]
+        if len(items) <= 3:
+            group = VGroup(*items).arrange(DOWN, aligned_edge=LEFT, buff=0.12)
+        else:
+            half = (len(items) + 1) // 2
+            left = VGroup(*items[:half]).arrange(DOWN, aligned_edge=LEFT, buff=0.10)
+            right = VGroup(*items[half:]).arrange(DOWN, aligned_edge=LEFT, buff=0.10)
+            group = VGroup(left, right).arrange(RIGHT, aligned_edge=UP, buff=0.6)
+        group.move_to([0, -3.35, 0])
+        return group
 
     # ---- look 2: one image, growing very slowly -------------------------
     def image_page(self, page):

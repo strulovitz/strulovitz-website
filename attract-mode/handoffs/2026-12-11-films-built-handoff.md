@@ -84,7 +84,15 @@ code per Level.
    Hebrew Drama3 sentences were re-spoken; both `head` checks now include the
    intro. The four full listening WAVs for the two changed versions were
    rebuilt, and the changed sentence WAVs were copied into Git.
-9. THE EAR'S SHARE (config/voice). The rule is "nine words in ten". English is
+9. THE VISUAL PASS (same night, after Nir asked why so little of the voice was
+   shown). Every sentence that speaks a number now shows it under the picture
+   as "meaning: value", changing with the voice (built from the Guide's
+   {names} and the new MEANINGS table in numbers.py; English and Hebrew).
+   Mirror lines are strong, circles are light grey, the base is strong, and on
+   the JOB page a small orange light dot travels lamp -> street -> eye while
+   the voice describes it. The frames were checked with vision before this
+   was accepted. No voice was re-spoken and no Guide text changed.
+10. THE EAR'S SHARE (config/voice). The rule is "nine words in ten". English is
    measured on words at 0.9. Hebrew is measured on characters at 0.84:
    unvocalised Hebrew is merged and split by the ear (כאשר / כשהדרך,
    קו הראי / כה הרי) while the narration is the same. The two REAL truncations

@@ -37,7 +37,7 @@ import timeline  # noqa: E402  (the golden timeline)
 
 STAGE_W, STAGE_H = 400, 300
 DOT_R = 6          # on the stage, like the golden film's examples
-LABEL_SIZE = 14    # on the stage; the film multiplies by WORDS_SCALE
+LABEL_SIZE = 16    # on the stage; the film multiplies by WORDS_SCALE
 END_SECONDS = 4.0
 
 WHEN = re.compile(r'^when:\s*(.+)$')
@@ -226,6 +226,7 @@ def tag_for(page: dict, checkpoints: int, boss_steps: dict[int, int],
 def film_pages(name: str, edition: str, engine: str,
                heard: dict | None = None) -> tuple[list[dict], list[float]]:
     base = LEVELS / name
+    numbers = level.load_numbers(base)
     folder = level.edition_folder(name, edition)
     pages_list = level.parse_pages((folder / "guide.md").read_text(encoding="utf-8"))
     pages = {p["number"]: p for p in pages_list}
@@ -316,8 +317,11 @@ def film_pages(name: str, edition: str, engine: str,
                         continue
                     seen_words.add(key)
                 shapes.append(item)
+        notes = _notes_for_page(page, numbers, edition, plan["starts"], len(rows))
+        travels = _travels_for_page(picture["lines"], geometry, plan["length"], notes)
         out.append({"number": page["number"], "look": "drawn", "tag": tag,
-                    "length": plan["length"], "shapes": shapes})
+                    "length": plan["length"], "shapes": shapes,
+                    "notes": notes, "travels": travels})
         clock += plan["length"]
 
     if out:
@@ -334,6 +338,74 @@ def film_pages(name: str, edition: str, engine: str,
         starts.append(clock)
         clock += END_SECONDS
     return out, starts
+
+
+def _sentence_parts(page: dict, numbers, edition: str) -> list[str]:
+    """The page's sentences as written, with their {names} still in place."""
+    lines = [line.strip() for line in page["body"] if line.strip()]
+    kind = page["kind"].split("(")[0].strip()
+    if kind == "NAME":
+        raw = [lines[0], " ".join(lines[1:])] if len(lines) >= 2 else lines
+    else:
+        raw = [part for part in level.SENT.split(" ".join(lines)) if part.strip()]
+    out = []
+    for part in raw:
+        text = level._spoken(part, numbers, edition)
+        if re.search(r"[A-Za-z\u0590-\u05ff]", text):
+            out.append(part)
+    return out
+
+
+def _travels_for_page(lines: list[dict], geometry: list[dict],
+                      length: float, notes: list[dict]) -> list[dict]:
+    """A light dot travels along a chain of two rays (lamp -> street -> eye)
+    after the picture is drawn. Only on pages with no number panel later, so
+    it never delays the panel."""
+    if notes:
+        return []
+    chain = [line for line in lines if not line.get("old")]
+    if len(chain) < 2:
+        return []
+    start = next((line for line in chain
+                  if line["kind"] == "line" and line["from"] == "lamp"), None)
+    if start is None:
+        return []
+    second = next((line for line in chain
+                   if line["kind"] == "line" and line["from"] == start["to"]), None)
+    if second is None:
+        return []
+    pieces = [geometry[lines.index(start)], geometry[lines.index(second)]]
+    path = [tuple(pieces[0]["from"]), tuple(pieces[0]["to"]), tuple(pieces[1]["to"])]
+    when = max(0.0, length - 5.5)
+    return [{"at": round(when, 3), "seconds": 4.0, "path": path}]
+
+
+def _notes_for_page(page: dict, numbers, edition: str, starts: list[float],
+                    count: int) -> list[dict]:
+    """For every sentence that speaks a number, one panel row: meaning: value.
+    The film shows these under the picture while the voice says them."""
+    parts = _sentence_parts(page, numbers, edition)
+    if len(parts) != count:
+        return []
+    meanings = getattr(numbers, "MEANINGS", {})
+    notes = []
+    for index, start in enumerate(starts):
+        names = []
+        for name in re.findall(r"\{([a-z0-9-]+)\}", parts[index]):
+            if name not in names:
+                names.append(name)
+        rows = []
+        for name in names:
+            value = numbers.NUMBERS.get(name)
+            if value is None:
+                continue
+            default = name.replace("-", " ")
+            pair = meanings.get(name, (default, default))
+            label = pair[0] if edition == "en" else pair[1]
+            rows.append(f"{label}: {value:g}")
+        if rows:
+            notes.append({"at": start, "rows": rows[:6]})
+    return notes
 
 
 def _pictures(seconds: float) -> float:
@@ -396,18 +468,25 @@ def _film_shapes(line: dict, shape: dict, at: float, takes: float,
         return out
     if kind in ("line", "dashed-line", "arrow"):
         dashed = kind == "dashed-line"
+        if dashed:
+            look = "soft"                     # a helper line: the twin, the wall
+        elif abs(shape["from"][1] - shape["to"][1]) < 1.0:
+            look = "strong"                   # the mirror line, the bank, the base
+        else:
+            look = "thin"                     # a ray or a construction line
         out.append({"shape": "arrow" if kind == "arrow" else "line",
                     "from": shape["from"], "to": shape["to"],
-                    "look": "soft" if dashed else "thin", "dashed": dashed,
+                    "look": look, "dashed": dashed,
                     "at": at, "takes": takes})
         return out
     if kind == "circle":
         out.append({"shape": "circle", "where": shape["centre"],
-                    "r": shape.get("r", 0), "at": at, "takes": takes})
+                    "r": shape.get("r", 0), "look": "soft",
+                    "at": at, "takes": takes})
         return out
     if kind == "shape":
         out.append({"shape": "outline", "points": shape["points"],
-                    "at": at, "takes": takes})
+                    "look": "strong", "at": at, "takes": takes})
         return out
     raise ValueError(f'the film does not know the picture shape "{kind}".')
 
