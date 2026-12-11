@@ -199,6 +199,27 @@ line is drawn while the voice says "from your eye to the twin".
 Nobody wrote these seconds. The writer wrote the page and its
 picture list, and the script found the sentences.
 
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-11, with Nir's permission.
+What Nir means: the example below still writes a bare "walkthrough.mp4" and the
+title "The walkthrough | Attract Mode". That generic naming is forbidden by
+D144 (the ADDITION before 6.13). A film's file and its public title carry the
+GAME and the BOSS, plus its version:
+    silent-hill-2-imo-1973-4-drama3-en.mp4
+    Silent Hill 2 — IMO 1973/4: <the question> [Drama 3, EN]
+Why: there will be dozens of films; a bare "walkthrough" tells the viewer,
+the archive and YouTube nothing about which game or problem it is.
+How it now stands: read the names in this example as those places. Everywhere
+else in this Part "the Walkthrough" stays the NAME OF THE PIECE of a Level (the
+film of the Guide); it is the name of a particular film that must be unique.
+Nothing is deleted.
+Wrong wording: "attract.mp4  walkthrough.mp4 ... TITLE How does the puddle
+know what the sign looks like? The walkthrough | Attract Mode".
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
+
 D. WHAT COMES OUT, in attract-mode-files/masters/level-example/ :
 
     attract.mp4            walkthrough.mp4
