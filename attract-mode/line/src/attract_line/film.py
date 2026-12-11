@@ -346,6 +346,53 @@ def film_pages(name: str, edition: str, engine: str,
     return out, starts
 
 
+def film_slug(name: str) -> str:
+    """A unique file name for a film: the Level (which is the game) and the
+    Boss (competition, year, number), never a bare "walkthrough"."""
+    cards = vault.load()
+    card = cards.get(f"level-{name}")
+    if card:
+        boss_ids = vault.link_ids(card.get("boss", ""))
+        if boss_ids:
+            boss = boss_ids[0]
+            if re.match(r"^[a-z]-", boss):
+                boss = boss[2:]
+            return f"{name}-{boss}"
+    return name
+
+
+def _film_title(name: str, edition: str, engine: str, question: str) -> str:
+    cards = vault.load()
+    card = cards.get(f"level-{name}")
+    game_title, game_year = "", ""
+    competition, year, number = "", "", ""
+    if card:
+        hook_ids = vault.link_ids(card.get("hook", ""))
+        if hook_ids:
+            hook = cards.get(hook_ids[0])
+            if hook:
+                game_ids = vault.link_ids(hook.get("game", ""))
+                if game_ids:
+                    game = cards.get(game_ids[0])
+                    if game:
+                        game_title = str(game.get("title", ""))
+                        game_year = str(game.get("year", ""))
+        boss_ids = vault.link_ids(card.get("boss", ""))
+        if boss_ids:
+            problem = cards.get(boss_ids[0])
+            if problem:
+                competition = str(problem.get("competition", "")).upper()
+                year = str(problem.get("year", ""))
+                number = str(problem.get("number", ""))
+    label = {"drama3": "Drama 3", "voxcpm2": "VoxCPM2"}[engine]
+    code = "HE" if edition == "he" else "EN"
+    problem = f"{competition} {year}/{number}".strip()
+    title = f"{game_title} — {problem}: {question} [{label}, {code}]"
+    if len(title) > 100:
+        title = f"{game_title} — {problem} [{label}, {code}]"
+    return title
+
+
 def _sentence_parts(page: dict, numbers, edition: str) -> list[str]:
     """The page's sentences as written, with their {names} still in place."""
     lines = [line.strip() for line in page["body"] if line.strip()]
@@ -734,7 +781,7 @@ def upload_text(name: str, edition: str, engine: str, pages: list[dict],
 
     label = {"drama3": "Drama 3", "voxcpm2": "VoxCPM2"}[engine]
     lang = "Hebrew" if edition == "he" else "English"
-    title = f"{question} — Walkthrough ({label}, {lang}) | Attract Mode"
+    title = _film_title(name, edition, engine, question)
 
     if edition == "he":
         lines = ["המדריך והאתגר של הרמה:", "https://www.strulovitz.org/", ""]
@@ -991,7 +1038,7 @@ def build(name: str, edition: str, engine: str, draft: bool,
     masters = BIG / "masters" / f"level-{name}-{edition}-{engine}" / "film"
     masters.mkdir(parents=True, exist_ok=True)
     suffix = "-draft" if draft else ""
-    final = masters / f"walkthrough-{edition}-{engine}{suffix}.mp4"
+    final = masters / f"{film_slug(name)}-{engine}-{edition}{suffix}.mp4"
     mux(film, sound, final)
     print(f"Film written: {final}")
     return 0

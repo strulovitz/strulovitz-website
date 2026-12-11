@@ -1132,3 +1132,13 @@ Why: different engines sound different in each language; the visitor should
 choose what fits, as in our other projects.
 This adds ADDITION blocks to Parts 00, 02, 06 and 08. Nothing is deleted.
 Decided by: Nir, 2026-12-10.
+
+2026-12-11 -- D144 -- Every film is named by its game and its problem
+Nir: there will be many films; "walkthrough" alone is too generic. Every film
+is named by the game and the Boss plus its version, e.g.
+"Silent Hill 2 — IMO 1973/4: How does a mirror know what stands in front of it?
+[Drama 3, EN]", and the master file is
+silent-hill-2-imo-1973-4-drama3-en.mp4. The folder may stay
+levels/NAME/film/<engine>/<edition>/, but the file and the public title are
+unique. This is an ADDITION block in Part 06, 6.13. Nothing is deleted.
+Decided by: Nir, 2026-12-11.

@@ -13,10 +13,10 @@ FOUR Walkthrough films, 1920x1080, 30 fps, with sound, captions and chapters:
 
 | version | duration | file (big-files masters) |
 |---|---|---|
-| Drama 3, English (best) | 537.8 s (8:58) | `~/attract-mode-files/masters/level-silent-hill-2-en-drama3/film/walkthrough-en-drama3.mp4` |
-| VoxCPM2, English (alt) | 500.4 s (8:20) | `~/attract-mode-files/masters/level-silent-hill-2-en-voxcpm2/film/walkthrough-en-voxcpm2.mp4` |
-| VoxCPM2, Hebrew (best) | 444.1 s (7:24) | `~/attract-mode-files/masters/level-silent-hill-2-he-voxcpm2/film/walkthrough-he-voxcpm2.mp4` |
-| Drama 3, Hebrew (alt) | 562.8 s (9:23) | `~/attract-mode-files/masters/level-silent-hill-2-he-drama3/film/walkthrough-he-drama3.mp4` |
+| Drama 3, English (best) | 537.8 s (8:58) | `~/attract-mode-files/masters/level-silent-hill-2-en-drama3/film/silent-hill-2-imo-1973-4-drama3-en.mp4` |
+| VoxCPM2, English (alt) | 500.4 s (8:20) | `~/attract-mode-files/masters/level-silent-hill-2-en-voxcpm2/film/silent-hill-2-imo-1973-4-voxcpm2-en.mp4` |
+| VoxCPM2, Hebrew (best) | 444.1 s (7:24) | `~/attract-mode-files/masters/level-silent-hill-2-he-voxcpm2/film/silent-hill-2-imo-1973-4-voxcpm2-he.mp4` |
+| Drama 3, Hebrew (alt) | 562.8 s (9:23) | `~/attract-mode-files/masters/level-silent-hill-2-he-drama3/film/silent-hill-2-imo-1973-4-drama3-he.mp4` |
 
 The MP4s are NOT in Git (video). The film's DATA is in Git, beside each
 version: `levels/silent-hill-2/film/<engine>/<edition>/`

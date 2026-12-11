@@ -601,6 +601,31 @@ F8. The Attract passed T1 to T5, or Nir said "use it anyway".
 F9. The final files: 1920 by 1080, 30 pictures a second, with
     sound, in the form YouTube asks for.
 
+===============================================================================
+ADDITION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-11, with Nir's permission.
+This is an ADDITION, not a correction. D144.
+What Nir means: a film's name is never a bare "walkthrough" or "film". Every
+film is named by the GAME and the BOSS it teaches, plus its version:
+
+    Silent Hill 2 — IMO 1973/4: How does a mirror know what stands in
+    front of it? [Drama 3, EN]
+
+The same unique name is used for the master file and the YouTube title:
+
+    silent-hill-2-imo-1973-4-drama3-en.mp4
+
+The folder may stay levels/NAME/film/<engine>/<edition>/ , but the file and the
+public title carry the game and the problem. There will be many films; no two
+may share a generic name.
+Why: in a few months there will be dozens of films; a bare "walkthrough" tells
+the viewer, the archive and YouTube nothing about which game or problem it is.
+How it now stands: 6.13's upload text and the masters' file names follow this;
+6.7 and 6.11 are read with it. Nothing is deleted.
+===============================================================================
+ADDITION FROM NIR -- END
+===============================================================================
+
 --------------------------------------------------------------------------------
 6.13 THE UPLOAD SITTING
 --------------------------------------------------------------------------------
