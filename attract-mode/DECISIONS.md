@@ -1169,3 +1169,12 @@ Nir: the numbers file gives every number its meaning (short, both languages)
 and its anchor in the picture (segment, point, circle or scene place). A number
 with no anchor cannot be shown where it belongs.
 Lives in: Part 04, an ADDITION block before 4.11. Decided by: Nir, 2026-12-11.
+
+2026-12-11 -- D149 -- Produce four versions, publish only the two best
+Nir: every voiced thing is still produced in the four versions (D143), but the
+website, YouTube and Moodle use only TWO: Drama 3 English (best English) and
+VoxCPM2 Hebrew (best Hebrew). VoxCPM2 English and Drama 3 Hebrew are produced,
+kept in the masters and in Git, and never published or linked; four choices
+would confuse the visitor. This supersedes the "four shown side by side" part of
+D143; the "four produced" part stands. Lives in CORRECTION blocks in Parts 00,
+02, 06 and 08. Decided by: Nir, 2026-12-11.

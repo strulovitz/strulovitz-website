@@ -63,3 +63,8 @@ drama3_reference_text_en = Light leaves a lamp and touches a wet street. The str
 # REAL truncations the ear caught on 2026-12-11 were re-spoken and are fixed.
 ear_share = 0.9
 ear_share_he = 0.84
+
+# D143/D149: PRODUCE FOUR, PUBLISH TWO. The line still makes all four; only
+# these two are uploaded and shown (Drama 3 English = best English,
+# VoxCPM2 Hebrew = best Hebrew). The other two are the archive.
+published_versions = drama3-en, voxcpm2-he

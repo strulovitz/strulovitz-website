@@ -148,6 +148,28 @@ ADDITION FROM NIR -- END
 ===============================================================================
 
 ===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-11, with Nir's permission.
+What Nir means: PRODUCE FOUR, USE TWO. Every voiced thing is still produced in
+the four versions of D143 and all four are kept in the masters and in Git.
+But only the TWO BEST are published and shown to visitors:
+  1. Drama 3, English -- the best English.
+  2. VoxCPM2, Hebrew -- the best Hebrew.
+The other two (VoxCPM2 English, Drama 3 Hebrew) are produced, kept and
+archived; they are NOT uploaded to YouTube, NOT put on the Level page and NOT
+linked in Moodle. The visitor sees two language choices, not four engine takes.
+Why: four versions side by side confuse the visitor; he wants to choose a
+language, not compare engines. The four stay produced because the best may
+change with a better engine, and the alternatives are the record.
+How it now stands: this block corrects the D143 ADDITION below. The visitor
+sees two; four are made. Nothing is deleted.
+Wrong wording: "every voiced thing ... produced in FOUR versions, side by side,
+and the visitor chooses ... No version is hidden behind another and no default
+is imposed."
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
+===============================================================================
 ADDITION FROM NIR -- BEGIN
 written by: DeepSeek V4.1 Flash 1017, 2026-12-10, with Nir's permission.
 This is an ADDITION, not a correction. D143.

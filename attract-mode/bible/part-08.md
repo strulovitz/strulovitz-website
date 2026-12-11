@@ -345,6 +345,23 @@ ADDITION FROM NIR -- END
 ===============================================================================
 
 ===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-11, with Nir's permission.
+What Nir means: the Level's Moodle page shows TWO walkthrough links, side by
+side, both in the free section:
+  "Walkthrough -- Drama 3, English (best)"
+  "Walkthrough -- VoxCPM2, Hebrew (best)"
+The two alternatives are produced and archived, but they are not linked in
+Moodle and not shown to the visitor.
+Why: produce four, use two; four links confuse the visitor.
+How it now stands: this block corrects the D143 ADDITION below. Nothing is
+deleted.
+Wrong wording: "the Level's Moodle page shows FOUR links, side by side, ...
+All four sit in the free Level section. ... No link is hidden."
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
+===============================================================================
 ADDITION FROM NIR -- BEGIN
 written by: DeepSeek V4.1 Flash 1017, 2026-12-10, with Nir's permission.
 This is an ADDITION, not a correction. D143.

@@ -380,6 +380,23 @@ ADDITION FROM NIR -- END
 ===============================================================================
 
 ===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-11, with Nir's permission.
+What Nir means: four versions are PRODUCED and kept, but only TWO are
+PUBLISHED and SHOWN:
+  1. Drama 3, English -- the best English.
+  2. VoxCPM2, Hebrew -- the best Hebrew.
+The VoxCPM2 English and Drama 3 Hebrew films stay in the masters and in Git as
+the archive; they are not uploaded to YouTube and not linked anywhere public.
+Why: the visitor chooses a language, not among four engine takes.
+How it now stands: this block corrects the D143 ADDITION below. The four are
+still made by the line; two are published. Nothing is deleted.
+Wrong wording: "All four are kept, labelled, and shown side by side on the
+Level page; the visitor chooses."
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
+===============================================================================
 ADDITION FROM NIR -- BEGIN
 written by: DeepSeek V4.1 Flash 1017, 2026-12-10, with Nir's permission.
 This is an ADDITION, not a correction. D143.

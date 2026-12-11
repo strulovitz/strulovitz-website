@@ -452,6 +452,23 @@ name is also the Level's NAME in its short link (Part 01, 1.4).
 
 
 ===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-11, with Nir's permission.
+What Nir means: the card still carries the FOUR walkthrough-video properties as
+the record, but only the TWO BEST are filled and shown:
+  walkthrough-video-drama3-en   -- Drama 3, English (best English)
+  walkthrough-video-voxcpm2-he  -- VoxCPM2, Hebrew (best Hebrew)
+The other two (voxcpm2-en, drama3-he) stay empty unless an archive needs them;
+they are never shown on the Level page.
+Why: produce four, use two; four links confuse the visitor.
+How it now stands: this block corrects the D143 ADDITION below. Nothing is
+deleted.
+Wrong wording: "a Level card carries FOUR walkthrough-video addresses ... and
+all four are shown in Moodle."
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
+===============================================================================
 ADDITION FROM NIR -- BEGIN
 written by: DeepSeek V4.1 Flash 1017, 2026-12-10, with Nir's permission.
 This is an ADDITION, not a correction. D143.

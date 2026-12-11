@@ -9,14 +9,17 @@ READ THIS AFTER AGENTS.md. It continues
 --------------------------------------------------------------------------------
 ## 1. WHAT EXISTS NOW
 
-FOUR Walkthrough films, 1920x1080, 30 fps, with sound, captions and chapters:
+FOUR Walkthrough films are produced, 1920x1080, 30 fps, with sound, captions
+and chapters. By D149 only TWO are published and shown: Drama 3 English (best
+English) and VoxCPM2 Hebrew (best Hebrew). The other two are produced and
+archived; they are not uploaded and not linked.
 
 | version | duration | file (big-files masters) |
 |---|---|---|
-| Drama 3, English (best) | 537.8 s (8:58) | `~/attract-mode-files/masters/level-silent-hill-2-en-drama3/film/silent-hill-2-imo-1973-4-drama3-en.mp4` |
-| VoxCPM2, English (alt) | 500.4 s (8:20) | `~/attract-mode-files/masters/level-silent-hill-2-en-voxcpm2/film/silent-hill-2-imo-1973-4-voxcpm2-en.mp4` |
-| VoxCPM2, Hebrew (best) | 444.1 s (7:24) | `~/attract-mode-files/masters/level-silent-hill-2-he-voxcpm2/film/silent-hill-2-imo-1973-4-voxcpm2-he.mp4` |
-| Drama 3, Hebrew (alt) | 562.8 s (9:23) | `~/attract-mode-files/masters/level-silent-hill-2-he-drama3/film/silent-hill-2-imo-1973-4-drama3-he.mp4` |
+| Drama 3, English (best) -- PUBLISHED | 537.8 s (8:58) | `~/attract-mode-files/masters/level-silent-hill-2-en-drama3/film/silent-hill-2-imo-1973-4-drama3-en.mp4` |
+| VoxCPM2, English (alt) -- archived | 500.4 s (8:20) | `~/attract-mode-files/masters/level-silent-hill-2-en-voxcpm2/film/silent-hill-2-imo-1973-4-voxcpm2-en.mp4` |
+| VoxCPM2, Hebrew (best) -- PUBLISHED | 444.1 s (7:24) | `~/attract-mode-files/masters/level-silent-hill-2-he-voxcpm2/film/silent-hill-2-imo-1973-4-voxcpm2-he.mp4` |
+| Drama 3, Hebrew (alt) -- archived | 562.8 s (9:23) | `~/attract-mode-files/masters/level-silent-hill-2-he-drama3/film/silent-hill-2-imo-1973-4-drama3-he.mp4` |
 
 The MP4s are NOT in Git (video). The film's DATA is in Git, beside each
 version: `levels/silent-hill-2/film/<engine>/<edition>/`
@@ -119,19 +122,20 @@ Length checks: all four under the 12-minute limit (7:24 to 9:23).
 1. NIR WATCHES THE FOUR FILMS. They are the real deliverable; listen with
    headphones, in both languages, and judge the voice and the timing. Madie
    checks the Hebrew (D138).
-2. UPLOAD THE FOUR TO YOUTUBE. Each folder's `upload.txt` has the title, the
+2. UPLOAD THE TWO PUBLISHED FILMS TO YOUTUBE (D149: Drama 3 English and
+   VoxCPM2 Hebrew; the other two stay archived). Each folder's `upload.txt` has the title, the
    description and the chapters. Nir uploads; paste the four addresses back.
    Answers: public, not made for kids, AI use NO (Part 06, 6.13: cloning one's
    own voice and gameplay need no disclosure), embedding allowed.
-3. THE FOUR MOODLE LINKS (D143), NOT BUILT YET.
+3. THE TWO MOODLE LINKS (D149; D143 said four), NOT BUILT YET.
    - Level card: add `walkthrough-video-drama3-en`, `walkthrough-video-voxcpm2-en`,
      `walkthrough-video-voxcpm2-he`, `walkthrough-video-drama3-he`; the old
      single property stays, read as the four.
    - The vault allowed-properties/schema must learn the four.
-   - The Level page shows four labelled links side by side, all in the free
-     section: "Walkthrough -- Drama 3, English (best)", "... VoxCPM2, English
-     (alternative)", "... VoxCPM2, Hebrew (best)", "... Drama 3, Hebrew
-     (alternative)". No default, no hidden version.
+   - The Level page shows TWO labelled links side by side, in the free section:
+     "Walkthrough -- Drama 3, English (best)" and
+     "Walkthrough -- VoxCPM2, Hebrew (best)". The two alternatives are archived
+     and never linked.
 4. RE-UPLOAD THE PACKAGES. They were rebuilt today in `packages/` with the
    corrected pictures. The live English quiz still has the old `{...}` slips;
    the Hebrew packages have never been uploaded.

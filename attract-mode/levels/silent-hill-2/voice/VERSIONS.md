@@ -1,6 +1,9 @@
-# THE FOUR VOICE VERSIONS (D143)
+# THE FOUR VOICE VERSIONS (D143), TWO PUBLISHED (D149)
 
-Every voiced thing has four versions; the visitor chooses. For this Level:
+Four versions are produced and kept; only the two BEST are published and shown:
+Drama 3 English (best English) and VoxCPM2 Hebrew (best Hebrew). The other two
+are the archive: produced, kept in the masters and in Git, never uploaded or
+linked. For this Level:
 
 DRAMA 3, ENGLISH -- best English -- 487.5 s
   audio: attract-mode-files/masters/level-silent-hill-2-en-drama3/voice
@@ -20,8 +23,9 @@ DRAMA 3, HEBREW -- alternative Hebrew -- 508.9 s
 
 The first two are the English text edition; the last two are the Hebrew text
 edition (D138). All four use the same Guide pages and picture lists; only the
-voice differs. The Level page shows four labelled links side by side; no default
-and no hidden version.
+voice differs. PUBLISHED: Drama 3 English and VoxCPM2 Hebrew. The Level page
+shows those two labelled links; VoxCPM2 English and Drama 3 Hebrew are archived
+and never shown.
 
 ## THE FOUR WALKTHROUGH FILMS (built 2026-12-11)
 
