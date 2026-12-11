@@ -145,9 +145,15 @@ Length checks: all four under the 12-minute limit (7:24 to 9:23).
    plain pages under /am/guide/ with "open to guests" links in Free Play, so
    the free Guide needs no login in either language. Builders:
    line/moodle/build-hebrew-edition.php and build-free-guide-links.php.
-   STILL PENDING: the English SCORM packages in Moodle are older builds; the
-   live English quiz still shows the two `{...}` slips. Refreshing them is an
-   owner act (Nir's upload or a tested package update).
+   The ENGLISH SCORM packages in Moodle were refreshed on 2026-12-11 with the
+   current builds (the quiz `{...}` slips are gone; the corrected pictures
+   are in), using Moodle's own update (same ids, scores kept).
+   The dual-language layout is LIVE (D150): one Level section per course, a
+   bilingual introduction and broadcast, then an English block and a Hebrew
+   block, every link with a description in its own language, the Hebrew ones
+   translated from the English; course and section summaries carry both
+   languages. Builders: update-english-packages.php and
+   build-dual-language-layout.php.
 5. THEN: the rest of the roadmap (more Levels, the Moodle layout, the film line
    for the next Level, the audits).
 

@@ -328,6 +328,33 @@ CORRECTION FROM NIR -- END
 
 ===============================================================================
 ADDITION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-11, with Nir's permission.
+This is an ADDITION, not a correction. D150.
+What Nir means: EVERY LEVEL PAGE IS DUAL LANGUAGE, in this shape:
+1. One Level section per course.
+2. At its top, one introduction and the game broadcast, in both languages.
+   The broadcast keeps its English audio; there is no Hebrew dub of the game.
+3. A clear ENGLISH block: every English link of that Level, each with a short
+   description in English.
+4. A clear HEBREW block: every Hebrew link, each with a short description in
+   HEBREW, translated from the English one. No Hebrew link carries an English
+   description, and no English link carries a Hebrew one.
+5. Free course: the broadcast; the Guide (SCORM) and its open-to-guests copy;
+   the Walkthrough. Paid course: the toy and the Challenge.
+6. The course summary and the section summary carry both languages.
+7. The descriptions are shown on the course page (showdescription on), so the
+   visitor reads what a link is before opening it.
+Why: this is a dual-language project; a Hebrew link with an English
+description is not a Hebrew edition. The visitor must see two clean blocks,
+each in its own language, not a mixed list.
+How it now stands: 8.4 is read with this block; the two-edition ADDITION below
+(D138) and the two-published-films rule (D149) stand. Nothing is deleted.
+===============================================================================
+ADDITION FROM NIR -- END
+===============================================================================
+
+===============================================================================
+ADDITION FROM NIR -- BEGIN
 written by: DeepSeek V4.1 Flash 1017, 2026-12-10, with Nir's permission.
 This is an ADDITION, not a correction. D138.
 What Nir means: every Level exists in Moodle as TWO editions, an English one and

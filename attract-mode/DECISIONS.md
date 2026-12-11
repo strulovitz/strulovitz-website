@@ -1178,3 +1178,13 @@ kept in the masters and in Git, and never published or linked; four choices
 would confuse the visitor. This supersedes the "four shown side by side" part of
 D143; the "four produced" part stands. Lives in CORRECTION blocks in Parts 00,
 02, 06 and 08. Decided by: Nir, 2026-12-11.
+
+2026-12-11 -- D150 -- Every Level page is dual language: English block + Hebrew block
+Nir: on each course's Level section, a common introduction and the game
+broadcast (English audio), then a clear ENGLISH block with every English link
+and its English description, then a clear HEBREW block with every Hebrew link
+and a Hebrew description translated from the English one. Free: broadcast,
+Guide (and open-to-guests copy), Walkthrough. Paid: toy and Challenge. The
+course and section summaries carry both languages; descriptions show on the
+course page. D138 and D149 stand. Lives in Part 08, an ADDITION block before
+8.4. Decided by: Nir, 2026-12-11.
