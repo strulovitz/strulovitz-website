@@ -532,6 +532,24 @@ HOW, one Part at a time:
 5. Part 00 is folded in stage 0. Each other Part is folded
    before the stage that builds it.
 
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-11, with Nir's permission.
+What Nir means: after the fold, a change is written straight into the Part it
+belongs to, as the marked block of AM-LAW 19, the same day. DECISIONS.md gets a
+one-line dated index entry; it is not where the rule lives and nobody reads it.
+STATE.md and the hand-offs point at the Bible; they never replace it.
+Why: Nir says "read the BIBLE" at the start of a day; every correction must be
+found there, not in a side file.
+How it now stands: the sentence below is read with this block. Nothing is
+deleted.
+Wrong wording: "A change to the Bible is written straight into its Part, with a
+dated entry in DECISIONS.md ." Read: with a marked block in the Part, and a
+one-line index entry in DECISIONS.md.
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
+
 AFTER THE FOLD. A change to the Bible is written straight into
 its Part, with a dated entry in DECISIONS.md . No more notices.
 When the change is a correction by Nir, it is written as the marked block of

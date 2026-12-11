@@ -437,6 +437,25 @@ WHAT IS SPOKEN.
 2. On a CODE page: the page's words, not the program.
 3. Never spoken: tags, labels, formulas, credits.
 
+===============================================================================
+ADDITION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-11, with Nir's permission.
+This is an ADDITION, not a correction. D146.
+What Nir means: the film must SHOW what the voice says, in the picture, like a
+maths textbook for teenagers. NO subtitle strip and NO separate panel under the
+picture. When the voice says the length of a line, that number is written
+BESIDE THAT LINE; a height sits by its vertical; a radius on its circle; a value
+at its point. Each number appears with the sentence that says it and gives way
+to the next sentence's numbers, so nothing piles up. Long values are shown to
+two decimals. Every number comes from the script (numbers.py), never typed.
+Why: a number in a corner panel is a subtitle; a number on the line is an
+explanation. The teenager must see the measurement where it lives.
+How it now stands: 6.7 to 6.12 are read with this block; 6.10's timing and
+6.12's checks apply to these labels too. Nothing is deleted.
+===============================================================================
+ADDITION FROM NIR -- END
+===============================================================================
+
 --------------------------------------------------------------------------------
 6.7 FROM THE GUIDE TO THE FILM'S PAGES
 --------------------------------------------------------------------------------

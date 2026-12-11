@@ -828,6 +828,24 @@ CORRECTION FROM NIR -- END
 8. THE SCORE is the number of right answers out of all. It goes to
    Moodle. How often it may be retried is Part 08's business.
 
+===============================================================================
+ADDITION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-11, with Nir's permission.
+This is an ADDITION, not a correction. D148.
+What Nir means: the numbers file gives every number FOUR things: its NAME, its
+VALUE, its MEANING (a short human name, in both languages) and its ANCHOR --
+where that number is written in a picture: on a segment, at a point, on a
+circle, or at a scene place. The film uses the anchor to write the number
+beside the line or point it measures. A number with no anchor cannot be shown
+where it belongs; give it one.
+Why: a number floating in a panel is a subtitle; a number on its line is an
+explanation (see Part 06).
+How it now stands: 4.11 is read with this block; 4.8's pictures and Part 06's
+film use it. Nothing is deleted.
+===============================================================================
+ADDITION FROM NIR -- END
+===============================================================================
+
 --------------------------------------------------------------------------------
 4.11 NUMBERS AND POINTS
 --------------------------------------------------------------------------------

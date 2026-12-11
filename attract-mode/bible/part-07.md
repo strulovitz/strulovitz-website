@@ -188,6 +188,23 @@ That is measured, not hoped.
 Mistakes will still get through sometimes. Section 7.8 is for
 those.
 
+===============================================================================
+ADDITION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-11, with Nir's permission.
+This is an ADDITION, not a correction. D147.
+What Nir means: for every film the agent itself looks at real frames -- with its
+own vision, or a local vision model -- page by page, and asks: does this frame
+show what the voice is saying? Is every number beside its line? Is anything
+covered, cut, or missing? It fixes, re-renders and looks again, until it is
+clear to the teenager watching. It NEVER asks Nir to find the bad pages.
+Why: Nir is the owner, not the quality checker of frames. The agent's eyes and
+its own repetition are the quality loop.
+How it now stands: audit A12 (the film sheet) is the minimum, not the whole of
+this; 7.8's report-a-mistake loop stays. Nothing is deleted.
+===============================================================================
+ADDITION FROM NIR -- END
+===============================================================================
+
 --------------------------------------------------------------------------------
 7.6 THE GATE
 --------------------------------------------------------------------------------

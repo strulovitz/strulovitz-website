@@ -841,6 +841,30 @@ before it is followed.
 ===============================================================================
 CORRECTION FROM NIR -- END
 ===============================================================================
+===============================================================================
+CORRECTION FROM NIR -- BEGIN
+written by: DeepSeek V4.1 Flash 1017, 2026-12-11, with Nir's permission.
+What Nir means: THE BIBLE PARTS ARE THE MEMORY. Every rule, correction and
+finding of a working day is written into the Part it belongs to, as a marked
+block, on the same day. DECISIONS.md is only a dated index that points at those
+blocks; nobody reads it, and no rule lives only there. Hand-offs, STATE.md,
+task cards and code comments help the next agent, but the Bible must carry the
+rule itself. When Nir says "read the BIBLE", the agent must find in it
+everything he corrected: how films show numbers, the vision checks, the unique
+names, every rule.
+Why: Nir opens a day by saying "read the BIBLE". A correction that lives only
+in DECISIONS.md or a hand-off is invisible to the next agent, and the same
+mistake comes back.
+How it now stands: AM-LAW 19 is read with this block. A change is written
+straight into its Part as a marked block; the DECISIONS entry is a short index
+line, never the place where the meaning lives. Nothing is deleted.
+Wrong wording: "A change to any Part needs Nir's plain-language approval and a
+dated entry in the decision record, attract-mode/DECISIONS.md." Read it as: a
+change needs Nir's approval, a marked block in the Part, and a one-line index
+entry in DECISIONS.md.
+===============================================================================
+CORRECTION FROM NIR -- END
+===============================================================================
 AM-LAW 19 -- BIBLE SUPREMACY.
 If code and Bible conflict, the Bible wins. If two Parts
 conflict, Part 00 wins and the conflict is reported to Nir.

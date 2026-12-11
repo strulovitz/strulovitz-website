@@ -1142,3 +1142,30 @@ silent-hill-2-imo-1973-4-drama3-en.mp4. The folder may stay
 levels/NAME/film/<engine>/<edition>/, but the file and the public title are
 unique. This is an ADDITION block in Part 06, 6.13. Nothing is deleted.
 Decided by: Nir, 2026-12-11.
+
+2026-12-11 -- D145 -- The Bible Parts are the memory; DECISIONS is only an index
+Nir: when he says "read the BIBLE" he means the 12 Parts, and every correction
+of the day must live there. DECISIONS.md is a one-line dated index that points
+at the marked blocks in the Parts; nobody reads it and no rule exists only in
+it. STATE.md and hand-offs point at the Bible, never replace it.
+Lives in: Part 00 (CORRECTION block before AM-LAW 19) and Part 11, 11.10
+(CORRECTION block before "AFTER THE FOLD"). Decided by: Nir, 2026-12-11.
+
+2026-12-11 -- D146 -- The film shows the numbers on the picture, not subtitles
+Nir: no subtitle strip and no panel. Every number the voice says is written
+beside the line, point, circle or height it measures, in the style of a maths
+textbook for teenagers; it appears with its sentence and gives way to the next
+sentence's numbers; values to two decimals. The agent checks frames and iterates.
+Lives in: Part 06, an ADDITION block before 6.7. Decided by: Nir, 2026-12-11.
+
+2026-12-11 -- D147 -- The agent audits frames with vision and iterates itself
+Nir: for every film the agent looks at real frames page by page with its own
+vision or a local vision model, fixes, re-renders and looks again until clear
+to the teenager; it never asks Nir to find the bad pages. A12 is the minimum.
+Lives in: Part 07, an ADDITION block before 7.6. Decided by: Nir, 2026-12-11.
+
+2026-12-11 -- D148 -- A number has a name, a value, a meaning and an anchor
+Nir: the numbers file gives every number its meaning (short, both languages)
+and its anchor in the picture (segment, point, circle or scene place). A number
+with no anchor cannot be shown where it belongs.
+Lives in: Part 04, an ADDITION block before 4.11. Decided by: Nir, 2026-12-11.
