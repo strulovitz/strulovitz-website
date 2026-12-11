@@ -139,9 +139,15 @@ Length checks: all four under the 12-minute limit (7:24 to 9:23).
      "Walkthrough -- Drama 3, English (best)" and
      "Walkthrough -- VoxCPM2, Hebrew (best)". The two alternatives are archived
      and never linked.
-4. RE-UPLOAD THE PACKAGES. They were rebuilt today in `packages/` with the
-   corrected pictures. The live English quiz still has the old `{...}` slips;
-   the Hebrew packages have never been uploaded.
+4. THE PACKAGES. DONE 2026-12-11: the HEBREW edition is LIVE in Moodle --
+   Hebrew Guide (SCORM) in Free Play, Hebrew toy and Hebrew Challenge (SCORM)
+   in Insert Coin, beside the English; and both Guides are also published as
+   plain pages under /am/guide/ with "open to guests" links in Free Play, so
+   the free Guide needs no login in either language. Builders:
+   line/moodle/build-hebrew-edition.php and build-free-guide-links.php.
+   STILL PENDING: the English SCORM packages in Moodle are older builds; the
+   live English quiz still shows the two `{...}` slips. Refreshing them is an
+   owner act (Nir's upload or a tested package update).
 5. THEN: the rest of the roadmap (more Levels, the Moodle layout, the film line
    for the next Level, the audits).
 

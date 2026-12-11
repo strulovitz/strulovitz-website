@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+<rect x="0" y="0" width="400" height="300" fill="#ffffff"/>
+<polygon points="87.00,213.00 232.49,213.00 159.75,87.00" fill="#eaf0f6" stroke="#1b1f24" stroke-width="2"/>
+<circle cx="87.00" cy="213.00" r="4" fill="#1b1f24"/>
+<circle cx="232.49" cy="213.00" r="4" fill="#1b1f24"/>
+<circle cx="159.75" cy="87.00" r="4" fill="#1b1f24"/>
+<circle cx="159.75" cy="150.00" r="4" fill="#1b1f24"/>
+<line x1="159.75" y1="87.00" x2="159.75" y2="150.00" stroke="#1b1f24" stroke-width="2"/>
+<circle cx="232.49" cy="213.00" r="63.00" fill="none" stroke="#1b1f24" stroke-width="2"/>
+<circle cx="159.75" cy="87.00" r="63.00" fill="none" stroke="#1b1f24" stroke-width="2"/>
+<line x1="123.37" y1="150.00" x2="196.12" y2="150.00" stroke="#1b1f24" stroke-width="2"/>
+<circle cx="159.75" cy="150.00" r="4" fill="#1b1f24"/>
+<circle cx="123.37" cy="150.00" r="4" fill="#1b1f24"/>
+<line x1="123.37" y1="150.00" x2="232.49" y2="213.00" stroke="#1b1f24" stroke-width="2"/>
+<circle cx="232.49" cy="87.00" r="4" fill="#1b1f24"/>
+<line x1="87.00" y1="213.00" x2="232.49" y2="87.00" stroke="#1b1f24" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="87.00" y1="213.00" x2="159.75" y2="150.00" stroke="#1b1f24" stroke-width="2"/>
+<line x1="159.75" y1="150.00" x2="191.25" y2="204.56" stroke="#1b1f24" stroke-width="2"/>
+<circle cx="191.25" cy="204.56" r="4" fill="#1b1f24"/>
+<text x="95.00" y="217.00" font-family="system-ui, sans-serif" font-size="14" fill="#1b1f24">A</text>
+<text x="240.49" y="217.00" font-family="system-ui, sans-serif" font-size="14" fill="#1b1f24">B</text>
+<text x="167.75" y="91.00" font-family="system-ui, sans-serif" font-size="14" fill="#1b1f24">C</text>
+<text x="167.75" y="154.00" font-family="system-ui, sans-serif" font-size="14" fill="#1b1f24">M</text>
+<text x="131.37" y="154.00" font-family="system-ui, sans-serif" font-size="14" fill="#1b1f24">X</text>
+<text x="240.49" y="91.00" font-family="system-ui, sans-serif" font-size="14" fill="#1b1f24">twin B</text>
+<text x="199.25" y="208.56" font-family="system-ui, sans-serif" font-size="14" fill="#1b1f24">N</text>
+</svg>
