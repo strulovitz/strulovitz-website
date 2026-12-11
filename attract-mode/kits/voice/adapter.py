@@ -476,6 +476,12 @@ def produce(
             "or pass --reference-text. Drama 3 refuses voice cloning without it." % language
         )
     spoken = [say_as(normalize_text(t), say) for t in texts]
+    if engine == "drama3" and language == "he":
+        # Drama 3's Hebrew front end silently drops the words before a colon
+        # ("נקטין את זה: ..." came out as "מנורה אחת ..."), a fresh take did the
+        # same. A comma is spoken in full. The Guide still shows the colon;
+        # this is the engine's say-as, like the list (Part 06, 6.6).
+        spoken = [s.replace(":", ",") for s in spoken]
     keys = [cache_key(engine, s, cfg, ref) for s in spoken]
     files = [cache_file(engine, k, cfg) for k in keys]
 

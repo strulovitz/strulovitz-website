@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
 <rect x="0" y="0" width="400" height="300" fill="#ffffff"/>
-<circle cx="136.00" cy="136.00" r="112.00" fill="none" stroke="#1b1f24" stroke-width="2"/>
-<polygon points="248.00,136.00 136.00,52.00 52.00,248.00" fill="#eaf0f6" stroke="#1b1f24" stroke-width="2"/>
-<circle cx="248.00" cy="136.00" r="4" fill="#1b1f24"/>
-<circle cx="136.00" cy="52.00" r="4" fill="#1b1f24"/>
-<circle cx="52.00" cy="248.00" r="4" fill="#1b1f24"/>
-<circle cx="248.00" cy="24.00" r="4" fill="#1b1f24"/>
-<text x="256.00" y="140.00" font-family="system-ui, sans-serif" font-size="14" fill="#1b1f24">A</text>
-<text x="144.00" y="56.00" font-family="system-ui, sans-serif" font-size="14" fill="#1b1f24">B</text>
-<text x="60.00" y="252.00" font-family="system-ui, sans-serif" font-size="14" fill="#1b1f24">C</text>
-<text x="256.00" y="28.00" font-family="system-ui, sans-serif" font-size="14" fill="#1b1f24">poking corner</text>
+<circle cx="143.37" cy="143.37" r="53.05" fill="none" stroke="#1b1f24" stroke-width="2"/>
+<polygon points="196.42,143.37 143.37,103.58 103.58,196.42" fill="#eaf0f6" stroke="#1b1f24" stroke-width="2"/>
+<circle cx="196.42" cy="143.37" r="4" fill="#1b1f24"/>
+<circle cx="143.37" cy="103.58" r="4" fill="#1b1f24"/>
+<circle cx="103.58" cy="196.42" r="4" fill="#1b1f24"/>
+<circle cx="196.42" cy="90.32" r="4" fill="#1b1f24"/>
+<text x="204.42" y="147.37" font-family="system-ui, sans-serif" font-size="14" fill="#1b1f24">A</text>
+<text x="151.37" y="107.58" font-family="system-ui, sans-serif" font-size="14" fill="#1b1f24">B</text>
+<text x="111.58" y="200.42" font-family="system-ui, sans-serif" font-size="14" fill="#1b1f24">C</text>
+<text x="204.42" y="94.32" font-family="system-ui, sans-serif" font-size="14" fill="#1b1f24">poking corner</text>
 </svg>

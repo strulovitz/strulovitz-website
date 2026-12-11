@@ -118,6 +118,12 @@ def place(xy):
 
 
 def words(text, size, color=INK):
+    # Hebrew (D138): Manim's Text drops short single Hebrew words at normal
+    # sizes (zero width, no glyphs); MarkupText renders them. English keeps
+    # exactly the old Text path.
+    if any("\u0590" <= ch <= "\u05FF" for ch in text):
+        safe = text.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+        return MarkupText(safe, font=FONT, font_size=size, color=color)
     return Text(text, font=FONT, font_size=size, color=color)
 
 

@@ -50,11 +50,17 @@ def choose_scene(names: list[str], numbers) -> str | None:
     return best if count[best] else None
 
 
-def frame(points: dict[str, tuple[float, float]]) -> tuple[float, float, float]:
+def frame(points: dict[str, tuple[float, float]],
+          pad: float = 0.0) -> tuple[float, float, float]:
+    """The frame of a picture is the frame of its SCENE: the smallest box
+    that holds ALL the points of the scene, with a margin. `pad` widens it
+    by the largest circle radius used anywhere in that scene, so a reach
+    circle is never cut off and every page of the scene keeps one frame
+    (Part 05, 5.7)."""
     xs = [p[0] for p in points.values()]
     ys = [p[1] for p in points.values()]
-    minx, maxx = min(xs), max(xs)
-    miny, maxy = min(ys), max(ys)
+    minx, maxx = min(xs) - pad, max(xs) + pad
+    miny, maxy = min(ys) - pad, max(ys) + pad
     w = max(maxx - minx, 0.001)
     h = max(maxy - miny, 0.001)
     scale = min((STAGE_W - 2 * MARGIN) / w, (STAGE_H - 2 * MARGIN) / h)
@@ -150,7 +156,7 @@ def draw_frame(page: dict, numbers) -> tuple[str, dict]:
     if scene is None:
         return "", parsed, shapes
     points = numbers.POINTS[scene]
-    scale, minx, miny = frame(points)
+    scale, minx, miny = frame(points, page.get("pad", 0.0))
 
     placed = []
     for shape in shapes:
@@ -250,16 +256,50 @@ def pictures(name: str) -> list[str]:
     pages = level.parse_pages(guide)
     out_dir = folder / "pictures"
     out_dir.mkdir(exist_ok=True)
+
+    # PASS 1: resolve every page's shapes, then give each SCENE one frame:
+    # all its points, padded by the largest circle body drawn in it.
     seen: list[dict] = []
-    fails: list[str] = []
+    prepared: list[tuple[dict, list[dict]]] = []
     for page in pages:
         page["earlier"] = list(seen)
-        if not page["picture"]:
-            seen.append({"number": page["number"], "shapes": []})
+        parsed = parse_picture(page["picture"]) if page["picture"] else {"kind": "drawn", "shapes": []}
+        shapes: list[dict] = []
+        if page["picture"] and parsed.get("kind") == "drawn":
+            if parsed.get("like") is not None:
+                earlier = next((p for p in page["earlier"] if p["number"] == parsed["like"]), None)
+                if earlier is not None:
+                    shapes = [dict(s) for s in earlier.get("shapes", [])]
+            shapes.extend(parsed.get("shapes", []))
+        prepared.append((page, shapes))
+        seen.append({"number": page["number"], "shapes": shapes})
+
+    pads: dict[str, float] = {}
+    for page, shapes in prepared:
+        if not shapes:
             continue
+        scene = choose_scene(sorted(names_of(shapes)), numbers)
+        if scene is None:
+            continue
+        points = numbers.POINTS[scene]
+        for shape in shapes:
+            if shape.get("kind") == "circle":
+                rad = math.dist(points[shape["centre"]], points[shape["rim"]])
+                pads[scene] = max(pads.get(scene, 0.0), rad)
+
+    # PASS 2: draw with the scene's frame.
+    fails: list[str] = []
+    for page, _shapes in prepared:
+        if not page["picture"]:
+            continue
+        page["earlier"] = [{"number": n, "shapes": s} for n, s in
+                           ((p["number"], sh) for p, sh in prepared if p["number"] < page["number"])]
+        parsed = parse_picture(page["picture"])
+        names = names_of(_shapes)
+        scene = choose_scene(sorted(names), numbers) if _shapes else None
+        page["pad"] = pads.get(scene, 0.0) if scene else 0.0
         svg, final, resolved = draw_frame(page, numbers)
-        kind = parse_picture(page["picture"])["kind"]
-        if kind == "drawn":
+        if parsed["kind"] == "drawn":
             if not svg:
                 fails.append(f"page {page['number']}: no point of the picture is known.")
             else:
@@ -267,7 +307,6 @@ def pictures(name: str) -> list[str]:
                 (out_dir / f"page-{page['number']:02d}.json").write_text(
                     json.dumps(final, indent=2), encoding="utf-8"
                 )
-        seen.append({"number": page["number"], "shapes": resolved})
     return fails
 
 

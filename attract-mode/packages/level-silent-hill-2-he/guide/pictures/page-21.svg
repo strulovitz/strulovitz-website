@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
 <rect x="0" y="0" width="400" height="300" fill="#ffffff"/>
-<polygon points="24.00,276.00 314.98,276.00 169.49,24.00" fill="#eaf0f6" stroke="#1b1f24" stroke-width="2"/>
-<circle cx="24.00" cy="276.00" r="4" fill="#1b1f24"/>
-<circle cx="314.98" cy="276.00" r="4" fill="#1b1f24"/>
-<circle cx="169.49" cy="24.00" r="4" fill="#1b1f24"/>
-<circle cx="169.49" cy="150.00" r="4" fill="#1b1f24"/>
-<line x1="169.49" y1="24.00" x2="169.49" y2="150.00" stroke="#1b1f24" stroke-width="2"/>
-<circle cx="314.98" cy="276.00" r="126.00" fill="none" stroke="#1b1f24" stroke-width="2"/>
-<circle cx="169.49" cy="24.00" r="126.00" fill="none" stroke="#1b1f24" stroke-width="2"/>
-<text x="32.00" y="280.00" font-family="system-ui, sans-serif" font-size="14" fill="#1b1f24">A</text>
-<text x="322.98" y="280.00" font-family="system-ui, sans-serif" font-size="14" fill="#1b1f24">B</text>
-<text x="177.49" y="28.00" font-family="system-ui, sans-serif" font-size="14" fill="#1b1f24">C</text>
-<text x="177.49" y="154.00" font-family="system-ui, sans-serif" font-size="14" fill="#1b1f24">M</text>
+<polygon points="87.00,213.00 232.49,213.00 159.75,87.00" fill="#eaf0f6" stroke="#1b1f24" stroke-width="2"/>
+<circle cx="87.00" cy="213.00" r="4" fill="#1b1f24"/>
+<circle cx="232.49" cy="213.00" r="4" fill="#1b1f24"/>
+<circle cx="159.75" cy="87.00" r="4" fill="#1b1f24"/>
+<circle cx="159.75" cy="150.00" r="4" fill="#1b1f24"/>
+<line x1="159.75" y1="87.00" x2="159.75" y2="150.00" stroke="#1b1f24" stroke-width="2"/>
+<circle cx="232.49" cy="213.00" r="63.00" fill="none" stroke="#1b1f24" stroke-width="2"/>
+<circle cx="159.75" cy="87.00" r="63.00" fill="none" stroke="#1b1f24" stroke-width="2"/>
+<text x="95.00" y="217.00" font-family="system-ui, sans-serif" font-size="14" fill="#1b1f24">A</text>
+<text x="240.49" y="217.00" font-family="system-ui, sans-serif" font-size="14" fill="#1b1f24">B</text>
+<text x="167.75" y="91.00" font-family="system-ui, sans-serif" font-size="14" fill="#1b1f24">C</text>
+<text x="167.75" y="154.00" font-family="system-ui, sans-serif" font-size="14" fill="#1b1f24">M</text>
 </svg>

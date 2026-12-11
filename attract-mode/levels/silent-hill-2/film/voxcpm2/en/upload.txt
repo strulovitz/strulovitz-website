@@ -1,0 +1,14 @@
+Walkthrough -- VoxCPM2, English
+
+https://www.strulovitz.org/am/go/silent-hill-2
+
+00:00 The question
+00:20 The job
+00:45 Checkpoint 1 of 4
+01:25 Checkpoint 2 of 4
+02:13 Checkpoint 3 of 4
+02:51 Checkpoint 4 of 4
+03:33 The machine
+04:01 The Boss
+
+Narration: Nir Strulovitz's own voice, made with a voice model.

@@ -22,3 +22,23 @@ The first two are the English text edition; the last two are the Hebrew text
 edition (D138). All four use the same Guide pages and picture lists; only the
 voice differs. The Level page shows four labelled links side by side; no default
 and no hidden version.
+
+## THE FOUR WALKTHROUGH FILMS (built 2026-12-11)
+
+Same Guide pages and pictures; four sound tracks; 1920x1080, 30 fps.
+Not in Git (video); they live in the big-files masters and go to YouTube.
+
+DRAMA 3, ENGLISH -- 537.8 s (8:58)
+  ~/attract-mode-files/masters/level-silent-hill-2-en-drama3/film/walkthrough-en-drama3.mp4
+
+VOXCPM2, ENGLISH -- 500.4 s (8:20)
+  ~/attract-mode-files/masters/level-silent-hill-2-en-voxcpm2/film/walkthrough-en-voxcpm2.mp4
+
+VOXCPM2, HEBREW -- 444.1 s (7:24)
+  ~/attract-mode-files/masters/level-silent-hill-2-he-voxcpm2/film/walkthrough-he-voxcpm2.mp4
+
+DRAMA 3, HEBREW -- 562.8 s (9:23)
+  ~/attract-mode-files/masters/level-silent-hill-2-he-drama3/film/walkthrough-he-drama3.mp4
+
+The film's data, captions and upload text are in Git:
+  levels/silent-hill-2/film/<engine>/<edition>/{pages.json,captions.srt,upload.txt,heard.json}

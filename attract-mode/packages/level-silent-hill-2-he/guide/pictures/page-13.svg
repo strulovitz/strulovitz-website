@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
 <rect x="0" y="0" width="400" height="300" fill="#ffffff"/>
-<circle cx="24.00" cy="108.00" r="168.00" fill="none" stroke="#1b1f24" stroke-width="2"/>
-<circle cx="24.00" cy="108.00" r="4" fill="#1b1f24"/>
-<circle cx="24.00" cy="276.00" r="4" fill="#1b1f24"/>
-<text x="32.00" y="112.00" font-family="system-ui, sans-serif" font-size="14" fill="#1b1f24">coin</text>
-<text x="32.00" y="280.00" font-family="system-ui, sans-serif" font-size="14" fill="#1b1f24">lowest point</text>
+<circle cx="96.00" cy="132.00" r="72.00" fill="none" stroke="#1b1f24" stroke-width="2"/>
+<circle cx="96.00" cy="132.00" r="4" fill="#1b1f24"/>
+<circle cx="96.00" cy="204.00" r="4" fill="#1b1f24"/>
+<text x="104.00" y="136.00" font-family="system-ui, sans-serif" font-size="14" fill="#1b1f24">coin</text>
+<text x="104.00" y="208.00" font-family="system-ui, sans-serif" font-size="14" fill="#1b1f24">lowest point</text>
 </svg>

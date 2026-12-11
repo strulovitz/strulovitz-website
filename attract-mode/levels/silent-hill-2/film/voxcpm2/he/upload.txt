@@ -1,0 +1,14 @@
+Walkthrough -- VoxCPM2, Hebrew
+
+https://www.strulovitz.org/am/go/silent-hill-2
+
+00:00 השאלה
+00:16 התפקיד
+00:36 נקודת ביקורת 1 מתוך 4
+01:12 נקודת ביקורת 2 מתוך 4
+01:56 נקודת ביקורת 3 מתוך 4
+02:32 נקודת ביקורת 4 מתוך 4
+03:16 המכונה
+03:41 הבוס
+
+Narration: Nir Strulovitz's own voice, made with a voice model.

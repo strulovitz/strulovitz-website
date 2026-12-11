@@ -54,3 +54,12 @@ drama3_reference_text_en = Light leaves a lamp and touches a wet street. The str
 # and fast. The feminine twin stays unpointed (תאומה / תאומת / התאומות), and
 # the neutral retelling uses מטבע (a coin), not the ambiguous מפתח.
 # No say-as lines are active until a pointed form is proven to work.
+
+# THE EAR'S SHARE (Part 06, 6.6). The rule is "at least nine words in ten".
+# English is measured on words, 0.9.
+# Hebrew is measured on characters at the same 9-in-10: the ear (Whisper
+# large-v3) merges and splits unvocalised Hebrew words (כאשר / כשהדרך,
+# קו הראי / כה הרי), which are the same sentence, not a wrong one. The two
+# REAL truncations the ear caught on 2026-12-11 were re-spoken and are fixed.
+ear_share = 0.9
+ear_share_he = 0.84

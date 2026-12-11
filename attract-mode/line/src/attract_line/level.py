@@ -252,7 +252,8 @@ def _spoken(text: str, numbers, language: str = "en") -> str:
     return " ".join(text.split())
 
 
-def _records(folder: pathlib.Path, numbers, language: str = "en") -> list[dict]:
+def _records(folder: pathlib.Path, numbers, language: str = "en",
+             engine: str = "voxcpm2") -> list[dict]:
     """The film's pages: the Guide without TRY, ANSWER and CREDITS (Part 06, 6.7)."""
     records: list[dict] = []
     for page in parse_pages((folder / "guide.md").read_text(encoding="utf-8")):
@@ -263,7 +264,15 @@ def _records(folder: pathlib.Path, numbers, language: str = "en") -> list[dict]:
         if not lines:
             continue
         if kind.startswith("NAME") and len(lines) >= 2:
-            parts = [lines[0], " ".join(lines[1:])]
+            title = lines[0]
+            if engine == "voxcpm2":
+                # VoxCPM2 turns an ALL-CAPS name into nonsense ("MIRROR
+                # TWIN" -> "Bye!"). It speaks ordinary case perfectly; the
+                # Guide and the film still DISPLAY the name as written.
+                bare = EMOJI.sub("", title).strip()
+                if bare.isascii() and bare.isupper():
+                    title = bare.capitalize()
+            parts = [title, " ".join(lines[1:])]
         else:
             parts = [part for part in SENT.split(" ".join(lines)) if part.strip()]
         for index, raw in enumerate(parts, 1):
@@ -286,7 +295,7 @@ def voice(name: str, edition: str = "en", engine: str = "voxcpm2", list_only: bo
         print(f"levels/{name}/editions/{edition}/guide.md: there is no Guide for this edition.")
         return 2
     numbers = load_numbers(base)
-    records = _records(folder, numbers, edition)
+    records = _records(folder, numbers, edition, engine)
     if page is not None:
         records = [r for r in records if r["page"] == page]
     if not records:
@@ -373,7 +382,8 @@ def voice(name: str, edition: str = "en", engine: str = "voxcpm2", list_only: bo
 def command(argv: list[str]) -> int:
     if not argv or argv[0] in ("-h", "--help"):
         print("am level check NAME | status NAME | pictures NAME | pack NAME [en|he] | "
-              "open NAME [en|he] | voice NAME [en|he] [voxcpm2|drama3] [--list] [--page N]")
+              "open NAME [en|he] | voice NAME [en|he] [voxcpm2|drama3] [--list] [--page N] | "
+              "film NAME [en|he] [voxcpm2|drama3] [--draft] [--data-only] [--ear]")
         return 0 if argv else 2
     if argv[0] == "pictures" and len(argv) > 1:
         from . import drawer
@@ -406,6 +416,9 @@ def command(argv: list[str]) -> int:
                 print(f"am level voice: unknown word '{arg}'.")
                 return 2
         return voice(name, edition, engine, list_only, page)
+    if argv[0] == "film" and len(argv) > 1:
+        from . import film
+        return film.command(argv)
     if argv[0] == "check" and len(argv) > 1:
         fails = check(argv[1])
         if fails:

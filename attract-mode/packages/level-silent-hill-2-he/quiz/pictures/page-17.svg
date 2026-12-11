@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
 <rect x="0" y="0" width="400" height="300" fill="#ffffff"/>
-<circle cx="136.00" cy="136.00" r="140.00" fill="none" stroke="#1b1f24" stroke-width="2"/>
-<circle cx="220.00" cy="24.00" r="4" fill="#1b1f24"/>
-<circle cx="24.00" cy="52.00" r="4" fill="#1b1f24"/>
-<circle cx="136.00" cy="276.00" r="4" fill="#1b1f24"/>
-<text x="228.00" y="28.00" font-family="system-ui, sans-serif" font-size="14" fill="#1b1f24">A</text>
-<text x="32.00" y="56.00" font-family="system-ui, sans-serif" font-size="14" fill="#1b1f24">B</text>
-<text x="144.00" y="280.00" font-family="system-ui, sans-serif" font-size="14" fill="#1b1f24">C</text>
+<circle cx="143.37" cy="143.37" r="66.32" fill="none" stroke="#1b1f24" stroke-width="2"/>
+<circle cx="183.16" cy="90.32" r="4" fill="#1b1f24"/>
+<circle cx="90.32" cy="103.58" r="4" fill="#1b1f24"/>
+<circle cx="143.37" cy="209.68" r="4" fill="#1b1f24"/>
+<text x="191.16" y="94.32" font-family="system-ui, sans-serif" font-size="14" fill="#1b1f24">A</text>
+<text x="98.32" y="107.58" font-family="system-ui, sans-serif" font-size="14" fill="#1b1f24">B</text>
+<text x="151.37" y="213.68" font-family="system-ui, sans-serif" font-size="14" fill="#1b1f24">C</text>
 </svg>

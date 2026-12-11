@@ -1,0 +1,343 @@
+1
+00:00:00,300 --> 00:00:07,020
+At the start of the game, a mirror in a dark room shows the room back to you.
+
+2
+00:00:07,370 --> 00:00:11,050
+Later, the wet town shows its lights upside down.
+
+3
+00:00:11,400 --> 00:00:14,920
+Nobody painted those pictures by hand.
+
+4
+00:00:15,270 --> 00:00:20,650
+How does a mirror know what stands in front of it?
+
+5
+00:00:20,967 --> 00:00:26,247
+Make it smaller: one lamp above a wet street.
+
+6
+00:00:26,597 --> 00:00:33,797
+Light leaves the lamp, hits the street, and bounces into your eye.
+
+7
+00:00:34,147 --> 00:00:39,107
+The job is to find the spot on the street where the bounce happens.
+
+8
+00:00:39,457 --> 00:00:45,157
+Do that for every point of the sign, and you have the reflection.
+
+9
+00:00:45,467 --> 00:00:49,627
+A lamp hangs 3 squares above a mirror line.
+
+10
+00:00:49,977 --> 00:00:55,417
+Its twin hangs 3 squares below the line, straight down.
+
+11
+00:00:55,767 --> 00:00:59,927
+Take the spot on the line 4 squares along.
+
+12
+00:01:00,277 --> 00:01:03,317
+The lamp to the spot is 5.
+
+13
+00:01:03,667 --> 00:01:06,387
+The twin to the spot is 5.
+
+14
+00:01:06,737 --> 00:01:13,717
+The two are the same, because the two right triangles are the same, flipped.
+
+15
+00:01:14,033 --> 00:01:15,793
+Mirror twin
+
+16
+00:01:16,143 --> 00:01:25,523
+The mirror twin of a point is exactly as far from every point of the mirror line as the point itself.
+
+17
+00:01:25,833 --> 00:01:31,273
+Two runners, A and B, stand above a wall.
+
+18
+00:01:31,623 --> 00:01:34,343
+A is 3 above the wall.
+
+19
+00:01:34,693 --> 00:01:37,093
+B is 3 above the wall.
+
+20
+00:01:37,443 --> 00:01:40,003
+They are 8 apart.
+
+21
+00:01:40,353 --> 00:01:47,553
+Touch the wall under A: the path is 11.544.
+
+22
+00:01:47,903 --> 00:01:52,383
+Touch 2 along: 10.3138.
+
+23
+00:01:52,733 --> 00:01:55,613
+Touch 4 along: 10.
+
+24
+00:01:55,963 --> 00:01:58,043
+The last is smallest.
+
+25
+00:01:58,393 --> 00:02:00,573
+Now fold.
+
+26
+00:02:00,900 --> 00:02:02,500
+Unfold the bounce
+
+27
+00:02:02,850 --> 00:02:13,670
+The shortest path to a point that must touch a line is the straight line to the mirror twin, folded back.
+
+28
+00:02:14,000 --> 00:02:16,720
+A coin lies 10 steps away.
+
+29
+00:02:17,070 --> 00:02:19,790
+Your detector reaches 4.
+
+30
+00:02:20,140 --> 00:02:23,180
+Walk 6 straight at it and stop.
+
+31
+00:02:23,530 --> 00:02:30,890
+Any other way is longer: the walk plus the reach is at least 10.
+
+32
+00:02:31,240 --> 00:02:36,040
+Seen from a floor: the coin hangs 10 up.
+
+33
+00:02:36,390 --> 00:02:42,730
+The lowest point of its circle is 6 up, straight below.
+
+34
+00:02:43,033 --> 00:02:44,313
+Reach circle
+
+35
+00:02:44,663 --> 00:02:51,643
+A point is detected when the path comes within the detector's reach of it.
+
+36
+00:02:51,967 --> 00:02:55,007
+A round stamp has radius 5.
+
+37
+00:02:55,357 --> 00:02:57,757
+Its square is 25.
+
+38
+00:02:58,107 --> 00:03:05,467
+Three corners have squared distances 16, 9 and 25 from the centre.
+
+39
+00:03:05,817 --> 00:03:11,417
+All are at most 25, so the stamp covers the triangle.
+
+40
+00:03:11,767 --> 00:03:24,187
+Move one corner to 4 across and 4 up: its square is 32, more than 25, so that corner sticks out.
+
+41
+00:03:24,500 --> 00:03:25,780
+Corner rule
+
+42
+00:03:26,130 --> 00:03:33,750
+A round stamp that covers the three corners of a triangle covers the whole triangle.
+
+43
+00:03:34,067 --> 00:03:35,827
+Now the whole sign.
+
+44
+00:03:36,177 --> 00:03:39,377
+A sign is thousands of points of light.
+
+45
+00:03:39,727 --> 00:03:43,727
+Give each point its twin below the street.
+
+46
+00:03:44,077 --> 00:03:49,037
+Together the twins make the sign again, upside down.
+
+47
+00:03:49,387 --> 00:03:56,587
+The game builds that twin world for every lamp, every frame, and draws it through the surface.
+
+48
+00:03:56,937 --> 00:04:01,677
+That is how a wet street can hold a whole city.
+
+49
+00:04:02,000 --> 00:04:06,960
+This is the official problem of this Level, word for word.
+
+50
+00:04:07,310 --> 00:04:15,470
+A soldier needs to check on the presence of mines in a region having the shape of an equilateral triangle.
+
+51
+00:04:15,820 --> 00:04:22,380
+The radius of action of his detector is equal to half the altitude of the triangle.
+
+52
+00:04:22,730 --> 00:04:26,570
+The soldier leaves from one vertex of the triangle.
+
+53
+00:04:26,920 --> 00:04:35,560
+What path should he follow in order to travel the least possible distance and still accomplish his mission?
+
+54
+00:04:35,910 --> 00:04:39,750
+You can stop here and look for the idea yourself.
+
+55
+00:04:40,100 --> 00:04:42,280
+No rush.
+
+56
+00:04:42,600 --> 00:04:50,440
+A neutral retelling: a searcher with a metal detector checks a triangular field for a lost key.
+
+57
+00:04:50,790 --> 00:04:54,630
+The detector reaches 3.4641.
+
+58
+00:04:54,980 --> 00:05:05,540
+A key may lie exactly at B or at C, so the path must enter the circle around B and the circle around C.
+
+59
+00:05:05,890 --> 00:05:08,550
+You are doing it!
+
+60
+00:05:08,867 --> 00:05:12,227
+C's circle sits on the half-height line.
+
+61
+00:05:12,577 --> 00:05:25,057
+The lowest point of that circle is 3.4641 below C, at height 6.9282 minus 3.4641.
+
+62
+00:05:25,407 --> 00:05:28,287
+So the path must reach that line.
+
+63
+00:05:28,637 --> 00:05:32,257
+The line is the hidden mirror.
+
+64
+00:05:32,567 --> 00:05:40,567
+Getting into B's circle costs at least the distance to B minus 3.4641.
+
+65
+00:05:40,917 --> 00:05:52,757
+So from any point X of the line, the path to B is at least the length XB minus 3.4641.
+
+66
+00:05:53,107 --> 00:05:55,127
+Keep going!
+
+67
+00:05:55,433 --> 00:05:56,713
+Unfold.
+
+68
+00:05:57,063 --> 00:06:06,183
+The twin of B is 6.9282 above B, at height 6.9282.
+
+69
+00:06:06,533 --> 00:06:15,813
+The straight line from A to the twin has square 112, so its length is 10.583.
+
+70
+00:06:16,163 --> 00:06:17,763
+Nothing beats it.
+
+71
+00:06:18,113 --> 00:06:30,273
+The floor is 10.583 minus 3.4641, which is 7.1189.
+
+72
+00:06:30,623 --> 00:06:33,923
+This is the heart of the problem.
+
+73
+00:06:34,233 --> 00:06:45,593
+The path from A to M, then toward B stopping 3.4641 short at N, reaches that floor.
+
+74
+00:06:45,943 --> 00:06:48,983
+M is the midpoint of the altitude.
+
+75
+00:06:49,333 --> 00:06:55,573
+Its mirror twin path does B first, then C.
+
+76
+00:06:55,923 --> 00:06:59,283
+The two angles at the line are equal.
+
+77
+00:06:59,633 --> 00:07:02,773
+You can see it now!
+
+78
+00:07:03,100 --> 00:07:09,820
+Three stamps at K, M and N cover the four small triangles.
+
+79
+00:07:10,170 --> 00:07:17,210
+A disc has no dents: the straight join between two covered points stays covered.
+
+80
+00:07:17,560 --> 00:07:26,520
+The squares are 7, 3, 4, 12, 7 and 3; all are at most 12.
+
+81
+00:07:26,870 --> 00:07:41,910
+The helper point L gives the third stamp's two-hop bound: NL is 0.81835, and NF is at most 3.46.
+
+82
+00:07:42,260 --> 00:07:47,160
+This is the hardest step, and you are still here.
+
+83
+00:07:47,467 --> 00:07:55,787
+The answer is 7.1189, which is 0.89 of one side, about nine tenths.
+
+84
+00:07:56,137 --> 00:08:05,257
+The shortest sweep is the straight line from A to the mirror twin of B, cut short by the detector's reach.
+
+85
+00:08:05,607 --> 00:08:12,647
+The only hard part was noticing that the mirror is the half-height line nobody drew.
+
+86
+00:08:12,997 --> 00:08:16,617
+You walked the whole base camp!

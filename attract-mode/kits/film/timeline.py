@@ -26,8 +26,12 @@ SKIP = {"left", "right", "the", "and", "from"}
 
 
 def plain_words(text):
-    """'The lamp, 3 m!' -> ['the', 'lamp', '3', 'm']"""
-    return re.findall(r"[a-z0-9]+", text.lower())
+    """'The lamp, 3 m!' -> ['the', 'lamp', '3', 'm']
+
+    Unicode-aware: Hebrew words are words too (D138, the Hebrew edition).
+    English results are exactly as before.
+    """
+    return re.findall(r"[^\W_]+", text.lower())
 
 
 def words_of(label, point_names):

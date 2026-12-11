@@ -23,7 +23,7 @@ Python (the line)         3.13.14    The interpreter uv builds inside the projec
 Manim Community           0.22.1     Its own documentation recommends the tool uv.
 ffmpeg (desktop)           6.1.1      Nir's decision 2026-11-28 (D79): keep each Linux's own ffmpeg; do not compile or replace it. Mint 22 (Ubuntu 24.04) ships 6.1.1.
 ffmpeg (laptop)            7.1.5      Nir's decision 2026-11-28 (D79): keep each Linux's own ffmpeg; do not compile or replace it. Debian 13 ships 7.1.5.
-speech-to-text            faster-whisper    The ENGINE, not the model: it runs the Whisper models, so the engine is not a quality choice. The MODEL is not pinned yet -- the Bible marks that line "from memory, to be confirmed" (Part 06). OPEN: the engine version and the model, both to be pinned with a reason before the EAR is built.
+speech-to-text            openai-whisper 20250625    The ear (Part 06, 6.6), proven on this desktop on 2026-12-11: the system python3 has it with the large-v3 model cached, and it caught two real truncations the same night. This supersedes the old faster-whisper line with a reason, as Part 01, 1.8 asks.
 numbers to words          OPEN       The Bible asks for "a tested library that turns numbers into words" and names none yet. To be named and pinned by the EXPERT.
 Playwright                OPEN       With its own Chromium, for testing every toy at phone size and desktop size.
 

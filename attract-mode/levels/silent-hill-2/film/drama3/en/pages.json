@@ -1,0 +1,2594 @@
+{
+ "pages": [
+  {
+   "number": 1,
+   "look": "drawn",
+   "tag": "The question",
+   "length": 21.5,
+   "shapes": [
+    {
+     "shape": "line",
+     "from": [
+      24.0,
+      170.39999999999998
+     ],
+     "to": [
+      376.0,
+      170.39999999999998
+     ],
+     "look": "thin",
+     "dashed": false,
+     "at": 1.517,
+     "takes": 0.8
+    },
+    {
+     "shape": "dot",
+     "where": [
+      59.2,
+      64.79999999999998
+     ],
+     "r": 6,
+     "at": 2.734,
+     "takes": 0.8
+    },
+    {
+     "shape": "words",
+     "where": [
+      89.2,
+      63.8
+     ],
+     "text": "lamp",
+     "size": 14,
+     "at": 2.734,
+     "takes": 0.8
+    },
+    {
+     "shape": "dot",
+     "where": [
+      59.2,
+      276.0
+     ],
+     "r": 6,
+     "at": 3.95,
+     "takes": 0.8
+    },
+    {
+     "shape": "words",
+     "where": [
+      106.7,
+      275.0
+     ],
+     "text": "twin lamp",
+     "size": 14,
+     "at": 3.95,
+     "takes": 0.8
+    },
+    {
+     "shape": "line",
+     "from": [
+      59.2,
+      64.79999999999998
+     ],
+     "to": [
+      59.2,
+      276.0
+     ],
+     "look": "soft",
+     "dashed": true,
+     "at": 5.167,
+     "takes": 0.8
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "look": "drawn",
+   "tag": "The job",
+   "length": 25.433333,
+   "shapes": [
+    {
+     "shape": "line",
+     "from": [
+      24.0,
+      170.39999999999998
+     ],
+     "to": [
+      376.0,
+      170.39999999999998
+     ],
+     "look": "thin",
+     "dashed": false,
+     "at": 4.05,
+     "takes": 0.25
+    },
+    {
+     "shape": "dot",
+     "where": [
+      59.2,
+      64.79999999999998
+     ],
+     "r": 6,
+     "at": 4.35,
+     "takes": 0.8
+    },
+    {
+     "shape": "words",
+     "where": [
+      89.2,
+      63.8
+     ],
+     "text": "lamp",
+     "size": 14,
+     "at": 4.35,
+     "takes": 0.8
+    },
+    {
+     "shape": "dot",
+     "where": [
+      340.8,
+      135.2
+     ],
+     "r": 6,
+     "at": 11.303,
+     "takes": 0.8
+    },
+    {
+     "shape": "words",
+     "where": [
+      367.3,
+      134.2
+     ],
+     "text": "eye",
+     "size": 14,
+     "at": 11.303,
+     "takes": 0.8
+    },
+    {
+     "shape": "dot",
+     "where": [
+      200.0,
+      170.39999999999998
+     ],
+     "r": 6,
+     "at": 14.498,
+     "takes": 0.25
+    },
+    {
+     "shape": "line",
+     "from": [
+      59.2,
+      64.79999999999998
+     ],
+     "to": [
+      200.0,
+      170.39999999999998
+     ],
+     "look": "thin",
+     "dashed": false,
+     "at": 14.798,
+     "takes": 0.25
+    },
+    {
+     "shape": "line",
+     "from": [
+      200.0,
+      170.39999999999998
+     ],
+     "to": [
+      340.8,
+      135.2
+     ],
+     "look": "thin",
+     "dashed": false,
+     "at": 15.098,
+     "takes": 0.8
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "look": "drawn",
+   "tag": "Checkpoint 1 of 4",
+   "length": 30.233333,
+   "shapes": [
+    {
+     "shape": "line",
+     "from": [
+      24.0,
+      170.39999999999998
+     ],
+     "to": [
+      376.0,
+      170.39999999999998
+     ],
+     "look": "thin",
+     "dashed": false,
+     "at": 1.473,
+     "takes": 0.25
+    },
+    {
+     "shape": "dot",
+     "where": [
+      59.2,
+      64.79999999999998
+     ],
+     "r": 6,
+     "at": 1.773,
+     "takes": 0.25
+    },
+    {
+     "shape": "words",
+     "where": [
+      89.2,
+      63.8
+     ],
+     "text": "lamp",
+     "size": 14,
+     "at": 1.773,
+     "takes": 0.25
+    },
+    {
+     "shape": "dot",
+     "where": [
+      59.2,
+      276.0
+     ],
+     "r": 6,
+     "at": 2.072,
+     "takes": 0.8
+    },
+    {
+     "shape": "words",
+     "where": [
+      106.7,
+      275.0
+     ],
+     "text": "twin lamp",
+     "size": 14,
+     "at": 2.072,
+     "takes": 0.8
+    },
+    {
+     "shape": "dot",
+     "where": [
+      270.40000000000003,
+      170.39999999999998
+     ],
+     "r": 6,
+     "at": 11.333,
+     "takes": 0.8
+    },
+    {
+     "shape": "words",
+     "where": [
+      300.4,
+      169.4
+     ],
+     "text": "spot",
+     "size": 14,
+     "at": 11.333,
+     "takes": 0.8
+    },
+    {
+     "shape": "line",
+     "from": [
+      59.2,
+      64.79999999999998
+     ],
+     "to": [
+      270.40000000000003,
+      170.39999999999998
+     ],
+     "look": "thin",
+     "dashed": false,
+     "at": 15.915,
+     "takes": 0.8
+    },
+    {
+     "shape": "line",
+     "from": [
+      270.40000000000003,
+      170.39999999999998
+     ],
+     "to": [
+      59.2,
+      276.0
+     ],
+     "look": "soft",
+     "dashed": true,
+     "at": 20.063,
+     "takes": 0.8
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "look": "name",
+   "tag": "Checkpoint 1 of 4",
+   "length": 11.833333,
+   "title": "MIRROR TWIN",
+   "title_at": 0.3,
+   "says": "The mirror twin of a point is exactly as far from every point of the mirror line as the point itself.",
+   "says_at": 1.95
+  },
+  {
+   "number": 7,
+   "look": "drawn",
+   "tag": "Checkpoint 2 of 4",
+   "length": 35.866667,
+   "shapes": [
+    {
+     "shape": "line",
+     "from": [
+      24.0,
+      150.0
+     ],
+     "to": [
+      318.0,
+      150.0
+     ],
+     "look": "thin",
+     "dashed": false,
+     "at": 3.99,
+     "takes": 0.25
+    },
+    {
+     "shape": "dot",
+     "where": [
+      45.0,
+      87.0
+     ],
+     "r": 6,
+     "at": 4.29,
+     "takes": 0.25
+    },
+    {
+     "shape": "words",
+     "where": [
+      64.5,
+      86.0
+     ],
+     "text": "A",
+     "size": 14,
+     "at": 4.29,
+     "takes": 0.25
+    },
+    {
+     "shape": "dot",
+     "where": [
+      213.0,
+      87.0
+     ],
+     "r": 6,
+     "at": 4.59,
+     "takes": 0.8
+    },
+    {
+     "shape": "words",
+     "where": [
+      232.5,
+      86.0
+     ],
+     "text": "B",
+     "size": 14,
+     "at": 4.59,
+     "takes": 0.8
+    },
+    {
+     "shape": "dot",
+     "where": [
+      129.0,
+      150.0
+     ],
+     "r": 6,
+     "at": 14.936,
+     "takes": 0.8
+    },
+    {
+     "shape": "words",
+     "where": [
+      180.0,
+      149.0
+     ],
+     "text": "touch spot",
+     "size": 14,
+     "at": 14.936,
+     "takes": 0.8
+    },
+    {
+     "shape": "line",
+     "from": [
+      45.0,
+      87.0
+     ],
+     "to": [
+      129.0,
+      150.0
+     ],
+     "look": "thin",
+     "dashed": false,
+     "at": 18.256,
+     "takes": 0.8
+    },
+    {
+     "shape": "line",
+     "from": [
+      129.0,
+      150.0
+     ],
+     "to": [
+      213.0,
+      87.0
+     ],
+     "look": "thin",
+     "dashed": false,
+     "at": 19.917,
+     "takes": 0.8
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "look": "name",
+   "tag": "Checkpoint 2 of 4",
+   "length": 12.9,
+   "title": "UNFOLD THE BOUNCE",
+   "title_at": 0.3,
+   "says": "The shortest path to a point that must touch a line is the straight line to the mirror twin, folded back.",
+   "says_at": 2.879
+  },
+  {
+   "number": 11,
+   "look": "drawn",
+   "tag": "Checkpoint 3 of 4",
+   "length": 29.2,
+   "shapes": [
+    {
+     "shape": "circle",
+     "where": [
+      96.0,
+      96.0
+     ],
+     "r": 72.0,
+     "at": 0.3,
+     "takes": 0.25
+    },
+    {
+     "shape": "dot",
+     "where": [
+      96.0,
+      96.0
+     ],
+     "r": 6,
+     "at": 0.6,
+     "takes": 0.8
+    },
+    {
+     "shape": "words",
+     "where": [
+      126.0,
+      95.0
+     ],
+     "text": "coin",
+     "size": 14,
+     "at": 0.6,
+     "takes": 0.8
+    },
+    {
+     "shape": "dot",
+     "where": [
+      96.0,
+      168.0
+     ],
+     "r": 6,
+     "at": 22.577,
+     "takes": 0.25
+    },
+    {
+     "shape": "words",
+     "where": [
+      154.0,
+      167.0
+     ],
+     "text": "lowest point",
+     "size": 14,
+     "at": 22.577,
+     "takes": 0.25
+    },
+    {
+     "shape": "line",
+     "from": [
+      96.0,
+      96.0
+     ],
+     "to": [
+      96.0,
+      168.0
+     ],
+     "look": "thin",
+     "dashed": false,
+     "at": 22.877,
+     "takes": 0.8
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "look": "name",
+   "tag": "Checkpoint 3 of 4",
+   "length": 9.5,
+   "title": "REACH CIRCLE",
+   "title_at": 0.3,
+   "says": "A point is detected when the path comes within the detector's reach of it.",
+   "says_at": 2.693
+  },
+  {
+   "number": 15,
+   "look": "drawn",
+   "tag": "Checkpoint 4 of 4",
+   "length": 36.133333,
+   "shapes": [
+    {
+     "shape": "circle",
+     "where": [
+      143.3684210526316,
+      143.36842105263156
+     ],
+     "r": 53.05263157894737,
+     "at": 8.69,
+     "takes": 0.25
+    },
+    {
+     "shape": "outline",
+     "points": [
+      [
+       196.42105263157896,
+       143.36842105263156
+      ],
+      [
+       143.3684210526316,
+       103.57894736842104
+      ],
+      [
+       103.57894736842105,
+       196.42105263157896
+      ]
+     ],
+     "at": 8.99,
+     "takes": 0.25
+    },
+    {
+     "shape": "dot",
+     "where": [
+      196.42105263157896,
+      143.36842105263156
+     ],
+     "r": 6,
+     "at": 9.29,
+     "takes": 0.25
+    },
+    {
+     "shape": "words",
+     "where": [
+      215.92,
+      142.37
+     ],
+     "text": "A",
+     "size": 14,
+     "at": 9.29,
+     "takes": 0.25
+    },
+    {
+     "shape": "dot",
+     "where": [
+      143.3684210526316,
+      103.57894736842104
+     ],
+     "r": 6,
+     "at": 9.59,
+     "takes": 0.25
+    },
+    {
+     "shape": "words",
+     "where": [
+      162.87,
+      102.58
+     ],
+     "text": "B",
+     "size": 14,
+     "at": 9.59,
+     "takes": 0.25
+    },
+    {
+     "shape": "dot",
+     "where": [
+      103.57894736842105,
+      196.42105263157896
+     ],
+     "r": 6,
+     "at": 9.89,
+     "takes": 0.25
+    },
+    {
+     "shape": "words",
+     "where": [
+      123.08,
+      195.42
+     ],
+     "text": "C",
+     "size": 14,
+     "at": 9.89,
+     "takes": 0.25
+    },
+    {
+     "shape": "dot",
+     "where": [
+      196.42105263157896,
+      90.31578947368422
+     ],
+     "r": 6,
+     "at": 10.19,
+     "takes": 0.8
+    },
+    {
+     "shape": "words",
+     "where": [
+      257.91999999999996,
+      89.32
+     ],
+     "text": "poking corner",
+     "size": 14,
+     "at": 10.19,
+     "takes": 0.8
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "look": "name",
+   "tag": "Checkpoint 4 of 4",
+   "length": 10.766667,
+   "title": "CORNER RULE",
+   "title_at": 0.3,
+   "says": "A round stamp that covers the three corners of a triangle covers the whole triangle.",
+   "says_at": 2.415
+  },
+  {
+   "number": 19,
+   "look": "drawn",
+   "tag": "The machine",
+   "length": 31.233333,
+   "shapes": [
+    {
+     "shape": "line",
+     "from": [
+      24.0,
+      170.39999999999998
+     ],
+     "to": [
+      376.0,
+      170.39999999999998
+     ],
+     "look": "thin",
+     "dashed": false,
+     "at": 10.126,
+     "takes": 0.8
+    },
+    {
+     "shape": "dot",
+     "where": [
+      59.2,
+      64.79999999999998
+     ],
+     "r": 6,
+     "at": 20.155,
+     "takes": 0.25
+    },
+    {
+     "shape": "words",
+     "where": [
+      89.2,
+      63.8
+     ],
+     "text": "lamp",
+     "size": 14,
+     "at": 20.155,
+     "takes": 0.25
+    },
+    {
+     "shape": "dot",
+     "where": [
+      59.2,
+      276.0
+     ],
+     "r": 6,
+     "at": 20.455,
+     "takes": 0.25
+    },
+    {
+     "shape": "words",
+     "where": [
+      106.7,
+      275.0
+     ],
+     "text": "twin lamp",
+     "size": 14,
+     "at": 20.455,
+     "takes": 0.25
+    },
+    {
+     "shape": "line",
+     "from": [
+      59.2,
+      64.79999999999998
+     ],
+     "to": [
+      59.2,
+      276.0
+     ],
+     "look": "soft",
+     "dashed": true,
+     "at": 20.755,
+     "takes": 0.8
+    }
+   ]
+  },
+  {
+   "number": 20,
+   "look": "drawn",
+   "tag": "The Boss",
+   "length": 44.566667,
+   "shapes": [
+    {
+     "shape": "outline",
+     "points": [
+      [
+       87.0,
+       213.0
+      ],
+      [
+       232.49226783578567,
+       213.0
+      ],
+      [
+       159.74613391789285,
+       87.0
+      ]
+     ],
+     "at": 1.03,
+     "takes": 0.68
+    },
+    {
+     "shape": "dot",
+     "where": [
+      87.0,
+      213.0
+     ],
+     "r": 6,
+     "at": 1.759,
+     "takes": 0.68
+    },
+    {
+     "shape": "words",
+     "where": [
+      106.5,
+      212.0
+     ],
+     "text": "A",
+     "size": 14,
+     "at": 1.759,
+     "takes": 0.68
+    },
+    {
+     "shape": "dot",
+     "where": [
+      232.49226783578567,
+      213.0
+     ],
+     "r": 6,
+     "at": 2.489,
+     "takes": 0.68
+    },
+    {
+     "shape": "words",
+     "where": [
+      251.99,
+      212.0
+     ],
+     "text": "B",
+     "size": 14,
+     "at": 2.489,
+     "takes": 0.68
+    },
+    {
+     "shape": "dot",
+     "where": [
+      159.74613391789285,
+      87.0
+     ],
+     "r": 6,
+     "at": 3.219,
+     "takes": 0.68
+    },
+    {
+     "shape": "words",
+     "where": [
+      179.25,
+      86.0
+     ],
+     "text": "C",
+     "size": 14,
+     "at": 3.219,
+     "takes": 0.68
+    },
+    {
+     "shape": "dot",
+     "where": [
+      159.74613391789285,
+      150.0
+     ],
+     "r": 6,
+     "at": 3.949,
+     "takes": 0.68
+    },
+    {
+     "shape": "words",
+     "where": [
+      179.25,
+      149.0
+     ],
+     "text": "M",
+     "size": 14,
+     "at": 3.949,
+     "takes": 0.68
+    },
+    {
+     "shape": "line",
+     "from": [
+      159.74613391789285,
+      87.0
+     ],
+     "to": [
+      159.74613391789285,
+      150.0
+     ],
+     "look": "thin",
+     "dashed": false,
+     "at": 4.678,
+     "takes": 0.8
+    }
+   ]
+  },
+  {
+   "number": 21,
+   "look": "drawn",
+   "tag": "The Boss -- met at checkpoint 3",
+   "length": 30.1,
+   "shapes": [
+    {
+     "shape": "outline",
+     "points": [
+      [
+       87.0,
+       213.0
+      ],
+      [
+       232.49226783578567,
+       213.0
+      ],
+      [
+       159.74613391789285,
+       87.0
+      ]
+     ],
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "dot",
+     "where": [
+      87.0,
+      213.0
+     ],
+     "r": 6,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "words",
+     "where": [
+      106.5,
+      212.0
+     ],
+     "text": "A",
+     "size": 14,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "dot",
+     "where": [
+      232.49226783578567,
+      213.0
+     ],
+     "r": 6,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "words",
+     "where": [
+      251.99,
+      212.0
+     ],
+     "text": "B",
+     "size": 14,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "dot",
+     "where": [
+      159.74613391789285,
+      87.0
+     ],
+     "r": 6,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "words",
+     "where": [
+      179.25,
+      86.0
+     ],
+     "text": "C",
+     "size": 14,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "dot",
+     "where": [
+      159.74613391789285,
+      150.0
+     ],
+     "r": 6,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "words",
+     "where": [
+      179.25,
+      149.0
+     ],
+     "text": "M",
+     "size": 14,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "line",
+     "from": [
+      159.74613391789285,
+      87.0
+     ],
+     "to": [
+      159.74613391789285,
+      150.0
+     ],
+     "look": "thin",
+     "dashed": false,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "circle",
+     "where": [
+      232.49226783578567,
+      213.0
+     ],
+     "r": 63.0,
+     "at": 3.272,
+     "takes": 0.8
+    },
+    {
+     "shape": "circle",
+     "where": [
+      159.74613391789285,
+      87.0
+     ],
+     "r": 63.0,
+     "at": 6.244,
+     "takes": 0.8
+    }
+   ]
+  },
+  {
+   "number": 22,
+   "look": "drawn",
+   "tag": "The Boss -- met at checkpoint 3",
+   "length": 27.266667,
+   "shapes": [
+    {
+     "shape": "outline",
+     "points": [
+      [
+       87.0,
+       213.0
+      ],
+      [
+       232.49226783578567,
+       213.0
+      ],
+      [
+       159.74613391789285,
+       87.0
+      ]
+     ],
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "dot",
+     "where": [
+      87.0,
+      213.0
+     ],
+     "r": 6,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "words",
+     "where": [
+      106.5,
+      212.0
+     ],
+     "text": "A",
+     "size": 14,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "dot",
+     "where": [
+      232.49226783578567,
+      213.0
+     ],
+     "r": 6,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "words",
+     "where": [
+      251.99,
+      212.0
+     ],
+     "text": "B",
+     "size": 14,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "dot",
+     "where": [
+      159.74613391789285,
+      87.0
+     ],
+     "r": 6,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "words",
+     "where": [
+      179.25,
+      86.0
+     ],
+     "text": "C",
+     "size": 14,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "dot",
+     "where": [
+      159.74613391789285,
+      150.0
+     ],
+     "r": 6,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "words",
+     "where": [
+      179.25,
+      149.0
+     ],
+     "text": "M",
+     "size": 14,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "line",
+     "from": [
+      159.74613391789285,
+      87.0
+     ],
+     "to": [
+      159.74613391789285,
+      150.0
+     ],
+     "look": "thin",
+     "dashed": false,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "circle",
+     "where": [
+      232.49226783578567,
+      213.0
+     ],
+     "r": 63.0,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "circle",
+     "where": [
+      159.74613391789285,
+      87.0
+     ],
+     "r": 63.0,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "line",
+     "from": [
+      123.37306695894642,
+      150.0
+     ],
+     "to": [
+      196.11920087683924,
+      150.0
+     ],
+     "look": "thin",
+     "dashed": false,
+     "at": 1.709,
+     "takes": 0.8
+    },
+    {
+     "shape": "dot",
+     "where": [
+      159.74613391789285,
+      150.0
+     ],
+     "r": 6,
+     "at": 3.117,
+     "takes": 0.8
+    }
+   ]
+  },
+  {
+   "number": 23,
+   "look": "drawn",
+   "tag": "The Boss -- met at checkpoint 3",
+   "length": 24.666667,
+   "shapes": [
+    {
+     "shape": "outline",
+     "points": [
+      [
+       87.0,
+       213.0
+      ],
+      [
+       232.49226783578567,
+       213.0
+      ],
+      [
+       159.74613391789285,
+       87.0
+      ]
+     ],
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "dot",
+     "where": [
+      87.0,
+      213.0
+     ],
+     "r": 6,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "words",
+     "where": [
+      106.5,
+      212.0
+     ],
+     "text": "A",
+     "size": 14,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "dot",
+     "where": [
+      232.49226783578567,
+      213.0
+     ],
+     "r": 6,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "words",
+     "where": [
+      251.99,
+      212.0
+     ],
+     "text": "B",
+     "size": 14,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "dot",
+     "where": [
+      159.74613391789285,
+      87.0
+     ],
+     "r": 6,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "words",
+     "where": [
+      179.25,
+      86.0
+     ],
+     "text": "C",
+     "size": 14,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "dot",
+     "where": [
+      159.74613391789285,
+      150.0
+     ],
+     "r": 6,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "words",
+     "where": [
+      179.25,
+      149.0
+     ],
+     "text": "M",
+     "size": 14,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "line",
+     "from": [
+      159.74613391789285,
+      87.0
+     ],
+     "to": [
+      159.74613391789285,
+      150.0
+     ],
+     "look": "thin",
+     "dashed": false,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "circle",
+     "where": [
+      232.49226783578567,
+      213.0
+     ],
+     "r": 63.0,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "circle",
+     "where": [
+      159.74613391789285,
+      87.0
+     ],
+     "r": 63.0,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "line",
+     "from": [
+      123.37306695894642,
+      150.0
+     ],
+     "to": [
+      196.11920087683924,
+      150.0
+     ],
+     "look": "thin",
+     "dashed": false,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "dot",
+     "where": [
+      159.74613391789285,
+      150.0
+     ],
+     "r": 6,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "dot",
+     "where": [
+      123.37306695894642,
+      150.0
+     ],
+     "r": 6,
+     "at": 3.35,
+     "takes": 0.8
+    },
+    {
+     "shape": "words",
+     "where": [
+      142.87,
+      149.0
+     ],
+     "text": "X",
+     "size": 14,
+     "at": 3.35,
+     "takes": 0.8
+    },
+    {
+     "shape": "line",
+     "from": [
+      123.37306695894642,
+      150.0
+     ],
+     "to": [
+      232.49226783578567,
+      213.0
+     ],
+     "look": "thin",
+     "dashed": false,
+     "at": 6.399,
+     "takes": 0.8
+    }
+   ]
+  },
+  {
+   "number": 24,
+   "look": "drawn",
+   "tag": "The Boss -- met at checkpoint 2",
+   "length": 43.266667,
+   "shapes": [
+    {
+     "shape": "outline",
+     "points": [
+      [
+       87.0,
+       213.0
+      ],
+      [
+       232.49226783578567,
+       213.0
+      ],
+      [
+       159.74613391789285,
+       87.0
+      ]
+     ],
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "dot",
+     "where": [
+      87.0,
+      213.0
+     ],
+     "r": 6,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "words",
+     "where": [
+      106.5,
+      212.0
+     ],
+     "text": "A",
+     "size": 14,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "dot",
+     "where": [
+      232.49226783578567,
+      213.0
+     ],
+     "r": 6,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "words",
+     "where": [
+      251.99,
+      212.0
+     ],
+     "text": "B",
+     "size": 14,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "dot",
+     "where": [
+      159.74613391789285,
+      87.0
+     ],
+     "r": 6,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "words",
+     "where": [
+      179.25,
+      86.0
+     ],
+     "text": "C",
+     "size": 14,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "dot",
+     "where": [
+      159.74613391789285,
+      150.0
+     ],
+     "r": 6,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "words",
+     "where": [
+      179.25,
+      149.0
+     ],
+     "text": "M",
+     "size": 14,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "line",
+     "from": [
+      159.74613391789285,
+      87.0
+     ],
+     "to": [
+      159.74613391789285,
+      150.0
+     ],
+     "look": "thin",
+     "dashed": false,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "circle",
+     "where": [
+      232.49226783578567,
+      213.0
+     ],
+     "r": 63.0,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "circle",
+     "where": [
+      159.74613391789285,
+      87.0
+     ],
+     "r": 63.0,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "line",
+     "from": [
+      123.37306695894642,
+      150.0
+     ],
+     "to": [
+      196.11920087683924,
+      150.0
+     ],
+     "look": "thin",
+     "dashed": false,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "dot",
+     "where": [
+      159.74613391789285,
+      150.0
+     ],
+     "r": 6,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "dot",
+     "where": [
+      123.37306695894642,
+      150.0
+     ],
+     "r": 6,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "words",
+     "where": [
+      142.87,
+      149.0
+     ],
+     "text": "X",
+     "size": 14,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "line",
+     "from": [
+      123.37306695894642,
+      150.0
+     ],
+     "to": [
+      232.49226783578567,
+      213.0
+     ],
+     "look": "thin",
+     "dashed": false,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "dot",
+     "where": [
+      232.49226783578567,
+      87.0
+     ],
+     "r": 6,
+     "at": 1.997,
+     "takes": 0.25
+    },
+    {
+     "shape": "words",
+     "where": [
+      269.49,
+      86.0
+     ],
+     "text": "twin B",
+     "size": 14,
+     "at": 1.997,
+     "takes": 0.25
+    },
+    {
+     "shape": "line",
+     "from": [
+      87.0,
+      213.0
+     ],
+     "to": [
+      232.49226783578567,
+      87.0
+     ],
+     "look": "soft",
+     "dashed": true,
+     "at": 2.297,
+     "takes": 0.8
+    }
+   ]
+  },
+  {
+   "number": 25,
+   "look": "drawn",
+   "tag": "The Boss -- met at checkpoint 1",
+   "length": 27.233333,
+   "shapes": [
+    {
+     "shape": "outline",
+     "points": [
+      [
+       87.0,
+       213.0
+      ],
+      [
+       232.49226783578567,
+       213.0
+      ],
+      [
+       159.74613391789285,
+       87.0
+      ]
+     ],
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "dot",
+     "where": [
+      87.0,
+      213.0
+     ],
+     "r": 6,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "words",
+     "where": [
+      106.5,
+      212.0
+     ],
+     "text": "A",
+     "size": 14,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "dot",
+     "where": [
+      232.49226783578567,
+      213.0
+     ],
+     "r": 6,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "words",
+     "where": [
+      251.99,
+      212.0
+     ],
+     "text": "B",
+     "size": 14,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "dot",
+     "where": [
+      159.74613391789285,
+      87.0
+     ],
+     "r": 6,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "words",
+     "where": [
+      179.25,
+      86.0
+     ],
+     "text": "C",
+     "size": 14,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "dot",
+     "where": [
+      159.74613391789285,
+      150.0
+     ],
+     "r": 6,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "words",
+     "where": [
+      179.25,
+      149.0
+     ],
+     "text": "M",
+     "size": 14,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "line",
+     "from": [
+      159.74613391789285,
+      87.0
+     ],
+     "to": [
+      159.74613391789285,
+      150.0
+     ],
+     "look": "thin",
+     "dashed": false,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "circle",
+     "where": [
+      232.49226783578567,
+      213.0
+     ],
+     "r": 63.0,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "circle",
+     "where": [
+      159.74613391789285,
+      87.0
+     ],
+     "r": 63.0,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "line",
+     "from": [
+      123.37306695894642,
+      150.0
+     ],
+     "to": [
+      196.11920087683924,
+      150.0
+     ],
+     "look": "thin",
+     "dashed": false,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "dot",
+     "where": [
+      159.74613391789285,
+      150.0
+     ],
+     "r": 6,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "dot",
+     "where": [
+      123.37306695894642,
+      150.0
+     ],
+     "r": 6,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "words",
+     "where": [
+      142.87,
+      149.0
+     ],
+     "text": "X",
+     "size": 14,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "line",
+     "from": [
+      123.37306695894642,
+      150.0
+     ],
+     "to": [
+      232.49226783578567,
+      213.0
+     ],
+     "look": "thin",
+     "dashed": false,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "dot",
+     "where": [
+      232.49226783578567,
+      87.0
+     ],
+     "r": 6,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "words",
+     "where": [
+      269.49,
+      86.0
+     ],
+     "text": "twin B",
+     "size": 14,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "line",
+     "from": [
+      87.0,
+      213.0
+     ],
+     "to": [
+      232.49226783578567,
+      87.0
+     ],
+     "look": "soft",
+     "dashed": true,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "line",
+     "from": [
+      87.0,
+      213.0
+     ],
+     "to": [
+      159.74613391789285,
+      150.0
+     ],
+     "look": "thin",
+     "dashed": false,
+     "at": 3.051,
+     "takes": 0.8
+    },
+    {
+     "shape": "line",
+     "from": [
+      159.74613391789285,
+      150.0
+     ],
+     "to": [
+      191.24613391789285,
+      204.55960043841964
+     ],
+     "look": "thin",
+     "dashed": false,
+     "at": 5.803,
+     "takes": 0.8
+    },
+    {
+     "shape": "dot",
+     "where": [
+      191.24613391789285,
+      204.55960043841964
+     ],
+     "r": 6,
+     "at": 8.555,
+     "takes": 0.8
+    },
+    {
+     "shape": "words",
+     "where": [
+      210.75,
+      203.56
+     ],
+     "text": "N",
+     "size": 14,
+     "at": 8.555,
+     "takes": 0.8
+    }
+   ]
+  },
+  {
+   "number": 26,
+   "look": "drawn",
+   "tag": "The Boss -- met at checkpoint 4",
+   "length": 48.233333,
+   "shapes": [
+    {
+     "shape": "outline",
+     "points": [
+      [
+       87.0,
+       213.0
+      ],
+      [
+       232.49226783578567,
+       213.0
+      ],
+      [
+       159.74613391789285,
+       87.0
+      ]
+     ],
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "dot",
+     "where": [
+      87.0,
+      213.0
+     ],
+     "r": 6,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "words",
+     "where": [
+      106.5,
+      212.0
+     ],
+     "text": "A",
+     "size": 14,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "dot",
+     "where": [
+      232.49226783578567,
+      213.0
+     ],
+     "r": 6,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "words",
+     "where": [
+      251.99,
+      212.0
+     ],
+     "text": "B",
+     "size": 14,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "dot",
+     "where": [
+      159.74613391789285,
+      87.0
+     ],
+     "r": 6,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "words",
+     "where": [
+      179.25,
+      86.0
+     ],
+     "text": "C",
+     "size": 14,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "dot",
+     "where": [
+      159.74613391789285,
+      150.0
+     ],
+     "r": 6,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "words",
+     "where": [
+      179.25,
+      149.0
+     ],
+     "text": "M",
+     "size": 14,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "line",
+     "from": [
+      159.74613391789285,
+      87.0
+     ],
+     "to": [
+      159.74613391789285,
+      150.0
+     ],
+     "look": "thin",
+     "dashed": false,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "circle",
+     "where": [
+      232.49226783578567,
+      213.0
+     ],
+     "r": 63.0,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "circle",
+     "where": [
+      159.74613391789285,
+      87.0
+     ],
+     "r": 63.0,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "line",
+     "from": [
+      123.37306695894642,
+      150.0
+     ],
+     "to": [
+      196.11920087683924,
+      150.0
+     ],
+     "look": "thin",
+     "dashed": false,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "dot",
+     "where": [
+      159.74613391789285,
+      150.0
+     ],
+     "r": 6,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "dot",
+     "where": [
+      123.37306695894642,
+      150.0
+     ],
+     "r": 6,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "words",
+     "where": [
+      142.87,
+      149.0
+     ],
+     "text": "X",
+     "size": 14,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "line",
+     "from": [
+      123.37306695894642,
+      150.0
+     ],
+     "to": [
+      232.49226783578567,
+      213.0
+     ],
+     "look": "thin",
+     "dashed": false,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "dot",
+     "where": [
+      232.49226783578567,
+      87.0
+     ],
+     "r": 6,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "words",
+     "where": [
+      269.49,
+      86.0
+     ],
+     "text": "twin B",
+     "size": 14,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "line",
+     "from": [
+      87.0,
+      213.0
+     ],
+     "to": [
+      232.49226783578567,
+      87.0
+     ],
+     "look": "soft",
+     "dashed": true,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "line",
+     "from": [
+      87.0,
+      213.0
+     ],
+     "to": [
+      159.74613391789285,
+      150.0
+     ],
+     "look": "thin",
+     "dashed": false,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "line",
+     "from": [
+      159.74613391789285,
+      150.0
+     ],
+     "to": [
+      191.24613391789285,
+      204.55960043841964
+     ],
+     "look": "thin",
+     "dashed": false,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "dot",
+     "where": [
+      191.24613391789285,
+      204.55960043841964
+     ],
+     "r": 6,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "words",
+     "where": [
+      210.75,
+      203.56
+     ],
+     "text": "N",
+     "size": 14,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "circle",
+     "where": [
+      123.37306695894642,
+      181.5
+     ],
+     "r": 48.11704479703632,
+     "at": 1.446,
+     "takes": 0.8
+    },
+    {
+     "shape": "circle",
+     "where": [
+      159.74613391789285,
+      150.0
+     ],
+     "r": 63.0,
+     "at": 2.591,
+     "takes": 0.8
+    },
+    {
+     "shape": "circle",
+     "where": [
+      191.24613391789285,
+      204.55960043841964
+     ],
+     "r": 42.10087775726148,
+     "at": 3.736,
+     "takes": 0.8
+    },
+    {
+     "shape": "dot",
+     "where": [
+      123.37306695894642,
+      181.5
+     ],
+     "r": 6,
+     "at": 4.882,
+     "takes": 0.8
+    },
+    {
+     "shape": "words",
+     "where": [
+      142.87,
+      180.5
+     ],
+     "text": "K",
+     "size": 14,
+     "at": 4.882,
+     "takes": 0.8
+    },
+    {
+     "shape": "dot",
+     "where": [
+      196.11920087683924,
+      181.5
+     ],
+     "r": 6,
+     "at": 6.027,
+     "takes": 0.8
+    },
+    {
+     "shape": "words",
+     "where": [
+      215.62,
+      180.5
+     ],
+     "text": "L",
+     "size": 14,
+     "at": 6.027,
+     "takes": 0.8
+    }
+   ]
+  },
+  {
+   "number": 27,
+   "look": "drawn",
+   "tag": "The Boss",
+   "length": 34.133333,
+   "shapes": [
+    {
+     "shape": "outline",
+     "points": [
+      [
+       87.0,
+       213.0
+      ],
+      [
+       232.49226783578567,
+       213.0
+      ],
+      [
+       159.74613391789285,
+       87.0
+      ]
+     ],
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "dot",
+     "where": [
+      87.0,
+      213.0
+     ],
+     "r": 6,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "words",
+     "where": [
+      106.5,
+      212.0
+     ],
+     "text": "A",
+     "size": 14,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "dot",
+     "where": [
+      232.49226783578567,
+      213.0
+     ],
+     "r": 6,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "words",
+     "where": [
+      251.99,
+      212.0
+     ],
+     "text": "B",
+     "size": 14,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "dot",
+     "where": [
+      159.74613391789285,
+      87.0
+     ],
+     "r": 6,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "words",
+     "where": [
+      179.25,
+      86.0
+     ],
+     "text": "C",
+     "size": 14,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "dot",
+     "where": [
+      159.74613391789285,
+      150.0
+     ],
+     "r": 6,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "words",
+     "where": [
+      179.25,
+      149.0
+     ],
+     "text": "M",
+     "size": 14,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "line",
+     "from": [
+      159.74613391789285,
+      87.0
+     ],
+     "to": [
+      159.74613391789285,
+      150.0
+     ],
+     "look": "thin",
+     "dashed": false,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "circle",
+     "where": [
+      232.49226783578567,
+      213.0
+     ],
+     "r": 63.0,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "circle",
+     "where": [
+      159.74613391789285,
+      87.0
+     ],
+     "r": 63.0,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "line",
+     "from": [
+      123.37306695894642,
+      150.0
+     ],
+     "to": [
+      196.11920087683924,
+      150.0
+     ],
+     "look": "thin",
+     "dashed": false,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "dot",
+     "where": [
+      159.74613391789285,
+      150.0
+     ],
+     "r": 6,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "dot",
+     "where": [
+      123.37306695894642,
+      150.0
+     ],
+     "r": 6,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "words",
+     "where": [
+      142.87,
+      149.0
+     ],
+     "text": "X",
+     "size": 14,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "line",
+     "from": [
+      123.37306695894642,
+      150.0
+     ],
+     "to": [
+      232.49226783578567,
+      213.0
+     ],
+     "look": "thin",
+     "dashed": false,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "dot",
+     "where": [
+      232.49226783578567,
+      87.0
+     ],
+     "r": 6,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "words",
+     "where": [
+      269.49,
+      86.0
+     ],
+     "text": "twin B",
+     "size": 14,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "line",
+     "from": [
+      87.0,
+      213.0
+     ],
+     "to": [
+      232.49226783578567,
+      87.0
+     ],
+     "look": "soft",
+     "dashed": true,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "line",
+     "from": [
+      87.0,
+      213.0
+     ],
+     "to": [
+      159.74613391789285,
+      150.0
+     ],
+     "look": "thin",
+     "dashed": false,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "line",
+     "from": [
+      159.74613391789285,
+      150.0
+     ],
+     "to": [
+      191.24613391789285,
+      204.55960043841964
+     ],
+     "look": "thin",
+     "dashed": false,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "dot",
+     "where": [
+      191.24613391789285,
+      204.55960043841964
+     ],
+     "r": 6,
+     "at": 0.0,
+     "takes": 0.0
+    },
+    {
+     "shape": "words",
+     "where": [
+      210.75,
+      203.56
+     ],
+     "text": "N",
+     "size": 14,
+     "at": 0.0,
+     "takes": 0.0
+    }
+   ]
+  },
+  {
+   "number": null,
+   "look": "name",
+   "tag": "",
+   "length": 4.0,
+   "title": "ATTRACT MODE",
+   "title_at": 0.3,
+   "says": "www.strulovitz.org · Narration: Nir Strulovitz's own voice, made with a voice model.",
+   "says_at": 1.2
+  }
+ ]
+}
