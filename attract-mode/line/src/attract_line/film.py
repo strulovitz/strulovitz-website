@@ -713,14 +713,43 @@ def _clock(seconds: float) -> str:
 def upload_text(name: str, edition: str, engine: str, pages: list[dict],
                 starts: list[float], chapters_list: list[tuple[float, str]],
                 path: pathlib.Path) -> None:
+    """The YouTube title and description for one of the four versions."""
+    base = LEVELS / name
+    folder = level.edition_folder(name, edition)
+    guide_pages = level.parse_pages((folder / "guide.md").read_text(encoding="utf-8"))
+    question = ""
+    credits = []
+    for page in guide_pages:
+        kind = page["kind"].split("(")[0].strip()
+        body = [line.strip() for line in page["body"] if line.strip()]
+        if kind == "QUESTION" and body:
+            parts = [part for part in level.SENT.split(" ".join(body)) if part.strip()]
+            for part in reversed(parts):
+                clean = level.EMOJI.sub("", part).strip()
+                if re.search(r"[A-Za-z\u0590-\u05ff]", clean):
+                    question = clean
+                    break
+        if kind == "CREDITS":
+            credits = [level.EMOJI.sub("", line).strip() for line in body]
+
     label = {"drama3": "Drama 3", "voxcpm2": "VoxCPM2"}[engine]
     lang = "Hebrew" if edition == "he" else "English"
-    title = f"Walkthrough -- {label}, {lang}"
-    body = [title, "", f"https://www.strulovitz.org/am/go/{name}", ""]
+    title = f"{question} — Walkthrough ({label}, {lang}) | Attract Mode"
+
+    if edition == "he":
+        lines = ["המדריך והאתגר של הרמה:", "https://www.strulovitz.org/", ""]
+    else:
+        lines = ["The Guide and the Challenge of this Level:",
+                 "https://www.strulovitz.org/", ""]
     for start, chapter in chapters_list:
-        body.append(f"{_clock(start)} {chapter}")
-    body += ["", "Narration: Nir Strulovitz's own voice, made with a voice model."]
-    path.write_text("\n".join(body) + "\n", encoding="utf-8")
+        lines.append(f"{_clock(start)} {chapter}")
+    lines += ["", "One of four narrations of the same walkthrough "
+                  "(Drama 3 / VoxCPM2, English / Hebrew).", ""]
+    lines += credits
+    lines += ["", ("קריינות: הקול של ניר סטרולוביץ, שנוצר עם מודל קול."
+                   if edition == "he" else
+                   "Narration: Nir Strulovitz's own voice, made with a voice model.")]
+    path.write_text(title + "\n" + "\n".join(lines) + "\n", encoding="utf-8")
 
 
 # ---------------------------------------------------------------------------

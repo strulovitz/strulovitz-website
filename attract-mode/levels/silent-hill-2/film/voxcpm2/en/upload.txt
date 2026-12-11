@@ -1,6 +1,6 @@
-Walkthrough -- VoxCPM2, English
-
-https://www.strulovitz.org/am/go/silent-hill-2
+How does a mirror know what stands in front of it? — Walkthrough (VoxCPM2, English) | Attract Mode
+The Guide and the Challenge of this Level:
+https://www.strulovitz.org/
 
 00:00 The question
 00:20 The job
@@ -10,5 +10,14 @@ https://www.strulovitz.org/am/go/silent-hill-2
 02:51 Checkpoint 4 of 4
 03:33 The machine
 04:01 The Boss
+
+One of four narrations of the same walkthrough (Drama 3 / VoxCPM2, English / Hebrew).
+
+This is the base camp of a real IMO problem.  The full climb is longer; one day, after more training, you may choose it.  For now you have seen the footsteps, and that is real.  Thank you for walking this with me.
+Game: Silent Hill 2 (2024), Bloober Team, Konami.  The full beginning broadcast: https://www.youtube.com/watch?v=aW7qt7-wqG8
+Problem: IMO 1973, Problem 4.  Official statement: https://www.imo-official.org/assets/documents/problems/1973/1973_eng.pdf
+The three Stage 2 plans and the design review are credited in the design note; the Level is Nir's.
+Narration: Nir Strulovitz's own voice, made with a voice model.
+Report a mistake: (the link).
 
 Narration: Nir Strulovitz's own voice, made with a voice model.

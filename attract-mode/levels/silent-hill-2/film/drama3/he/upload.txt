@@ -1,6 +1,6 @@
-Walkthrough -- Drama 3, Hebrew
-
-https://www.strulovitz.org/am/go/silent-hill-2
+איך הראי יודע מה עומד מולו? — Walkthrough (Drama 3, Hebrew) | Attract Mode
+המדריך והאתגר של הרמה:
+https://www.strulovitz.org/
 
 00:00 השאלה
 00:20 התפקיד
@@ -11,4 +11,13 @@ https://www.strulovitz.org/am/go/silent-hill-2
 03:59 המכונה
 04:31 הבוס
 
-Narration: Nir Strulovitz's own voice, made with a voice model.
+One of four narrations of the same walkthrough (Drama 3 / VoxCPM2, English / Hebrew).
+
+זה מחנה הבסיס של בעיית IMO אמיתית.  הטיפוס המלא ארוך יותר; יום אחד, אחרי עוד אימון, אולי תבחרו בו.  בינתיים ראיתם את טביעות הרגל, וזה אמיתי.  תודה שהלכתם איתי.
+משחק: Silent Hill 2 (2024), Bloober Team, Konami.  השידור המלא מתחילת המשחק: https://www.youtube.com/watch?v=aW7qt7-wqG8
+בעיה: IMO 1973, Problem 4.  הנוסח הרשמי: https://www.imo-official.org/assets/documents/problems/1973/1973_eng.pdf
+שלוש תוכניות השלב השני והסקירה העיצובית מופיעות בהערת העיצוב; הרמה היא של ניר.
+קריינות: הקול של ניר סטרולוביץ, שנוצר עם מודל קול.
+דיווח על טעות: (הקישור).
+
+קריינות: הקול של ניר סטרולוביץ, שנוצר עם מודל קול.
