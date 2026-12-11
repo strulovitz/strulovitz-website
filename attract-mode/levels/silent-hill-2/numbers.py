@@ -267,3 +267,59 @@ MEANINGS: dict[str, tuple[str, str]] = {
     "cover-nl": ("N to L", "מ־N ל־L"),
     "cover-nf": ("N to F", "מ־N ל־F"),
 }
+
+# WHERE EACH SPOKEN NUMBER GOES IN THE PICTURE (the film writes it beside the
+# line or point it measures, like a maths textbook). Specs:
+#   ("scene",  x, y,  dx, dy)      scene place, then a stage offset in px
+#   ("seg",    p1, p2, t, side)    t along the segment, side ±1 across it
+#   ("point",  p, dx, dy)          at a point, then a stage offset
+#   ("circle", c, rim, angle, dx, dy)  on the circle at an angle in degrees
+ANCHORS: dict[str, tuple] = {
+    # Checkpoint 1
+    "lamp-up": ("scene", 0, 1.5, 12, 0),
+    "twin-down": ("scene", 0, -1.5, 12, 0),
+    "spot-along": ("scene", 3, 0, 0, 16),
+    "lamp-to-spot": ("seg", "lamp", "spot", 0.5, -1),
+    "twin-to-spot": ("seg", "spot", "twin", 0.5, 1),
+    # Checkpoint 2
+    "wall-a-up": ("scene", 0, 1.5, -14, 0),
+    "wall-b-up": ("scene", 8, 1.5, 14, 0),
+    "wall-apart": ("scene", 4, 0, 0, 16),
+    "wall-under": ("scene", 0, 0, -22, 16),
+    "wall-two": ("scene", 2, 0, 0, 16),
+    "wall-two-total": ("scene", 2, 0, -22, 0),
+    "wall-bounce": ("scene", 4, 0, 0, -16),
+    "wall-length": ("seg", "bounce", "b", 0.5, 1),
+    # Checkpoint 3
+    "coin-away": ("point", "coin", -18, -8),
+    "reach": ("scene", 0, 8, 12, 0),
+    "walk": ("point", "coin", 18, 10),
+    "coin-height": ("point", "coin", -18, -10),
+    "lowest-height": ("point", "coin-lowest", -18, 10),
+    # Checkpoint 4
+    "stamp-radius": ("circle", "centre", "corner-a", 45, 10, -5),
+    "stamp-square": ("circle", "centre", "corner-a", -45, 10, 5),
+    "corner-a-square": ("point", "corner-a", 0, 16),
+    "corner-b-square": ("point", "corner-b", -16, -12),
+    "corner-c-square": ("point", "corner-c", -16, 12),
+    "poke-x": ("point", "poke", -10, -18),
+    "poke-y": ("point", "poke", 16, -18),
+    "poke-square": ("point", "poke", 4, 18),
+    # The Boss
+    "boss-r": ("circle", "b", "b-reach", 0, 12, 0),
+    "boss-h": ("seg", "c", "m", 0.5, 1),
+    "boss-b-twin-up": ("seg", "b", "b-twin", 0.5, 1),
+    "boss-line-square": ("seg", "a", "b-twin", 0.5, -1),
+    "boss-line": ("seg", "a", "b-twin", 0.72, 1),
+    "boss-min": ("seg", "m", "n", 0.5, -1),
+    "boss-min-over-a": ("seg", "a", "m", 0.5, -1),
+    "boss-r-square": ("circle", "b", "b-reach", 90, 0, -12),
+    "cover-ka-square": ("seg", "k", "a", 0.5, -1),
+    "cover-ke-square": ("seg", "k", "e", 0.5, -1),
+    "cover-me-square": ("seg", "m", "e", 0.5, -1),
+    "cover-mc-square": ("seg", "m", "c", 0.5, 1),
+    "cover-lb-square": ("seg", "l", "b", 0.5, 1),
+    "cover-ld-square": ("seg", "l", "d", 0.5, 1),
+    "cover-nl": ("seg", "n", "l", 0.5, 1),
+    "cover-nf": ("seg", "n", "f", 0.5, 1),
+}

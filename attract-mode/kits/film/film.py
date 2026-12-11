@@ -244,16 +244,18 @@ class Film(Scene):
 
     # ---- look 1: a drawn picture, drawn shape by shape ------------------
     def drawn_page(self, page):
-        new = []
+        new, built = [], []
         for s in page["shapes"]:
             thing = build(s)
+            built.append((s, thing))
             if s.get("takes", 0) > 0:
                 new.append((s, thing))
             else:
                 self.add(thing)             # already there
-        # The spoken numbers are events too: while the voice says a number,
-        # its meaning and value stand under the picture.
         events = [(s["at"], "shape", s, thing) for s, thing in new]
+        for s, thing in built:
+            if s.get("gone") is not None:
+                events.append((s["gone"], "vanish", s, thing))
         for note in page.get("notes", []):
             events.append((note["at"], "note", note, None))
         for travel in page.get("travels", []):
@@ -270,6 +272,9 @@ class Film(Scene):
                 if kind == "shape":
                     anims.append(appear(payload, thing))
                     run = max(run, payload["takes"])
+                elif kind == "vanish":
+                    anims.append(FadeOut(thing))
+                    run = max(run, 0.3)
                 elif kind == "note":
                     group = self.note_group(payload["rows"])
                     if note_now is None:

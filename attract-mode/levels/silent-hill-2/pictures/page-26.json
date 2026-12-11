@@ -2,6 +2,11 @@
   "scene": "boss",
   "page": 26,
   "says": "The triangle cut by its midlines, with three circles at K, M and N covering the four small triangles.",
+  "frame": {
+    "scale": 18.186533479473212,
+    "minx": -3.4641016151377544,
+    "miny": -3.4641016151377544
+  },
   "shapes": [
     {
       "kind": "shape",

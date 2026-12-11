@@ -2,6 +2,11 @@
   "scene": "wall",
   "page": 9,
   "says": "A wall along the bottom, A low on the left, and B higher on the right, with empty space for the path.",
+  "frame": {
+    "scale": 21.0,
+    "minx": -1.0,
+    "miny": -6.0
+  },
   "shapes": [
     {
       "kind": "line",

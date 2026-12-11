@@ -2,6 +2,11 @@
   "scene": "stamp",
   "page": 15,
   "says": "A circle with a triangle inside it, and one other corner outside the circle.",
+  "frame": {
+    "scale": 13.263157894736842,
+    "minx": -9.0,
+    "miny": -10.0
+  },
   "shapes": [
     {
       "kind": "circle",

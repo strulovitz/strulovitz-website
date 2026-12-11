@@ -2,6 +2,11 @@
   "scene": "coin",
   "page": 14,
   "says": "The picture of page 13, with the touch point on the floor marked.",
+  "frame": {
+    "scale": 18.0,
+    "minx": -4.0,
+    "miny": 0.0
+  },
   "shapes": [
     {
       "kind": "circle",

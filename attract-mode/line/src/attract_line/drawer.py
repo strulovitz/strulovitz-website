@@ -234,6 +234,7 @@ def draw_frame(page: dict, numbers) -> tuple[str, dict]:
         "scene": scene,
         "page": page["number"],
         "says": parsed["says"],
+        "frame": {"scale": scale, "minx": minx, "miny": miny},
         "shapes": [],
     }
     for s in placed:

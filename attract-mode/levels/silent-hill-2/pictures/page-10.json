@@ -2,6 +2,11 @@
   "scene": "wall",
   "page": 10,
   "says": "The picture of page 9, with the twin of B below the wall and the straight line from A to the twin crossing the wall at the bounce spot.",
+  "frame": {
+    "scale": 21.0,
+    "minx": -1.0,
+    "miny": -6.0
+  },
   "shapes": [
     {
       "kind": "line",

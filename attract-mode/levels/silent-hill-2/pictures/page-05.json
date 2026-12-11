@@ -2,6 +2,11 @@
   "scene": "street",
   "page": 5,
   "says": "A mirror line, a lamp above it, and one spot on the line, measured along the line.",
+  "frame": {
+    "scale": 35.2,
+    "minx": -1.0,
+    "miny": -3.0
+  },
   "shapes": [
     {
       "kind": "line",

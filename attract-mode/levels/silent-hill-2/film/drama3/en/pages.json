@@ -321,40 +321,69 @@
      "dashed": true,
      "at": 20.063,
      "takes": 0.8
-    }
-   ],
-   "notes": [
+    },
     {
+     "shape": "words",
+     "where": [
+      71.2,
+      117.6
+     ],
+     "text": "3",
+     "size": 16,
      "at": 0.3,
-     "rows": [
-      "lamp height: 3"
-     ]
+     "takes": 0.45,
+     "gone": 5.34
     },
     {
+     "shape": "words",
+     "where": [
+      71.2,
+      223.2
+     ],
+     "text": "3",
+     "size": 16,
      "at": 5.34,
-     "rows": [
-      "twin depth: 3"
-     ]
+     "takes": 0.45,
+     "gone": 11.123
     },
     {
+     "shape": "words",
+     "where": [
+      164.8,
+      186.39999999999998
+     ],
+     "text": "4",
+     "size": 16,
      "at": 11.123,
-     "rows": [
-      "spot along the line: 4"
-     ]
+     "takes": 0.45,
+     "gone": 15.885
     },
     {
+     "shape": "words",
+     "where": [
+      171.06099033699942,
+      105.07801932600115
+     ],
+     "text": "5",
+     "size": 16,
      "at": 15.885,
-     "rows": [
-      "lamp to spot: 5"
-     ]
+     "takes": 0.45,
+     "gone": 19.393
     },
     {
+     "shape": "words",
+     "where": [
+      158.5390096630006,
+      228.67801932600116
+     ],
+     "text": "5",
+     "size": 16,
      "at": 19.393,
-     "rows": [
-      "twin to spot: 5"
-     ]
+     "takes": 0.45,
+     "gone": null
     }
    ],
+   "notes": [],
    "travels": []
   },
   {
@@ -480,48 +509,105 @@
      "dashed": false,
      "at": 19.917,
      "takes": 0.8
-    }
-   ],
-   "notes": [
+    },
     {
+     "shape": "words",
+     "where": [
+      31.0,
+      118.5
+     ],
+     "text": "3",
+     "size": 16,
      "at": 5.898,
-     "rows": [
-      "A height: 3"
-     ]
+     "takes": 0.45,
+     "gone": 9.22
     },
     {
+     "shape": "words",
+     "where": [
+      227.0,
+      118.5
+     ],
+     "text": "3",
+     "size": 16,
      "at": 9.22,
-     "rows": [
-      "B height: 3"
-     ]
+     "takes": 0.45,
+     "gone": 12.403
     },
     {
+     "shape": "words",
+     "where": [
+      129.0,
+      184.0
+     ],
+     "text": "8",
+     "size": 16,
      "at": 12.403,
-     "rows": [
-      "A to B: 8"
-     ]
+     "takes": 0.45,
+     "gone": 14.936
     },
     {
+     "shape": "words",
+     "where": [
+      23.0,
+      166.0
+     ],
+     "text": "11.54",
+     "size": 16,
      "at": 14.936,
-     "rows": [
-      "path under A: 11.544"
-     ]
+     "takes": 0.45,
+     "gone": 21.927
     },
     {
+     "shape": "words",
+     "where": [
+      87.0,
+      166.0
+     ],
+     "text": "2",
+     "size": 16,
      "at": 21.927,
-     "rows": [
-      "touched at: 2",
-      "path at that spot: 10.3138"
-     ]
+     "takes": 0.45,
+     "gone": 27.432
     },
     {
+     "shape": "words",
+     "where": [
+      81.0,
+      134.0
+     ],
+     "text": "10.31",
+     "size": 16,
+     "at": 21.927,
+     "takes": 0.45,
+     "gone": 27.432
+    },
+    {
+     "shape": "words",
+     "where": [
+      129.0,
+      116.0
+     ],
+     "text": "4",
+     "size": 16,
      "at": 27.432,
-     "rows": [
-      "bounce spot: 4",
-      "shortest path: 10"
-     ]
+     "takes": 0.45,
+     "gone": null
+    },
+    {
+     "shape": "words",
+     "where": [
+      179.4,
+      111.69999999999999
+     ],
+     "text": "10",
+     "size": 16,
+     "at": 27.432,
+     "takes": 0.45,
+     "gone": null
     }
    ],
+   "notes": [],
    "travels": []
   },
   {
@@ -607,46 +693,69 @@
      "dashed": false,
      "at": 22.877,
      "takes": 0.8
-    }
-   ],
-   "notes": [
+    },
     {
+     "shape": "words",
+     "where": [
+      78.0,
+      70.0
+     ],
+     "text": "10",
+     "size": 16,
      "at": 0.3,
-     "rows": [
-      "coin distance: 10"
-     ]
+     "takes": 0.45,
+     "gone": 3.761
     },
     {
+     "shape": "words",
+     "where": [
+      108.0,
+      132.0
+     ],
+     "text": "4",
+     "size": 16,
      "at": 3.761,
-     "rows": [
-      "detector reach: 4"
-     ]
+     "takes": 0.45,
+     "gone": 6.805
     },
     {
+     "shape": "words",
+     "where": [
+      130.0,
+      122.0
+     ],
+     "text": "6",
+     "size": 16,
      "at": 6.805,
-     "rows": [
-      "walk straight: 6"
-     ]
+     "takes": 0.45,
+     "gone": 17.908
     },
     {
-     "at": 10.592,
-     "rows": [
-      "coin distance: 10"
-     ]
-    },
-    {
+     "shape": "words",
+     "where": [
+      62.0,
+      102.0
+     ],
+     "text": "10",
+     "size": 16,
      "at": 17.908,
-     "rows": [
-      "coin height: 10"
-     ]
+     "takes": 0.45,
+     "gone": 22.577
     },
     {
+     "shape": "words",
+     "where": [
+      78.0,
+      196.0
+     ],
+     "text": "6",
+     "size": 16,
      "at": 22.577,
-     "rows": [
-      "lowest point: 6"
-     ]
+     "takes": 0.45,
+     "gone": null
     }
    ],
+   "notes": [],
    "travels": []
   },
   {
@@ -779,45 +888,105 @@
      "size": 16,
      "at": 10.19,
      "takes": 0.8
-    }
-   ],
-   "notes": [
+    },
     {
+     "shape": "words",
+     "where": [
+      190.88229660189685,
+      118.8545455033663
+     ],
+     "text": "5",
+     "size": 16,
      "at": 0.3,
-     "rows": [
-      "stamp radius: 5"
-     ]
+     "takes": 0.45,
+     "gone": 4.412
     },
     {
+     "shape": "words",
+     "where": [
+      190.88229660189685,
+      185.88229660189683
+     ],
+     "text": "25",
+     "size": 16,
      "at": 4.412,
-     "rows": [
-      "stamp square: 25"
-     ]
+     "takes": 0.45,
+     "gone": 7.456
     },
     {
+     "shape": "words",
+     "where": [
+      166.42105263157896,
+      159.36842105263156
+     ],
+     "text": "16",
+     "size": 16,
      "at": 7.456,
-     "rows": [
-      "corner A square: 16",
-      "corner B square: 9",
-      "corner C square: 25"
-     ]
+     "takes": 0.45,
+     "gone": 22.831
     },
     {
-     "at": 16.444,
-     "rows": [
-      "stamp square: 25"
-     ]
+     "shape": "words",
+     "where": [
+      127.36842105263159,
+      73.57894736842104
+     ],
+     "text": "9",
+     "size": 16,
+     "at": 7.456,
+     "takes": 0.45,
+     "gone": 22.831
     },
     {
+     "shape": "words",
+     "where": [
+      87.57894736842105,
+      226.42105263157896
+     ],
+     "text": "25",
+     "size": 16,
+     "at": 7.456,
+     "takes": 0.45,
+     "gone": 22.831
+    },
+    {
+     "shape": "words",
+     "where": [
+      186.42105263157896,
+      54.31578947368422
+     ],
+     "text": "4",
+     "size": 16,
      "at": 22.831,
-     "rows": [
-      "corner moved across: 4",
-      "corner moved up: 4",
-      "moved corner square: 32",
-      "stamp square: 25"
-     ]
+     "takes": 0.45,
+     "gone": null
+    },
+    {
+     "shape": "words",
+     "where": [
+      212.42105263157896,
+      54.31578947368422
+     ],
+     "text": "4",
+     "size": 16,
+     "at": 22.831,
+     "takes": 0.45,
+     "gone": null
+    },
+    {
+     "shape": "words",
+     "where": [
+      200.42105263157896,
+      108.31578947368422
+     ],
+     "text": "32",
+     "size": 16,
+     "at": 22.831,
+     "takes": 0.45,
+     "gone": null
     }
    ],
+   "notes": [],
    "travels": []
   },
   {
@@ -1187,16 +1356,21 @@
      "look": "soft",
      "at": 6.244,
      "takes": 0.8
-    }
-   ],
-   "notes": [
+    },
     {
+     "shape": "words",
+     "where": [
+      307.4922678357857,
+      213.0
+     ],
+     "text": "3.46",
+     "size": 16,
      "at": 9.566,
-     "rows": [
-      "detector reach: 3.4641"
-     ]
+     "takes": 0.45,
+     "gone": null
     }
    ],
+   "notes": [],
    "travels": []
   },
   {
@@ -1370,17 +1544,33 @@
      "r": 6,
      "at": 3.117,
      "takes": 0.8
-    }
-   ],
-   "notes": [
+    },
     {
+     "shape": "words",
+     "where": [
+      307.4922678357857,
+      213.0
+     ],
+     "text": "3.46",
+     "size": 16,
      "at": 4.876,
-     "rows": [
-      "detector reach: 3.4641",
-      "triangle height: 6.9282"
-     ]
+     "takes": 0.45,
+     "gone": null
+    },
+    {
+     "shape": "words",
+     "where": [
+      145.74613391789285,
+      118.5
+     ],
+     "text": "6.93",
+     "size": 16,
+     "at": 4.876,
+     "takes": 0.45,
+     "gone": null
     }
    ],
+   "notes": [],
    "travels": []
   },
   {
@@ -1590,22 +1780,21 @@
      "dashed": false,
      "at": 6.399,
      "takes": 0.8
-    }
-   ],
-   "notes": [
-    {
-     "at": 0.3,
-     "rows": [
-      "detector reach: 3.4641"
-     ]
     },
     {
-     "at": 9.799,
-     "rows": [
-      "detector reach: 3.4641"
-     ]
+     "shape": "words",
+     "where": [
+      307.4922678357857,
+      213.0
+     ],
+     "text": "3.46",
+     "size": 16,
+     "at": 0.3,
+     "takes": 0.45,
+     "gone": null
     }
    ],
+   "notes": [],
    "travels": []
   },
   {
@@ -1851,32 +2040,81 @@
      "dashed": true,
      "at": 2.297,
      "takes": 0.8
-    }
-   ],
-   "notes": [
+    },
     {
+     "shape": "words",
+     "where": [
+      246.49226783578567,
+      150.0
+     ],
+     "text": "6.93",
+     "size": 16,
      "at": 1.997,
-     "rows": [
-      "twin B height: 6.9282",
-      "triangle height: 6.9282"
-     ]
+     "takes": 0.45,
+     "gone": 12.75
     },
     {
+     "shape": "words",
+     "where": [
+      145.74613391789285,
+      118.5
+     ],
+     "text": "6.93",
+     "size": 16,
+     "at": 1.997,
+     "takes": 0.45,
+     "gone": 12.75
+    },
+    {
+     "shape": "words",
+     "where": [
+      150.58098252798118,
+      185.41699475574163
+     ],
+     "text": "112",
+     "size": 16,
      "at": 12.75,
-     "rows": [
-      "A to twin B, square: 112",
-      "A to twin B: 10.583"
-     ]
+     "takes": 0.45,
+     "gone": 26.314
     },
     {
+     "shape": "words",
+     "where": [
+      200.91958423167733,
+      114.86300524425837
+     ],
+     "text": "10.58",
+     "size": 16,
+     "at": 12.75,
+     "takes": 0.45,
+     "gone": 26.314
+    },
+    {
+     "shape": "words",
+     "where": [
+      307.4922678357857,
+      213.0
+     ],
+     "text": "3.46",
+     "size": 16,
      "at": 26.314,
-     "rows": [
-      "A to twin B: 10.583",
-      "detector reach: 3.4641",
-      "shortest sweep: 7.1189"
-     ]
+     "takes": 0.45,
+     "gone": null
+    },
+    {
+     "shape": "words",
+     "where": [
+      203.62048957087498,
+      186.27980021920982
+     ],
+     "text": "7.12",
+     "size": 16,
+     "at": 26.314,
+     "takes": 0.45,
+     "gone": null
     }
    ],
+   "notes": [],
    "travels": []
   },
   {
@@ -2173,16 +2411,21 @@
      "size": 16,
      "at": 8.555,
      "takes": 0.8
-    }
-   ],
-   "notes": [
+    },
     {
+     "shape": "words",
+     "where": [
+      307.4922678357857,
+      213.0
+     ],
+     "text": "3.46",
+     "size": 16,
      "at": 0.3,
-     "rows": [
-      "detector reach: 3.4641"
-     ]
+     "takes": 0.45,
+     "gone": null
     }
    ],
+   "notes": [],
    "travels": []
   },
   {
@@ -2554,28 +2797,117 @@
      "size": 16,
      "at": 6.027,
      "takes": 0.8
-    }
-   ],
-   "notes": [
-    {
-     "at": 16.139,
-     "rows": [
-      "stamp K, A square: 7",
-      "stamp K, E square: 3",
-      "stamp M, E square: 4",
-      "stamp M, C square: 12",
-      "stamp L, B square: 7",
-      "stamp L, D square: 3"
-     ]
     },
     {
+     "shape": "words",
+     "where": [
+      134.35168486938488,
+      207.83300524425837
+     ],
+     "text": "7",
+     "size": 16,
+     "at": 16.139,
+     "takes": 0.45,
+     "gone": 26.938
+    },
+    {
+     "shape": "words",
+     "where": [
+      89.37306695894642,
+      165.75
+     ],
+     "text": "3",
+     "size": 16,
+     "at": 16.139,
+     "takes": 0.45,
+     "gone": 26.938
+    },
+    {
+     "shape": "words",
+     "where": [
+      157.55960043841964,
+      180.0
+     ],
+     "text": "4",
+     "size": 16,
+     "at": 16.139,
+     "takes": 0.45,
+     "gone": 26.938
+    },
+    {
+     "shape": "words",
+     "where": [
+      173.74613391789285,
+      118.5
+     ],
+     "text": "12",
+     "size": 16,
+     "at": 16.139,
+     "takes": 0.45,
+     "gone": 26.938
+    },
+    {
+     "shape": "words",
+     "where": [
+      205.14058296640079,
+      239.83300524425837
+     ],
+     "text": "7",
+     "size": 16,
+     "at": 16.139,
+     "takes": 0.45,
+     "gone": 26.938
+    },
+    {
+     "shape": "words",
+     "where": [
+      210.11920087683924,
+      147.75
+     ],
+     "text": "3",
+     "size": 16,
+     "at": 16.139,
+     "takes": 0.45,
+     "gone": 26.938
+    },
+    {
+     "shape": "words",
+     "where": [
+      232.49226783578567,
+      138.0
+     ],
+     "text": "12",
+     "size": 16,
+     "at": 16.139,
+     "takes": 0.45,
+     "gone": 26.938
+    },
+    {
+     "shape": "words",
+     "where": [
+      207.38015535044002,
+      195.92442001728233
+     ],
+     "text": "0.82",
+     "size": 16,
      "at": 26.938,
-     "rows": [
-      "N to L: 0.81835",
-      "N to F: 3.46"
-     ]
+     "takes": 0.45,
+     "gone": null
+    },
+    {
+     "shape": "words",
+     "where": [
+      171.87266728645756,
+      227.25683865116287
+     ],
+     "text": "3.46",
+     "size": 16,
+     "at": 26.938,
+     "takes": 0.45,
+     "gone": null
     }
    ],
+   "notes": [],
    "travels": []
   },
   {
@@ -2872,17 +3204,33 @@
      "size": 16,
      "at": 0.0,
      "takes": 0.0
-    }
-   ],
-   "notes": [
+    },
     {
+     "shape": "words",
+     "where": [
+      207.62048957087498,
+      170.27980021920982
+     ],
+     "text": "7.12",
+     "size": 16,
      "at": 0.3,
-     "rows": [
-      "shortest sweep: 7.1189",
-      "sweep divided by side: 0.89"
-     ]
+     "takes": 0.45,
+     "gone": null
+    },
+    {
+     "shape": "words",
+     "where": [
+      84.20791556903474,
+      170.91699475574163
+     ],
+     "text": "0.89",
+     "size": 16,
+     "at": 0.3,
+     "takes": 0.45,
+     "gone": null
     }
    ],
+   "notes": [],
    "travels": []
   },
   {

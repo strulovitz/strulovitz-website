@@ -18,6 +18,7 @@ pictures, four sound tracks.
 from __future__ import annotations
 
 import json
+import math
 import os
 import pathlib
 import re
@@ -286,7 +287,8 @@ def film_pages(name: str, edition: str, engine: str,
         geometry_path = base / "pictures" / f"page-{page['number']:02d}.json"
         if not geometry_path.is_file():
             raise FileNotFoundError(f"{geometry_path}: run: am level pictures {name}")
-        geometry = json.loads(geometry_path.read_text(encoding="utf-8"))["shapes"]
+        geometry_data = json.loads(geometry_path.read_text(encoding="utf-8"))
+        geometry = geometry_data["shapes"]
         if len(geometry) != len(picture["lines"]):
             raise ValueError(
                 f"page {page['number']}: the picture has {len(picture['lines'])} "
@@ -317,11 +319,15 @@ def film_pages(name: str, edition: str, engine: str,
                         continue
                     seen_words.add(key)
                 shapes.append(item)
-        notes = _notes_for_page(page, numbers, edition, plan["starts"], len(rows))
-        travels = _travels_for_page(picture["lines"], geometry, plan["length"], notes)
+        frame = geometry_data.get("frame")
+        if frame:
+            frame = dict(frame, scene=geometry_data.get("scene"))
+        shapes.extend(_labels_for_page(page, numbers, edition, plan["starts"],
+                                       len(rows), frame, geometry, svg_texts))
+        travels = _travels_for_page(picture["lines"], geometry, plan["length"], kind)
         out.append({"number": page["number"], "look": "drawn", "tag": tag,
                     "length": plan["length"], "shapes": shapes,
-                    "notes": notes, "travels": travels})
+                    "notes": [], "travels": travels})
         clock += plan["length"]
 
     if out:
@@ -357,11 +363,10 @@ def _sentence_parts(page: dict, numbers, edition: str) -> list[str]:
 
 
 def _travels_for_page(lines: list[dict], geometry: list[dict],
-                      length: float, notes: list[dict]) -> list[dict]:
+                      length: float, kind: str) -> list[dict]:
     """A light dot travels along a chain of two rays (lamp -> street -> eye)
-    after the picture is drawn. Only on pages with no number panel later, so
-    it never delays the panel."""
-    if notes:
+    after the picture is drawn. Only on the JOB page."""
+    if kind != "JOB":
         return []
     chain = [line for line in lines if not line.get("old")]
     if len(chain) < 2:
@@ -380,32 +385,119 @@ def _travels_for_page(lines: list[dict], geometry: list[dict],
     return [{"at": round(when, 3), "seconds": 4.0, "path": path}]
 
 
-def _notes_for_page(page: dict, numbers, edition: str, starts: list[float],
-                    count: int) -> list[dict]:
-    """For every sentence that speaks a number, one panel row: meaning: value.
-    The film shows these under the picture while the voice says them."""
+def _stage_place(x: float, y: float, frame: dict) -> tuple[float, float]:
+    scale, minx, miny = frame["scale"], frame["minx"], frame["miny"]
+    return 24 + (x - minx) * scale, 300 - 24 - (y - miny) * scale
+
+
+def _anchor_place(spec: tuple, points: dict, frame: dict) -> tuple[float, float]:
+    kind = spec[0]
+    if kind == "scene":
+        _, x, y, dx, dy = spec
+        sx, sy = _stage_place(x, y, frame)
+        return sx + dx, sy + dy
+    if kind == "point":
+        _, name, dx, dy = spec
+        sx, sy = _stage_place(*points[name], frame)
+        return sx + dx, sy + dy
+    if kind == "seg":
+        _, p1, p2, t, side = spec
+        a = _stage_place(*points[p1], frame)
+        b = _stage_place(*points[p2], frame)
+        mx, my = a[0] + t * (b[0] - a[0]), a[1] + t * (b[1] - a[1])
+        vx, vy = b[0] - a[0], b[1] - a[1]
+        length = (vx * vx + vy * vy) ** 0.5 or 1.0
+        nx, ny = -vy / length, vx / length
+        return mx + side * 14 * nx, my + side * 14 * ny
+    if kind == "circle":
+        _, centre, rim, angle, dx, dy = spec
+        cx, cy = _stage_place(*points[centre], frame)
+        rx, ry = _stage_place(*points[rim], frame)
+        r = ((rx - cx) ** 2 + (ry - cy) ** 2) ** 0.5
+        a = math.radians(angle)
+        return cx + r * math.cos(a) + dx, cy - r * math.sin(a) + dy
+    raise ValueError(f"unknown anchor {spec!r}")
+
+
+def _short(value: float) -> str:
+    if abs(value - round(value)) < 1e-9:
+        return str(int(round(value)))
+    return f"{value:.2f}".rstrip("0").rstrip(".")
+
+
+def _box(x: float, y: float, text: str) -> tuple[float, float, float, float]:
+    half_w = max(8, len(text) * 5.5)
+    return x - half_w, y - 12, x + half_w, y + 12
+
+
+def _hits(a, b) -> bool:
+    return not (a[2] + 2 < b[0] or b[2] + 2 < a[0] or a[3] + 2 < b[1] or b[3] + 2 < a[1])
+
+
+OFFSETS = [(0, 0), (0, -18), (0, 18), (20, 0), (-20, 0), (16, -16), (-16, -16),
+           (16, 16), (-16, 16), (30, 0), (-30, 0), (0, -32), (0, 32),
+           (26, -22), (-26, -22), (26, 22), (-26, 22), (0, -46), (0, 46)]
+
+
+def _labels_for_page(page: dict, numbers, edition: str, starts: list[float],
+                     count: int, frame: dict | None, geometry: list[dict],
+                     svg_texts: list[tuple[str, float, float]]) -> list[dict]:
+    """Every number the voice says, written BESIDE the line or point it
+    measures, at the moment its sentence begins. No subtitles."""
+    if not frame:
+        return []
     parts = _sentence_parts(page, numbers, edition)
     if len(parts) != count:
         return []
-    meanings = getattr(numbers, "MEANINGS", {})
-    notes = []
+    anchors = getattr(numbers, "ANCHORS", {})
+    scene = frame.get("scene")
+    points = numbers.POINTS.get(scene, {})
+
+    # Keep the numbers off the dots and off the point names already drawn.
+    taken = []
+    for shape in geometry:
+        if shape.get("kind") == "dot":
+            x, y = shape["at"]
+            taken.append((x - 8, y - 8, x + 8, y + 8))
+    for content, x, y in svg_texts:
+        taken.append(_box(x + max(7, len(content) * 4.5), y - 6, content))
+
+    labels, done = [], set()
     for index, start in enumerate(starts):
-        names = []
         for name in re.findall(r"\{([a-z0-9-]+)\}", parts[index]):
-            if name not in names:
-                names.append(name)
-        rows = []
-        for name in names:
+            if name in done or name not in anchors:
+                continue
+            spec = anchors[name]
+            needed = [spec[1]] if spec[0] == "point" else []
+            if spec[0] == "seg":
+                needed = [spec[1], spec[2]]
+            elif spec[0] == "circle":
+                needed = [spec[1], spec[2]]
+            if any(point not in points for point in needed):
+                continue
             value = numbers.NUMBERS.get(name)
             if value is None:
                 continue
-            default = name.replace("-", " ")
-            pair = meanings.get(name, (default, default))
-            label = pair[0] if edition == "en" else pair[1]
-            rows.append(f"{label}: {value:g}")
-        if rows:
-            notes.append({"at": start, "rows": rows[:6]})
-    return notes
+            text = _short(value)
+            x, y = _anchor_place(spec, points, frame)
+            best = (x, y)
+            for dx, dy in OFFSETS:
+                candidate = _box(x + dx, y + dy, text)
+                if not any(_hits(candidate, other) for other in taken):
+                    best = (x + dx, y + dy)
+                    break
+            taken.append(_box(best[0], best[1], text))
+            labels.append({"shape": "words", "where": [best[0], best[1]],
+                           "text": text, "size": 16,
+                           "at": round(start, 3), "takes": 0.45})
+            done.add(name)
+    # Only one sentence's numbers on the screen at a time: the next set
+    # replaces this one (a textbook that changes its annotations as you read).
+    times = sorted({label["at"] for label in labels})
+    for label in labels:
+        later = [t for t in times if t > label["at"]]
+        label["gone"] = later[0] if later else None
+    return labels
 
 
 def _pictures(seconds: float) -> float:

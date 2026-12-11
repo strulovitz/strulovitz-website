@@ -2,6 +2,11 @@
   "scene": "coin",
   "page": 13,
   "says": "A coin above a floor with its reach circle, and the lowest point of the circle marked.",
+  "frame": {
+    "scale": 18.0,
+    "minx": -4.0,
+    "miny": 0.0
+  },
   "shapes": [
     {
       "kind": "circle",

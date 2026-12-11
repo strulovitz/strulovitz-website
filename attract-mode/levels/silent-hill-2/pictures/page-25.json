@@ -2,6 +2,11 @@
   "scene": "boss",
   "page": 25,
   "says": "The triangle with the path from A to M to N, and the twin line from A to the twin of B.",
+  "frame": {
+    "scale": 18.186533479473212,
+    "minx": -3.4641016151377544,
+    "miny": -3.4641016151377544
+  },
   "shapes": [
     {
       "kind": "shape",

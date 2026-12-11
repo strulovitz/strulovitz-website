@@ -2,6 +2,11 @@
   "scene": "stamp",
   "page": 17,
   "says": "A circle, and three corners placed around it, with the triangle not yet drawn.",
+  "frame": {
+    "scale": 13.263157894736842,
+    "minx": -9.0,
+    "miny": -10.0
+  },
   "shapes": [
     {
       "kind": "circle",

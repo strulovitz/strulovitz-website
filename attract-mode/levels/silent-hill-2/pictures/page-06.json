@@ -2,6 +2,11 @@
   "scene": "street",
   "page": 6,
   "says": "The picture of page 5, with the twin lamp added below the line and both paths drawn.",
+  "frame": {
+    "scale": 35.2,
+    "minx": -1.0,
+    "miny": -3.0
+  },
   "shapes": [
     {
       "kind": "line",

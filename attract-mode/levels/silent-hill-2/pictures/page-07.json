@@ -2,6 +2,11 @@
   "scene": "wall",
   "page": 7,
   "says": "A wall along the bottom, A and B above it, and one bent path that touches the wall between them.",
+  "frame": {
+    "scale": 21.0,
+    "minx": -1.0,
+    "miny": -6.0
+  },
   "shapes": [
     {
       "kind": "line",

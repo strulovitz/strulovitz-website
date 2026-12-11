@@ -2,6 +2,11 @@
   "scene": "boss",
   "page": 21,
   "says": "The triangle of page 20, with the two circles of reach around B and C.",
+  "frame": {
+    "scale": 18.186533479473212,
+    "minx": -3.4641016151377544,
+    "miny": -3.4641016151377544
+  },
   "shapes": [
     {
       "kind": "shape",

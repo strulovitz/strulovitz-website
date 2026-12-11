@@ -2,6 +2,11 @@
   "scene": "coin",
   "page": 11,
   "says": "A coin with a circle of reach around it, and the lowest point of that circle marked straight below the coin.",
+  "frame": {
+    "scale": 18.0,
+    "minx": -4.0,
+    "miny": 0.0
+  },
   "shapes": [
     {
       "kind": "circle",

@@ -2,6 +2,11 @@
   "scene": "stamp",
   "page": 18,
   "says": "The picture of page 17, with the triangle drawn inside the circle.",
+  "frame": {
+    "scale": 13.263157894736842,
+    "minx": -9.0,
+    "miny": -10.0
+  },
   "shapes": [
     {
       "kind": "circle",

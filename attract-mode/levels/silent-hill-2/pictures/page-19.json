@@ -2,6 +2,11 @@
   "scene": "street",
   "page": 19,
   "says": "A cut-away side view: the lamp above the street, its twin straight below, and the street between them.",
+  "frame": {
+    "scale": 35.2,
+    "minx": -1.0,
+    "miny": -3.0
+  },
   "shapes": [
     {
       "kind": "line",

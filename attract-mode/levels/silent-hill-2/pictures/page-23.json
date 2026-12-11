@@ -2,6 +2,11 @@
   "scene": "boss",
   "page": 23,
   "says": "The triangle with the half-height line, one point X on it, and the segment from X to B.",
+  "frame": {
+    "scale": 18.186533479473212,
+    "minx": -3.4641016151377544,
+    "miny": -3.4641016151377544
+  },
   "shapes": [
     {
       "kind": "shape",

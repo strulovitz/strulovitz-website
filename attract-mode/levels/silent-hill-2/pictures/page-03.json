@@ -2,6 +2,11 @@
   "scene": "street",
   "page": 3,
   "says": "A mirror line with a lamp above it and its twin straight below. A solid line runs from the lamp to a spot on the line, and a dashed line runs from that spot to the twin.",
+  "frame": {
+    "scale": 35.2,
+    "minx": -1.0,
+    "miny": -3.0
+  },
   "shapes": [
     {
       "kind": "line",

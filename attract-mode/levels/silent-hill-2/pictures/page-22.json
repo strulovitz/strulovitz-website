@@ -2,6 +2,11 @@
   "scene": "boss",
   "page": 22,
   "says": "The triangle with the two circles, and the half-height line through E and D touching C's circle at M.",
+  "frame": {
+    "scale": 18.186533479473212,
+    "minx": -3.4641016151377544,
+    "miny": -3.4641016151377544
+  },
   "shapes": [
     {
       "kind": "shape",

@@ -2,6 +2,11 @@
   "scene": "boss",
   "page": 20,
   "says": "An equilateral triangle with A at the bottom left, B at the bottom right, C at the top, and the altitude from C down to M.",
+  "frame": {
+    "scale": 18.186533479473212,
+    "minx": -3.4641016151377544,
+    "miny": -3.4641016151377544
+  },
   "shapes": [
     {
       "kind": "shape",

@@ -2,6 +2,11 @@
   "scene": "street",
   "page": 1,
   "says": "A flat mirror line with a lamp above it and its twin straight below, the same distance behind the line.",
+  "frame": {
+    "scale": 35.2,
+    "minx": -1.0,
+    "miny": -3.0
+  },
   "shapes": [
     {
       "kind": "line",
