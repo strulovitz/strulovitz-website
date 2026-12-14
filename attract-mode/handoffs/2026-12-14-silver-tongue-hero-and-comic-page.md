@@ -211,14 +211,12 @@ repository at story/episodes/001/panel-07.png. The full PANEL 7 BLOCK is live
 on the comic Page after panel 6. The page and image answer 200. The next answer
 is panel 8, Hive of Hives.
 
-PANEL 8 (2026-12-14, later)
+PANEL 8 (2026-12-14, later) -- LIVE
 Fable's panel 8 answer is saved verbatim at
 attract-mode/handoffs/2026-12-14-fable-panel-08-answer.md. The image prompt is
-saved exactly at silver-tongue/story/overview/prompts/panel-08.txt. When Nir's
-panel-08.png is ready, copy it to
-attract-mode/public/images/silver-tongue/panel-08.png, insert the PANEL 8 BLOCK
-from the answer after the panel 7 block in
-attract-mode/pages/silver-tongue-template.html, and replace PANEL_08_URL with
-https://www.strulovitz.org/am/images/silver-tongue/panel-08.png. Then rerun
-build-three-styles.php, check the live Page, and commit and push. The next
-answer is panel 9, Too Weak to Rule.
+saved exactly at silver-tongue/story/overview/prompts/panel-08.txt. Nir's
+panel-08.png (1536x1024) is at
+attract-mode/public/images/silver-tongue/panel-08.png and in the silver-tongue
+repository at story/episodes/001/panel-08.png. The full PANEL 8 BLOCK is live
+on the comic Page after panel 7. The page and image answer 200. The next answer
+is panel 9, Too Weak to Rule.
