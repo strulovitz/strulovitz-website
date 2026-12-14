@@ -289,3 +289,10 @@ are plain text with "(coming soon)" because those pages do not exist yet; the
 two course category links and github.com/strulovitz are live. The verify script
 now checks the 12th heading and "Where to go next"; all hand-over checks pass.
 The comic is complete.
+
+GRID SECTION REMOVED (2026-12-14, at Nir's request)
+Nir asked to remove the "The story in one comic" section with its twelve cards,
+because the cards add nothing. The heading and the whole card row were removed
+from attract-mode/pages/silver-tongue-template.html. The twelve panels and the
+"Where to go next" section remain. The Page answers 200, and the verify script
+no longer requires "The story in one comic"; all hand-over checks pass.
