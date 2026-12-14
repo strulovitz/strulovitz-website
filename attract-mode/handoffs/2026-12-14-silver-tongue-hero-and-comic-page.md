@@ -277,3 +277,15 @@ so keep those three lines as plain text with "(coming soon)" and no link. The
 two course category links (categoryid=6 and categoryid=5) and
 https://github.com/strulovitz answer 200, so link those. After adding the block,
 rerun build-three-styles.php, check the live Page, and commit and push.
+
+PANEL 12 IS LIVE (2026-12-14, later)
+Nir's panel-12.png (1536x1024, 3,202,258 bytes) was moved out of Pictures to
+attract-mode/public/images/silver-tongue/panel-12.png and copied to the
+silver-tongue repository at story/episodes/001/panel-12.png. The full PANEL 12
+BLOCK and the "Where to go next" section are live on the comic Page after panel
+11; the Page and image answer 200. A Panel 12 card was added to the grid, so
+the page shows twelve cards, all "Live above". The series, join and app lines
+are plain text with "(coming soon)" because those pages do not exist yet; the
+two course category links and github.com/strulovitz are live. The verify script
+now checks the 12th heading and "Where to go next"; all hand-over checks pass.
+The comic is complete.
