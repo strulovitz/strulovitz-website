@@ -83,10 +83,16 @@ The separate repository github.com/strulovitz/silver-tongue now carries:
 - memory/LOG.md and memory/STATE.md: the dated record; the next panel to write
   is panel 1, The Moment.
 
-MEASURED ON THIS LAPTOP
-- The builder created the Page (course module id 47 here) and updated the site
-  home label. The new verify checks pass.
-- The seven course sort-order checks still fail on this laptop because its
-  database predates the desktop fix that set the documented order 2 to 9
-  (D111). That divergence is not caused by this change. The serving desktop
-  has the correct order, so run the builder there to publish this page.
+MEASURED ON THIS LAPTOP (the live serving PC on 2026-12-14)
+- The laptop loaded export-0016 from the desktop (accounts 4, paid 1, scores 0),
+  then build-three-styles.php created the Page (course module id 61 here) and
+  updated the site home label.
+- The live site is served by deb-server. The home page carries the hero, the
+  Page answers 200, the hero image answers 200 (3,015,196 bytes), and all the
+  hand-over checks pass on this PC.
+- The earlier note about seven course sort-order failures is gone: export-0016
+  carries the documented order 2 to 9 (D111).
+- The sites-on run printed one pull warning for strulovitz-website ("Cannot
+  fast-forward to multiple branches"). A manual "git pull --ff-only" then said
+  "Already up to date", so the repo was not behind and the website served the
+  latest version. It was a transient warning, not a broken site.
