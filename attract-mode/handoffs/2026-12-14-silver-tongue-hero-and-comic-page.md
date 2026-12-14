@@ -186,7 +186,10 @@ The next panel is panel 6, One Hive.
 PANEL 5 IMAGE SAVED AND VISIBLE (2026-12-14, later)
 Nir's panel-05.png (1536x1024, The Bigger Problem) is at
 attract-mode/public/images/silver-tongue/panel-05.png and in the silver-tongue
-repository at story/episodes/001/panel-05.png. It is now on the live comic
-Page with the title "5. The Bigger Problem" as a simple image block. The
-architect's full text block for all panels comes after panel 10 and will
-replace this simple block. The next panel is panel 6, One Hive.
+repository at story/episodes/001/panel-05.png. The full PANEL 5 BLOCK is now
+live on the comic Page after panel 4. The page says "The story in one comic";
+the home page says "Read the whole story in one comic." The grid lists 11
+panels. The text now comes with every panel; the old "one block after panel
+10" plan is replaced. The panel 6 image prompt is saved at
+silver-tongue/story/overview/prompts/panel-06.txt; its block waits for
+panel-06.png. The next answer is panel 7, The Monastery.
