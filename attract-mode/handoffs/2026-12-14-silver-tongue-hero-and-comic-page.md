@@ -230,3 +230,15 @@ attract-mode/public/images/silver-tongue/panel-09.png and in the silver-tongue
 repository at story/episodes/001/panel-09.png. The full PANEL 9 BLOCK is live
 on the comic Page after panel 8. The page and image answer 200. The next answer
 is panel 10, The Fall of Big AI.
+
+PANEL 10 (2026-12-14, later)
+Fable's panel 10 answer is saved verbatim at
+attract-mode/handoffs/2026-12-14-fable-panel-10-answer.md. The image prompt is
+saved exactly at silver-tongue/story/overview/prompts/panel-10.txt. When Nir's
+panel-10.png is ready, copy it to
+attract-mode/public/images/silver-tongue/panel-10.png, insert the PANEL 10
+BLOCK from the answer after the panel 9 block in
+attract-mode/pages/silver-tongue-template.html, and replace PANEL_10_URL with
+https://www.strulovitz.org/am/images/silver-tongue/panel-10.png. Then rerun
+build-three-styles.php, check the live Page, and commit and push. The next
+answer is panel 11, One and the Same.
