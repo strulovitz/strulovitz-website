@@ -122,3 +122,9 @@ attract-mode/pages/silver-tongue-template.html, and replace PANEL_02_URL with
 https://www.strulovitz.org/am/images/silver-tongue/panel-02.png. Then rerun
 build-three-styles.php, check the live Page, and commit and push. The next
 panel is panel 3, The Bag.
+
+LEFT-ALIGNMENT OF THE ENGLISH PAGE (2026-12-14)
+The outer div of attract-mode/pages/silver-tongue-template.html is
+dir="ltr" style="text-align:left". This makes only the comic Page's English
+text left-aligned; the rest of Moodle stays Hebrew RTL and the site home is
+unchanged. Keep every future panel block inside that div.
