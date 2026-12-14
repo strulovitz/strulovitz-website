@@ -1,5 +1,7 @@
 2026-12-14 (comic page LTR): The Silver Tongue comic Page content is wrapped in dir="ltr" style="text-align:left" so the English text is left-aligned; the rest of Moodle stays Hebrew RTL and the site home is unchanged. Future panel blocks go inside that wrapper.
 
+2026-12-14 (panel 5, new plan): Fable replaced panel 5 with The Bigger Problem and gave the new 10-panel plan. The new answer is saved verbatim in handoffs/2026-12-14-fable-panel-05-answer-2.md; the new image prompt is silver-tongue story/overview/prompts/panel-05.txt; the plan and the exact numbers are silver-tongue story/overview/plan.md. The old panel 5 answer is kept as the first handoff but is superseded. The HTML for all panels comes after panel 10. Waiting for Nir's panel-05.png. Next: panel 6, One Hive.
+
 2026-12-14 (panel 5): Fable's panel 5 answer is saved verbatim in handoffs/2026-12-14-fable-panel-05-answer.md; the image prompt is in silver-tongue story/overview/prompts/panel-05.txt. Waiting for Nir's panel-05.png; then add Fable's block after panel 4 on the comic Page and make it live. Next: panel 6, The Rule of Twelve.
 
 2026-12-14 (panel 4, LIVE): Fable's panel 4 answer is saved verbatim in handoffs/2026-12-14-fable-panel-04-answer.md; the image prompt is in silver-tongue story/overview/prompts/panel-04.txt. Nir's panel-04.png (1536x1024) is in the website repo and the silver-tongue repo; Fable's block is on the live comic Page (id 61, 200) with the image (200, 3,398,821 bytes); all checks pass. Next: panel 5, The Cloud.

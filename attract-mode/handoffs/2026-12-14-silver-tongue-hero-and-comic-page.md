@@ -170,3 +170,15 @@ attract-mode/pages/silver-tongue-template.html, and replace PANEL_05_URL with
 https://www.strulovitz.org/am/images/silver-tongue/panel-05.png. Then rerun
 build-three-styles.php, check the live Page, and commit and push. The next
 panel is panel 6, The Rule of Twelve.
+
+PANEL 5 REPLACED (2026-12-14, later)
+The first panel 5 answer (The Cloud) is superseded. The new answer is saved
+verbatim at
+attract-mode/handoffs/2026-12-14-fable-panel-05-answer-2.md. The new panel 5
+is The Bigger Problem; the new image prompt replaces
+silver-tongue/story/overview/prompts/panel-05.txt. The new 10-panel plan and
+the exact numbers are in silver-tongue/story/overview/plan.md. The old panel 5
+prompt is thrown away; the old answer is kept as
+story/episodes/001/answer-7.md for the record. The HTML text for all panels
+comes in one clean block after panel 10, so do not add a panel 5 block yet.
+The next panel is panel 6, One Hive.
