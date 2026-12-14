@@ -9,6 +9,12 @@ Nir asked for two things on the live Moodle site:
 2. A hero image at the very top of the existing site home, linked to that Page.
    The existing home page is NOT replaced; it stays below the new hero.
 
+NOTE ON THE EARLIER HTML
+The architect's earlier answer, with the HTML for the hero and the top of the
+comic page, was not in this session. The hero and the Page here are built in
+the site's existing Bootstrap style. If Nir pastes that earlier HTML, compare
+it with these files and keep what he wants; nothing here depends on it.
+
 WHAT IS NOW IN GIT
 - attract-mode/pages/front-template.html: the Silver Tongue hero block is the
   first visible block, above SCENE 01. The whole image is a link to the Page,
