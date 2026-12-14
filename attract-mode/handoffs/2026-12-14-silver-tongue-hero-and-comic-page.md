@@ -9,20 +9,44 @@ Nir asked for two things on the live Moodle site:
 2. A hero image at the very top of the existing site home, linked to that Page.
    The existing home page is NOT replaced; it stays below the new hero.
 
+SECOND ANSWER (later on 2026-12-14): THE APP-FIRST HERO
+Fable sent a second answer later the same day. It replaces the first answer's
+amendment and the first home page HTML. Both answers are kept verbatim; the
+second one wins.
+- story/episodes/001/answer-2.md and
+  attract-mode/handoffs/2026-12-14-fable-silver-tongue-hero-answer-2.md:
+  the second answer, saved verbatim and word for word.
+- bible/AMENDMENTS.md now carries both amendments. The second amendment
+  replaces any earlier NIR card and is the frozen one.
+- story/book/characters.md carries the second NIR card and the second
+  "Who he is" line.
+- attract-mode/pages/front-template.html now carries Fable's exact home page
+  HTML: the linked hero image, the "SILVER TONGUE - The AI app..." line, and
+  "Impress your boss. Win her heart. Own the room." at the very top.
+- Nir makes the real hero from the second prompt and saves it as hero.png. The
+  placeholder at attract-mode/public/images/silver-tongue/hero.png now carries
+  the second subtitle.
+- The top of the comic Page is still our earlier build, because the earlier
+  answer's comic-page HTML was not in this session. If Nir pastes it, replace
+  the top of silver-tongue-template.html and keep the ten-panel grid.
+- The first answer is kept at story/episodes/001/answer.md and
+  attract-mode/handoffs/2026-12-14-fable-silver-tongue-hero-answer.md. Do not
+  delete it; it is the record of the first design.
+
 NOTE ON THE EARLIER HTML
-The architect's earlier answer, with the HTML for the hero and the top of the
-comic page, was not in this session. The hero and the Page here are built in
-the site's existing Bootstrap style. If Nir pastes that earlier HTML, compare
-it with these files and keep what he wants; nothing here depends on it.
+The architect's earlier answer, with the HTML for the top of the comic page,
+was not in this session. The top of the Page here is built in the site's
+existing Bootstrap style. If Nir pastes that earlier HTML, compare it with
+silver-tongue-template.html and keep what he wants; nothing here depends on it.
 
 WHAT IS NOW IN GIT
-- attract-mode/pages/front-template.html: the Silver Tongue hero block is the
-  first visible block, above SCENE 01. The whole image is a link to the Page,
-  and a short Hebrew line under it says the picture opens the comic.
+- attract-mode/pages/front-template.html: Fable's three-paragraph home page
+  block is the first visible content, above SCENE 01. The image is a link to
+  the Page. The old home page stays below it.
 - attract-mode/pages/silver-tongue-template.html: the new Page content. It
-  carries the hero image, the title and tagline, the one-sentence pitch, and
-  the ten-panel overview grid. Panel 1 is "The Moment"; the other nine say
-  "Coming soon".
+  carries the hero image, the title and the series tagline, the one-sentence
+  pitch, and the ten-panel overview grid. Panel 1 is "The Moment"; the other
+  nine say "Coming soon".
 - attract-mode/pages/generate.py: fills SILVER_TONGUE_HERO and
   SILVER_TONGUE_URL, and refuses to run if the silver_tongue URL is missing.
 - attract-mode/line/moodle/build-three-styles.php: creates (or updates) the
@@ -32,11 +56,12 @@ WHAT IS NOW IN GIT
 - attract-mode/line/moodle/verify-after-handover.php: new checks for the Page,
   its stealth state, the hero on the site home, and the hero file on disk.
 - attract-mode/public/images/silver-tongue/hero.png: a temporary placeholder,
-  1600x900. Nir is making the real 16:9 hero in OpenRouter. When it is ready,
-  replace this file and commit it; the same path is used everywhere, so no
-  rebuild of the Page is needed.
-- attract-mode/handoffs/2026-12-14-fable-silver-tongue-hero-answer.md:
-  Fable's answer, saved verbatim and word for word.
+  1600x900, marked with the second subtitle. When Nir's real 16:9 hero is
+  ready, replace this file and commit it; the same path is used everywhere,
+  so no rebuild of the Page is needed.
+- attract-mode/handoffs/2026-12-14-fable-silver-tongue-hero-answer.md and
+  attract-mode/handoffs/2026-12-14-fable-silver-tongue-hero-answer-2.md:
+  both answers, saved verbatim and word for word.
 
 HOW TO PUT IT LIVE
 On the serving PC, after git pull:
@@ -48,10 +73,13 @@ above the old front page. It does not print a password.
 
 WHERE THE SILVER TONGUE BIBLE LIVES
 The separate repository github.com/strulovitz/silver-tongue now carries:
-- story/episodes/001/answer.md: the same answer, saved verbatim.
-- bible/AMENDMENTS.md: the amendment block appended verbatim.
-- story/book/characters.md: the frozen cards, with the corrected NIR card.
-- story/book/facts.md: the true material, including the two added facts.
+- story/episodes/001/answer.md: the first answer, saved verbatim.
+- story/episodes/001/answer-2.md: the second answer, saved verbatim; it wins.
+- bible/AMENDMENTS.md: both amendment blocks appended verbatim; the second
+  replaces the first NIR card.
+- story/book/characters.md: the frozen cards, with the second NIR card and the
+  second role line.
+- story/book/facts.md: the true material; the two added facts are present once.
 - memory/LOG.md and memory/STATE.md: the dated record; the next panel to write
   is panel 1, The Moment.
 
