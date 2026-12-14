@@ -131,14 +131,16 @@ dir="ltr" style="text-align:left". This makes only the comic Page's English
 text left-aligned; the rest of Moodle stays Hebrew RTL and the site home is
 unchanged. Keep every future panel block inside that div.
 
-PANEL 3 (2026-12-14, later)
+PANEL 3 (2026-12-14, later) -- LIVE
 Fable's panel 3 answer is saved verbatim at
 attract-mode/handoffs/2026-12-14-fable-panel-03-answer.md. The image prompt is
-saved exactly at silver-tongue/story/overview/prompts/panel-03.txt. When Nir's
-panel-03.png is ready, copy it to
-attract-mode/public/images/silver-tongue/panel-03.png, insert the PANEL 3 BLOCK
-from the answer after the panel 2 block in
-attract-mode/pages/silver-tongue-template.html, and replace PANEL_03_URL with
-https://www.strulovitz.org/am/images/silver-tongue/panel-03.png. Then rerun
-build-three-styles.php, check the live Page, and commit and push. The next
-panel is panel 4, The Man Who Cannot Code.
+saved exactly at silver-tongue/story/overview/prompts/panel-03.txt. Nir's
+panel-03.png (1536x1024) is at
+attract-mode/public/images/silver-tongue/panel-03.png and in the silver-tongue
+repository at story/episodes/001/panel-03.png. The PANEL 3 BLOCK is in
+attract-mode/pages/silver-tongue-template.html after the panel 2 block, with
+the real address
+https://www.strulovitz.org/am/images/silver-tongue/panel-03.png. The live Page
+(id 61) answers 200 with the block, the panel image answers 200 (2,770,586
+bytes), and all hand-over checks pass on this PC. The next panel is panel 4,
+The Man Who Cannot Code.
