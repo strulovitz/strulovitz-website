@@ -252,3 +252,12 @@ attract-mode/pages/silver-tongue-template.html, and replace PANEL_11_URL with
 https://www.strulovitz.org/am/images/silver-tongue/panel-11.png. Then rerun
 build-three-styles.php, check the live Page, and commit and push. The next
 answer is panel 12, the last one.
+
+PANEL 11 IS LIVE (2026-12-14, later)
+Nir's panel-11.png (1536x1024, 3,370,298 bytes) was moved out of Pictures to
+attract-mode/public/images/silver-tongue/panel-11.png and copied to the
+silver-tongue repository at story/episodes/001/panel-11.png. The full PANEL 11
+BLOCK is live on the comic Page after panel 10; the Page and image answer 200.
+All eleven panels are live. The verify script now checks "The story in one
+comic" and the 11th heading; all hand-over checks pass. The next answer is
+panel 12, the last one.
