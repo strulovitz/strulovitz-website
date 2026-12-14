@@ -97,14 +97,16 @@ MEASURED ON THIS LAPTOP (the live serving PC on 2026-12-14)
   "Already up to date", so the repo was not behind and the website served the
   latest version. It was a transient warning, not a broken site.
 
-PANEL 1 (2026-12-14, later)
+PANEL 1 (2026-12-14, later) -- LIVE
 Fable's panel 1 answer is saved verbatim at
 attract-mode/handoffs/2026-12-14-fable-panel-01-answer.md. The image prompt is
-saved exactly at silver-tongue/story/overview/prompts/panel-01.txt. When Nir's
-panel-01.png is ready, copy it to
-attract-mode/public/images/silver-tongue/panel-01.png, insert the PANEL 1 BLOCK
-from the answer into attract-mode/pages/silver-tongue-template.html after the
-opening paragraphs, and replace PANEL_01_URL with
-https://www.strulovitz.org/am/images/silver-tongue/panel-01.png. Then rerun
-build-three-styles.php, check the live Page, and commit and push. The next
-panel is panel 2, The Night Before.
+saved exactly at silver-tongue/story/overview/prompts/panel-01.txt. Nir's
+panel-01.png (1536x1024) is at
+attract-mode/public/images/silver-tongue/panel-01.png and in the silver-tongue
+repository at story/episodes/001/panel-01.png. The PANEL 1 BLOCK is in
+attract-mode/pages/silver-tongue-template.html after the opening paragraphs,
+with the real address
+https://www.strulovitz.org/am/images/silver-tongue/panel-01.png. The live Page
+(id 61) answers 200 with the block, the panel image answers 200 (2,886,209
+bytes), and all hand-over checks pass on this PC. The next panel is panel 2,
+The Night Before.
