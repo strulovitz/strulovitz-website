@@ -96,3 +96,15 @@ MEASURED ON THIS LAPTOP (the live serving PC on 2026-12-14)
   fast-forward to multiple branches"). A manual "git pull --ff-only" then said
   "Already up to date", so the repo was not behind and the website served the
   latest version. It was a transient warning, not a broken site.
+
+PANEL 1 (2026-12-14, later)
+Fable's panel 1 answer is saved verbatim at
+attract-mode/handoffs/2026-12-14-fable-panel-01-answer.md. The image prompt is
+saved exactly at silver-tongue/story/overview/prompts/panel-01.txt. When Nir's
+panel-01.png is ready, copy it to
+attract-mode/public/images/silver-tongue/panel-01.png, insert the PANEL 1 BLOCK
+from the answer into attract-mode/pages/silver-tongue-template.html after the
+opening paragraphs, and replace PANEL_01_URL with
+https://www.strulovitz.org/am/images/silver-tongue/panel-01.png. Then rerun
+build-three-styles.php, check the live Page, and commit and push. The next
+panel is panel 2, The Night Before.
