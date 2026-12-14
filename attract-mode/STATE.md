@@ -1,5 +1,7 @@
 2026-12-14 (comic page LTR): The Silver Tongue comic Page content is wrapped in dir="ltr" style="text-align:left" so the English text is left-aligned; the rest of Moodle stays Hebrew RTL and the site home is unchanged. Future panel blocks go inside that wrapper.
 
+2026-12-14 (panel 8): Fable's panel 8 answer is saved verbatim in handoffs/2026-12-14-fable-panel-08-answer.md; the image prompt is in silver-tongue story/overview/prompts/panel-08.txt. Waiting for Nir's panel-08.png; then add Fable's block after panel 7 on the comic Page and make it live. Next answer: panel 9, Too Weak to Rule.
+
 2026-12-14 (panel 7 full text, LIVE): The full PANEL 7 BLOCK is on the live comic Page after panel 6. Nir's panel-07.png (1536x1024) is in both repos; the page and image answer 200. Next answer: panel 8, Hive of Hives.
 
 2026-12-14 (panel 6 full text, LIVE): The image Nir sent as silver-tongue-panel7.png carries badge 6, so it is panel 6, One Hive; it is saved as panel-06.png in both repos. The full PANEL 6 BLOCK is live on the comic Page after panel 5; the page and image answer 200. Next answer: panel 7, The Monastery.
