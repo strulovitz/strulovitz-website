@@ -193,3 +193,10 @@ panels. The text now comes with every panel; the old "one block after panel
 10" plan is replaced. The panel 6 image prompt is saved at
 silver-tongue/story/overview/prompts/panel-06.txt; its block waits for
 panel-06.png. The next answer is panel 7, The Monastery.
+
+PANEL 6 FULL TEXT LIVE (2026-12-14, later)
+The image Nir sent as silver-tongue-panel7.png carries the badge 6, so it is
+panel 6, One Hive. It is saved as
+attract-mode/public/images/silver-tongue/panel-06.png and in the silver-tongue
+repository at story/episodes/001/panel-06.png. The full PANEL 6 BLOCK is live
+on the comic Page after panel 5. The next answer is panel 7, The Monastery.
