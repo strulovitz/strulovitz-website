@@ -1,5 +1,7 @@
 2026-12-14 (comic page LTR): The Silver Tongue comic Page content is wrapped in dir="ltr" style="text-align:left" so the English text is left-aligned; the rest of Moodle stays Hebrew RTL and the site home is unchanged. Future panel blocks go inside that wrapper.
 
+2026-12-14 (panel 12): Fable's last answer is saved verbatim in handoffs/2026-12-14-fable-panel-12-answer.md; the image prompt is in silver-tongue story/overview/prompts/panel-12.txt. Waiting for Nir's panel-12.png; then add the panel 12 block and the "Where to go next" section after panel 11 and make them live. The planned series/join/app pages do not exist yet, so those lines stay plain text with "(coming soon)"; the two course category links and github.com/strulovitz answer 200.
+
 2026-12-14 (panel 11 full text, LIVE): The full PANEL 11 BLOCK is on the live comic Page after panel 10. Nir's panel-11.png (1536x1024) is in both repos; the page and image answer 200. All eleven panels are live. Next answer: panel 12, the last one.
 
 2026-12-14 (panel 11): Fable's panel 11 answer is saved verbatim in handoffs/2026-12-14-fable-panel-11-answer.md; the image prompt is in silver-tongue story/overview/prompts/panel-11.txt. Waiting for Nir's panel-11.png; then add Fable's block after panel 10 on the comic Page and make it live. Next answer: panel 12, the last one.

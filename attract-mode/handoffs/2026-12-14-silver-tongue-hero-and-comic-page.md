@@ -261,3 +261,19 @@ BLOCK is live on the comic Page after panel 10; the Page and image answer 200.
 All eleven panels are live. The verify script now checks "The story in one
 comic" and the 11th heading; all hand-over checks pass. The next answer is
 panel 12, the last one.
+
+PANEL 12 (2026-12-14, last answer)
+Fable's panel 12 answer is saved verbatim at
+attract-mode/handoffs/2026-12-14-fable-panel-12-answer.md. The image prompt is
+saved exactly at silver-tongue/story/overview/prompts/panel-12.txt. The panel 4
+prompt already uses "a warm, modest smile" and "his posture is relaxed and
+casual", so no change was needed there. When Nir's panel-12.png is ready, copy
+it to attract-mode/public/images/silver-tongue/panel-12.png, insert the PANEL 12
+BLOCK from the answer after the panel 11 block, replace PANEL_12_URL with
+https://www.strulovitz.org/am/images/silver-tongue/panel-12.png, then add the
+"Where to go next" section. The planned pages site/apostles.html, site/join.html
+and site/silver-tongue.html do not exist yet (the server returns the home page),
+so keep those three lines as plain text with "(coming soon)" and no link. The
+two course category links (categoryid=6 and categoryid=5) and
+https://github.com/strulovitz answer 200, so link those. After adding the block,
+rerun build-three-styles.php, check the live Page, and commit and push.
