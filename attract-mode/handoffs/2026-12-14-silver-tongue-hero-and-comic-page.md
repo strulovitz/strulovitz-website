@@ -110,3 +110,15 @@ https://www.strulovitz.org/am/images/silver-tongue/panel-01.png. The live Page
 (id 61) answers 200 with the block, the panel image answers 200 (2,886,209
 bytes), and all hand-over checks pass on this PC. The next panel is panel 2,
 The Night Before.
+
+PANEL 2 (2026-12-14, later)
+Fable's panel 2 answer is saved verbatim at
+attract-mode/handoffs/2026-12-14-fable-panel-02-answer.md. The image prompt is
+saved exactly at silver-tongue/story/overview/prompts/panel-02.txt. When Nir's
+panel-02.png is ready, copy it to
+attract-mode/public/images/silver-tongue/panel-02.png, insert the PANEL 2 BLOCK
+from the answer after the panel 1 block in
+attract-mode/pages/silver-tongue-template.html, and replace PANEL_02_URL with
+https://www.strulovitz.org/am/images/silver-tongue/panel-02.png. Then rerun
+build-three-styles.php, check the live Page, and commit and push. The next
+panel is panel 3, The Bag.
