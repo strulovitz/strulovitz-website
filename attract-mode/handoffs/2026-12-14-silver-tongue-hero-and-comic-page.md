@@ -130,3 +130,15 @@ The outer div of attract-mode/pages/silver-tongue-template.html is
 dir="ltr" style="text-align:left". This makes only the comic Page's English
 text left-aligned; the rest of Moodle stays Hebrew RTL and the site home is
 unchanged. Keep every future panel block inside that div.
+
+PANEL 3 (2026-12-14, later)
+Fable's panel 3 answer is saved verbatim at
+attract-mode/handoffs/2026-12-14-fable-panel-03-answer.md. The image prompt is
+saved exactly at silver-tongue/story/overview/prompts/panel-03.txt. When Nir's
+panel-03.png is ready, copy it to
+attract-mode/public/images/silver-tongue/panel-03.png, insert the PANEL 3 BLOCK
+from the answer after the panel 2 block in
+attract-mode/pages/silver-tongue-template.html, and replace PANEL_03_URL with
+https://www.strulovitz.org/am/images/silver-tongue/panel-03.png. Then rerun
+build-three-styles.php, check the live Page, and commit and push. The next
+panel is panel 4, The Man Who Cannot Code.
