@@ -108,6 +108,18 @@ $site_home = $DB->get_record('course', ['id' => SITEID], '*', MUST_EXIST);
 check('the site home course summary carries the eight-course list', strpos($site_home->summary, 'The eight courses') !== false && strpos($site_home->summary, 'Simulation Vault') !== false);
 $site_label = $DB->get_record('label', ['course' => SITEID, 'name' => 'Attract Mode 🎮']);
 check('the site home label carries the default front page', $site_label && strpos($site_label->intro, 'STRULOVITZ FRONT PAGE') !== false);
+$pagemodule = $DB->get_field('modules', 'id', ['name' => 'page']);
+$st_page = $DB->get_record('page', ['course' => SITEID, 'name' => 'Silver Tongue - The Overview Comic']);
+check('the Silver Tongue comics Page exists', $st_page !== false, 'missing');
+$st_cm = ($st_page && $pagemodule) ? $DB->get_record('course_modules', ['course' => SITEID, 'module' => $pagemodule, 'instance' => $st_page->id]) : false;
+check('the Silver Tongue Page is linked from the site home', $site_label && $st_cm && strpos($site_label->intro, '/mod/page/view.php?id=' . $st_cm->id) !== false, 'the front page does not carry the Page URL');
+check('the Silver Tongue Page is stealth (not in the course list)', $st_cm && (int)$st_cm->visible === 1 && (int)$st_cm->visibleoncoursepage === 0, 'visible=' . ($st_cm->visible ?? '?') . ' oncourse=' . ($st_cm->visibleoncoursepage ?? '?'));
+check('the Silver Tongue Page carries the hero and the ten panels', $st_page && strpos($st_page->content, '/am/images/silver-tongue/hero.png') !== false && strpos($st_page->content, 'The story in ten panels') !== false && strpos($st_page->content, 'The Moment') !== false, 'the page content is incomplete');
+$hero_at = $site_label ? strpos($site_label->intro, 'SILVER TONGUE - THE NEW PROJECT') : false;
+$scene_at = $site_label ? strpos($site_label->intro, 'SCENE 01 - THE HERO') : false;
+check('the site home opens with the Silver Tongue hero', $hero_at !== false && $scene_at !== false && $hero_at < $scene_at, 'the hero is not before the old front page');
+$hero_file = dirname(__DIR__, 2) . '/public/images/silver-tongue/hero.png';
+check('the Silver Tongue hero image is on disk', is_file($hero_file), 'missing ' . $hero_file);
 check('the open no-login Guide link is gone', $DB->get_record('url', ['name' => '📖 Read the Guide (no login)']) === false);
 
 echo "\n";

@@ -7,6 +7,7 @@ from pathlib import Path
 DEFAULT_STYLE = "anime"
 
 PICTURES_ROOT = "https://www.strulovitz.org/am/images/pages"
+SILVER_TONGUE_HERO = "https://www.strulovitz.org/am/images/silver-tongue/hero.png"
 ROOT_URL = "https://www.strulovitz.org/"
 
 STYLES = {
@@ -72,6 +73,8 @@ def render(template, style, urls, kind):
 
     html = html.replace("ABOUT_URL", urls[style]["about"])
     html = html.replace("FRONT_URL", front_url(style, urls))
+    html = html.replace("SILVER_TONGUE_HERO", SILVER_TONGUE_HERO)
+    html = html.replace("SILVER_TONGUE_URL", urls["silver_tongue"]["comics"])
     return html
 
 
@@ -84,6 +87,8 @@ def main():
     for style in STYLES:
         if style not in urls or "front" not in urls[style] or "about" not in urls[style]:
             raise SystemExit(f"missing urls for {style}")
+    if "silver_tongue" not in urls or "comics" not in urls["silver_tongue"]:
+        raise SystemExit("missing urls for silver_tongue")
 
     front_template = (HERE / "front-template.html").read_text(encoding="utf-8")
     about_template = (HERE / "about-template.html").read_text(encoding="utf-8")

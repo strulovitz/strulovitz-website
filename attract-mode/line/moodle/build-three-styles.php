@@ -114,6 +114,16 @@ foreach ($STYLES as $style => $info) {
     $cms[$style] = ['front' => $front, 'about' => $about];
 }
 
+// The new project's overview comic: one stealth Page in the site home course.
+// The site home banner links to it; it does not appear in the course list.
+$stemplate = file_get_contents($PAGES . '/silver-tongue-template.html');
+if ($stemplate === false) {
+    fwrite(STDERR, "silver-tongue-template.html not found\n");
+    exit(1);
+}
+$scontent = str_replace('SILVER_TONGUE_HERO', $CFG->wwwroot . '/am/images/silver-tongue/hero.png', $stemplate);
+$stcm = am_ensure_page($course, $section, 'Silver Tongue - The Overview Comic', $scontent);
+
 $urls = [];
 foreach ($STYLES as $style => $info) {
     $urls[$style] = [
@@ -121,6 +131,7 @@ foreach ($STYLES as $style => $info) {
         'about' => $CFG->wwwroot . '/mod/page/view.php?id=' . $cms[$style]['about']->id,
     ];
 }
+$urls['silver_tongue'] = ['comics' => $CFG->wwwroot . '/mod/page/view.php?id=' . $stcm->id];
 file_put_contents($URLS_JSON, json_encode($urls, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE) . "\n");
 
 $cmd = 'python3 ' . escapeshellarg($GEN) . ' --urls ' . escapeshellarg($URLS_JSON) . ' 2>&1';
@@ -196,8 +207,9 @@ foreach ($course_pictures as $shortname => $number) {
 purge_all_caches();
 
 echo "DEFAULT STYLE $default\n";
-foreach ($urls as $style => $pair) {
-    echo strtoupper($style) . " front {$pair['front']}\n";
-    echo strtoupper($style) . " about {$pair['about']}\n";
+foreach ($STYLES as $style => $info) {
+    echo strtoupper($style) . " front {$urls[$style]['front']}\n";
+    echo strtoupper($style) . " about {$urls[$style]['about']}\n";
 }
+echo "SILVER TONGUE comic {$urls['silver_tongue']['comics']}\n";
 echo "THREE STYLES READY\n";
