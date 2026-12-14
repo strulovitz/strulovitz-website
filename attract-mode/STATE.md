@@ -1,6 +1,6 @@
 2026-12-14 (comic page LTR): The Silver Tongue comic Page content is wrapped in dir="ltr" style="text-align:left" so the English text is left-aligned; the rest of Moodle stays Hebrew RTL and the site home is unchanged. Future panel blocks go inside that wrapper.
 
-2026-12-14 (panel 4): Fable's panel 4 answer is saved verbatim in handoffs/2026-12-14-fable-panel-04-answer.md; the image prompt is in silver-tongue story/overview/prompts/panel-04.txt. Waiting for Nir's panel-04.png; then add Fable's block after panel 3 on the comic Page and make it live. Next: panel 5, The Cloud.
+2026-12-14 (panel 4, LIVE): Fable's panel 4 answer is saved verbatim in handoffs/2026-12-14-fable-panel-04-answer.md; the image prompt is in silver-tongue story/overview/prompts/panel-04.txt. Nir's panel-04.png (1536x1024) is in the website repo and the silver-tongue repo; Fable's block is on the live comic Page (id 61, 200) with the image (200, 3,398,821 bytes); all checks pass. Next: panel 5, The Cloud.
 
 2026-12-14 (panel 3, LIVE): Fable's panel 3 answer is saved verbatim in handoffs/2026-12-14-fable-panel-03-answer.md; the image prompt is in silver-tongue story/overview/prompts/panel-03.txt. Nir's panel-03.png (1536x1024) is in the website repo and the silver-tongue repo; Fable's block is on the live comic Page (id 61, 200) with the image (200, 2,770,586 bytes); all checks pass. Next: panel 4, The Man Who Cannot Code.
 
