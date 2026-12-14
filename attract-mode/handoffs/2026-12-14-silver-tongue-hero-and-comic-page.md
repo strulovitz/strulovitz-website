@@ -182,3 +182,10 @@ prompt is thrown away; the old answer is kept as
 story/episodes/001/answer-7.md for the record. The HTML text for all panels
 comes in one clean block after panel 10, so do not add a panel 5 block yet.
 The next panel is panel 6, One Hive.
+
+PANEL 5 IMAGE SAVED (2026-12-14, later)
+Nir's panel-05.png (1536x1024, The Bigger Problem) is at
+attract-mode/public/images/silver-tongue/panel-05.png and in the silver-tongue
+repository at story/episodes/001/panel-05.png. The page block for panel 5
+still waits for the architect's single HTML block for all panels after panel
+10, so the page is not changed yet. The next panel is panel 6, One Hive.
