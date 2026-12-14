@@ -221,14 +221,12 @@ repository at story/episodes/001/panel-08.png. The full PANEL 8 BLOCK is live
 on the comic Page after panel 7. The page and image answer 200. The next answer
 is panel 9, Too Weak to Rule.
 
-PANEL 9 (2026-12-14, later)
+PANEL 9 (2026-12-14, later) -- LIVE
 Fable's panel 9 answer is saved verbatim at
 attract-mode/handoffs/2026-12-14-fable-panel-09-answer.md. The image prompt is
-saved exactly at silver-tongue/story/overview/prompts/panel-09.txt. When Nir's
-panel-09.png is ready, copy it to
-attract-mode/public/images/silver-tongue/panel-09.png, insert the PANEL 9 BLOCK
-from the answer after the panel 8 block in
-attract-mode/pages/silver-tongue-template.html, and replace PANEL_09_URL with
-https://www.strulovitz.org/am/images/silver-tongue/panel-09.png. Then rerun
-build-three-styles.php, check the live Page, and commit and push. The next
-answer is panel 10, The Fall of Big AI.
+saved exactly at silver-tongue/story/overview/prompts/panel-09.txt. Nir's
+panel-09.png (1536x1024) is at
+attract-mode/public/images/silver-tongue/panel-09.png and in the silver-tongue
+repository at story/episodes/001/panel-09.png. The full PANEL 9 BLOCK is live
+on the comic Page after panel 8. The page and image answer 200. The next answer
+is panel 10, The Fall of Big AI.
