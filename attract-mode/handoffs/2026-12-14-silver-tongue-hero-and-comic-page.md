@@ -23,9 +23,9 @@ second one wins.
 - attract-mode/pages/front-template.html now carries Fable's exact home page
   HTML: the linked hero image, the "SILVER TONGUE - The AI app..." line, and
   "Impress your boss. Win her heart. Own the room." at the very top.
-- Nir makes the real hero from the second prompt and saves it as hero.png. The
-  placeholder at attract-mode/public/images/silver-tongue/hero.png now carries
-  the second subtitle.
+- Nir's real hero is now in: attract-mode/public/images/silver-tongue/hero.png
+  (1672x941, from the second prompt). The silver-tongue repository also holds
+  it as story/episodes/001/hero.png.
 - The top of the comic Page is still our earlier build, because the earlier
   answer's comic-page HTML was not in this session. If Nir pastes it, replace
   the top of silver-tongue-template.html and keep the ten-panel grid.
@@ -55,10 +55,10 @@ WHAT IS NOW IN GIT
   site home label. It is idempotent.
 - attract-mode/line/moodle/verify-after-handover.php: new checks for the Page,
   its stealth state, the hero on the site home, and the hero file on disk.
-- attract-mode/public/images/silver-tongue/hero.png: a temporary placeholder,
-  1600x900, marked with the second subtitle. When Nir's real 16:9 hero is
-  ready, replace this file and commit it; the same path is used everywhere,
-  so no rebuild of the Page is needed.
+- attract-mode/public/images/silver-tongue/hero.png: Nir's real hero,
+  1672x941 (close to 16:9). The same file is story/episodes/001/hero.png in
+  the silver-tongue repository. The same path is used everywhere, so no
+  rebuild of the Page is needed when the image changes.
 - attract-mode/handoffs/2026-12-14-fable-silver-tongue-hero-answer.md and
   attract-mode/handoffs/2026-12-14-fable-silver-tongue-hero-answer-2.md:
   both answers, saved verbatim and word for word.
