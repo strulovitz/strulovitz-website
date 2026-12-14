@@ -200,3 +200,15 @@ panel 6, One Hive. It is saved as
 attract-mode/public/images/silver-tongue/panel-06.png and in the silver-tongue
 repository at story/episodes/001/panel-06.png. The full PANEL 6 BLOCK is live
 on the comic Page after panel 5. The next answer is panel 7, The Monastery.
+
+PANEL 7 (2026-12-14, later)
+Fable's panel 7 answer is saved verbatim at
+attract-mode/handoffs/2026-12-14-fable-panel-07-answer.md. The image prompt is
+saved exactly at silver-tongue/story/overview/prompts/panel-07.txt. When Nir's
+panel-07.png is ready, copy it to
+attract-mode/public/images/silver-tongue/panel-07.png, insert the PANEL 7 BLOCK
+from the answer after the panel 6 block in
+attract-mode/pages/silver-tongue-template.html, and replace PANEL_07_URL with
+https://www.strulovitz.org/am/images/silver-tongue/panel-07.png. Then rerun
+build-three-styles.php, check the live Page, and commit and push. The next
+answer is panel 8, Hive of Hives.
