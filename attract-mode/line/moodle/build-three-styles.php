@@ -17,7 +17,10 @@ require_once($CFG->dirroot . '/mod/label/lib.php');
 
 $USER = get_admin();
 \core\session\manager::set_user($USER);
-set_config('allowstealth', 1);
+$overviewonly = in_array('--overview-only', $argv, true);
+if (!$overviewonly) {
+    set_config('allowstealth', 1);
+}
 
 $AM = '/home/nir/strulovitz-website/attract-mode';
 $PAGES = $AM . '/pages';
@@ -107,13 +110,6 @@ function am_picture(string $dir, string $number): string {
     return $files[0];
 }
 
-$cms = [];
-foreach ($STYLES as $style => $info) {
-    $front = am_ensure_page($course, $section, 'סטרולוביץ - קסם ה-AI — ' . $info['label'], '<p>בקרוב.</p>');
-    $about = am_ensure_page($course, $section, 'אודות — ' . $info['label'], '<p>בקרוב.</p>');
-    $cms[$style] = ['front' => $front, 'about' => $about];
-}
-
 // The new project's overview comic: one stealth Page in the site home course.
 // The site home banner links to it; it does not appear in the course list.
 $stemplate = file_get_contents($PAGES . '/silver-tongue-template.html');
@@ -122,7 +118,27 @@ if ($stemplate === false) {
     exit(1);
 }
 $scontent = str_replace('SILVER_TONGUE_HERO', $CFG->wwwroot . '/am/images/silver-tongue/hero.png', $stemplate);
+$episode = $DB->get_record('course_modules', [
+    'course' => SITEID, 'idnumber' => 'silver-tongue-002', 'visible' => 1, 'deletioninprogress' => 0,
+]);
+$next = 'Read the series: Strulovitz and the 12 Apostles (coming soon)';
+if ($episode) {
+    $url = new moodle_url('/mod/page/view.php', ['id' => $episode->id]);
+    $next = '<a href="' . $url->out() . '">Continue the series: Episode 002 — Take One</a>';
+}
+$scontent = str_replace('SILVER_TONGUE_NEXT_EPISODE', $next, $scontent);
 $stcm = am_ensure_page($course, $section, 'Silver Tongue - The Overview Comic', $scontent);
+if ($overviewonly) {
+    rebuild_course_cache(SITEID, true);
+    exit(0);
+}
+
+$cms = [];
+foreach ($STYLES as $style => $info) {
+    $front = am_ensure_page($course, $section, 'סטרולוביץ - קסם ה-AI — ' . $info['label'], '<p>בקרוב.</p>');
+    $about = am_ensure_page($course, $section, 'אודות — ' . $info['label'], '<p>בקרוב.</p>');
+    $cms[$style] = ['front' => $front, 'about' => $about];
+}
 
 $urls = [];
 foreach ($STYLES as $style => $info) {
