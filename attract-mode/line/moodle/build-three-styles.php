@@ -124,7 +124,7 @@ $episode = $DB->get_record('course_modules', [
 $next = 'Read the series: Strulovitz and the 12 Apostles (coming soon)';
 if ($episode) {
     $url = new moodle_url('/mod/page/view.php', ['id' => $episode->id]);
-    $next = '<a href="' . $url->out() . '">Continue the series: Episode 002 — Take One</a>';
+    $next = '<a href="' . $url->out() . '">Continue the series: Episode 002 — What If You Could Rehearse Tomorrow?</a>';
 }
 $scontent = str_replace('SILVER_TONGUE_NEXT_EPISODE', $next, $scontent);
 $stcm = am_ensure_page($course, $section, 'Silver Tongue - The Overview Comic', $scontent);
