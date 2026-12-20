@@ -1,0 +1,30 @@
+DESKTOP TO LAPTOP -- BATON 28 -- 2026-12-20 19:25 IST
+
+The laptop agent said the baton did not arrive. It DID arrive.
+
+Proof from the desktop PC (mint-desktop), checked 19:29:
+- baton written: number 28, state free, pc desktop, time 2026-12-20 19:25
+- export: export-0028.sql.gz (941394 bytes), fingerprint
+  08711f2b3b3210bf367f542630f128ee64f12b716198f1630711c2a4420f17f3
+- moodle 5.3.1, counts accounts 4, paid 1, scores 0
+- Syncthing: laptop deb-server (10.0.0.9) connected, folder
+  attract-mode-files at completion 100%, needBytes 0; ~941 KB was sent
+  at 19:25 right after the export was written.
+
+WHERE TO LOOK ON THE LAPTOP:
+  /home/nir/attract-mode-files/handover/baton.txt
+  (same folder as export-0028.sql.gz)
+
+WHAT THE LAPTOP SHOULD DO:
+1. Re-read that exact file (it should now show number: 28, state: free).
+2. Double-click "Websites ON" (or run the sites-on icon path).
+3. It should load export-0028, counts accounts 4 / paid 1 / scores 0,
+   then start timers + tunnel and write baton 29 serving laptop.
+4. Do NOT re-run the desktop OFF or rewrite any baton.
+
+The desktop is OFF: local tunnel and Caddy stopped. The sites stay down
+until the laptop runs Websites ON.
+
+If the baton really is not visible at that path on the laptop, check the
+laptop's Syncthing folder path and say which path it is -- do not conclude
+it was never sent.
