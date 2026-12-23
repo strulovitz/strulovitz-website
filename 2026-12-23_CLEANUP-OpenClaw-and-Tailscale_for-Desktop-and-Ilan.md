@@ -167,7 +167,7 @@ Expected: no rows, `False`, nothing on port 18789, no Tailscale service. Report 
 ## 4. Nir's web steps (only Nir can do these)
 
 1. Tailscale admin: open https://login.tailscale.com/admin/machines and DELETE all remaining devices from the tailnet: new-laptop-linux, new-desktop-linux, new-desktop-windows, new-laptop-windows, ilan. Also delete any leftover Tailscale auth keys under Settings -> Keys. Turn off Tailscale Serve/Funnel if anything is listed. After this the tailnet has no devices.
-2. OpenRouter: open https://openrouter.ai -> Keys. DELETE the old key that OpenClaw used (its last characters are visible on the laptop key; never write the full key in the repo). Create a new key for OpenCode only, and set a hard spending limit (for example $10-20) on it. Put the new key only into OpenCode's own config on each machine, never into OpenClaw or the repo. Check the usage page after one day: if it is flat when nobody is using AI, nothing is spending.
+2. OpenRouter: DO NOT change Nir's OpenRouter account or keys. He does not want his OpenRouter changed. Removing OpenClaw on each computer stops the spending. Do not delete, rotate, replace or limit any key unless Nir explicitly asks for it.
 
 ## 5. Final report
 
