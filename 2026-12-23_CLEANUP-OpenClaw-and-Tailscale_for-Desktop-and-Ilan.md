@@ -49,6 +49,16 @@ Verified done on 2026-12-23:
 - Checks clean: no OpenClaw tasks/services/processes/commands, ports 18789/41641 free, no tailscale interface, no ARP or winget entries for OpenClaw/Tailscale, no OpenClaw browser extension entries found.
 - Websites NOT touched. OpenRouter NOT touched.
 
+## 1e. Already done on Ilan, Windows 10 Home (ILAN, user user) — 2026-12-23
+
+Verified done on 2026-12-23:
+- Removed the scheduled task `\OpenClaw Gateway` (was Ready) and killed the gateway node, its cmd wrapper and OpenClaw.Tray.WinUI; removed the npm global `openclaw` package (309 packages) and its shims.
+- Removed OpenClaw Companion with its own uninstaller (exited 0; no hang): deleted `~/.openclaw`, `AppData\Local\OpenClaw`, `AppData\Local\OpenClawTray`, `AppData\Roaming\OpenClawTray`, Temp `openclaw*`, the Desktop shortcut `C:\Users\user\Desktop\OpenClaw Companion.lnk`, the Start Menu folder and Startup shortcut; removed the ARP uninstall key and the Notifications/PushNotifications `OpenClaw.Companion` keys (`HKCU:\Software\Classes\openclaw` had already been removed by the uninstaller).
+- Tailscale: logout and down attempted; MSI uninstalled (msiexec exit 0); removed `C:\Program Files\Tailscale`, `C:\ProgramData\Tailscale`, `HKLM\SOFTWARE\WOW6432Node\Tailscale` and the HKCU `Software\Tailscale IPN` state key; no Tailscale service, process, network adapter or command remains.
+- Checks clean: no OpenClaw tasks/services/processes/commands, ports 18789/41641 free, no tailscale interface, no ARP or winget entries for OpenClaw/Tailscale, no OpenClaw browser extension or native-messaging entries found.
+- Websites NOT touched. OpenRouter NOT touched.
+- Note: the only git on this machine was OpenClaw's portable git (deleted with OpenClaw), so Git for Windows 2.56.1 was installed afterwards to keep the repo usable.
+
 ## 2. Linux Mint desktop (new-desktop-linux)
 
 Open a normal terminal. Run these exact steps. If sudo asks for a password, ask Nir (he gives it in chat; never write it in a file).
@@ -110,7 +120,7 @@ systemctl status tailscaled --no-pager 2>&1 | head -3
 
 Expected: "no processes", "ports free", "no tailscale interface", "Unit tailscaled.service could not be found". Do not stop here if any check fails.
 
-## 3. Windows machines: Ilan (Desktop Windows 11 and laptop Windows 11 side are DONE, see 1c and 1d)
+## 3. Windows machines: Ilan (Desktop Windows 11, laptop Windows 11 side and Ilan are DONE, see 1c, 1d and 1e)
 
 On each Windows machine that ever had OpenClaw or Tailscale (Ilan may only have Tailscale: check both). Open PowerShell as Administrator (right-click Start -> Terminal (Admin)). Run line by line.
 
