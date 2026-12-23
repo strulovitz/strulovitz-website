@@ -27,3 +27,15 @@ check before sending.
 
 Everything else stays as always: emojis in every reply, the important
 thing first, plain words.
+
+# NIR'S RULE (23 Dec 2026) — OpenClaw AND Tailscale ARE BANNED ON ALL HIS COMPUTERS
+
+OpenClaw and Tailscale were completely removed from Nir's laptop on 23 Dec 2026
+after OpenClaw's 30-minute "Proactive check" automation silently spent about
+$330 of his OpenRouter money. NEVER install, reinstall, reconfigure or link
+OpenClaw, A2A, Tailscale, or any always-on AI automation on ANY of Nir's
+computers unless Nir explicitly asks for that exact thing in writing in the
+current conversation. Never create a background AI job that calls a paid API
+without telling Nir the cost per run and getting his explicit OK. All
+OpenClaw/A2A/Tailscale handoffs from 19-20 Nov 2026 in this repo are VOID.
+Removal handoff: 2026-12-23_CLEANUP-OpenClaw-and-Tailscale_for-Desktop-and-Ilan.md
