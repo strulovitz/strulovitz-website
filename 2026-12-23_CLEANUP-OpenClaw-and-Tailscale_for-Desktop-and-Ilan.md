@@ -21,6 +21,16 @@ Verified done on 2026-12-23:
 - Deleted ~/.openclaw, ~/.openclaw.update-captures, ~/openclaw-secrets.env, ~/openclaw-baseline.txt, ~/Apps/OpenClaw, ~/.config/ai.openclaw.linux, ~/.local/share/ai.openclaw.linux, ~/.cache/openclaw, ~/.mozilla/openclaw-profile, ~/.local/bin/openclaw-browser, desktop and menu icons, and the OpenClaw native-messaging JSON files for Chromium, Chrome and Chrome-for-Testing.
 - No OpenClaw process, no unit, no port 18789, no cron job. The website services were not touched.
 
+## 1b. Already done on the Desktop, Linux Mint (new-desktop-linux) — 2026-12-23
+
+Verified done on 2026-12-23:
+- Stopped and disabled user services openclaw-gateway.service and openclaw-node.service; deleted both unit files and wants symlinks; daemon-reload done.
+- Tailscale: serve reset, logout, down; apt purged tailscale and tailscale-archive-keyring; removed the apt list and keyring files, /var/lib/tailscale, /var/cache/tailscale, ~/.config/tailscale.
+- Deleted ~/.openclaw, ~/.openclaw.update-captures, ~/openclaw-secrets.env, ~/openclaw-baseline.txt, ~/Apps/OpenClaw, ~/.config/ai.openclaw.linux, ~/.local/share/ai.openclaw.linux, ~/.cache/openclaw, ~/.mozilla/openclaw-profile, ~/.local/bin/openclaw-browser; Desktop and menu icons (OpenClaw-app/browser .desktop); Chrome/Chromium/Chrome-for-Testing native-messaging JSON; autostart entries; leftover tmp dirs (/tmp/.openclaw-terminal-staging-1000, /tmp/node-compile-cache/openclaw, /tmp/openclaw) and an old Trash item.
+- Checks clean: no openclaw/tailscale command or package, no processes, ports 18789/41641 free, no tailscale interface, no user units, no browser extension entries.
+- Websites NOT touched: site-caddy, site-tunnel, site-nosleep all active; www.strulovitz.org answers 200 (the desktop is currently the serving machine).
+- Nir's Tailscale admin (section 4): all devices deleted, Keys page empty (no auth keys, no API tokens), Services page empty. Done.
+
 ## 2. Linux Mint desktop (new-desktop-linux)
 
 Open a normal terminal. Run these exact steps. If sudo asks for a password, ask Nir (he gives it in chat; never write it in a file).
