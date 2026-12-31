@@ -28,6 +28,15 @@ check before sending.
 Everything else stays as always: emojis in every reply, the important
 thing first, plain words.
 
+# NIR'S RULE (31 Dec 2026) — NO AD HOC DESKTOP ICONS
+
+Do NOT add desktop or menu icons that were not asked for. An ad hoc icon
+(such as "Moodle sync now") stays forever, breaks symmetry between the laptop
+and the desktop, and confuses Nir. His computers have ONLY the icons named in
+the plan/Bible, the same on both PCs. The automatic attract-fetch-sync timer
+already runs "am serve sync" every ten minutes. "Moodle sync now" was removed
+from the laptop on 31 Dec 2026 and must NOT be re-added to either PC.
+
 # NIR'S RULE (23 Dec 2026) — OpenClaw AND Tailscale ARE BANNED ON ALL HIS COMPUTERS
 
 OpenClaw and Tailscale were completely removed from Nir's laptop on 23 Dec 2026

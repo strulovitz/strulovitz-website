@@ -1,26 +1,25 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+# ONLY TWO ICONS: Websites ON and Websites OFF, on BOTH PCs (Nir, 2026-12-31).
+# Do NOT add ad hoc icons such as "Moodle sync now": they stay forever, are
+# not symmetrical between the two PCs, and confuse Nir. The automatic
+# attract-fetch-sync timer already runs "am serve sync" every ten minutes.
+
 repo_bin="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 
 if [[ "${1:-}" == --run ]]; then
     case "${2:-}" in
         on|off) action="$2" ;;
-        sync) action="sync" ;;
         *) printf 'Unknown action.\n' >&2; exit 1 ;;
     esac
-    if [[ "$action" == "sync" ]]; then
-        "$HOME/strulovitz-website/attract-mode/line/.venv/bin/am" serve sync \
-            || printf 'Moodle sync failed (exit code %s).\n' "$?"
-    else
-        "$repo_bin/sites-$action" || printf 'Websites %s failed (exit code %s).\n' "$action" "$?"
-    fi
+    "$repo_bin/sites-$action" || printf 'Websites %s failed (exit code %s).\n' "$action" "$?"
     read -r -p 'Press Enter to close' _ || true
     exit 0
 fi
 
 if [[ $# -ne 0 ]]; then
-    printf 'Usage: %s [--run on|off|sync]\n' "$0" >&2
+    printf 'Usage: %s [--run on|off]\n' "$0" >&2
     exit 1
 fi
 
@@ -53,7 +52,7 @@ desktop_quote() {
 }
 
 mkdir -p -- "$apps" "$desktop"
-for action in on off sync; do
+for action in on off; do
     name="Websites ON"
     icon=media-playback-start
     file="sites-on"
@@ -61,10 +60,6 @@ for action in on off sync; do
         name="Websites OFF"
         icon=media-playback-stop
         file="sites-off"
-    elif [[ "$action" == sync ]]; then
-        name="Moodle sync now"
-        icon=view-refresh
-        file="moodle-sync"
     fi
     for target in "$apps/$file.desktop" "$desktop/$file.desktop"; do
         if [[ -e "$target" || -L "$target" ]]; then
@@ -92,4 +87,4 @@ for action in on off sync; do
         gio set "$desktop/$file.desktop" metadata::trusted true
     fi
 done
-printf 'Installed Websites ON, Websites OFF and Moodle sync now in the applications menu and %s.\n' "$desktop"
+printf 'Installed Websites ON and Websites OFF in the applications menu and %s.\n' "$desktop"
